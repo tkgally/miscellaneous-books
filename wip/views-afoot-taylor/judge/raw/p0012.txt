@@ -1,1 +1,0 @@
-{"n": 1, "is": "A", "print": "[[page ?]]\n[[image: portrait of Bayard Taylor with facsimile signature]]", "sure": "high"}

@@ -1,5 +1,0 @@
-{"find": "Brother, hoch!”\n</verse>", "replace": "Brother, hoch!”\n</verse>"}
-
-Actually the draft's last line lacks a closing mark, so the corrected list is:
-
-{"find": "our Brother, hoch!”", "replace": "our Brother, hoch!”"}
