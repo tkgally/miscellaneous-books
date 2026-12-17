@@ -29,9 +29,10 @@
    "place": "Boston",
    "publisher": "Houghton, Mifflin and Company",
    "images": 446,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-17",
-   "note": "Volume 1 of 2. University of Toronto (Robarts) copy, dated 1885 on IA (check the title page), 400 ppi, jp2 present. Alternates of the same edition: lifeandlettersof00taylrich / lifeandlettersof02taylrich (California, 1885); Library of Congress lifelettersofbay00tayl / 02tayl."
+   "note": "Volume 1 of 2. University of Toronto (Robarts) copy, dated 1885 on IA (check the title page), 400 ppi, jp2 present. Alternates of the same edition: lifeandlettersof00taylrich / lifeandlettersof02taylrich (California, 1885); Library of Congress lifelettersofbay00tayl / 02tayl.",
+   "started": "2026-12-17"
   },
   {
    "order": 2,
@@ -47,9 +48,358 @@
    "place": "Boston",
    "publisher": "Houghton, Mifflin and Company",
    "images": 404,
+   "status": "in progress",
+   "checked": "2026-12-17",
+   "note": "Volume 2 of 2. University of Toronto (Robarts) copy, dated 1885 on IA (check the title page), 400 ppi, jp2 present. Alternates of the same edition: lifeandlettersof00taylrich / lifeandlettersof02taylrich (California, 1885); Library of Congress lifelettersofbay00tayl / 02tayl.",
+   "started": "2026-12-17"
+  },
+  {
+   "order": 3,
+   "request": "r002",
+   "ia": "viewsafootoreuro00tayluoft",
+   "slug": "views-afoot-taylor",
+   "title": "Views A-foot; or, Europe Seen with Knapsack and Staff",
+   "author": "Bayard Taylor",
+   "year": 1862,
+   "place": "New York",
+   "publisher": "G. P. Putnam",
+   "images": 534,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "Volume 2 of 2. University of Toronto (Robarts) copy, dated 1885 on IA (check the title page), 400 ppi, jp2 present. Alternates of the same edition: lifeandlettersof00taylrich / lifeandlettersof02taylrich (California, 1885); Library of Congress lifelettersofbay00tayl / 02tayl."
+   "note": "Tom chose the revised edition (2026-12-17): the author's later text with the new preface and the added chapter for pedestrians. Toronto copy dated 1862 on IA (a Household/revised edition: confirm on the title page that it has the revised preface and added chapter; if not, find a scan that does). Other copies: viewsafootoreu00tayl (Putnam 1854, Columbia). Scan found by a search subagent; scan check not yet done."
+  },
+  {
+   "order": 4,
+   "request": "r002",
+   "ia": "eldoradotaylor00tayl",
+   "slug": "eldorado-taylor",
+   "title": "Eldorado; or, Adventures in the Path of Empire",
+   "author": "Bayard Taylor",
+   "year": 1850,
+   "place": "New York",
+   "publisher": "G. P. Putnam",
+   "images": 478,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "Tom chose the revised one-volume edition (2026-12-17; 44 chapters, without T. Butler King's report). This California copy is that edition though IA dates it 1850: confirm on the title page and contents. Alternates: cu31924031248374 (1856), eldoradooradvent00taylrich (1859). Scan found by a search subagent; scan check not yet done."
+  },
+  {
+   "order": 5,
+   "request": "r002",
+   "ia": "journeytocentral02tayl",
+   "slug": "journey-to-central-africa-taylor",
+   "title": "A Journey to Central Africa; or, Life and Landscapes from Egypt to the Negro Kingdoms of the White Nile",
+   "author": "Bayard Taylor",
+   "year": 1856,
+   "place": "New York",
+   "publisher": "G. P. Putnam",
+   "images": 570,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "Library of Congress copy, 'Tenth edition' (copyright 1854), same text as the first. Alternates: cu31924031270824 (1857, Cornell). Scan found by a search subagent; scan check not yet done."
+  },
+  {
+   "order": 6,
+   "request": "r002",
+   "ia": "landsofsaracen00tayl_1",
+   "slug": "lands-of-the-saracen-taylor",
+   "title": "The Lands of the Saracen; or, Pictures of Palestine, Asia Minor, Sicily, and Spain",
+   "author": "Bayard Taylor",
+   "year": 1856,
+   "place": "New York",
+   "publisher": "G. P. Putnam & Co.",
+   "images": 476,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "Library of Congress, 600 ppi. Alternates: landsofsaracenor00tayl (UC 1856), cu31924031496882 (1857). Scan found by a search subagent; scan check not yet done."
+  },
+  {
+   "order": 7,
+   "request": "r002",
+   "ia": "northerntravelsu0000unse",
+   "slug": "northern-travel-taylor",
+   "title": "Northern Travel: Summer and Winter Pictures of Sweden, Denmark and Lapland",
+   "author": "Bayard Taylor",
+   "year": 1858,
+   "place": "New York",
+   "publisher": "G. P. Putnam",
+   "images": 454,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "IA dates it 1851; the title page reads 1858 (copyright 1857): the first edition. Alternates: northerntravelsu00tayl (BPL 1859; its metadata says pp. 424–429 are skipped), northerntravels00tayluoft (1869). Scan found by a search subagent; scan check not yet done."
+  },
+  {
+   "order": 8,
+   "request": "r002",
+   "ia": "travelsingreecer00tayluoft",
+   "slug": "travels-in-greece-and-russia-taylor",
+   "title": "Travels in Greece and Russia, with an Excursion to Crete",
+   "author": "Bayard Taylor",
+   "year": 1859,
+   "place": "New York",
+   "publisher": "G. P. Putnam",
+   "images": 458,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "Toronto. Alternate: travelsgreecerussia00taylrich. Scan found by a search subagent; scan check not yet done."
+  },
+  {
+   "order": 9,
+   "request": "r002",
+   "ia": "athomeabroad0000baya",
+   "slug": "at-home-and-abroad-taylor",
+   "title": "At Home and Abroad: A Sketch-Book of Life, Scenery, and Men",
+   "author": "Bayard Taylor",
+   "year": 1860,
+   "place": "New York",
+   "publisher": "G. P. Putnam",
+   "images": 528,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "First series, 1860 printing (copyright 1859). Alternates: cu31924031296340 (1864, Cornell). Not athomeabroadsket1859tayl, which is an 1889 Household edition. Scan found by a search subagent; scan check not yet done."
+  },
+  {
+   "order": 10,
+   "request": "r002",
+   "ia": "athomeabroadsket01tayl",
+   "slug": "at-home-and-abroad-second-series-taylor",
+   "title": "At Home and Abroad: A Sketch-Book of Life, Scenery and Men. Second Series",
+   "author": "Bayard Taylor",
+   "year": 1862,
+   "place": "New York",
+   "publisher": "G. P. Putnam",
+   "images": 530,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "Library of Congress. Alternates: athomeabroadsket00tayliala (UC), cu31924031215035 (Cornell). Scan found by a search subagent; scan check not yet done."
+  },
+  {
+   "order": 11,
+   "request": "r002",
+   "ia": "coloradosummert00tayl",
+   "slug": "colorado-taylor",
+   "title": "Colorado: A Summer Trip",
+   "author": "Bayard Taylor",
+   "year": 1867,
+   "place": "New York",
+   "publisher": "G. P. Putnam and Son",
+   "images": 210,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "Library of Congress, 650 ppi. Alternate: coloradosummertr00taylrich (UC). Scan found by a search subagent; scan check not yet done."
+  },
+  {
+   "order": 12,
+   "request": "r002",
+   "ia": "bywaysofeurope00tayl",
+   "slug": "by-ways-of-europe-taylor",
+   "title": "By-ways of Europe",
+   "author": "Bayard Taylor",
+   "year": 1869,
+   "place": "New York",
+   "publisher": "G. P. Putnam and Son",
+   "images": 488,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "Library of Congress. Alternate: bywaysofeurope00taylrich (UC). Scan found by a search subagent; scan check not yet done."
+  },
+  {
+   "order": 13,
+   "request": "r002",
+   "ia": "egypticelandinye00tayl",
+   "slug": "egypt-and-iceland-taylor",
+   "title": "Egypt and Iceland in the Year 1874",
+   "author": "Bayard Taylor",
+   "year": 1874,
+   "place": "New York",
+   "publisher": "G. P. Putnam's Sons",
+   "images": 294,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "Library of Congress, 600 ppi. Scan found by a search subagent; scan check not yet done."
+  },
+  {
+   "order": 14,
+   "request": "r002",
+   "ia": "hannahthurstonst00taylrich",
+   "slug": "hannah-thurston-taylor",
+   "title": "Hannah Thurston: A Story of American Life",
+   "author": "Bayard Taylor",
+   "year": 1864,
+   "place": "New York",
+   "publisher": "G. P. Putnam",
+   "images": 478,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "Title page 1864 (preface dated August 1863). Alternate: cu31924022187771 (1864, Cornell). Scan found by a search subagent; scan check not yet done."
+  },
+  {
+   "order": 15,
+   "request": "r002",
+   "ia": "johngodfreysfort00tayl",
+   "slug": "john-godfreys-fortunes-taylor",
+   "title": "John Godfrey's Fortunes; Related by Himself",
+   "author": "Bayard Taylor",
+   "year": 1864,
+   "place": "New York",
+   "publisher": "G. P. Putnam; Hurd and Houghton",
+   "images": 532,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "Library of Congress. Alternate: godfreysfortune00taylrich (UC). Scan found by a search subagent; scan check not yet done."
+  },
+  {
+   "order": 16,
+   "request": "r002",
+   "ia": "storyofkennett00tayluoft",
+   "slug": "story-of-kennett-taylor",
+   "title": "The Story of Kennett",
+   "author": "Bayard Taylor",
+   "year": 1866,
+   "place": "New York",
+   "publisher": "G. P. Putnam; Hurd and Houghton",
+   "images": 448,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "Toronto. Alternate: storyofkennett00taylrich (UC). Scan found by a search subagent; scan check not yet done."
+  },
+  {
+   "order": 17,
+   "request": "r002",
+   "ia": "josephandhisfrie00taylrich",
+   "slug": "joseph-and-his-friend-taylor",
+   "title": "Joseph and His Friend: A Story of Pennsylvania",
+   "author": "Bayard Taylor",
+   "year": 1870,
+   "place": "New York",
+   "publisher": "G. P. Putnam & Sons",
+   "images": 388,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "California. Alternate: josephhisfriends00tayliala. Scan found by a search subagent; scan check not yet done."
+  },
+  {
+   "order": 18,
+   "request": "r002",
+   "ia": "beautybeast00taylrich",
+   "slug": "beauty-and-the-beast-taylor",
+   "title": "Beauty and the Beast: and Tales of Home",
+   "author": "Bayard Taylor",
+   "year": 1872,
+   "place": "New York",
+   "publisher": "G. P. Putnam & Sons",
+   "images": 362,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "California. Alternate: beautybeasttales00tayl (LoC). Scan found by a search subagent; scan check not yet done."
+  },
+  {
+   "order": 19,
+   "request": "r002",
+   "ia": "boysofothercount00tayl_0",
+   "slug": "boys-of-other-countries-taylor",
+   "title": "Boys of Other Countries: Stories for American Boys",
+   "author": "Bayard Taylor",
+   "year": 1912,
+   "place": "New York",
+   "publisher": "G. P. Putnam's Sons",
+   "images": 316,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "Tom chose the enlarged edition (2026-12-17): seven pieces, with 'Studies of Animal Nature' and 'A Robber Region of Southern California'. Library of Congress copy of a 1912 printing. Scan found by a search subagent; scan check not yet done."
+  },
+  {
+   "order": 20,
+   "request": "r002",
+   "ia": "studiesingermanl00tayl",
+   "slug": "studies-in-german-literature-taylor",
+   "title": "Studies in German Literature",
+   "author": "Bayard Taylor",
+   "year": 1879,
+   "place": "New York",
+   "publisher": "G. P. Putnam's Sons",
+   "images": 444,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "California. Introduction by George H. Boker. Alternate: cu31924026129779 (Cornell). Scan found by a search subagent; scan check not yet done."
+  },
+  {
+   "order": 21,
+   "request": "r002",
+   "ia": "criticalessaysli00tayluoft",
+   "slug": "critical-essays-taylor",
+   "title": "Critical Essays and Literary Notes",
+   "author": "Bayard Taylor",
+   "year": 1880,
+   "place": "New York",
+   "publisher": "G. P. Putnam's Sons",
+   "images": 408,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "Toronto. Alternate: criticalessaysli00taylrich (UC). Scan found by a search subagent; scan check not yet done."
   }
- ]
+ ],
+ "candidates": {
+  "about": "Works found for a request but not queued, waiting for Tom (notes/preferences.md, Questions for Tom).",
+  "r002": [
+   {
+    "title": "Cyclopaedia of Modern Travel",
+    "year": 1856,
+    "ia": "cyclopaediaofmod00taylrich",
+    "note": "1856 first edition, ~956 pp.; enlarged later editions 1860, 1869"
+   },
+   {
+    "title": "Hand-book of Literature and the Fine Arts (with George Ripley)",
+    "year": 1852,
+    "ia": "handbookoflitera00ripliala"
+   },
+   {
+    "title": "Japan in Our Day",
+    "year": 1872,
+    "ia": "japaninourday00tayluoft"
+   },
+   {
+    "title": "Travels in Arabia",
+    "year": 1872,
+    "ia": "travelsinarabia02tayl"
+   },
+   {
+    "title": "Travels in South Africa",
+    "year": 1872,
+    "ia": "travelsinsouthaf01tayl"
+   },
+   {
+    "title": "Central Asia",
+    "year": 1874,
+    "ia": "centralasia00tayl"
+   },
+   {
+    "title": "The Lake Regions of Central Africa",
+    "year": 1881,
+    "ia": "lakeregionsofcen00tayl",
+    "note": "1873 first edition not on IA"
+   },
+   {
+    "title": "Picturesque Europe, vol. I",
+    "year": 1875,
+    "ia": "picturesqueeurop01tayl"
+   },
+   {
+    "title": "Picturesque Europe, vol. II",
+    "year": 1875,
+    "ia": "picturesqueeurop02tayl",
+    "note": "vol. III not on IA"
+   },
+   {
+    "title": "A School History of Germany",
+    "year": 1874,
+    "ia": "schoolhistoryofg00tayl"
+   },
+   {
+    "title": "The Echo Club, and Other Literary Diversions",
+    "year": 1876,
+    "ia": "echoclubotherlit00tayl"
+   }
+  ]
+ }
 }
