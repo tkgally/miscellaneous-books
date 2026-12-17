@@ -1,0 +1,55 @@
+{
+ "about": "The ledger of books: Tom's requests (`requests`) and the books they become (`books`): queued, in progress, published, waiting (for an answer from Tom), rejected. Books are added only at Tom's request (notes/preferences.md, notes/selection.md). `order` is the order of work; a row gets \"started\": the date when it goes in progress. Each volume of a multivolume work is a row (and a book) of its own, with `series` (the slug shared by its volumes) and `volume`. tools/ledger.py reports and checks this file.",
+ "requests": [
+  {
+   "id": "r001",
+   "date": "2026-12-17",
+   "words": "Both volumes of \"Life and letters of Bayard Taylor\" by Marie Hansen Taylor and Horace Elisha Scudder (each volume processed and handled separately); at the head of the queue.",
+   "status": "open"
+  },
+  {
+   "id": "r002",
+   "date": "2026-12-17",
+   "words": "Other books by Bayard Taylor, except the one already done elsewhere (A Visit to India, China, and Japan): his prose travel books, novels and stories, and essays and compilations (including works he edited); not his poetry or verse drama, not his Faust translation.",
+   "status": "open"
+  }
+ ],
+ "books": [
+  {
+   "order": 1,
+   "request": "r001",
+   "ia": "lifelettersofbay01tayluoft",
+   "slug": "life-and-letters-of-bayard-taylor-1",
+   "series": "life-and-letters-of-bayard-taylor",
+   "volume": 1,
+   "volumes": 2,
+   "title": "Life and Letters of Bayard Taylor",
+   "author": "Marie Hansen-Taylor and Horace E. Scudder",
+   "year": 1885,
+   "place": "Boston",
+   "publisher": "Houghton, Mifflin and Company",
+   "images": 446,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "Volume 1 of 2. University of Toronto (Robarts) copy, dated 1885 on IA (check the title page), 400 ppi, jp2 present. Alternates of the same edition: lifeandlettersof00taylrich / lifeandlettersof02taylrich (California, 1885); Library of Congress lifelettersofbay00tayl / 02tayl."
+  },
+  {
+   "order": 2,
+   "request": "r001",
+   "ia": "lifelettersofbay02tayluoft",
+   "slug": "life-and-letters-of-bayard-taylor-2",
+   "series": "life-and-letters-of-bayard-taylor",
+   "volume": 2,
+   "volumes": 2,
+   "title": "Life and Letters of Bayard Taylor",
+   "author": "Marie Hansen-Taylor and Horace E. Scudder",
+   "year": 1885,
+   "place": "Boston",
+   "publisher": "Houghton, Mifflin and Company",
+   "images": 404,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "Volume 2 of 2. University of Toronto (Robarts) copy, dated 1885 on IA (check the title page), 400 ppi, jp2 present. Alternates of the same edition: lifeandlettersof00taylrich / lifeandlettersof02taylrich (California, 1885); Library of Congress lifelettersofbay00tayl / 02tayl."
+  }
+ ]
+}

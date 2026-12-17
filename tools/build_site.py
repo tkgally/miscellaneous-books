@@ -1,0 +1,627 @@
+#!/usr/bin/env python3
+"""Build the whole website into a directory (default _site/). Run by the Pages workflow and by preflight.
+
+  build_site.py [--out _site] [--only SLUG] [--bookdir DIR]
+
+For every book in books/<slug>/ (or the one given with --bookdir, e.g. a book still in wip/):
+  books/<slug>/index.html     the book's page
+  books/<slug>/NN.html        the reading text, one file per division
+  books/<slug>/<slug>.json    the book JSON (base of everything else)
+  books/<slug>/<slug>.epub, <slug>.odt   for preflight and the tests; the Pages workflow uploads them to GitHub
+                              Releases and removes them from the site (tools/releases.py), and the book's page
+                              links to the release files (download_url)
+  books/<slug>/images/
+Plus index.html, books.html, titles.html, dates.html, subjects.html and authors.html (as the catalogue grows: notes/site.md),
+about.html, json-format.html, assets/. Standard library only; output is deterministic.
+"""
+import argparse, collections, html, json, math, os, re, shutil, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+import compile_book, inline, releases, render_html as rh, render_epub, render_odt  # noqa: E402
+
+SITE = "Miscellaneous Books"
+REPO_URL = "https://github.com/tkgally/miscellaneous-books"
+
+
+def download_url(book, ext):
+    """Where the book's EPUB or ODT is: a file of the book's GitHub Release (Tom, 2026-11-23; tools/releases.py)."""
+    return (f"{REPO_URL}/releases/download/{releases.tag_for(book['id'])}/"
+            f"{releases.asset_name(book['id'], book['version'], ext)}")
+# The logo (Tom, 2026-11-21: a stack of three books). The favicon is assets/logo.svg, which has its own light and
+# dark colours; the copy in the header is drawn inline so that it takes the page's colours (light, sepia, dark).
+# Its box ends at the foot of the lowest book, so that the books stand on the baseline of the name (Tom, 2026-11-21).
+LOGO = ('<svg class="logo" viewBox="0 0 32 29.5" width="32" height="29.5" aria-hidden="true" focusable="false">'
+        '<rect class="logo-i" x="2.5" y="23" width="27" height="6.5" rx="1"/>'
+        '<rect class="logo-a" x="5" y="15.5" width="23" height="6.5" rx="1"/>'
+        '<rect class="logo-i" x="3.5" y="8" width="21" height="6.5" rx="1" transform="rotate(-6 14 11.25)"/>'
+        '<path class="logo-k" stroke-width="1.4" d="M7 23V29.5M9.5 15.5V22"/></svg>')
+esc = rh.esc
+attr = rh.attr
+
+
+def outside_links(html_):
+    """Every link to another site opens in a new tab or window; links within the site stay (Tom, 2026-11-20)."""
+    return re.sub(r'<a (?![^>]*\btarget=)([^>]*\bhref="https?://[^"]*"[^>]*)>', r'<a \1 target="_blank" rel="noopener">', html_)
+
+
+BOOKS_PAGE = "books.html"
+
+
+def page(title, body, root, crumbs=(), extra_head="", book_css=False, before_main=""):
+    """root = relative path to the site root ('' or '../../'). Outside links get target="_blank" here, for every page.
+    The logo and the name in the header are the link to the home page from every page; `crumbs` (the book, the
+    chapter) is given for the chapter pages only (Tom, 2026-11-21)."""
+    return outside_links(_page(title, body, root, crumbs, extra_head, book_css, before_main))
+
+
+def _page(title, body, root, crumbs=(), extra_head="", book_css=False, before_main=""):
+    nav = "".join(f'<li><a href="{attr(h)}">{esc(t)}</a></li>' for t, h in crumbs)
+    css = f'<link rel="stylesheet" href="{root}assets/book.css"/>' if book_css else ""
+    full = f"{title} – {SITE}" if title != SITE else SITE
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>{esc(full)}</title>
+<link rel="icon" href="{root}assets/logo.svg" type="image/svg+xml"/>
+<link rel="stylesheet" href="{root}assets/site.css"/>
+{css}{extra_head}
+<script src="{root}assets/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="site">
+<p class="sitename"><a href="{root}index.html">{LOGO}{SITE}</a></p>
+<nav aria-label="Site"><ul><li><a href="{root}{BOOKS_PAGE}">Books</a></li><li><a href="{root}about.html">About</a></li></ul></nav>
+</header>
+{f'<nav class="crumbs" aria-label="Breadcrumb"><ol>{nav}</ol></nav>' if nav else ''}
+{before_main}<main id="main">
+{body}
+</main>
+<footer class="site">
+<p>The transcriptions on this site are in the public domain (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>).
+Found an error? <a href="{REPO_URL}/issues">Report it on GitHub</a>.</p>
+</footer>
+</body>
+</html>
+"""
+
+
+HOME_FULL_LIST = 30     # up to this many books the Books page lists them all; above it, the newest and links to the lists
+HOME_NEWEST = 10
+SUBJECTS_FROM = 2       # subjects.html once this many books have subjects (notes/site.md: the catalogue grows with the books)
+SERIES = {}             # series id -> [book, …] in volume order; filled by main() for the links between volumes
+
+
+def volume_label(b):
+    s = b.get("series") or {}
+    return f'Volume {s["volume"]} of {s["volumes"]}' if s.get("volume") and s.get("volumes") else ""
+
+
+def book_line(b, href, root=""):
+    a = rh.authors_text(b)
+    meta = [esc(volume_label(b))] if volume_label(b) else []
+    if b.get("subjects"):
+        meta.append(esc("; ".join(b["subjects"])))
+    return (f'<li><a href="{attr(href)}"><cite>{esc(b.get("short_title") or b["title"])}</cite></a>'
+            + (f' ({esc(volume_label(b).split(" of ")[0])})' if volume_label(b) else "")
+            + f', {esc(a)} ({b.get("year", "")})'
+            + (f'<br/><span class="meta">{" · ".join(meta)}</span>' if meta else "") + "</li>")
+
+
+def sort_key(b):
+    a = (b.get("authors") or [{}])[0]
+    return (a.get("sort") or a.get("name") or "", b.get("year") or 0, (b.get("series") or {}).get("id", b.get("id", "")),
+            (b.get("series") or {}).get("volume", 0), b.get("id", ""))
+
+
+def title_key(b):
+    t = re.sub(r"^(the|a|an)\s+", "", (b.get("short_title") or b.get("title") or "").lower())
+    return (t, (b.get("series") or {}).get("volume", 0), b.get("id", ""))
+
+
+def first_published(b, times=None):
+    """When the book first appeared on the site (version 1), for 'newest': the time in data/published.json
+    (written by publish.py), else the date of version 1. A new version does not move a book."""
+    if times and b.get("id") in times:
+        return times[b["id"]]
+    h = b.get("history") or []
+    return (h[0].get("date") if h else None) or b.get("date") or ""
+
+
+def load_published_times():
+    f = os.path.join(REPO, "data", "published.json")
+    return json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {}
+
+
+def books_ul(bs):
+    return '<ul class="books">' + "\n".join(book_line(b, f"books/{b['id']}/index.html") for b in bs) + "</ul>"
+
+
+def queue_line(x):
+    vol = f' (Volume {x["volume"]})' if x.get("volume") else ""
+    return (f'<li><cite>{esc(inline.smart_quotes(x["title"]))}</cite>{vol}, {esc(inline.smart_quotes(x.get("author", "")))} ({x.get("year", "")})'
+            + (' <span class="meta">— in progress</span>' if x["status"] == "in progress" else "")
+            + (f' <span class="meta"><a href="https://archive.org/details/{attr(x["ia"])}">scan</a></span>' if x.get("ia") else "")
+            + "</li>")
+
+
+CAROUSEL_DIR = "carousel"       # site/carousel/<slug>.jpg → _site/carousel/
+
+
+def load_carousel():
+    f = os.path.join(REPO, "data", "carousel.json")
+    return json.load(open(f, encoding="utf-8")).get("books", {}) if os.path.exists(f) else {}
+
+
+def carousel_html(books, record, have):
+    """The row of covers above the text of the home page: a list of links, each a picture of the cover or title page
+    (made from the book's images/cover.jpg) whose alt text is the title and author. `record` is data/carousel.json
+    "books" (tools/carousel.py), `have` the thumbnails that exist. site.js shuffles them on every load and adds the
+    arrows. No book, no carousel."""
+    items = []
+    for b in sorted(books, key=lambda b: b["id"]):
+        r = record.get(b["id"])
+        if not r or b["id"] + ".jpg" not in have:
+            continue
+        a = rh.authors_text(b)
+        alt = (b.get("short_title") or b["title"]) + (f", {volume_label(b)}" if volume_label(b) else "") + (f", by {a}" if a else "")
+        items.append(f'<li><a href="books/{attr(b["id"])}/index.html"><img src="{CAROUSEL_DIR}/{attr(b["id"])}.jpg" alt="{attr(alt)}" '
+                     f'width="{int(r["width"])}" height="{int(r["height"])}" loading="lazy" decoding="async"/></a></li>')
+    if not items:
+        return ""
+    return '<nav class="carousel" aria-label="Some of the books"><ul>\n' + "\n".join(items) + "\n</ul></nav>\n"
+
+
+def build_index(out, carousel="", nbooks=0):
+    """The home page: what the site is, below the carousel of covers (outside <main>, so that "Skip to the text"
+    passes it). The name of the site is in the header; the page's <h1> is for screen readers and outlines."""
+    count = f" There are now {nbooks} books." if nbooks > 1 else (" There is now one book." if nbooks == 1 else "")
+    body = f"""<h1 class="visually-hidden">{SITE}</h1>
+<p>Books in the public domain, transcribed from library scans at the Internet Archive. Each can be read on this site
+or downloaded as EPUB, ODT, or JSON.{count}</p>
+<p>The books have no common theme: they are ones that Tom Gally, who runs this site, wanted to read.
+The volumes of a work in several volumes are given separately.</p>
+<p><a href="{BOOKS_PAGE}">The books</a> · <a href="about.html">about the project</a> · <a href="{QUALITY_PAGE}">how accurate the texts are</a></p>
+"""
+    open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(page(SITE, body, "", before_main=carousel))
+
+
+def list_kinds(books):
+    """The catalogue pages that exist for these books: (file, what it lists by). notes/site.md."""
+    many = len(books) > HOME_FULL_LIST
+    kinds = [("authors.html" if many else BOOKS_PAGE, "author"), ("titles.html", "title"), ("dates.html", "date of publication")]
+    if sum(1 for b in books if b.get("subjects")) >= SUBJECTS_FROM:
+        kinds.append(("subjects.html", "subject"))
+    return kinds
+
+
+def build_books(out, books, queue, times=None):
+    """The Books page. Up to HOME_FULL_LIST books: all of them, by author. More: the newest, and links to the full
+    lists, which build_lists writes; then the queue. Plan: notes/site.md."""
+    books = sorted(books, key=sort_key)
+    others = [(h, t) for h, t in list_kinds(books) if h != BOOKS_PAGE]
+    lists = ", ".join(f'by <a href="{h}">{t}</a>' for h, t in others)
+    if not books:
+        shelf = "<p>No books have been published yet.</p>"
+    elif len(books) <= HOME_FULL_LIST:
+        shelf = f'<p class="meta">By author. Also listed {lists}.</p>\n{books_ul(books)}'
+    else:
+        newest = sorted(books, key=lambda b: (first_published(b, times), b["id"]), reverse=True)[:HOME_NEWEST]
+        shelf = (f'<p>{len(books)} books, listed {lists}.</p>\n'
+                 f'<h2 id="newest">Newest</h2>\n{books_ul(newest)}')
+    q = sorted((x for x in queue if x.get("status") in ("queued", "in progress")),
+               key=lambda x: (x.get("status") != "in progress", x.get("order", 1e9)))
+    qitems = "\n".join(queue_line(x) for x in q)
+    body = f"""<h1>Books</h1>
+{shelf}
+<h2 id="queue">In the queue</h2>
+{f'<p>Books chosen for transcription, not yet published.</p><ul class="books">{qitems}</ul>' if qitems else '<p>The queue is empty.</p>'}
+"""
+    open(os.path.join(out, BOOKS_PAGE), "w", encoding="utf-8").write(page("Books", body, ""))
+
+
+def build_lists(out, books):
+    """titles.html and dates.html (always), subjects.html (once enough books have subjects), authors.html (when the
+    Books page no longer lists every book)."""
+    books = sorted(books, key=sort_key)
+    kinds = list_kinds(books)
+
+    def write(name, title, intro, groups):
+        toc = " · ".join(f'<a href="#{attr(i)}">{esc(t)}</a>' for i, t, bs in groups)
+        also = " and by ".join(f'<a href="{h}">{t}</a>' for h, t in kinds if h != name)
+        body = (f"<h1>{esc(title)}</h1>\n<p>{intro}</p>\n<p class=\"meta\">Also listed by {also}.</p>\n" + (f'<p class="meta">{toc}</p>\n' if len(groups) > 1 else "")
+                + "\n".join(f'<h2 id="{attr(i)}">{esc(t)}</h2>\n{books_ul(bs)}' for i, t, bs in groups))
+        open(os.path.join(out, name), "w", encoding="utf-8").write(page(title, body, ""))
+
+    def ident(t):
+        return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
+    by_title = {}
+    for b in sorted(books, key=title_key):
+        by_title.setdefault((title_key(b)[0][:1] or "?").upper(), []).append(b)
+    write("titles.html", "Books by title", "By the first word of the title after “The”, “A”, or “An”.",
+          [(f"t-{ident(k) or 'x'}", k, bs) for k, bs in sorted(by_title.items())])
+    by_dec = {}
+    for b in sorted(books, key=lambda b: (int(b.get("year") or 0),) + sort_key(b)):
+        by_dec.setdefault(int(b.get("year") or 0) // 10 * 10, []).append(b)
+    write("dates.html", "Books by date of publication", "By the decade in which the edition transcribed was published.",
+          [(f"d{d}", f"{d}s", bs) for d, bs in sorted(by_dec.items())])
+    if any(h == "subjects.html" for h, _ in kinds):
+        by_subj = {}
+        for b in books:
+            for sj in b.get("subjects") or ["Other"]:
+                by_subj.setdefault(sj, []).append(b)
+        write("subjects.html", "Books by subject", "A book with several subjects is listed under each.",
+              [(f"s-{ident(k)}", k, bs) for k, bs in sorted(by_subj.items(), key=lambda kv: (kv[0] == "Other", kv[0].lower()))])
+    if len(books) > HOME_FULL_LIST:
+        by_letter = {}
+        for b in books:
+            by_letter.setdefault((sort_key(b)[0][:1] or "?").upper(), []).append(b)
+        write("authors.html", "Books by author", "By the first author's surname.",
+              [(f"a-{ident(k) or 'x'}", k, bs) for k, bs in sorted(by_letter.items())])
+
+
+def md_page(out, name, title, src):
+    """A very small Markdown subset (headings, paragraphs, lists, code blocks, tables, `code`, [links](url), *em*)."""
+    open(os.path.join(out, name), "w", encoding="utf-8").write(page(title, md_html(open(src, encoding="utf-8").read()), ""))
+
+
+def md_html(text):
+    lines = text.splitlines()
+    outl, i = [], 0
+
+    def inl(s):
+        # quotation marks and apostrophes are curled in the prose, not in `code` (Tom, 2026-11-22)
+        s = "".join(x if x.startswith("`") else inline.smart_quotes(x) for x in re.split(r"(`[^`]+`)", s))
+        s = esc(s)
+        s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
+        s = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', s)
+        s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
+        s = re.sub(r"(?<![\w*])\*([^*]+)\*(?![\w*])", r"<em>\1</em>", s)
+        return s
+    while i < len(lines):
+        ln = lines[i]
+        if ln.startswith("```"):
+            j = i + 1
+            while j < len(lines) and not lines[j].startswith("```"):
+                j += 1
+            outl.append("<pre><code>" + esc("\n".join(lines[i + 1:j])) + "</code></pre>")
+            i = j + 1
+        elif re.match(r"#{1,3} ", ln):
+            n = len(ln.split(" ")[0])
+            text = ln[n + 1:]
+            ident = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+            outl.append(f'<h{n} id="{ident}">{inl(text)}</h{n}>')
+            i += 1
+        elif ln.startswith("- "):
+            items = []
+            while i < len(lines) and (lines[i].startswith("- ") or lines[i].startswith("  ")):
+                if lines[i].startswith("- "):
+                    items.append(lines[i][2:])
+                else:
+                    items[-1] += " " + lines[i].strip()
+                i += 1
+            outl.append("<ul>" + "".join(f"<li>{inl(x)}</li>" for x in items) + "</ul>")
+        elif ln.startswith("|"):
+            rows = []
+            while i < len(lines) and lines[i].startswith("|"):
+                if not re.fullmatch(r"\|[-| :]+\|", lines[i].strip()):
+                    rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")])
+                i += 1
+            head = "<tr>" + "".join(f'<th scope="col">{inl(c)}</th>' for c in rows[0]) + "</tr>"
+            rest = "".join("<tr>" + "".join(f"<td>{inl(c)}</td>" for c in r) + "</tr>" for r in rows[1:])
+            outl.append(f'<div class="tablewrap"><table class="doc"><thead>{head}</thead><tbody>{rest}</tbody></table></div>')
+        elif not ln.strip():
+            i += 1
+        else:
+            para = []
+            while i < len(lines) and lines[i].strip() and not re.match(r"(#{1,3} |- |\||```)", lines[i]):
+                para.append(lines[i].strip())
+                i += 1
+            outl.append("<p>" + inl(" ".join(para)) + "</p>")
+    return "\n".join(outl)
+
+
+QUALITY_PAGE = "quality.html"
+
+
+def load_audits(path=None):
+    p = path or os.path.join(REPO, "data", "quality", "audits.jsonl")
+    return [json.loads(ln) for ln in open(p, encoding="utf-8") if ln.strip()] if os.path.exists(p) else []
+
+
+def num(x, d=2):
+    return f"{x:.{d}f}"
+
+
+def trend_svg(entries):
+    """The rate of each weekly check with its 95% interval, as a plain SVG chart (no script; the table has the data)."""
+    W, H, L, R, T, B = 640, 240, 56, 16, 16, 44
+    top = max([e["high"] for e in entries] + [0.1])
+    step = next(s for s in (0.05, 0.1, 0.2, 0.25, 0.5, 1, 2, 5, 10, 20, 50) if top / s <= 6)
+    top = step * math.ceil(top / step)
+    n = len(entries)
+    x = lambda i: L + (W - L - R) * ((i + 0.5) / n)            # noqa: E731
+    y = lambda v: T + (H - T - B) * (1 - v / top)               # noqa: E731
+    g = []
+    v = 0.0
+    while v <= top + 1e-9:
+        g.append(f'<line x1="{L}" x2="{W - R}" y1="{y(v):.1f}" y2="{y(v):.1f}" class="grid"/>'
+                 f'<text x="{L - 6}" y="{y(v) + 4:.1f}" text-anchor="end">{v:g}</text>')
+        v += step
+    for i, e in enumerate(entries):
+        g.append(f'<line x1="{x(i):.1f}" x2="{x(i):.1f}" y1="{y(e["low"]):.1f}" y2="{y(e["high"]):.1f}" class="ci"/>'
+                 f'<circle cx="{x(i):.1f}" cy="{y(e["rate"]):.1f}" r="4"/>'
+                 f'<text x="{x(i):.1f}" y="{H - B + 18}" text-anchor="middle">{esc(e["date"][5:])}</text>')
+    if n > 1:
+        pts = " ".join(f'{x(i):.1f},{y(e["rate"]):.1f}' for i, e in enumerate(entries))
+        g.insert(0, f'<polyline points="{pts}" class="line"/>')
+    label = ("Errors per 1,000 words found in each weekly check, with 95% intervals: "
+             + "; ".join(f'{e["date"]}: {num(e["rate"])} ({num(e["low"])}–{num(e["high"])})' for e in entries))
+    return (f'<svg class="trend" viewBox="0 0 {W} {H}" role="img" aria-label="{attr(label)}" xmlns="http://www.w3.org/2000/svg">'
+            f'<style>.trend text{{font-size:12px;fill:currentColor}}.trend .grid{{stroke:currentColor;opacity:.15}}'
+            f'.trend .ci,.trend .line{{stroke:currentColor;fill:none;stroke-width:1.5}}.trend .line{{opacity:.4}}'
+            f'.trend circle{{fill:currentColor}}</style>'
+            + "".join(g)
+            + f'<text x="{L}" y="{H - 6}">week of the check (month-day)</text></svg>')
+
+
+def build_quality(out, entries=None, method_md=None):
+    """How accurate the texts are: the latest weekly re-transcription check, the trend, and how it is done
+    (Tom, 2026-12-06; notes/quality.md). Figures from data/quality/audits.jsonl, the method from site/quality.md."""
+    entries = load_audits() if entries is None else entries
+    method_md = method_md if method_md is not None else open(os.path.join(REPO, "site", "quality.md"), encoding="utf-8").read()
+    parts = ["<h1>How accurate the texts are</h1>"]
+    if not entries:
+        parts.append("<p>The first weekly check of the published texts has not yet been finished. Its results will be shown here.</p>")
+    else:
+        e = entries[-1]
+        parts.append(f'<p>In the latest check ({esc(e["date"])}), {e["pages"]} pages from {e["books"]} books ({e["words"]:,} words) '
+                     f'were transcribed again from the scans and compared with the published text. '
+                     f'<strong>{e["errors"]} error{"s" if e["errors"] != 1 else ""} {"were" if e["errors"] != 1 else "was"} found in the published text: '
+                     f'{num(e["rate"])} per 1,000 words</strong> (95% interval {num(e["low"])} to {num(e["high"])}).</p>')
+        last = entries[-4:]
+        if len(last) > 1:
+            w, k = sum(x["words"] for x in last), sum(x["errors"] for x in last)
+            parts.append(f'<p>The last {len(last)} checks together: {k} errors in {w:,} words, {num(1000 * k / w)} per 1,000 words.</p>')
+        parts.append(trend_svg(entries))
+        kinds = collections.Counter()
+        for x in last:
+            kinds.update(x.get("kinds") or {})
+        if kinds:
+            parts.append("<h2>Kinds of error found</h2><p>In the last " + (f"{len(last)} checks" if len(last) > 1 else "check") + ": "
+                         + "; ".join(f"{esc(k)} {n}" for k, n in sorted(kinds.items(), key=lambda kv: (-kv[1], kv[0]))) + ".</p>")
+        rows = "".join(f'<tr><td>{esc(x["date"])}</td><td>{x["pages"]}</td><td>{x["books"]}</td><td>{x["words"]:,}</td>'
+                       f'<td>{x["errors"]}</td><td>{num(x["rate"])}</td><td>{num(x["low"])}–{num(x["high"])}</td></tr>' for x in reversed(entries))
+        parts.append('<h2>All checks</h2><div class="tablewrap"><table class="doc"><thead><tr><th scope="col">Date</th>'
+                     '<th scope="col">Pages</th><th scope="col">Books</th><th scope="col">Words</th><th scope="col">Errors</th>'
+                     '<th scope="col">Per 1,000 words</th><th scope="col">95% interval</th></tr></thead><tbody>' + rows + "</tbody></table></div>")
+    parts.append(md_html(method_md))
+    open(os.path.join(out, QUALITY_PAGE), "w", encoding="utf-8").write(page("How accurate the texts are", "\n".join(parts), ""))
+
+
+def with_h1(body, d, added):
+    """Every page of a book's text has one h1 (review after eighty-one books: the title page, a map or a dedication
+    without a printed heading, and the later sections of a split division had none): the section's added title
+    becomes the h1, otherwise a heading for screen readers only; both stand outside the book's text."""
+    if "<h1" in body:
+        return added
+    if d.get("added"):
+        return added.replace('<h2 class="added">', '<h1 class="added">', 1).replace("</h2>", "</h1>", 1)
+    return f'<h1 class="visually-hidden">{esc(d["title"])}</h1>\n' + added
+
+
+def build_book(out, bookdir, strict=True):
+    book, warnings = compile_book.compile_book(bookdir)
+    slug = book["id"]
+    cfg = json.load(open(os.path.join(bookdir, "book.json"), encoding="utf-8"))
+    bout = os.path.join(out, "books", slug)
+    os.makedirs(bout, exist_ok=True)
+    idir = os.path.join(bookdir, "images")
+    open(os.path.join(bout, slug + ".json"), "w", encoding="utf-8").write(compile_book.dumps(book))
+    open(os.path.join(bout, slug + ".epub"), "wb").write(render_epub.render(book, idir))
+    open(os.path.join(bout, slug + ".odt"), "wb").write(render_odt.render(book, idir))
+    names = rh.file_names(book, ".html")
+    ctx = rh.Ctx(book, "web", names)
+    divs = rh.reading_divisions(book)
+    used = set()
+    short = book.get("short_title") or book["title"]
+    extra = f"<style>{cfg['css_extra']}</style>" if cfg.get("css_extra") else ""
+    start = rh.body_start(book)
+    for i, d in enumerate(divs):
+        body = ctx.blocks(d)
+        if start is not None and d["id"] == start["id"]:
+            # where the picture on the book's page leads: the chapter's heading is the first line (Tom, 2026-11-22)
+            body, n = re.subn(r"<h1>", f'<h1 id="{START_ID}">', body, count=1)
+            if not n:
+                body = f'<span id="{START_ID}"></span>' + body
+        # the title of a section made for this edition (render_html.split_division) stands outside the book's text
+        added = f'<h2 class="added">{esc(d["added"])}</h2>\n' if d.get("added") else ""
+        added += rh.editor_figures(book, d)
+        added = with_h1(body, d, added)
+        used.update(re.findall(r'<img src="images/([^"]+)"', body + added))
+        prev_ = f'<a rel="prev" href="{names[divs[i - 1]["id"]]}">← {esc(divs[i - 1]["title"])}</a>' if i else "<span></span>"
+        next_ = f'<a rel="next" href="{names[divs[i + 1]["id"]]}">{esc(divs[i + 1]["title"])} →</a>' if i + 1 < len(divs) else "<span></span>"
+        pager = f'<nav class="pager" aria-label="Chapters">{prev_}<a href="index.html#contents">Contents</a>{next_}</nav>'
+        toggle = ('<p class="pbtoggle"><label><input type="checkbox" id="showpb"/> Show the page numbers of the printed book '
+                  "(each links to the scanned page)</label></p>")
+        html_ = page(f"{d['title']} – {short}",
+                     f'{pager}\n{toggle}\n{added}<article class="book">\n{body}\n</article>\n{pager}', "../../",
+                     crumbs=[(short, "index.html"), (d["title"], names[d["id"]])],
+                     extra_head=extra, book_css=True)
+        open(os.path.join(bout, names[d["id"]]), "w", encoding="utf-8").write(html_)
+    if os.path.isdir(idir):
+        os.makedirs(os.path.join(bout, "images"), exist_ok=True)
+        for f in sorted(used | ({"cover.jpg"} & set(os.listdir(idir)))):
+            if os.path.exists(os.path.join(idir, f)):
+                shutil.copyfile(os.path.join(idir, f), os.path.join(bout, "images", f))
+    open(os.path.join(bout, "index.html"), "w", encoding="utf-8").write(book_page(book, names, os.path.exists(os.path.join(idir, "cover.jpg")),
+                                                                                           (load_carousel().get(slug) or {}).get("image")))
+    return book, warnings
+
+
+def correction_page(book, c, pnum):
+    """The page of a correction as the book's page list names it: the printed number, or for an unnumbered page the
+    division it is in ("Contents, unnumbered page"), not the scan's leaf name (reviews of 2026-11-20)."""
+    n = pnum.get(c["leaf"], "")
+    if n:
+        return n
+    title = next((d.get("title") for d in book.get("divisions", []) if d.get("id") == c.get("division")), "")
+    title = (title or "").rstrip(",;: ")
+    if title.endswith(".") and not re.search(r"\b\w{1,3}\.$", title):   # "Contents." → "Contents"; keep "& Co."
+        title = title[:-1]
+    return f"{title}, unnumbered page" if title else "unnumbered page"
+
+
+START_ID = "start"      # on the page where the narrative begins: the heading the picture on the book's page leads to
+COVER_ALT = {"cover": "Cover of the book", "title page": "Title page of the book", "page of the text": "A page of the book"}
+
+
+def book_page(book, names, has_cover=False, kind=None):
+    """kind: what images/cover.jpg shows, from data/carousel.json ("cover", "title page", "page of the text"); it
+    words the alt text. Not yet recorded (a new book, until the next review): "Cover of the book"."""
+    src = book.get("source", {})
+    ia = src.get("ia_identifier")
+    slug = book["id"]
+    rows = []
+
+    def row(k, v):
+        if v:
+            rows.append(f'<tr><th scope="row">{esc(k)}</th><td>{v}</td></tr>')
+    authors, editors = [], []
+    for a in book.get("authors", []):
+        dates = f' ({a.get("born", "?")}–{a.get("died", "?")})' if a.get("born") or a.get("died") else ""
+        (editors if a.get("role") == "editor" else authors).append(esc(a["name"] + dates))
+    row("Author" if len(authors) < 2 else "Authors", "; ".join(authors) or "Anonymous")
+    row("Editor" if len(editors) < 2 else "Editors", "; ".join(editors))
+    row("Title", f'<cite>{esc(book["title"])}</cite>' + (f': {esc(book["subtitle"])}' if book.get("subtitle") else ""))
+    row("Published", esc(", ".join(x for x in (book.get("place"), book.get("publisher"), str(book.get("year", ""))) if x)))
+    row("Edition transcribed", esc(book.get("edition_statement", "")))
+    ser = book.get("series") or {}
+    if ser:
+        sibs = SERIES.get(ser.get("id"), [])
+        links = [(f'Volume {o["series"]["volume"]}' if o["id"] == book["id"] else
+                  f'<a href="../{attr(o["id"])}/index.html">Volume {o["series"]["volume"]}</a>') for o in sibs]
+        row("Volumes", f'This is volume {ser["volume"]} of {ser["volumes"]}.'
+            + (f' On this site: {", ".join(links)}.' if len(sibs) > 1 else ""))
+    elif book.get("volumes"):
+        row("Volumes", esc(str(book["volumes"])))
+    row("Subjects", esc("; ".join(book.get("subjects", []))))
+    row("Public domain", esc(book.get("public_domain_note", "")))
+    # a work in several IA items (book.json source.items, each with a "label" such as "Volume I")
+    scans = [(it["ia_identifier"], it.get("label", "")) for it in src.get("items", [])] if len(src.get("items", [])) > 1 else \
+        ([(ia, "")] if ia else [])
+    if scans:
+        row("Scan" if len(scans) == 1 else "Scans",
+            "; ".join((f"{esc(lab)}: " if lab else "") + f'<a href="https://archive.org/details/{attr(i)}">archive.org/details/{esc(i)}</a>'
+                      for i, lab in scans)
+            + (f', from {esc(src["contributor"])}' if src.get("contributor") else ""))
+    row("This edition", f'version {book["version"]}, {esc(book["date"])}')
+    summary = book.get("summary", "")
+    summary = [summary] if isinstance(summary, str) else summary
+    npages = sum(1 for p in book["pages"] if not p["blank"])
+    first = names[rh.reading_divisions(book)[0]["id"]] if rh.reading_divisions(book) else None
+    viewer = "".join(
+        f'<details class="viewer"><summary>Look through the scanned pages{" of " + esc(lab) if lab else ""} here</summary>'
+        f'<iframe src="https://archive.org/embed/{attr(i)}" title="Scanned pages of the book{" (" + esc(lab) + ")" if lab else ""} at the Internet Archive" loading="lazy" allowfullscreen=""></iframe></details>'
+        for i, lab in scans)
+    corr = book.get("corrections", [])
+    pnum = {p["leaf"]: p["number"] for p in book["pages"]}
+    corr_rows = "".join(
+        f'<tr><td>{esc(correction_page(book, c, pnum))}</td><td>{esc(c["printed"])}</td><td>{esc(c["corrected"])}</td></tr>' for c in corr)
+    notes = "".join(f"<li>{esc(n)}</li>" for n in book.get("notes_on_text", []))
+    hist = "".join(f'<li>Version {h["version"]}, {esc(h["date"])}: {esc(h["note"])}</li>' for h in book.get("history", []))
+    # the picture is a link to the start of the narrative, its heading at the top of the window; "Read on this
+    # site" goes to the first page of the book, the title page (Tom, 2026-11-22; before: both to the first page)
+    cover = f'<img class="cover" src="images/cover.jpg" alt="{COVER_ALT.get(kind, COVER_ALT["cover"])}"/>' if has_cover else ""
+    # sections made for this edition (render_html.split_division): say that their titles are not the book's
+    added = (" A long text that the book does not divide is given here in sections, each on a page of its own; "
+             "the titles of the sections were added for this edition."
+             if any(u.get("added") for u in rh.reading_divisions(book)) else "")
+    start = rh.body_start(book)
+    if cover and start:
+        href = f'{names[start["id"]]}#{START_ID}'
+        # "Click to read" beside the picture, with the same link, so that a visitor sees at once that the picture
+        # opens the book (Tom, 2026-11-23): smaller, italic, two lines, level with the foot of the picture
+        cover = (f'<div class="cover-row"><a class="cover" href="{href}" title="Start reading">{cover}</a>'
+                 f'<a class="cover-label" href="{href}">Click <br/>to read</a></div>')
+    body = f"""<h1><cite>{esc(book.get("short_title") or book["title"])}</cite>{(" <span class=\"vol\">" + esc(volume_label(book)) + "</span>") if volume_label(book) else ""}</h1>
+<p class="byline">{esc(rh.authors_text(book))}, {book.get("year", "")}</p>
+{cover}
+{"".join(f"<p>{esc(s)}</p>" for s in summary)}
+<h2 id="read">Read</h2>
+<ul class="actions">
+{f'<li><a href="{first}">Read on this site</a> (contents below)</li>' if first else ''}
+<li><a href="{attr(download_url(book, ".epub"))}">EPUB</a> for e-readers</li>
+<li><a href="{attr(download_url(book, ".odt"))}">ODT</a> for word processors</li>
+<li><a href="{slug}.json">JSON</a>: the complete transcription, including the parts left out of the other versions
+(<a href="../../json-format.html">format</a>)</li>
+{"".join(f'<li><a href="https://archive.org/details/{attr(i)}">The scan{" of " + esc(lab) if lab else ""} at the Internet Archive</a></li>' for i, lab in scans)}
+</ul>
+{viewer}
+<h2 id="contents">Contents</h2>
+<nav class="toc" aria-label="Contents of the book">{rh.nav_list(book, names)}</nav>
+<h2 id="about-book">The book</h2>
+<div class="tablewrap"><table class="bib">{"".join(rows)}</table></div>
+<h2 id="text">The text</h2>
+<p>Transcribed from the scan ({npages} pages with text or pictures) with the spelling, punctuation, and wording of the original;
+spaces around punctuation follow modern practice. {esc(book.get("omitted_from_reading", ""))}{added}</p>
+{f'<ul>{notes}</ul>' if notes else ''}
+{f'<h3>Printer’s errors corrected</h3><div class="tablewrap"><table class="doc"><thead><tr><th scope="col">Page</th><th scope="col">Printed</th><th scope="col">Corrected to</th></tr></thead><tbody>{corr_rows}</tbody></table></div>' if corr else '<p>No corrections were made to the printed text.</p>'}
+{f'<h3>Versions</h3><ul>{hist}</ul>' if hist else ''}
+"""
+    return page((book.get("short_title") or book["title"]) + (f", {volume_label(book)}" if volume_label(book) else ""), body, "../../")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", default=os.path.join(REPO, "_site"))
+    ap.add_argument("--bookdir", action="append", default=[], help="also build this book directory (e.g. wip/<slug>)")
+    ap.add_argument("--only", help="build only the book with this id (plus the site pages)")
+    a = ap.parse_args()
+    out = a.out
+    os.makedirs(os.path.join(out, "assets"), exist_ok=True)
+    for f in sorted(os.listdir(os.path.join(REPO, "site", "assets"))):
+        shutil.copyfile(os.path.join(REPO, "site", "assets", f), os.path.join(out, "assets", f))
+    open(os.path.join(out, ".nojekyll"), "w").close()
+    dirs = [os.path.join(REPO, "books", d) for d in sorted(os.listdir(os.path.join(REPO, "books")))
+            if os.path.exists(os.path.join(REPO, "books", d, "book.json"))] if os.path.isdir(os.path.join(REPO, "books")) else []
+    dirs += a.bookdir
+    SERIES.clear()
+    for d in dirs:      # the volumes of each set, for the links between them on the book pages
+        cfg = json.load(open(os.path.join(d, "book.json"), encoding="utf-8"))
+        if (cfg.get("series") or {}).get("id"):
+            SERIES.setdefault(cfg["series"]["id"], []).append({"id": cfg["id"], "series": cfg["series"]})
+    for v in SERIES.values():
+        v.sort(key=lambda o: o["series"].get("volume", 0))
+    books, nwarn = [], 0
+    for d in dirs:
+        if a.only and os.path.basename(os.path.normpath(d)) != a.only:
+            continue
+        book, warnings = build_book(out, d)
+        books.append(book)
+        nwarn += len(warnings)
+        print(f"built {book['id']} v{book['version']}: {len(rh.reading_divisions(book))} reading divisions, {len(warnings)} compile warnings")
+    qf = os.path.join(REPO, "data", "queue.json")
+    queue = json.load(open(qf, encoding="utf-8"))["books"] if os.path.exists(qf) else []
+    record, cdir, have = load_carousel(), os.path.join(REPO, "site", CAROUSEL_DIR), set()
+    shown = {b["id"] for b in books} & set(record)
+    for f in sorted(os.listdir(cdir)) if os.path.isdir(cdir) else []:
+        if f.endswith(".jpg") and f[:-4] in shown:
+            os.makedirs(os.path.join(out, CAROUSEL_DIR), exist_ok=True)
+            shutil.copyfile(os.path.join(cdir, f), os.path.join(out, CAROUSEL_DIR, f))
+            have.add(f)
+    build_index(out, carousel_html(books, record, have), len(books))
+    build_books(out, books, queue, load_published_times())
+    build_lists(out, books)
+    md_page(out, "about.html", "About", os.path.join(REPO, "site", "about.md"))
+    md_page(out, "json-format.html", "The JSON format", os.path.join(REPO, "site", "json-format.md"))
+    build_quality(out)
+    print(f"site written to {out}: {len(books)} books")
+
+
+if __name__ == "__main__":
+    main()

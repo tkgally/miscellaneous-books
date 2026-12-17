@@ -1,0 +1,52 @@
+name: Build and deploy the site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    permissions:
+      contents: write        # to make the releases that hold the EPUB and ODT files
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test dependencies
+        run: python3 -m pip install --quiet Pillow
+      - name: Tests
+        run: tools/run_tests.sh
+      - name: Build
+        run: python3 tools/build_site.py --out _site
+      # The EPUB and ODT files go to GitHub Releases (one per book; only changed files are uploaded) and are removed
+      # from the site (Tom, 2026-11-23; tools/releases.py).
+      - name: EPUB and ODT to GitHub Releases
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 tools/releases.py _site --upload --remove
+      # Since 2026-12-12 the site is served by Cloudflare at https://www.gally.net/travel-books/ (no GitHub Pages).
+      # Cloudflare's limits: at most 100,000 files, and no file over 25 MiB; there is no limit on the total size.
+      - name: Size of the site
+        run: |
+          kb=$(du -sk _site | cut -f1)
+          files=$(find _site -type f | wc -l)
+          echo "site: $((kb / 1024)) MB in $files files"
+          if [ "$files" -gt 90000 ]; then echo "::warning::the site has $files files; Cloudflare allows 100,000"; fi
+          big=$(find _site -type f -size +25M)
+          if [ -n "$big" ]; then echo "::error::files over 25 MiB, which Cloudflare will not serve:"; echo "$big"; exit 1; fi
+      - name: Deploy to Cloudflare
+        if: ${{ env.CLOUDFLARE_API_TOKEN != '' }}
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: "4"
+          command: deploy
