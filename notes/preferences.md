@@ -81,10 +81,8 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
   the text pages; plain site text (no praise or selling), serial commas, curly quotation marks; a logo and favicon
   of three stacked books.
 
+- **Taylor extras (Tom, 2026-12-17: "Queue the extras"):** all eleven were queued after the main Taylor books (orders 22–32): *Cyclopaedia of Modern Travel*, *Hand-book of Literature and the Fine Arts*, the five Illustrated Library of Travel volumes, *Picturesque Europe* vols. I–II (a series of 3; vol. III is not on IA), *A School History of Germany*, *The Echo Club*.
+
 ## Questions for Tom
 
-- (2026-12-17) Should any of these Taylor-related works be queued: *Cyclopaedia of Modern Travel* (1856, ~956 pp.,
-  a compilation) and *Hand-book of Literature and the Fine Arts* (1852, with George Ripley); the Illustrated Library
-  of Travel volumes he compiled (*Japan in Our Day*, *Travels in Arabia*, *Travels in South Africa*, *Central Asia*,
-  *The Lake Regions of Central Africa*); *Picturesque Europe* vols. I–II (vol. III is not on IA); *A School History
-  of Germany* (1874); *The Echo Club* (1876)? IA identifiers are in data/queue.json `candidates`.
+(none open)

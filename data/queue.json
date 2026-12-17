@@ -342,69 +342,183 @@
    "status": "queued",
    "checked": "2026-12-17",
    "note": "Toronto. Alternate: criticalessaysli00taylrich (UC). Scan found by a search subagent; scan check not yet done."
-  }
- ],
- "candidates": {
-  "about": "Works found for a request but not queued, waiting for Tom (notes/preferences.md, Questions for Tom).",
-  "r002": [
-   {
-    "title": "Cyclopaedia of Modern Travel",
-    "year": 1856,
-    "ia": "cyclopaediaofmod00taylrich",
-    "note": "1856 first edition, ~956 pp.; enlarged later editions 1860, 1869"
-   },
-   {
-    "title": "Hand-book of Literature and the Fine Arts (with George Ripley)",
-    "year": 1852,
-    "ia": "handbookoflitera00ripliala"
-   },
-   {
-    "title": "Japan in Our Day",
-    "year": 1872,
-    "ia": "japaninourday00tayluoft"
-   },
-   {
-    "title": "Travels in Arabia",
-    "year": 1872,
-    "ia": "travelsinarabia02tayl"
-   },
-   {
-    "title": "Travels in South Africa",
-    "year": 1872,
-    "ia": "travelsinsouthaf01tayl"
-   },
-   {
-    "title": "Central Asia",
-    "year": 1874,
-    "ia": "centralasia00tayl"
-   },
-   {
-    "title": "The Lake Regions of Central Africa",
-    "year": 1881,
-    "ia": "lakeregionsofcen00tayl",
-    "note": "1873 first edition not on IA"
-   },
-   {
-    "title": "Picturesque Europe, vol. I",
-    "year": 1875,
-    "ia": "picturesqueeurop01tayl"
-   },
-   {
-    "title": "Picturesque Europe, vol. II",
-    "year": 1875,
-    "ia": "picturesqueeurop02tayl",
-    "note": "vol. III not on IA"
-   },
-   {
-    "title": "A School History of Germany",
-    "year": 1874,
-    "ia": "schoolhistoryofg00tayl"
-   },
-   {
-    "title": "The Echo Club, and Other Literary Diversions",
-    "year": 1876,
-    "ia": "echoclubotherlit00tayl"
+  },
+  {
+   "order": 22,
+   "request": "r002",
+   "ia": "cyclopaediaofmod00taylrich",
+   "slug": "cyclopaedia-of-modern-travel-taylor",
+   "title": "Cyclopaedia of Modern Travel",
+   "author": "Bayard Taylor",
+   "year": 1856,
+   "place": "Cincinnati",
+   "publisher": "Moore, Wilstach, Keys & Co.",
+   "images": 988,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "UC. 1856 first edition (enlarged later editions 1860, 1869); a compilation prepared and arranged by Taylor. Queued at Tom's word (2026-12-17); scan check not yet done."
+  },
+  {
+   "order": 23,
+   "request": "r002",
+   "ia": "handbookoflitera00ripliala",
+   "slug": "hand-book-of-literature-and-the-fine-arts-taylor",
+   "title": "Hand-book of Literature and the Fine Arts",
+   "author": "Bayard Taylor",
+   "year": 1852,
+   "place": "New York",
+   "publisher": "G. P. Putnam",
+   "images": 680,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "UC. With George Ripley. Queued at Tom's word (2026-12-17); scan check not yet done."
+  },
+  {
+   "order": 24,
+   "request": "r002",
+   "ia": "japaninourday00tayluoft",
+   "slug": "japan-in-our-day-taylor",
+   "title": "Japan in Our Day",
+   "author": "Bayard Taylor",
+   "year": 1872,
+   "place": "New York",
+   "publisher": "Scribner, Armstrong, and Co.",
+   "images": 396,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "Toronto. Illustrated Library of Travel; compiled and arranged by Taylor. Queued at Tom's word (2026-12-17); scan check not yet done."
+  },
+  {
+   "order": 25,
+   "request": "r002",
+   "ia": "travelsinarabia02tayl",
+   "slug": "travels-in-arabia-taylor",
+   "title": "Travels in Arabia",
+   "author": "Bayard Taylor",
+   "year": 1872,
+   "place": "New York",
+   "publisher": "Scribner, Armstrong, and Co.",
+   "images": 376,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "LC. Illustrated Library of Travel; compiled and arranged by Taylor. Queued at Tom's word (2026-12-17); scan check not yet done."
+  },
+  {
+   "order": 26,
+   "request": "r002",
+   "ia": "travelsinsouthaf01tayl",
+   "slug": "travels-in-south-africa-taylor",
+   "title": "Travels in South Africa",
+   "author": "Bayard Taylor",
+   "year": 1872,
+   "place": "New York",
+   "publisher": "Scribner, Armstrong, and Co.",
+   "images": 414,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "LC. Illustrated Library of Travel; compiled and arranged by Taylor. Queued at Tom's word (2026-12-17); scan check not yet done."
+  },
+  {
+   "order": 27,
+   "request": "r002",
+   "ia": "centralasia00tayl",
+   "slug": "central-asia-taylor",
+   "title": "Central Asia",
+   "author": "Bayard Taylor",
+   "year": 1874,
+   "place": "New York",
+   "publisher": "Scribner, Armstrong, and Co.",
+   "images": 446,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "LC. Illustrated Library of Travel; compiled and arranged by Taylor. Queued at Tom's word (2026-12-17); scan check not yet done."
+  },
+  {
+   "order": 28,
+   "request": "r002",
+   "ia": "lakeregionsofcen00tayl",
+   "slug": "lake-regions-of-central-africa-taylor",
+   "title": "The Lake Regions of Central Africa",
+   "author": "Bayard Taylor",
+   "year": 1881,
+   "place": "New York",
+   "publisher": "Charles Scribner's Sons",
+   "images": 480,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "Princeton Theological Seminary. Illustrated Library of Travel; 1873 first edition not on IA. Queued at Tom's word (2026-12-17); scan check not yet done."
+  },
+  {
+   "order": 29,
+   "request": "r002",
+   "ia": "picturesqueeurop01tayl",
+   "slug": "picturesque-europe-taylor-1",
+   "title": "Picturesque Europe",
+   "author": "Bayard Taylor",
+   "year": 1875,
+   "place": "New York",
+   "publisher": "D. Appleton and Co.",
+   "images": 594,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "Toronto. Edited by Taylor. Vol. III is not on IA: the series has 3 volumes, only 2 are queued. Queued at Tom's word (2026-12-17); scan check not yet done.",
+   "series": {
+    "id": "picturesque-europe-taylor",
+    "volume": 1,
+    "volumes": 3,
+    "title": "Picturesque Europe"
    }
-  ]
- }
+  },
+  {
+   "order": 30,
+   "request": "r002",
+   "ia": "picturesqueeurop02tayl",
+   "slug": "picturesque-europe-taylor-2",
+   "title": "Picturesque Europe",
+   "author": "Bayard Taylor",
+   "year": 1875,
+   "place": "New York",
+   "publisher": "D. Appleton and Co.",
+   "images": 566,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "Toronto. Edited by Taylor. Vol. III is not on IA. Queued at Tom's word (2026-12-17); scan check not yet done.",
+   "series": {
+    "id": "picturesque-europe-taylor",
+    "volume": 2,
+    "volumes": 3,
+    "title": "Picturesque Europe"
+   }
+  },
+  {
+   "order": 31,
+   "request": "r002",
+   "ia": "schoolhistoryofg00tayl",
+   "slug": "school-history-of-germany-taylor",
+   "title": "A School History of Germany",
+   "author": "Bayard Taylor",
+   "year": 1874,
+   "place": "New York",
+   "publisher": "D. Appleton and Co.",
+   "images": 642,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "LC. Queued at Tom's word (2026-12-17); scan check not yet done."
+  },
+  {
+   "order": 32,
+   "request": "r002",
+   "ia": "echoclubotherlit00tayl",
+   "slug": "echo-club-taylor",
+   "title": "The Echo Club, and Other Literary Diversions",
+   "author": "Bayard Taylor",
+   "year": 1876,
+   "place": "Boston",
+   "publisher": "J. R. Osgood and Co.",
+   "images": 202,
+   "status": "queued",
+   "checked": "2026-12-17",
+   "note": "LC. Queued at Tom's word (2026-12-17); scan check not yet done."
+  }
+ ]
 }
