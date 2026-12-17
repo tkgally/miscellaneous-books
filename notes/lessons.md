@@ -214,6 +214,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - Misspellings in such a book (Tom, 2026-12-09, *A Hoosier in Honduras* v2): list the book's words found in no other published book (the collection as a dictionary, plus a grep for common misspellings), pair each with its usual form, count both in the book; a misspelling the book uses consistently (twice or more, the usual form never or rarely: “occured” 19×) is the author's and stays, every other one is `[[corr]]` once its print is confirmed on a crop. 214 occurrences, all as printed; about 20 were plain turned or wrong letters (“tnree”, “ccffins”) that v1's spot-read had missed.
 
 ## Trigger: broken type
+- Worn type (an 1892 printing from 1855 plates, *Views A-foot*, 2026-12-17): the draft read seven folios with a broken 7 as 1 (21 for 27), and preflight `folios` listed them; where the scan check has confirmed one offset for the whole text, set the folios by script and look at a few. Letters that did not print came out as 〓 (four: `[[corr]]`, below) and full stops that did not print as `missing-stop` items (ten: eight absent, `[[corr]]`; two faint).
 - Letters that failed to print are a printer's error (`An [[corr ly|early]] start`); a letter hidden by a reader's ink blot is `[[supplied]]`, settled where possible by another copy's OCR text (no image download needed: `<id>_djvu.txt`) (*A Family Tour*, 2026-12-04).
 - A ligature dropped out of the type (“twenty-|ve” for “twenty-five”, *Whittingham* p0143): every stage typed the fragment; only the rendered look saw it. grep `-ve\b`, ` ve `, `-nd\b` for fragments of fi, fl, ff.
 - A printer who scattered stray accents over English words (“globé”, “thé”, *From Europe to Paraguay*, 1877: 56): the drafts copy some and drop most; tesseract misses them. A page-by-page pass for marks over x-height letters (connected components, then the JP2 at 5–8x) found half of them; a second copy of the edition settles whether a mark is printed or a speck.
@@ -431,4 +432,5 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
   folder is shared by link. The connector lists a folder a few files at a time: follow `nextPageToken`.
 - www.gutenberg.org answers 503 to scripts; use the catalogue file. The Wikisource API rate-limits.
 - IA: one download at a time; a 126 MB page-image zip took 14 seconds.
+- `ocr_model.py --workers 12` on the claude backend: 516 pages drafted in about 5 minutes, the corrections pass in under 3, no errors (2026-12-17); the default 6 was about half as fast.
 - `prep_pages.py` on 270 leaves: about a minute on 4 cores; 52 MB at the default size (19 Drive parts).
