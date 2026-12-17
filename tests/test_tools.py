@@ -7,6 +7,7 @@ get a book published.
 import copy, json, os, re, shutil, subprocess, sys, tempfile, unittest, zipfile
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.environ.setdefault("MB_BACKEND", "claude")   # the tests that mock model calls mock the claude command line (CI has none)
 sys.path.insert(0, os.path.join(REPO, "tools"))
 import text_widths  # noqa: E402
 import build_site, carousel, compile_book, releases, ledger, running_quotes, corrections, crop_image, drive_cache, inline, judge, normalize, preflight, render_epub, render_odt, review, session_meter  # noqa: E402
@@ -3241,3 +3242,62 @@ class QualityAudit(unittest.TestCase):
         self.assertIn("21 errors in 121,500 words", page)
         self.assertNotRegex(page, r'(src|href)="https?://(?!github\.com|creativecommons\.org)')
         self.assertNotIn("<script>", page)
+
+
+class Llm(unittest.TestCase):
+    """tools/llm.py: vendor-neutral model calls (notes/preferences.md 2026-12-17)."""
+
+    def setUp(self):
+        import llm
+        self.llm = llm
+
+    def test_roles_resolve_per_backend(self):
+        from unittest import mock
+        with mock.patch.dict(os.environ, {"MB_BACKEND": "claude"}):
+            self.assertEqual(self.llm.resolve("reader"), ("claude", "opus"))
+            self.assertEqual(self.llm.resolve("checker"), ("claude", "sonnet"))
+            self.assertEqual(self.llm.resolve("haiku"), ("claude", "haiku"))          # a bare model name
+        with mock.patch.dict(os.environ, {"MB_BACKEND": "gemini"}):
+            self.assertEqual(self.llm.resolve("reader")[0], "gemini")
+            self.assertEqual(self.llm.resolve("codex:gpt-x"), ("codex", "gpt-x"))   # an explicit backend wins
+        cfg = json.load(open(os.path.join(REPO, "data", "models.json")))
+        for b, c in cfg.items():
+            if isinstance(c, dict) and "roles" in c:
+                self.assertNotEqual(c["roles"]["reader"], c["roles"]["checker"], f"{b}: reader and checker must differ")
+
+    def test_fable_is_refused(self):
+        with self.assertRaises(SystemExit):
+            self.llm.resolve("claude:fable")
+        with self.assertRaises(SystemExit):
+            self.llm.resolve("claude:claude-fable-5-2")
+
+    def test_images_named_in_the_prompt(self):
+        d = tempfile.mkdtemp(); self.addCleanup(shutil.rmtree, d)
+        a, b = os.path.join(d, "p0001.jpg"), os.path.join(d, "p0001-a.png")
+        for f in (a, b):
+            open(f, "wb").close()
+        p = f"The page image is the file {a} — look at it. Halves: {b} and {b}. Missing: {d}/nothere.jpg."
+        self.assertEqual(self.llm.images_in(p), [a, b])
+
+    def test_gemini_and_codex_command_lines(self):
+        """The two backends not yet used in a session: their command lines and reply parsing (mocked)."""
+        from unittest import mock
+        d = tempfile.mkdtemp(); self.addCleanup(shutil.rmtree, d)
+        img = os.path.join(d, "p0001.jpg"); open(img, "wb").close()
+        seen = {}
+
+        def fake_run(cmd, **kw):
+            seen["cmd"] = cmd
+            if cmd[0] == "gemini":
+                return subprocess.CompletedProcess(cmd, 0, json.dumps({"response": "[[page 1]]\nText.", "stats": {}}), "")
+            out = cmd[cmd.index("--output-last-message") + 1]
+            open(out, "w").write("[[page 1]]\nText.")
+            return subprocess.CompletedProcess(cmd, 0, "", "")
+        with mock.patch.object(self.llm.subprocess, "run", fake_run):
+            t, rec = self.llm.run(f"Read {img}.", "gemini:gm-pro", cwd=d)
+            self.assertEqual(t, "[[page 1]]\nText.")
+            self.assertIn("@" + img, seen["cmd"][seen["cmd"].index("-p") + 1])
+            t, rec = self.llm.run(f"Read {img}.", "codex:gpt-x", cwd=d)
+            self.assertEqual(t, "[[page 1]]\nText.")
+            self.assertEqual(seen["cmd"][seen["cmd"].index("-i") + 1], img)
+            self.assertEqual(rec["model"], "codex:gpt-x")
