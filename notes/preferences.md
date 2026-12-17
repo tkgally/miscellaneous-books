@@ -45,6 +45,16 @@ before it is acted on. Newest at the bottom of each section; questions waiting f
   repository and the route from the gally.net Worker to the Worker `miscellaneous-books`. Until the token
   exists, the GitHub Actions build runs and the deploy step is skipped.
 
+## 2026-12-17 (editions of Bayard Taylor's books)
+
+- ***Views A-foot*: the revised edition** (the author's later Putnam text with the new preface and the added
+  chapter), not the 1846 first edition.
+- ***Eldorado*: the revised one-volume edition** (44 chapters, without T. Butler King's report), not the 1850 two volumes.
+- ***Boys of Other Countries*: the enlarged edition** (seven pieces), not the 1876 first edition.
+- Asked whether to queue the Cyclopaedia of Modern Travel and the Hand-book of Literature, the Illustrated Library
+  of Travel volumes Taylor compiled, *Picturesque Europe*, *A School History of Germany* and *The Echo Club*:
+  **no answer (question skipped): not queued** until he says so.
+
 ## Standing decisions carried over at set-up (text and site)
 
 These were settled in the earlier work this project grew from and are part of its method from the start; the
@@ -73,4 +83,8 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
 
 ## Questions for Tom
 
-(none yet)
+- (2026-12-17) Should any of these Taylor-related works be queued: *Cyclopaedia of Modern Travel* (1856, ~956 pp.,
+  a compilation) and *Hand-book of Literature and the Fine Arts* (1852, with George Ripley); the Illustrated Library
+  of Travel volumes he compiled (*Japan in Our Day*, *Travels in Arabia*, *Travels in South Africa*, *Central Asia*,
+  *The Lake Regions of Central Africa*); *Picturesque Europe* vols. I–II (vol. III is not on IA); *A School History
+  of Germany* (1874); *The Echo Club* (1876)? IA identifiers are in data/queue.json `candidates`.
