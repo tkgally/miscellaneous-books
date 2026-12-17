@@ -1,0 +1,6 @@
+judge reader: 5 spots on 5 pages: {'draft': 2, 'verified': 3}; cost $0.21
+p0012 #1 [draft, sure: medium] draft '<sc>By marie hansen-taylor.</sc>' | verified 'B<sc>y Marie Hansen-Taylor.</sc>' | judge reads '<sc>By marie hansen-taylor.</sc>'
+p0113 #1 [verified, sure: low] draft 'the everyday walk' | verified 'the every-day walk' | judge reads 'the every-day walk'
+p0276 #1 [draft, sure: medium] draft '[[center]] <sc>to his mother.</sc>' | verified '[[center]] TO HIS MOTHER.' | judge reads '[[center]] <sc>to his mother.</sc>'
+p0305 #1 [verified, sure: low] draft 'littèrateur' | verified 'littérateur' | judge reads 'littérateur'
+p0336 #1 [verified, sure: low] draft '<i>Cyclopædia.</i>' | verified '<i>Cyclopœdia.</i>' | judge reads '<i>Cyclopœdia.</i>'

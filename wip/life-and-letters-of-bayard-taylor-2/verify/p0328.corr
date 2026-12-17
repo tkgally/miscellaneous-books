@@ -1,0 +1,4 @@
+{"find": "<sc>East Eighteenth Street</sc>", "replace": "<sc>East Eighteenth Street</sc>"}
+{"find": "<sc>New York</sc>", "replace": "<sc>New York</sc>"}
+
+Both lines match the scan, so those two entries change nothing. I found nothing else in the draft that needs correcting.

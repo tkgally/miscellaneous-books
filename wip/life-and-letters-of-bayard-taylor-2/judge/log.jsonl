@@ -1,0 +1,3 @@
+{"cost": 0.0366994, "completion_tokens": 119, "turns": 2, "seconds": 2.6, "model": "reader", "attempts": 1, "page": "p0017"}
+{"cost": 0.0370296, "completion_tokens": 157, "turns": 2, "seconds": 3.4, "model": "reader", "attempts": 1, "page": "p0124"}
+{"cost": 0.0371696, "completion_tokens": 164, "turns": 2, "seconds": 3.0, "model": "reader", "attempts": 1, "page": "p0127"}

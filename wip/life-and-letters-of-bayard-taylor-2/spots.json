@@ -1,0 +1,35 @@
+{
+ "p0017": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page 1]]",
+   "replace": "[[page ?]]",
+   "draft": "[[page 1]]",
+   "verified": "[[page ?]]",
+   "context": "[[page 1]] ⏎  ⏎ [[image: Engraving of a large ivy-covered house with a tal"
+  }
+ ],
+ "p0124": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "of ———, has",
+   "replace": "of —— ——, has",
+   "draft": "of ———, has",
+   "verified": "of —— ——, has",
+   "context": "A. (it should properly be P.—for “Pharisaic”—instead of C.) of ———, has broken my engagement to lecture before it, on account of “t"
+  }
+ ],
+ "p0127": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "whoooping-cough",
+   "replace": "whooping-cough",
+   "draft": "whoooping-cough",
+   "verified": "whooping-cough",
+   "context": "y to my not writing sooner. The simple fact is I had the <i>whoooping-cough</i>, and in the most violent form; and I did not dare to go"
+  }
+ ]
+}
