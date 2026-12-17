@@ -1,11 +1,11 @@
 [[page 1]]
 
-[[image: Engraving of a two-storey house among tall trees, with a path leading to the front door]]
-[[caption]] Bayard Taylor’s Early Home.
-
 # Chapter I.
 [[subtitle]] Surroundings and Early Life.
 [[subtitle]] 1825–1841.
+
+[[image: Engraving of a two-storey house among tall trees, with a path leading to the front door]]
+[[caption]] Bayard Taylor’s Early Home.
 
 <verse>
 Scarce from the void of shadows taken,

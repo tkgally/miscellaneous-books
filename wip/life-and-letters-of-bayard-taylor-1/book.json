@@ -70,7 +70,15 @@
    "at": "p0017",
    "kind": "contents",
    "title": "Contents"
+  },
+  {
+   "at": "p0018",
+   "kind": "illustrations",
+   "title": "Illustrations"
   }
  ],
- "frontispiece": "p0008-1"
+ "frontispiece": "p0008-1",
+ "keep_hyphens": [
+  "p0035"
+ ]
 }

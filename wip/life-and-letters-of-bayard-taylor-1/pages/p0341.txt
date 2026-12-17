@@ -1,13 +1,13 @@
 [[page ?]]
 
-[[image: Engraving of a two-storey house with dormer windows among large trees, with a lawn and steps in front]]
-[[caption]] The House in the Garden at Gotha
-
 # Chapter XIV.
 
 [[subtitle]] Northern Travel.
 
 [[subtitle]] 1856–1857.
+
+[[image: Engraving of a two-storey house with dormer windows among large trees, with a lawn and steps in front]]
+[[caption]] The House in the Garden at Gotha
 
 <verse>
 For not to any race or any clime
