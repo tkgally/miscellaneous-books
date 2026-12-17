@@ -4,7 +4,7 @@
 
 [[center]] Chapter I.
 
-[[center]] Introductory <pref>17</pref>
+Introductory <pref>17</pref>
 
 [[center]] Chapter II.
 
@@ -20,4 +20,4 @@ Passage to Greenock—The Deck Passengers—Arrival at Night—The Blind Fiddler
 
 [[center]] Chapter V.
 
-Morning on Loch Katrine—Walk to Stirling—Out-door Life—The Burns Festival—Preparations—Journey to Ayr—The “Twa Brigs”—The Streets of Ayr—Scotch Beggars—An Incident—The Burns Cottage—Alloway Kirk—English Exclusiveness—The Sister and Sons of Burns—Lord Eglintoun—Professor Wilson—The Procession—Performance of Tam O'Shanter—The Burns Monument—Speech of Robert Burns—An Anecdote of the Poet—Crowd at the Station—Return to Glasgow, <pref>55</pref>
+Morning on Loch Katrine—Walk to Stirling—Out-door Life—The Burns Festival—Preparations—Journey to Ayr—The “Twa Brigs”—The Streets of Ayr—Scotch Beggars—An Incident—The Burns Cottage—Alloway Kirk—English Exclusiveness—The Sister and Sons of Burns—Lord Eglintoun—Professor Wilson—The Procession—Performance of Tam O’Shanter—The Burns Monument—Speech of Robert Burns—An Anecdote of the Poet—Crowd at the Station—Return to Glasgow, <pref>55</pref>
