@@ -1,110 +1,107 @@
-# Choosing books
+# Choosing books: from Tom's request to queue rows
 
-## What qualifies (Tom, 2026-11-19; loosened 2026-12-14 — all five)
+**Tom chooses every book** (`preferences.md`, 2026-12-17). The site has no theme; there is no search for
+candidates and no judgement of whether a book is worth doing. The session's part is to find what he asked for,
+choose the best scan of it, notice when editions differ, and queue it. The procedure is the skill `add-request`
+(`.agents/skills/add-request/SKILL.md`); this file is the policy behind it.
 
-1. **Scan.** A high-quality scan is on the Internet Archive with **all the text**: every page of text readable.
-   Checked before any transcription (`workflow.md` §1.4). If one scan is inadequate another IA scan of the same
-   edition may be used.
-   **Missing pictures do not hold a book back** (Tom, 2026-12-14, widening his answer on maps of 2026-11-22): a map,
-   plate or photograph absent from every scan, or only partly shown, is left out and the book's `notes_on_text`
-   says so. **Missing text pages may be supplied from another copy or another edition** (as for *The Burden of the
-   Balkans* and *The Antipodes*), said in `notes_on_text`; a book is held back only when no copy supplies them.
-2. **No digital reading edition elsewhere.** No free text of the book made for reading is on the Internet: Project
-   Gutenberg, Wikisource, Faded Page, A Celebration of Women Writers, or any other site that offers the whole text
-   as a readable edition (web pages, EPUB and the like). Brief excerpts do not count. Nor do (Tom, 2026-11-20):
-   - raw OCR, alone or behind page images (IA's own, HathiTrust, Google Books, the Qatar Digital Library);
-   - texts in **subscription library databases** (Alexander Street, Adam Matthew, Gale and the like);
-   - texts in **online scholarly databases not formatted for immersive reading**, such as EEBO-TCP, ECCO-TCP and
-     Evans-TCP, even where they are free.
-   - a partial or unproofread text (Tom, 2026-12-14).
-   Record such a text in the queue row's `eligibility` when one is found; it is not a reason to reject the book.
-3. **Not reprinted after 1950** (Tom, 2026-12-14; the cut-off was 1914 until then). No real edition after 1950,
-   other than brief excerpts. **A reprint or new edition published before 1950 does not count** (so a later
-   printing such as Harper's of 1919 of *Going Down from Jerusalem* is no bar). Print-on-demand reprints of the
-   scan (Kessinger, Forgotten Books, Palala, Nabu, Wentworth, HardPress, Franklin Classics, BiblioLife,
-   Creative Media Partners, Legare Street, Hansebooks, Sagwan, Elibron Classics/Adamant Media (Tom, 2026-12-14), CreateSpace replicas and the like) never count. A
-   real edition by a regular publisher after 1950 does: reset type, a publisher's or scholarly edition, or a
-   facsimile from an established press (Cambridge Library Collection, Gorgias, Arno, Ganesha,
-   Routledge, Virago, Eland, Dover …). A translation into another language is not an edition of the English book.
-   When the date of a reprint cannot be found, record that in the row and treat it as `waiting`, as before.
-4. **The book** (loosened, Tom, 2026-12-14). First-hand nonfiction by someone who travelled or lived away from
-   home, written in English (or translated into English by the author), published before 1914. Any era, author, or
-   part of the world. **Journeys, residence accounts, travel letters and diaries, and sketches of places seen all
-   count, if most of the book is the author's own experience.** Not a guidebook, fiction, or compilation, and not a
-   book that is mainly history, statistics or politics; if scholars doubt the journey happened, leave it out.
+## A request
 
-5. **Public domain** (Tom, 2026-11-26, replacing the rule of 2026-11-19 that every author, editor and illustrator
-   be found to have died more than 70 years ago): **every author, artist, engraver and photographer of a book
-   published before 1914 is assumed to have died more than 70 years ago**, so the book and its pictures may be
-   published. Death dates are not looked up as a condition of eligibility, and an unidentified or undated artist
-   does not hold a book back. Dates found on the way may still be recorded (`book.json` `authors`).
+Tom may name one book (title and author, or an IA link), a set (“the novels of X”, “all of Y's essays”), the volumes
+of a work, a run of issues of a periodical (“1880 to 1885”), and so on. Each request is recorded **in his own
+words** in `data/queue.json` `requests` (`id` r001, r002 …, `date`, `words`, `status` `open`), committed and pushed
+before anything is done about it. It stays `open` until every book it became is published or rejected; then `done`.
+What he says about order (“first”, “at the head of the queue”) decides `order`; otherwise new rows go after the
+existing ones.
 
-**Rejected only under the old rule 5**: all nine vetted again on 2026-11-26 (Opus subagents): queued Savory, Shoemaker
-(*Islam Lands*), Bulpett and Z. Colvile; Melland and Cholmeley skipped (a 2016 reprint; Tom, 2026-11-26); rejected Meakin,
-Macnab, H. Ward (real reprints) and Ronaldshay (half not travel).
+Resolving a request into books:
 
-**Two kinds of exception, both Tom's.** A book he asks for by name (so far Staunton's *Embassy to China*; queue
-row `"from": "tom"`). And the books of his list "Japan As They Saw It" (2026-11-20; queue rows `"from": "jatsi"`):
-only rule 1 is required of them; rules 2–4 are checked and recorded and set the order in which they are done;
-rule 5 is met by every book anyway — `jatsi.md`. Everything below about how to check applies to them too. For every
-other book all five rules stand.
+- **A set** (“other books by X”): list the works it covers from a reliable bibliography (a library catalogue, a
+  biography's list of works, the author's Wikipedia list checked against IA), then keep those the request's words
+  cover. Where the words leave a kind of work in doubt (a translation, a collaboration, a book of verse when he asked
+  for prose), ask Tom rather than guess; queue the rest meanwhile. Write the list and what was left out, and why, in
+  the request's rows' `note` or in a line of the final message.
+- **A multivolume work**: one row per volume (below).
+- **A periodical**: one row per issue or per bound volume, as the scans come; ask Tom which if both exist.
+- **Nothing findable** (no scan at IA, or the words fit no book): ask Tom; the request stays `open` with no rows.
+- A request may name a book already published or queued: say so to Tom; do not queue it twice.
 
-## How to check (record what was searched in the queue row's `eligibility`)
+## Choosing the scan
 
-- **Project Gutenberg**: the site refuses scripted requests; search the catalogue file
-  (`pg_catalog.csv`, e.g. from the gutenberg.pglaf.org mirror) by author and title words.
-- **The Online Books Page** (`onlinebooks.library.upenn.edu/webbin/book/search?author=…&title=…`): indexes
-  Gutenberg and many other free editions; a listing that points only to page images does not disqualify.
-- **Wikisource**: title and author search; an index page with no pages transcribed does not disqualify, but
-  note it and look again before starting.
-- **Faded Page / Distributed Proofreaders Canada** author list; **A Celebration of Women Writers**. For books before
-  1800 the **Text Creation Partnership** sets (EEBO-TCP, ECCO-TCP, Evans-TCP) cover nearly every seventeenth-century
-  English travel book: a TCP text does not rule a book out (rule 2), but note it in the row.
-- **Darwin Online** (darwin-online.org.uk): its Beagle Library and Darwin's reading hold full edited texts of many travel books of 1780–1880, above all on South America and the Pacific; a book there fails rule 2 (Proctor's *Journey across the Cordillera*, 1825, rejected 2026-11-29 at the re-check before starting: the vetting's sentence search had missed it). A title search there, or a web search of the title with “darwin-online”.
-- **A web search** of a distinctive sentence from the book (in quotation marks), which finds texts on small
-  sites.
-- **Reprints**: Open Library, a web search of title + author + "reprint"/"edition"; WorldCat when reachable.
-  Hakluyt Society, Broadway Travellers and the like reprinted many early voyages.
-- IA: `tools/ia.py search …`, `tools/ia.py meta <id>`; low download counts and library contributors
-  (California, Toronto, Library of Congress, Getty, Smithsonian, Boston Public Library) are good signs;
-  Google scans (`…goog`) are often bilevel and missing folded plates — look before trusting.
+IA often has several scans of a book. Choose, per volume, by these in order:
 
-What cannot be checked (Distributed Proofreaders work in progress) is said so in the row.
+1. **Complete**: every page of text and every plate there and readable (the scan check, `workflow.md` §1.4, makes
+   sure before anything is spent; at this stage look at IA's page count against the printed page count, and at the
+   OCR text's folios and running heads for gaps or another book bound in).
+2. **Page images present**: the item has a `_jp2.zip` (or `.tar`) (`python3 tools/ia.py meta <id>`). No page images,
+   no use.
+3. **A good library scan**: grey or colour, 300–400 ppi, from a library's own scanning (University of Toronto,
+   California, Library of Congress, Boston Public Library, Smithsonian, Getty and the like). **Avoid Google scans**
+   (`…goog` identifiers) when another exists: they are often bilevel (pictures blank), small, with folded plates
+   unopened and now and then a hand over the text. Microfilm or very dark scans are a last resort.
+4. **The edition**: the first edition, or the earliest good printing of the publisher's standard edition; a later
+   printing of the same setting is as good. A revised or enlarged edition is a different text: see below.
+5. Clean copy: few library stamps over the text, no owner's annotations or inked corrections (the models type the
+   ink: `lessons.md` “a carelessly printed book”).
 
-Read the list of illustrations too, for the scan check (every plate present); the artists need no dates (rule 5).
+Record the chosen identifier in the row's `ia`, and the alternatives looked at, with one word on why not, in its
+`note` (a second scan of the same edition is where missing or damaged leaves come from later).
+
+## Editions that differ
+
+When IA has editions whose **text** differs substantially (revised or enlarged, different contents, an abridgement,
+a different translation, British and American editions with different matter), **ask Tom which he prefers**: the row
+is `waiting` with `waiting_for` saying the question in a line (the editions, their dates, what differs, which the
+session would choose and why), and the question goes in `preferences.md` “Questions for Tom” and the session's
+final message. No work on that book until he answers; take the next book meanwhile. Differences of printing only
+(a new title page, corrected misprints, a different binding or set of advertisements) are not substantial: choose
+by the scan.
+
+An existing free digital edition (Project Gutenberg, Wikisource, Faded Page …) **does not** keep a book out (Tom,
+2026-12-17); the book's `notes_on_text` may name it. It is not searched for.
+
+## Public domain
+
+A book is published here only if it is in the public domain in the United States: **published before 1931** (as of
+2026; the year moves on each January: 95 years). A later book only if Tom confirms (a work not renewed, for
+instance): `book.json` `public_domain_note` says why, and preflight requires it for any year after the cut-off.
+Authors', illustrators' and photographers' dates are not a condition; dates found on the way are recorded in
+`book.json` `authors`. Note in the row if a volume of a work falls on both sides of the cut-off.
+
+## Volumes of a multivolume work
+
+Each volume is **a book of its own** (Tom, 2026-12-17): its own row, scan, slug, page, EPUB and ODT. The rows share
+`series` (the work's slug) and have `volume` and `volumes`; `book.json` repeats them as
+`"series": {"id": …, "volume": …, "volumes": …}`, and the site links the volumes to one another. Choose the scans of
+all volumes together, from the same edition and preferably the same library set. Volumes are queued in order
+(volume 1 first) unless Tom says otherwise.
+
+## Slugs
+
+Lower case, words joined by hyphens: the main words of the short title, then the author's surname when the title
+alone could be another book's (`poems-taylor`); a volume adds `-1`, `-2` …
+(`life-and-letters-of-bayard-taylor-1`). Keep them short enough to type; never change a slug once the book is
+published (it is the URL and the Drive folder's name).
+
+## A queue row
+
+`data/queue.json` `books`, checked by `python3 tools/ledger.py check` (also run by the tests):
+
+| Key | What |
+|---|---|
+| `order` | the order of work (Tom's priority; otherwise after the existing rows) |
+| `request` | the id of the request it came from |
+| `ia` | the chosen IA identifier (required unless `waiting` or `rejected`) |
+| `slug` | as above; becomes `wip/<slug>/`, `books/<slug>/` and the Drive folder |
+| `series`, `volume`, `volumes` | for a volume of a multivolume work |
+| `title`, `author`, `year`, `place`, `publisher` | as on the title page (IA's record is often wrong about dates and editions: check the title-page leaf) |
+| `images` | IA's image count (`ia.py meta`) |
+| `status` | `queued`, `in progress` (with `started`), `published`, `waiting` (with `waiting_for`), `rejected` (with the reason in `note`) |
+| `checked` | the date the scan was chosen |
+| `note` | the scan (library, ppi, jp2, anything odd), the alternatives, anything the transcriber should know |
+| `waiting_for` | when `waiting`: what Tom has to answer, in a line |
 
 ## Before starting a queued book
 
-Repeat checks 2 and 3 quickly (the catalogue and one web search), look at the Wikisource index if one was
-noted, and do the scan check of `workflow.md` §1.4. Then set the row to `in progress`.
-
-## Choosing among those that qualify
-
-Tom's aim: a resource where modern readers find travel books from the past that they can enjoy, learn from
-and use for research — books not easily available except in libraries or as scans. Claude chooses, by its own
-judgement and taste, sometimes after asking Tom. So:
-
-- **Readable first.** A voice, things seen and people met, a journey with some shape. Read twenty pages of
-  IA's OCR text from the middle before queuing a book; a dull book is not rescued by being rare.
-- **A wide range across the shelf, with no group preferred** (Tom, 2026-11-19): authors, nationalities,
-  destinations, centuries, kinds of journey. Do not choose or pass over a book because of the author's gender
-  (or nationality, or any such trait); the books already queued stay. Look at what is published and queued
-  before adding, so that no one kind of author or destination comes to dominate.
-- **Within the tools' reach**: single volume, **100 to about 550 pages** (Tom, 2026-12-14; was 150–450), plain layout, footnotes at the page foot. Books
-  with side-notes, many tables, long passages in other scripts, or hundreds of plates wait until the tools
-  handle them (`workflow.md` §"Not yet solved").
-- Books of their time contain views that are offensive now. That is not a reason to leave a book out or to
-  alter it; the About page says so once. A book whose main matter is abuse is not chosen.
-
-The JATSI books will make Japan the largest single destination on the shelf: that is decided and is not a reason
-to pass over, or to prefer, a Japan book among the *other* candidates — but with a dozen Japan books queued from
-JATSI there is no need to look for more of them elsewhere.
-
-Keep at least six books `queued` that are not from JATSI, and four that are (`python3 tools/ledger.py`). Rejected candidates stay in `data/queue.json` under `rejected` with the
-reason, so that nobody checks them twice.
-
-**Re-vetting under the rules of 2026-12-14** (Tom): books rejected only for a reason those rules drop (a reprint
-before 1950, “not a journey” for a residence account, letters or sketches, a missing picture, length between 100
-and 150 or 450 and 550 pages) are looked at again, **a few at a time, the readable first**, when candidates are
-vetted. A row looked at again gets a dated note in `why`. A reprint after 1950 by a regular publisher still rules a
-book out.
+Look at the row again: the scan still at IA; no question of edition left open; then the scan check of
+`workflow.md` §1.4. Then the row goes `in progress`.

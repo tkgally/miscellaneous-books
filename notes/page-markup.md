@@ -2,6 +2,8 @@
 
 One UTF-8 text file per IA leaf, `pNNNN.txt` (NNNN = the number in the scan's image file names). Written by the
 models (`prompts/_format.md` is the wording they get), edited by the session, read by `tools/compile_book.py`.
+The books named as examples (with dates before 2026-12-17) are books of the earlier work this project grew from,
+where each piece of markup was first needed.
 
 | Markup | Meaning |
 |---|---|
@@ -28,7 +30,7 @@ models (`prompts/_format.md` is the wording they get), edited by the session, re
 | pipe rows `| a | b |` | table |
 | `[[cont]]| a | b |` (the first row at the top of a page) | the previous page's table goes on: the rows join it (same number of columns) (*Five Months in Labrador*, 2026-11-27; test `TableAcrossPages`) |
 | `<pref>34</pref>`, `<pref to="34">text</pref>` | the book's own reference to its page 34: becomes a link when page 34 is in the reading editions |
-| `[[side: text]]` | a marginal note (side-note), inside the paragraph immediately before the first word of the printed line it stands beside; kept in the JSON (`<side>`), left out of the reading editions (Tom, 2026-11-19, for Staunton's *Embassy*) and of plain text; preflight `conservation` compares the side-notes of the page files and the JSON apart |
+| `[[side: text]]` | a marginal note (side-note), inside the paragraph immediately before the first word of the printed line it stands beside; kept in the JSON (`<side>`), left out of the reading editions (Tom, 2026-11-19, for a book with side-notes) and of plain text; preflight `conservation` compares the side-notes of the page files and the JSON apart |
 | `[[side date: text]]` | a side-note that gives only the place and date of a letter's or diary's entry, at the start of the entry's paragraph (preflight `markup` lists one elsewhere); JSON `<side kind="date">`; the reading editions show it as a small line before the paragraph (Tom, 2026-12-14; *Letters from Southern India & Ceylon* v2). Other side-notes (places, topics, prices) stay `[[side:]]` |
 | `[[stream]] text` | a line of a second stream of text printed on the same page apart from the main text (documents in small type along the foot of many pages, not footnotes: *Brown Men and Women* pp. 268–286). After the prefix, one-line markup as usual (`# ` heading at its start, `[[cont]]` at the top of a page). The compiler makes the stream a division of its own, after all the others, marked `"stream": true` (kind from book.json `stream_kind`, default appendix); the main text joins over the pages as if the stream were not there; preflight compares it apart |
 | `[[corr printed|corrected]]` | a printer's error corrected by us (`style.md`) |

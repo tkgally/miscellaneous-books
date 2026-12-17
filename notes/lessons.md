@@ -1,7 +1,9 @@
 # Lessons — a checklist keyed to what the book has
 
 Read **Always**, then only the sections whose trigger matches the book. Every line is something that went wrong
-once, here or in pdf-to-epub ("p2e", the private project this pipeline came from). Rules for this file: a
+once. **Lessons dated up to 2026-12-16 were learned on the earlier work this project grew from (and on the project
+before that); their examples are books not on this site.** They are kept because they apply to transcribing any
+printed book. Models are named by role (`data/models.json`): the reader, the checker. Rules for this file: a
 lesson a script can check goes into `tools/preflight.py` or a test instead, and is listed under "Now checked by
 tools"; otherwise one or two lines under the right trigger; when a section passes ~12 items, merge or delete.
 
@@ -25,7 +27,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 | Headings, chapter titles or captions left in capitals | preflight `heading-caps` |
 | A missing illustration file crashing the EPUB build [found by the tests, 2026-11-19] | compiler warning; test |
 | A finished book failing `conservation` because the compiler moved a plate or a captioned frontispiece [*Sketches Awheel*, 2026-11-19] | preflight compares image captions apart from the text; test `MovedImages` |
-| A draft page refused by the output filter and left out unnoticed | `ocr_claude.py` says so at the end of the run; `ocr_fallback.py`; preflight `leaves` |
+| A draft page refused by the output filter and left out unnoticed | `ocr_model.py` says so at the end of the run; `ocr_fallback.py`; preflight `leaves` |
 | A frontispiece left in the front matter, so missing from the reading editions [first book, 2026-11-19] | book.json `frontispiece`; test (set it whenever the book has one) |
 | `setup_env.sh`'s https rewrite of the apt mirrors matched nothing (`\|` inside `s|…|`), so apt hung on plain http for 20 min [2026-11-19] | fixed; test `SetupEnv` |
 | `drive_cache.py fetch --pages p2029b` refused leaves with a letter (added from another scan) [*Embassy*, 2026-11-20] | accepted; test `DrivePages` |
@@ -46,11 +48,11 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 | A stanza ending at a page foot joined to the next page's first stanza by `[[cont]]` [*Twelve Years in Canterbury*, 2026-11-20: caught by the rendered look] | preflight `verse-joins` (observe: stanza lengths on both sides); test `VerseJoins` |
 | A book without `images/cover.jpg` | preflight `cover` (enforce since the review after thirty books) |
 | The verifier dropped two page-top `[[cont]]` marks, applied unjudged as a markup change [*Nile without a Dragoman*, 2026-11-21]; its `[[cont]]` changes were wrong 13 times in 15 by the review after 110 books | `corrections.py` does not apply a change that only adds or removes `[[cont]]`; `review.py` lists the proposals and every other `[[cont]]` change; tests `test_review_cont_changes`, `test_corrections_keep_draft_cont`, `test_review_lists_unapplied_cont` |
-| A printed turned or wrong letter in a common word (“ean” for “can”, “aud”, “iu”, “conld”) copied faithfully by draft, verifier and judge and never marked [*Trans-Caspia*, a reader, 2026-11-21; 7 more in 6 books; “iustead”, “wc”, “ofl ive” in *The Bridal and the Bridle*, found only by the spot-read, 2026-11-22]; “th” for “the” at a line end, *Cordillera and Pampa* and *Bridal*, a reader, issue #169 | preflight `misprints` (observe: every item looked at on the scan); test `Misprints` |
+| A printed turned or wrong letter in a common word (“ean” for “can”, “aud”, “iu”, “conld”) copied faithfully by draft, verifier and judge and never marked [*Trans-Caspia*, a reader's report, 2026-11-21; 7 more in 6 books; “iustead”, “wc”, “ofl ive” in *The Bridal and the Bridle*, found only by the spot-read, 2026-11-22]; “th” for “the” at a line end, *Cordillera and Pampa* and *Bridal*, a reader's report | preflight `misprints` (observe: every item looked at on the scan); test `Misprints` |
 | Printed misprints in less common words (“hnndred”, “numher”, “entranee”, “pertorm”) kept faithfully and never marked: 15 in 11 books [review after forty books]; a dropped or transposed letter (“magificent”, “clegyman”): 36 in 22 books [review after fifty-five books] | preflight `rare-forms` (observe: the collection as dictionary; confusable letters, and for words seen once a dropped or transposed letter); test `RareForms` |
 | A picture's lettered title put only in its description, and cropped away [*To the Golden East*, 9 sketches, 2026-11-29] | preflight `image-titles` (observe; review after 140 books); test `ImageTitles` |
 | A word repeated across a line end (“of | of”), copied by every stage [*A Journey to Marocco*, seven, found by a spot-read's sweep, 2026-11-28] | preflight `doubled-words` (observe; review after 135 books); test `DoubledWords` |
-| A full stop left out in print (“hard work and privation His orders”) copied faithfully by every stage and never marked [*The Golden Dagon*, a reader, issue #117, 2026-11-21; 15 more in 12 books] | preflight `missing-stop` (observe: every item looked at on the scan); test `MissingStop` |
+| A full stop left out in print (“hard work and privation His orders”) copied faithfully by every stage and never marked [*The Golden Dagon*, a reader's report, 2026-11-21; 15 more in 12 books] | preflight `missing-stop` (observe: every item looked at on the scan); test `MissingStop` |
 | A plate's cross-reference (“[*See* page 107.”) or “To face p. N” typed as a line of its own after the caption, so the next page's `[[cont]]` text was right-aligned under the picture [*Uganda for a Holiday*, 3 plates; *Argentine Plains*, 26 lines: caught by the rendered look] | preflight `caption-tail` (observe); test `CaptionTail` |
 | A picture printed above a chapter's title on the same page put at the end of the division before [*Present-Day Japan*, six chapters, 2026-11-22: caught by the rendered look] | preflight `image-before-heading` (observe: move the picture after the title and subtitle); test `ImageBeforeHeading` |
 | Chapter openings typed in small capitals where the print has full capitals (or the reverse) [*Mexican Trails* 2, *Japan As We Saw It* 5, 2026-11-26] | preflight `openings` (observe: every item looked at on the scan); test `Openings` |
@@ -70,20 +72,20 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 - A scan fetched from IA is cached in Drive at once, even if the book then goes to `waiting` or is rejected: *Niphon* was fetched twice (2026-11-23 and 2026-11-25).
 - **Never publish a single-model transcription.** Drafts run away, truncate, drop first lines, duplicate
-  passages [p2e]. Two differently biased readings, differences judged.
+  passages. Two differently biased readings, differences judged.
 - **Models silently restore what they think the text should be**: modern spellings, familiar place-names,
-  regular grammar. A familiar title too: “Ta-ra-ra-ra-boom-de-ay” typed with three “ra” by every stage (*A Woman Alone*, 2026-11-22; found by the spot-read's tesseract comparison). The check is a second reading with a different bias, never the same model again [p2e].
+  regular grammar. A familiar title too: “Ta-ra-ra-ra-boom-de-ay” typed with three “ra” by every stage (*A Woman Alone*, 2026-11-22; found by the spot-read's tesseract comparison). The check is a second reading with a different bias, never the same model again.
 - A spot-reader's own `[[corr]]` marks are read by the session before they stand: in *West African Islands* (2026-12-03) it marked a comma after the year on the
   title page, a comma in the contents and a colon in the catalogue, none unmistakable; taken out (`style.md`: only unmistakable errors).
-- **Readers and judges are wrong about 1 time in 6–30** on the changes they propose [p2e]. A proposed change
+- **Readers and judges are wrong about 1 time in 6–30** on the changes they propose. A proposed change
   to a letter is looked at on a crop before it is accepted, above all one towards the more usual form.
-- A page whose two readings differ in length by more than 5% needs a look (`review.py`): crop it before `pages/` is made. *Vacation Days* p0058: the Sonnet pass dropped two lines after a picture, the judge sided with it, and only the rendered look caught it (2026-11-22). Before publishing, compare each page's length in `draft/` and `pages/` by script. Do it also straight after `pages/` is made from the judge: *A Hoosier in Honduras* p0051 (2026-12-09) lost the end of a paragraph that wrapped round a picture (the verifier moved the text below the picture; the judge took the verifier's empty reading at one end and the draft's at the other); the subagent settling the judge spots found it.
+- A page whose two readings differ in length by more than 5% needs a look (`review.py`): crop it before `pages/` is made. *Vacation Days* p0058: the checker pass dropped two lines after a picture, the judge sided with it, and only the rendered look caught it (2026-11-22). Before publishing, compare each page's length in `draft/` and `pages/` by script. Do it also straight after `pages/` is made from the judge: *A Hoosier in Honduras* p0051 (2026-12-09) lost the end of a paragraph that wrapped round a picture (the verifier moved the text below the picture; the judge took the verifier's empty reading at one end and the draft's at the other); the subagent settling the judge spots found it.
 - A picture the verifier moved into mid-paragraph can come out of the judge twice (its spot keeps the draft's picture, another takes the verifier's): *My Trip in the John Williams* p0058 and p0147 (2026-12-10). After `move_pictures.py`, count `[[image:` lines per page in `pages/` against `draft/`.
 - A short word that begins a line after a line ending in a look-alike word is dropped by every stage (“Russian was | as limited”, *The Real Siberia* p0347, 2026-12-12: found only by the re-transcription check). Not checkable by a script without the line breaks; the re-transcription check is the net.
 - `review.py`'s "not applied" corrections are unjudged and can be real: a dropped word (*Gentle Jehu* p0089 “are”) and a
   misread word (*Nile* p0206 “outang”). Crop every one.
 - A judge spot that adds a hyphen at a line end (“sign-” | “setting forth”) is read with the next line: the verifier and the judge took a speck for a hyphen twice in *The Footpath and Highway* (2026-11-30), which would have joined two words.
-- More reasoning effort is not better OCR; text-only clean-up without the image is not worth doing [p2e].
+- More reasoning effort is not better OCR; text-only clean-up without the image is not worth doing.
 - Take the bibliographic facts from the title page, not from IA's record.
 - Start the model runs first and do page-map work while they run — but only after the scan check has come back (a missing or damaged page found after the draft wastes it).
 - Screenshots are for layout only; preflight and the audit are for the text.
@@ -91,23 +93,23 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - Read the generated contents as a reader would before publishing: the first three books went out with
   chapter entries unlike one another (long summaries dropped) and a 90-page diary as one entry; Tom asked for
   contents decided book by book (`workflow.md` stage 4 "Contents") [2026-11-19].
-- Centred italic subheadings inside chapters: the Sonnet pass dropped five as if running heads, and the judge's “could not undo” left them out of `judge/`; when `report.txt` says so, start `pages/` from the draft and re-apply the other spots by hand (*A Woman Alone*, 2026-11-22).
-- Running heads that repeat the chapter title: the Sonnet pass dropped 26 chapter headings as running heads, the judge restored 17 and “could not undo” 9 (*Japan for a Week*, 2026-11-22); same remedy: `pages/` from the draft. A running head kept as a heading at a page top is listed by preflight `running-heads` (since 2026-11-28; *Fair Lusitania*’s “# Contents.”).
+- Centred italic subheadings inside chapters: the checker pass dropped five as if running heads, and the judge's “could not undo” left them out of `judge/`; when `report.txt` says so, start `pages/` from the draft and re-apply the other spots by hand (*A Woman Alone*, 2026-11-22).
+- Running heads that repeat the chapter title: the checker pass dropped 26 chapter headings as running heads, the judge restored 17 and “could not undo” 9 (*Japan for a Week*, 2026-11-22); same remedy: `pages/` from the draft. A running head kept as a heading at a page top is listed by preflight `running-heads` (since 2026-11-28; *Fair Lusitania*’s “# Contents.”).
 - List every `#` and `##` line after the judge: drafts type an odd running head (a chapter title on one page, "Index" on
   index pages, "List of Illustrations" on its second page) as a heading (*Path of the Conquistadores*: 4, 2026-11-20).
 - A plate or map bound after the contents (after the title page): `frontispiece` puts it at the top of the first chapter, above its heading, not after the title page (*Travels in the Sandwich and Society Islands*, *On Trek in the Transvaal*, 2026-12-06: both maps; said so in `notes_on_text`). A candidate for the compiler: place such a picture after the title page.
-- **Publishers’ catalogues and advertisements** hold most of the errors the checks find (*On Trek in the Transvaal* 5 of 6, *Through Norway with a Knapsack* 17 of 17 and 33 more on a proofreading, the weekly audit of 2026-12-13 31 of 36: figures inside italics, run-over title lines in small capitals typed as capitals, initials in small capitals, quotation marks). Every book with such pages: an Opus proofreading of them on PIL crops (tesseract hangs on them) before the check (`workflow.md` §4). The proofreader keeps each printed display line (title, author, edition) a paragraph of its own: *Voyage to Japan*'s proofreading ran them together and the check counted 6 errors (2026-12-14).
+- **Publishers’ catalogues and advertisements** hold most of the errors the checks find (*On Trek in the Transvaal* 5 of 6, *Through Norway with a Knapsack* 17 of 17 and 33 more on a proofreading, an audit of 2026-12-13 31 of 36: figures inside italics, run-over title lines in small capitals typed as capitals, initials in small capitals, quotation marks). Every book with such pages: a reader-model proofreading of them on PIL crops (tesseract hangs on them) before the check (`workflow.md` §4). The proofreader keeps each printed display line (title, author, edition) a paragraph of its own: *Voyage to Japan*'s proofreading ran them together and the check counted 6 errors (2026-12-14).
 - A head-piece printed above a running title that is left out (“the book's title above Chapter I”, kind `front`) is lost with it: put the `[[image:]]` after the title, above `# Chapter I` (*Across Central America*, 2026-11-28: caught by the rendered look). That works only for an ornament (listed in `ornaments`); a drawing or photograph there is still lost: put it after Chapter I's heading and `[[subtitle]]` lines (*Untrodden Paths in Roumania*, 2026-11-29: caught by the rendered look).
 - `omitted_from_reading` names only what a division really leaves out: a printer's imprint after “The End” stays in the
   last chapter (*Kothari*, 2026-11-20: caught by the rendered look).
 - The scan check follows the roman folios of the front matter too, and reads the join of every pair of front-matter pages: *To the Andes* (2026-12-10) lacked the leaf of preface pp. viii–ix (p. vii, the heading page, has no folio), and a subagent check that followed pp. 1–174 passed it; the spot-read saw that the preface did not run on. Taken from the Toronto copy.
 - A Kirtas scan with the outer edge of a leaf lost in a tight binding (the last letters of every line: *Sunny Lands and Seas* p. 2, 2026-11-26) passed a scan check that looked at the feet of the leaves; the draft's 〓 marks showed it. Ask the scan check to look at the outer edge of every leaf as well.
-- A blank page with heavy show-through: the Opus draft typed the reversed text of the next page as a page of its own (150 words, *Letters from the West Indies* p0292, 2026-11-30), and the verifier kept it; preflight `folios` listed it by its odd page number and the spot-read set it `[[blank]]`. Look at every leaf the scan check calls blank against its page file. *A Russian Journey* (2026-12-15): the draft typed the show-through of two chapter half-titles on their blank versos as `#` headings, the verifier said `[[blank]]`, and the judge sided with the draft; a book with half-titles: grep the versos for headings after the judge.
+- A blank page with heavy show-through: the reader's draft typed the reversed text of the next page as a page of its own (150 words, *Letters from the West Indies* p0292, 2026-11-30), and the verifier kept it; preflight `folios` listed it by its odd page number and the spot-read set it `[[blank]]`. Look at every leaf the scan check calls blank against its page file. *A Russian Journey* (2026-12-15): the draft typed the show-through of two chapter half-titles on their blank versos as `#` headings, the verifier said `[[blank]]`, and the judge sided with the draft; a book with half-titles: grep the versos for headings after the judge.
 - A Kirtas scan can crop a leaf's text block and pad it with white, so the margins look normal (*Across America and Asia*, 2026-12-16: five leaves; the draft marked 〓 on two and guessed the lost letters on three). `tools/text_widths.py` lists leaves narrower than the book's measure; the scan-check prompt now asks for it.
 - A page whose line beginnings are hidden in the gutter (*Through Norway with a Knapsack* p. 169, 2026-12-07) passed the scan check, and the draft gave no 〓: it guessed three words (“such” for “all such”, “flies” for “falls”). The tesseract comparison showed it (cut words at the line starts: “gland”, “ish”); read every `tess_compare.py` item that is a word cut at the start of a line as a sign of a damaged leaf.
 - A folded page corner (the right ends of the last four lines lost) passed the scan check by a subagent; the draft's 〓 marks showed it (*China and Japan*, p. 105, 2026-11-22). After the draft, `grep -l 〓 draft/*.txt` and look at each page at once: a damaged leaf is taken from another copy while the scan is at hand.
 - Tables and multi-line letters inside quotations or footnotes: the markup has neither (a table in `<blockquote>` shows its pipes; lines after a `[[fn]]` become body text). Close the quotation round a table; join a letter in a note into the note line (*Venezuela*, 2026-11-22: preflight `conservation` and `note-tail` caught both).
-- A leaf IA stores as an empty jp2 (a few hundred bytes, all black): the Opus draft wrote a note to the user instead of a page (*Japan, the Amoor, and the Pacific* p0155, 2026-12-15; preflight `stray-markup` caught it). `unzip -l` the jp2 zip for files under 5 KB at the scan check: blank versos, or missing pages to take from another copy.
+- A leaf IA stores as an empty jp2 (a few hundred bytes, all black): the reader's draft wrote a note to the user instead of a page (*Japan, the Amoor, and the Pacific* p0155, 2026-12-15; preflight `stray-markup` caught it). `unzip -l` the jp2 zip for files under 5 KB at the scan check: blank versos, or missing pages to take from another copy.
 - A leaf fetched from IA's `page/n<N>.jpg` can be one leaf off from our `pNNNN` (*In Bamboo Lands*, 2026-12-16: n385 was p0386); confirm each by its folio before reading it.
 - A scan bound with another book (*Bush Life in Australia*, 2026-12-04, with *Western Barbary*): move the other book's page images out of the pages directory before `drive_cache.py pack`, and give the runs `--pages` (leaf numbers, `7-174`, not `p0007`); preflight `leaves` counts only leaves between the first and the last page file.
 
@@ -121,7 +123,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - Pictures printed on the contents or list-of-illustrations pages go wherever those pages go (left out of the reading editions): say so in `omitted_from_reading` (*Present-Day Japan*, 2026-11-22). Not yet said in *The Burden of the Balkans* (Skenderbeg’s Helmet, p. xii) and *Via Rhodesia* (p. xiii): at their next versions.
 - A half-title before a late chapter (a contributed letter) with the chapter's portrait two leaves later: as `front` it takes the portrait out of every edition; make it a reading `part` (the chapter nests under it) with a short `title` (*Polar Gleams*, 2026-12-02: preflight crashed on it, fixed). A section half-title with nothing after it (“Appendices”) is better left out (`front`) than a page with only its heading.
 - A plate's numbered key (1. … 2. …) typed as paragraphs after the caption would take the next page's `[[cont]]` and split the text: put the key in the `[[caption]]` line (*Jungle Trails*, 2026-11-30: three plates; with the two-line captions joined by script).
-- `ocr_claude.py --pages` takes leaf numbers (`7-355`), not names.
+- `ocr_model.py --pages` takes leaf numbers (`7-355`), not names.
 - A plate whose picture is missing (blank in the scan) with only its caption as text: the caption lines on the plate leaf take in the paragraph continued on the next page (`[[cont]]` joins to the last block before it). Move them after that paragraph on the next text page and leave the plate leaf empty (*Winter Wanderings*, 2026-12-06: 18 plates; caught by the rendered look).
 - Tissue guards: the draft transcribes what shows through them (the whole title page; the frontispiece as an `[[image:]]` with its caption), so the text appears twice (*Sunny Australia*, 2026-11-23: seen as a length change on p0010). Empty those leaves to `[[page ?]]` and say so in `notes_on_text`; better, leave them out of `--pages` when the scan check names them.
 - Captions printed in small capitals: drafts type some as `<sc>…</sc>` in lower case and the rest in upper and lower
@@ -155,16 +157,28 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - Leaves IA hides that are second shots of text pages (*Notes on Colombia* p0218–p0219, pp. 198–199 again) are drafted when `--pages` spans them: delete their page files (preflight `folios` shows the repeat) or leave them out of `--pages`.
 - Tissue guards shot as extra leaves: IA usually hides them; copy `hidden_leaves` from `leaves.json` into `book.json` `source` before preflight instead of waiving each leaf (*Along the Andes*: 50).
 - Set `frontispiece` in book.json, with or without a caption (preflight follows moved images since 2026-11-19).
-- A plate with a label or sub-captions on separate lines: one `[[caption]]`, parts separated by full stops; several
-  `[[caption]]` lines fail preflight `conservation` (it compares caption lines; the compiler joins them) [*Corona and Coronet*, 2026-11-19].
+- A plate with a label or sub-captions run on in one printed line: one `[[caption]]`, parts separated by full stops;
+  only lines printed one under another are separate `[[caption]]` lines (`page-markup.md`; test `CaptionLines`).
 - A folding map shot in two halves: crop each half; try joining them only if the shots overlap (they did not in
   *Corona and Coronet*: a strip at the fold was missing, said in `notes_on_text`).
 
 - A cut at the top of a page with the paragraph from the page before running on under it: the verifier types `[[image]]`, caption, then `[[cont]]` text, which the compiler drops (“[[cont]] not at the top of a page”; *Camps in the Caribbees*: ten pages). Move the picture after the continued paragraph, which is where the editions would put it.
 
-- A plate caption printed as a title and a descriptive sentence is one `[[caption]]` line: the drafts type two, the compiler joins them, and preflight `conservation` (captions compared line by line) fails (*A British Officer in the Balkans*, 2026-11-23: 26 plates).
+- A plate caption printed as a title and a descriptive sentence in one run is one `[[caption]]` line; drafts type two (*A British Officer in the Balkans*, 2026-11-23: 26 plates). Lines printed one under another are separate `[[caption]]` lines (test `CaptionLines`).
 - A plan's key printed on a leaf bound inside a paragraph (*Meeting the Sun*, 2026-11-30: two plans) splits that paragraph and the next page join: move the key's text into the page file after the end of the interrupted paragraph (`leaf_order` only moves the fault to the next join). Caught by the rendered look.
-- Leaves scanned all black (blank pages masked by the scanner, Digital Library of India): the Opus draft writes a note to the reader instead of `[[blank]]`; review.py lists them as length outliers; set them `[[blank]]` after the scan check confirms they fall where blanks belong (*A Residence at Nagasaki*, 2026-11-23); by script where the leaf's mean brightness is 0 (*Meeting the Sun*, 67 leaves, 2026-11-30).
+- Leaves scanned all black (blank pages masked by the scanner, Digital Library of India): the draft writes a note to the user instead of `[[blank]]`; review.py lists them as length outliers; set them `[[blank]]` after the scan check confirms they fall where blanks belong (*A Residence at Nagasaki*, 2026-11-23); by script where the leaf's mean brightness is 0 (*Meeting the Sun*, 67 leaves, 2026-11-30).
+
+- A plate the list of illustrations places in the text may be bound as the frontispiece in every copy: check a second
+  scan before moving it (*On Short Leave to Japan*).
+- A leaf cut at the edge in the chosen scan, replaced by the other scan's leaf as `pNNNNa` (`source.extra_leaves`):
+  preflight `leaves` then counts the cut leaf as done, so no waiver. Dense small type on a large page: `--halves` on
+  the draft (*Cruise in the Mississippi*).
+- A book of letters with a photograph bound before each letter (*Summer Greetings from Japan*): the plate would end the
+  previous letter; move the letter's `#` heading onto the plate leaf and say so in `notes_on_text`. Compare the `#`
+  lines of draft and judge (`grep -c '^#'`) after the judge: the verifier dropped two letter headings.
+- Marginal decorations on every page (a bamboo frame and figure sketches, *Surface Japan*): the draft marks each as
+  `[[image:]]` (158 in 157 pages), inconsistently; remove them after the judge with a script that keeps the plates by
+  leaf, and say so in `notes_on_text` (ask Tom whether to show them).
 
 ## Trigger: eighteenth-century printing
 
@@ -216,12 +230,12 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 ## Trigger: accented names and foreign words (many diacritics)
 - The judge sided with the verifier's small capitals at seven chapter openings printed as a drop capital and full capitals (*Motoring in the Balkans*, 2026-12-10); preflight `openings` listed them and the spot-read settled them. It also took ž for a printed ź and č for ć (Croatian names): every diacritic group on crops.
-- Grave and acute read as circumflex: in *A Journey to Guatemala* (2026-12-08) the Opus draft typed “â Kempis”, “rêveille”, “Bogotâ” where the 1839 print has à, é, à; the Sonnet pass had them right and the judge sided with the draft all three times; the same day “Khayyâm” for Khayyám in *Adventures beyond the Zambesi*. Every judge spot on an accent is read on a full-size crop (`prep_pages.py --full`), not the 1800 px page.
+- Grave and acute read as circumflex: in *A Journey to Guatemala* (2026-12-08) the reader's draft typed “â Kempis”, “rêveille”, “Bogotâ” where the 1839 print has à, é, à; the checker pass had them right and the judge sided with the draft all three times; the same day “Khayyâm” for Khayyám in *Adventures beyond the Zambesi*. Every judge spot on an accent is read on a full-size crop (`prep_pages.py --full`), not the 1800 px page.
 - A mark over a consonant or vowel is read by its shape on a crop, not by habit: in *Camping among Cannibals* (2026-12-05) the draft and the judge typed “Sağapolu” (breve) where the scan has a flat macron (ḡ, 17 times), and “faă” where it has a diaeresis; the session's own brief to the spot-reader (“the printing uses breves”) had passed the error on. Do not tell a checker what to expect.
 
-- Preflight `accents` lists every word spelled with different accents (or with and without); send the groups to an Opus
-  subagent with crops (one leaf of each rarer form): in *Land of the North Wind* 23 groups, 35 pages wrong. A wide circumflex printed over two
-  letters ("oû") was read as an acute, grave or breve on one of them; the Sonnet pass and the judge did not settle it.
+- Preflight `accents` lists every word spelled with different accents (or with and without); send the groups to a
+  subagent (reader model) with crops (one leaf of each rarer form): in *Land of the North Wind* 23 groups, 35 pages wrong. A wide circumflex printed over two
+  letters ("oû") was read as an acute, grave or breve on one of them; the checker pass and the judge did not settle it.
 - Not only foreign words: a speck or blot over a letter of an ordinary word was taken for an accent in four published
   books (“potatoës”, “Dŭrbar”, “gaïshas”); the `accents` list shows them beside the plain form. Read it for every book.
 
@@ -265,7 +279,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 - Numbered sections without titles made pages by `toc_entries`: anchor each entry on the numeral heading (`"starts": "IV"`), not on the first words of the text, or each numeral is left at the end of the page before (*Sunny Australia*, 2026-11-23: caught by the rendered look).
 
-- Contents entries of the editor's: places and dates per chapter, proposed by a Sonnet subagent reading the draft text
+- Contents entries of the editor's: places and dates per chapter, proposed by a subagent (a cheaper model) reading the draft text
   (no scans), checked at each chapter opening, said in `notes_on_text` (*Autumn Tour in Western Persia*, 2026-11-20).
 
 ## Trigger: quotations set in the text type
@@ -287,7 +301,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - Plate numbers printed under photographs (roman numerals): drafts type them as folios, caption prefixes or lines of their own, inconsistently; strip them by script after the judge (*Yankee on the Yangtze*: 82 plate pages).
 - A leaf of text bound inside a paragraph (an unnumbered insert, the Sacred Edict in *Yankee on the Yangtze*): the next page's `[[cont]]` joins the insert's last line. Move the insert's text after the end of the interrupted paragraph and say so in the log (caught by the rendered look).
 - `move_pictures.py` moves a picture only where the text after it has `[[cont]]`: when the corrections pass put a cut mid-sentence without one, the paragraph stays split (*West India Pickles* p0056, p0151: one found by preflight `image-splits`, one only by the rendered look, the continuation beginning “they came”). After the tool, read the line after every caption that starts in lower case.
-- Pictures set into the text column (halftones, wood engravings, sketches): the Sonnet pass moves them to the exact line with `[[cont]]` after the caption, mid-sentence, and the judge agrees (*Vacation Days* 34, *Sunny Lands and Seas* 13, *Norway Nights* 4, *The Land of the Muskeg* 24); drafts sometimes leave them mid-paragraph too (*Muskeg* 7). Run `tools/move_pictures.py $W/pages` after `pages/` is made: it joins the halves and puts each picture after its paragraph (on *Muskeg* it gave the draft's pages exactly). Preflight `image-splits` misses a continuation that opens with a quotation mark (‘string,’ — *Muskeg* p0102, found by the rendered look; the tool handles it): a candidate for the check at the next review.
+- Pictures set into the text column (halftones, wood engravings, sketches): the checker pass moves them to the exact line with `[[cont]]` after the caption, mid-sentence, and the judge agrees (*Vacation Days* 34, *Sunny Lands and Seas* 13, *Norway Nights* 4, *The Land of the Muskeg* 24); drafts sometimes leave them mid-paragraph too (*Muskeg* 7). Run `tools/move_pictures.py $W/pages` after `pages/` is made: it joins the halves and puts each picture after its paragraph (on *Muskeg* it gave the draft's pages exactly). Preflight `image-splits` misses a continuation that opens with a quotation mark (‘string,’ — *Muskeg* p0102, found by the rendered look; the tool handles it): a candidate for the check at the next review.
 
 ## Trigger: footnotes
 - Endnote numbers in the text (`<sup>N</sup>`): list them by script for a gap or a repeat. In *From Saranac to the Marquesas* (2026-11-30) the gap was a misread (37 typed 87), and one repeat was printed (88 twice): settle each on the scan.
@@ -313,18 +327,18 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - Drafts type running heads ("APPENDIX.") as `#` headings on every page: list all `#` lines and delete them.
 - Ditto marks in tables: type them as printed (low „ or turned “) in their own cell or place; preflight `spacing` reads a
   “ ditto as a quotation mark (waive the page, after looking), „ passes (*Journal of a Residence*, 2026-11-20).
-- Spot-read every table and verse page against the scan: an Opus subagent given the page files and images, reporting
+- Spot-read every table and verse page against the scan: a subagent (reader model) given the page files and images, reporting
   differences only, did 38 pages in ten minutes and found a printer's error and a wrong join the pipeline had passed.
 - Wide tables with blank cells (no dash) among dashed ones: drafts shift whole columns up or down a row (*Embassy* p2658,
   21 columns). Sum each column against the printed total by script, and read the blanks and dashes on a rotated crop.
 - Tables printed sideways (*Through Fanteeland*, 11 pages of route tables, 2026-11-29): make upright copies of those leaves in the scratchpad and give them to the draft, the corrections pass (`--images` that folder, `--pages` those leaves) and the judge (a folder of links to all leaves with the upright ones in their place); the drafts were then clean. Ditto marks came out as ” and ,, — set them as „ (preflight `spacing` lists the ” forms).
 - Inscriptions in capitals without word spaces (Greek, *Across Persia*, 2026-11-27) overflow a 390 px screen: type them as `<verse>` (one printed line a line) and give the book `css_extra` `.book .verse .line { overflow-wrap: anywhere; }`; the rendered look measures `scrollWidth`.
 
-- A glossary of pronunciations in dictionary marks (macron, breve, circumflex, primes; *A Flight for Life*, 35 pages): the draft and the corrections pass differed on breve against macron in 20 spots, and the judge took the macron by habit. An Opus subagent reading every mark on 3x crops of the full-resolution leaves changed about 120 marks in all directions (and 61 stress marks typed as ' or ’). Give such pages that pass every time; the 1800 px leaves are not enough.
+- A glossary of pronunciations in dictionary marks (macron, breve, circumflex, primes; *A Flight for Life*, 35 pages): the draft and the corrections pass differed on breve against macron in 20 spots, and the judge took the macron by habit. A subagent (reader model) reading every mark on 3x crops of the full-resolution leaves changed about 120 marks in all directions (and 61 stress marks typed as ' or ’). Give such pages that pass every time; the 1800 px leaves are not enough.
 
 ## Trigger: quotations in another language
 
-- Upright figures inside an italic quotation (a year in a Spanish inscription, *The Man Who Likes Mexico* p. 252, 2026-12-07) were typed inside the italics by every stage, the kind of error the first weekly audit found 18 times: the re-transcription check caught it. Look at the figures of every italic passage on the spot-read.
+- Upright figures inside an italic quotation (a year in a Spanish inscription, *The Man Who Likes Mexico* p. 252, 2026-12-07) were typed inside the italics by every stage, the kind of error the first audit of published books found 18 times: the re-transcription check caught it. Look at the figures of every italic passage on the spot-read.
 
 - Drafts close up the printed space after an elided Italian article ("l’ affare" → "l’affare") in some places and keep it
   in others (*Journey through the Caucasus*, 3 of about 20): a spot-read on the scan finds them; make them all as printed.
@@ -337,35 +351,25 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - A sentence that runs on after verse in the middle of a page (next line set flush): no draft marks it `[[cont]]` (*Travels in the Sandwich and Society Islands*, 2026-12-06: 8 such lines, all found by the spot-read). Give the spot-read every verse page and ask for the indent of the line after each block.
 - Again in *Our Journey Around the World* (2026-12-06): 10 run-ons after verse, none marked by draft, corrections or judge. A candidate for preflight: list every paragraph after `</verse>` mid-page that starts in lower case or with a conjunction, for a look on the scan.
 - A sentence that resumes after a set-off block at a page top must not get `[[cont]]`: it would be joined to
-  the paragraph before the block [p2e].
+  the paragraph before the block.
 
 ## Trigger: index or in-book page references
 
 - Drafts already tag some numbers: a blanket regex double-wraps them. Do not tag years.
 - Set `[[page N]]` to the true number where the folio is misprinted, and say so in the log.
 
-## Trigger: a book about Japan (the JATSI books)
+## Trigger: romanized words (Japanese, Chinese, Indian names and the like)
 
-- First one (*Rambles through Japan*, 1892, 2026-11-20): Kioto, Ozaka, Ko-ya-san, jinrikisha, *saké* all kept as
-  printed; the only judge spot on such a word (*saké* vs *sakè*) the verifier had right on the crop; audit 30/30, 0
-  candidates. Keep cropping every judge spot and audit candidate on a romanized word; Japanese script: none in it
-  (`workflow.md` §"Not yet solved").
-- Second (*On Short Leave to Japan*, 1894): no romanized word reached the judge; the judge's only wrong call was a
-  closing quote the verifier added (p0046). A plate the List of Illustrations places in the text may be bound as the
-  frontispiece in every copy: check a second scan before moving it.
-- Third (*Cruise in the Mississippi*, 1860): a leaf cut at the edge in the chosen scan is replaced by the other scan's leaf as
-  `pNNNNa` (`source.extra_leaves`); preflight `leaves` then counts the cut leaf as done, so no waiver. Dense small type on a
-  large page: `--halves` on the draft; Sonnet changed only 3 words in 75 pages and the audit was 30/30.
-- A book of letters with a photograph bound before each letter (*Summer Greetings from Japan*): the plate would end the previous
-  letter; move the letter's `#` heading onto the plate leaf and say so in `notes_on_text`. Compare the `#` lines of draft and
-  judge (`grep -c '^#'`) after the judge: the verifier dropped two letter headings.
-- A book that prints two marks for the long vowel (ō and a tilde-like õ, even in the same word): the draft made most õ into ō (*Land of the Tatami*: 8, and the audit found a ninth). Send the `accents` groups and every õ/ō word to a subagent with enlarged crops.
-- A long quotation in small type that fills whole pages: drafts set the full pages as body text and the part pages as `<blockquote>` (*Gentle Japs*: 4 pages; the compiler warned “[[cont]] with nothing to continue”). Look at each such warning on the scan.
+- Romanized words (Kioto, Ko-ya-san, jinrikisha, *saké*) are kept as printed; crop every judge spot and check spot
+  on such a word (*saké* against *sakè*: the verifier had it right on the crop).
+- A book that prints two marks for the long vowel (ō and a tilde-like õ, even in the same word): the draft made most õ
+  into ō (*Land of the Tatami*: 8, and the check found a ninth). Send the `accents` groups and every õ/ō word to a
+  subagent with enlarged crops.
 - Preflight `misprints` lists “iu”: in a Japanese phrase it is a real word (*Gentle Japs* p. 117).
-- Romanized compounds hyphenated in print (“Ara-mi-tama”) are closed up by every stage where the hyphen falls at a line end, and preflight `closed-compounds` lists only words in lower case (*Behind the Screens*, the re-transcription check, 2026-12-10): in the spot-read, look on the scan at every line-end join of a capitalized romanized word the book hyphenates elsewhere.
-- Marginal decorations on every page (a bamboo frame and figure sketches “after Hokusai”, *Surface Japan*): the draft marks each as `[[image:]]` (158 in 157 pages), inconsistently; remove them after the judge with a script that keeps the plates by leaf, and say so in `notes_on_text` (Tom asked whether to show them: `preferences.md`).
-- The year of the journey is often not printed: work it out from weekdays given with dates and from what the
-  traveller could use (railways), and say in the summary that it is inferred.
+- Romanized compounds hyphenated in print (“Ara-mi-tama”) are closed up by every stage where the hyphen falls at a
+  line end, and preflight `closed-compounds` lists only words in lower case (*Behind the Screens*, the
+  re-transcription check, 2026-12-10): in the spot-read, look on the scan at every line-end join of a capitalized
+  romanized word the book hyphenates elsewhere.
 
 ## Trigger: Chinese or Japanese script in the text
 
@@ -384,7 +388,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 ## Trigger: output filter
 
 - "Output blocked by content filtering policy" on a draft page: the refusal follows the page, not the model or
-  the time (*South by West* 3 of 413; *Flying Leaves* 5 of 304, refused by Opus twice and by Sonnet). The
+  the time (*South by West* 3 of 413; *Flying Leaves* 5 of 304, refused by the reader twice and by the checker). The
   pages are ordinary prose. `tools/ocr_fallback.py` is the route (workflow §2); the tools never retry.
 - A session that set out to type such a page itself was ended by the same filter, and every later turn of
   that session failed at once (2026-11-19). Never do it, whoever asks; say why and use the fallback.
@@ -393,10 +397,13 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
   55 found 273/275 planted errors. A book with many refusals is not a reason to stop: audit every fallback page.
 - The corrections pass, the judge and the audit were not refused on those pages.
 - *Our Ride through Asia Minor* (2026-11-20): 2 of 418 (p0347–p0348, ruins of Koniah, ordinary prose); the fallback and a 10/10 audit, no other trouble.
+- These figures are for the claude backend. Another vendor's platform refused 340 of 366 pages of a 1909 book by a
+  recitation filter (`improvement.md` §"Tried and set aside"): on a backend not yet used for a whole book, draft a few
+  dozen pages first and look at the refusal count before running the rest.
 
 ## Trigger: OpenRouter
 
-- Check every `log.jsonl` for `finish` other than `stop` (some models' filters truncate silently) [p2e].
+- Check every `log.jsonl` for `finish` other than `stop` (some models' filters truncate silently).
 - Model names change monthly: read `/api/v1/models` first.
 
 ## Environment
@@ -417,7 +424,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - `sleep` in a foreground command is blocked: run long commands in the background and do other work meanwhile.
 - `publish.py` runs preflight again: `export EPUBCHECK_JAR=…` in the same command, or it fails on epubcheck.
 - `tools/setup_env.sh` first (it switches apt to https mirrors: plain-http mirrors hang behind the session proxy). It
-  takes a few minutes; preflight and the tests need only epubcheck and Pillow, so run it in the background. Headless calls: `claude -p` with only the Read tool (`ocr_claude.py`).
+  takes a few minutes; preflight and the tests need only epubcheck and Pillow, so run it in the background. Headless model calls all go through `tools/llm.py` (on the claude backend: `claude -p` with only the Read tool).
 - Drive: uploads from a session are refused above about 3 MB per call (tested 2026-11-19: 2.86 MB went
   through; 9.9 MB and 40 MB did not). Downloads by `curl` with the file id work for any size because the
   folder is shared by link. The connector lists a folder a few files at a time: follow `nextPageToken`.

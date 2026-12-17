@@ -1,7 +1,9 @@
 # Style: the text, the editions, the site
 
 Changes to this file change every future book and may make earlier ones look different; note the date of each
-change at the foot, and see `workflow.md` §"New version" for when earlier books are redone.
+change at the foot, and see `workflow.md` §"New version" for when earlier books are redone. The rules dated before
+2026-12-17 were settled with Tom in the earlier work this project grew from and are its starting policy
+(`preferences.md` §"Standing decisions carried over at set-up").
 
 ## The text (Tom, 2026-11-19)
 
@@ -39,7 +41,7 @@ change at the foot, and see `workflow.md` §"New version" for when earlier books
   caption printed in capitals is typed with capitals only where ordinary title case has them (`# Chapter IV.`,
   `# Preface.`, `[[subtitle]] From Cairo to the First Cataract`; roman numerals stay in capitals; small words
   such as a, an, the, and, of, in, to, from, with stay lower case except first). The wording, spelling and
-  punctuation are not changed. Book titles in `book.json` likewise. Captions are my extension of his
+  punctuation are not changed. Book titles in `book.json` likewise. Captions are an extension of his
   instruction ("titles"): assumed. Text printed in capitals inside a paragraph stays as printed.
 - Footnotes keep the book's marks. Illustrations are placed where the book has them (a plate facing a page:
   after the paragraph in which the facing page ends), with their printed captions.
@@ -70,7 +72,7 @@ left out of the reading editions if it is not narrative; say so.
   paragraph, quotation or note of 30 words or more; a wholly italic piece of verse of four lines or more; a
   chapter summary; a table set all in italic. "Wholly" = at least 90% of its letters; the few words the print
   set in roman inside such a passage, for contrast, become italic. Shorter italics stay. The thresholds are
-  mine: change them in one place if books show they are wrong.
+  the project's own: change them in one place if books show they are wrong.
 - **A long text that the book does not divide** (a diary, a run of letters, one long chapter) is read in sections, each
   a page of its own with a title of the editor's (Tom, 2026-11-22): the `toc_entries` of the division, which the compiler
   marks `"split": true` when it is long (`book-json.md`). The title is shown as a heading that is not the book's (italic,
@@ -85,17 +87,19 @@ left out of the reading editions if it is not narrative; say so.
 
 Plain and minimal. Say what the thing is; a reader should learn the facts and decide for themselves.
 
-- **Summary of a book** (`book.json` `summary`, 60–150 words): who the author was (a clause), when and where
-  they went and how, what the book contains, anything a reader should know before starting (dialect,
+- **Summary of a book** (`book.json` `summary`, 60–150 words): who the author was (a clause), what kind of book it
+  is and what it contains (for a novel: the setting and the situation it starts from, not the plot's end; for
+  letters or a biography: whose, and the years covered; for a journey: when, where and how), for a volume of a
+  multivolume work which part of the whole it holds, and anything a reader should know before starting (dialect,
   attitudes of the time stated factually, missing maps). No adjectives of praise ("fascinating", "vivid",
   "remarkable", "delightful"), no "takes the reader", no rhetorical questions, no claims about importance
-  unless a fact supports them (e.g. "the first account in English by an Indian visitor" only if established).
-- Titles in the lists: short title, author, year. Regions as plain modern names, with the period name in
-  `notes_on_text` if it helps.
+  unless a fact supports them (e.g. "his first novel" only if established).
+- Titles in the lists: short title, author, year (and the volume). `subjects` as a few plain terms ("Biography",
+  "Letters", "Travel", "Fiction", "Essays"), the same words for the same thing across books (`site.md`).
 - No exclamation marks, no second person, no calls to action beyond the link itself.
 - **Serial commas, and curly apostrophes and quotation marks** (Tom, 2026-11-22), in everything written for the site:
   summaries, notes on the text, contents entries of the editor's, history notes, the About page, the text in
-  `build_site.py`. “Java, Singapore, and Hong Kong”; not in words quoted from a book or titles taken from print, and not
+  `build_site.py`. “Letters, journals, and poems”; not in words quoted from a book or titles taken from print, and not
   in code excerpts (the JSON format page). Preflight: `site-text` (straight quotes, enforced), `serial-commas` (observe:
   read each item; pairs after a comma are not lists). The Markdown pages are curled by the builder outside `code`.
 
@@ -105,4 +109,5 @@ Plain and minimal. Say what the thing is; a reader should learn the facts and de
 - 2026-11-19: headings, chapter titles and captions in upper and lower case, not as printed in capitals (no book yet published, none to redo).
 - 2026-11-19: long italic passages roman in the built versions, italic in the JSON.
 - 2026-11-20: text lost in the scan: `[[supplied …]]` and `[[gap]]` (Tom).
-- 2026-11-22: the title page opens the editions; long undivided texts in sections; indents after pictures; serial commas (Tom). Applied to all 54 books by the tools; no book version changed.
+- 2026-11-22: the title page opens the editions; long undivided texts in sections; indents after pictures; serial commas (Tom).
+- 2026-12-17: taken over as this project's policy at set-up; site-text rules widened to books of any kind (summaries, `subjects` in place of regions).

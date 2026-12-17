@@ -1,18 +1,20 @@
 # The JSON format
 
-Each book has one JSON file, `books/<id>/<id>.json`. It holds everything that was transcribed from the scan, including parts that the web pages, EPUB, and ODT leave out. Those formats are built from it. The format name is in the `format` field (`travel-books-json/1`); it will change if the structure changes in a way that could break a program reading it.
+Each book has one JSON file, `books/<id>/<id>.json`. It holds everything that was transcribed from the scan, including parts that the web pages, EPUB, and ODT leave out. Those formats are built from it. The format name is in the `format` field (`miscellaneous-books-json/1`); it will change if the structure changes in a way that could break a program reading it.
 
 ## Top level
 
 | Field | Meaning |
 |---|---|
-| `format` | `travel-books-json/1` |
+| `format` | `miscellaneous-books-json/1` |
 | `id`, `version`, `date` | the book’s identifier on this site, the version of the transcription, and its date |
 | `license` | `CC0-1.0` |
 | `title`, `subtitle`, `short_title`, `authors`, `place`, `publisher`, `year`, `edition_statement` | bibliographic description of the printed book that was transcribed |
-| `regions`, `period`, `subjects`, `summary` | where and when the journey took place; a short description |
-| `collection` | optional: `jatsi` for a book that is on this site because it is on the list of [Japan As They Saw It](https://www.gally.net/jatsi/index.html) ([about these books](japan-as-they-saw-it.html)) |
-| `source` | `ia_identifier`: the scan at the Internet Archive; `hidden_leaves`: scan images the Archive’s viewer does not show |
+| `subjects`, `summary` | a few plain terms for what the book is about or what kind of book it is; a short description |
+| `series` | optional, for one volume of a work in several volumes: `id` (an identifier shared by the volumes), `volume` (this volume’s number), `volumes` (how many there are); each volume has its own JSON file |
+| `public_domain_note` | optional: why a book published after 1930 is in the public domain in the United States |
+| `language` | optional: the language of a book not in English |
+| `source` | `ia_identifier`: the scan at the Internet Archive; `hidden_leaves`: scan images the Archive’s viewer does not show; rarely `items`, when one book is scanned in two items of the Archive |
 | `notes_on_text`, `omitted_from_reading`, `history` | editorial notes, what the reading formats leave out, and the list of versions |
 | `corrections` | printer’s errors that were corrected: `leaf`, `division`, `printed`, `corrected` |
 | `pages` | every image of the scan that was transcribed, in order: `leaf` (`p0123` = image 123 of the scan), `number` (the printed page number, or empty), `blank`, `division` |
