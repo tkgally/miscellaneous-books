@@ -5,7 +5,8 @@
    "id": "r001",
    "date": "2026-12-17",
    "words": "Both volumes of \"Life and letters of Bayard Taylor\" by Marie Hansen Taylor and Horace Elisha Scudder (each volume processed and handled separately); at the head of the queue.",
-   "status": "open"
+   "status": "done",
+   "done": "2026-12-17"
   },
   {
    "id": "r002",
@@ -29,10 +30,12 @@
    "place": "Boston",
    "publisher": "Houghton, Mifflin and Company",
    "images": 446,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-17",
    "note": "Volume 1 of 2. University of Toronto (Robarts) copy, dated 1885 on IA (check the title page), 400 ppi, jp2 present. Alternates of the same edition: lifeandlettersof00taylrich / lifeandlettersof02taylrich (California, 1885); Library of Congress lifelettersofbay00tayl / 02tayl.",
-   "started": "2026-12-17"
+   "started": "2026-12-17",
+   "version": 1,
+   "published": "2026-12-17"
   },
   {
    "order": 2,
@@ -48,10 +51,12 @@
    "place": "Boston",
    "publisher": "Houghton, Mifflin and Company",
    "images": 404,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-17",
    "note": "Volume 2 of 2. University of Toronto (Robarts) copy, dated 1885 on IA (check the title page), 400 ppi, jp2 present. Alternates of the same edition: lifeandlettersof00taylrich / lifeandlettersof02taylrich (California, 1885); Library of Congress lifelettersofbay00tayl / 02tayl.",
-   "started": "2026-12-17"
+   "started": "2026-12-17",
+   "version": 1,
+   "published": "2026-12-17"
   },
   {
    "order": 3,

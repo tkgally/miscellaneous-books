@@ -1,3 +1,0 @@
-{"find": "<sc>American Legation,</sc>", "replace": "A<sc>merican</sc> L<sc>egation,</sc>"}
-{"find": "67 <sc>Behrenstrasse, Berlin,</sc> <i>September", "replace": "67 B<sc>ehrenstrasse</sc>, B<sc>erlin</sc>, <i>September"}
-{"find": "67 <sc>Behrenstrasse, Berlin,</sc> <i>October", "replace": "67 B<sc>ehrenstrasse</sc>, B<sc>erlin</sc>, <i>October"}

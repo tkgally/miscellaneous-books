@@ -410,6 +410,9 @@ def nav_list(book, names, prefix=""):
 def authors_text(book):
     """'A, B' for the authors; '; edited by C' for those with "role": "editor"."""
     au = book.get("authors", [])
-    main = ", ".join(a["name"] for a in au if not a.get("role")) or "Anonymous"
-    eds = ", ".join(a["name"] for a in au if a.get("role") == "editor")
-    return main + (f"; edited by {eds}" if eds else "")
+    main = ", ".join(a["name"] for a in au if not a.get("role"))
+    names = [a["name"] for a in au if a.get("role") == "editor"]
+    eds = ", ".join(names[:-1]) + " and " + names[-1] if len(names) > 1 else "".join(names)
+    if not main and eds:
+        return f"Edited by {eds}"    # a compilation: editors only (Life and Letters of Bayard Taylor)
+    return (main or "Anonymous") + (f"; edited by {eds}" if eds else "")

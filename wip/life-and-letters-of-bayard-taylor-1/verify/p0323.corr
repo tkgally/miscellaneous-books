@@ -1,5 +1,0 @@
-Differences: "Browne’s" in the image, and "New York" is in small caps with capitals N and Y. "The administra-" ends the page.
-
-{"find": "Ross Browne’s", "replace": "Ross Browne’s"}
-{"find": "<sc>New York</sc>", "replace": "N<sc>ew</sc> Y<sc>ork</sc>"}
-{"find": "The administra-", "replace": "The administra-"}

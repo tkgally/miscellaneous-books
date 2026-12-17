@@ -1,9 +1,0 @@
-Phœnixville is printed with œ, so that matches the draft. I found two differences.
-
-{"find": "Phœnixville", "replace": "Phœnixville"}
-
-Actually, on a second look the draft already matches the image there, so I'm withdrawing that line. The real corrections:
-
-{"find": "Race,” which", "replace": "Race,” which"}
-
-NONE

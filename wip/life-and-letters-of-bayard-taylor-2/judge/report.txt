@@ -1,4 +1,0 @@
-judge reader: 3 spots on 3 pages: {'draft': 1, 'verified': 1, 'draft (could not undo: edit by hand)': 1}; cost $0.11
-p0017 #1 [draft, sure: high] draft '[[page 1]]' | verified '[[page ?]]' | judge reads '[[page 1]]'
-p0124 #1 [verified, sure: medium] draft 'of ———, has' | verified 'of —— ——, has' | judge reads 'of —— ——, has'
-p0127 #1 [draft (could not undo: edit by hand), sure: high] draft 'whoooping-cough' | verified 'whooping-cough' | judge reads 'whoooping-cough'

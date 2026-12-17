@@ -1,2 +1,0 @@
-{"find": "[[right]] <sc>Cairo, Egypt</sc>", "replace": "<blockquote>\n[[right]] <sc>Cairo, Egypt</sc>"}
-{"find": "The journey is long and", "replace": "The journey is long and\n</blockquote>"}

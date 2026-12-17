@@ -1,6 +1,0 @@
-{"find": "Spain Amadeo, the Duke de Nemours", "replace": "Spain Amadeo, the Duke de Nemours"}
-{"find": "Amadeo, the Duke", "replace": "Amadeo, the Duke"}
-
-Wait, the draft is missing "the" in "Amadeo, the Duke"? On checking, the draft reads "Amadeo, the Duke de Nemours", so the "the" is there. Both of my corrections replace the text with itself, so they change nothing.
-
-NONE

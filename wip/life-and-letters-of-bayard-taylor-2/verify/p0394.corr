@@ -1,4 +1,0 @@
-{"find": "<sc>von Goethe</sc>", "replace": "<sc>von</sc> G<sc>oethe</sc>"}
-{"find": "<sc>Bayard Taylor</sc>. <i>One", "replace": "B<sc>ayard</sc> T<sc>aylor</sc>. <i>One"}
-{"find": "<sc>The Same</sc>", "replace": "T<sc>he</sc> S<sc>ame</sc>"}
-{"find": "4 <sc>Park St., Boston</sc>; 11 <sc>East</sc> 17<sc>th St., New York.</sc>", "replace": "4 P<sc>ark</sc> S<sc>t., </sc>B<sc>oston</sc>; 11 E<sc>ast</sc> 17<sc>th</sc> S<sc>t., </sc>N<sc>ew</sc> Y<sc>ork.</sc>"}

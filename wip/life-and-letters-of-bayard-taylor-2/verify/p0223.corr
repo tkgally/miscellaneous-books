@@ -1,6 +1,0 @@
-{"find": "I tried to my best", "replace": "I tried to do my best"}
-{"find": "I tried to best", "replace": "I tried to do my best"}
-{"find": "I tried to do my best", "replace": "I tried to do my best"}
-{"find": "three years' labor", "replace": "three years’ labor"}
-
-Wait — the first three entries are redundant; only the one matching the draft text applies.

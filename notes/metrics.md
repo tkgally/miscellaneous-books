@@ -24,6 +24,8 @@ One row per published version (`workflow.md` §8), newest first. Columns:
 
 | Book and version | Date | Leaves | Pipeline | Spots judged | Judge sided with draft / verifier / neither | Scan checks that overturned the judge | Cost $ (API-equivalent) | OpenRouter $ | Preflight | Check (errors / pages / words) | Errors reported after publication |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| life-and-letters-of-bayard-taylor-1 v1 | 2026-12-17 | 446 files | draft claude:opus → corrections claude:sonnet → judge claude:opus | 5 | 2 / 3 / 0 | 2 (p0012 small capitals: neither reading; p0336 æ, not œ) | 48.52 | — | PASS, 0 waived | 0 / 20 / 7134 | |
+| life-and-letters-of-bayard-taylor-2 v1 | 2026-12-17 | 404 files | draft claude:opus → corrections claude:sonnet → judge claude:opus | 3 | 2 / 1 / 0 | 1 (p0017: the "1" is a signature mark, not a folio) | 44.61 | — | PASS, 0 waived | 0 / 20 / 7590 | |
 
 ## Calibrations
 

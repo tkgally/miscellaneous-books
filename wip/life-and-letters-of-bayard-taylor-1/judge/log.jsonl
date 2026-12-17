@@ -1,5 +1,0 @@
-{"cost": 0.048100000000000004, "completion_tokens": 606, "turns": 2, "seconds": 7.6, "model": "reader", "attempts": 1, "page": "p0012"}
-{"cost": 0.0393902, "completion_tokens": 207, "turns": 2, "seconds": 3.5, "model": "reader", "attempts": 1, "page": "p0113"}
-{"cost": 0.041692400000000004, "completion_tokens": 293, "turns": 2, "seconds": 5.2, "model": "reader", "attempts": 1, "page": "p0276"}
-{"cost": 0.041728600000000005, "completion_tokens": 319, "turns": 2, "seconds": 4.7, "model": "reader", "attempts": 1, "page": "p0305"}
-{"cost": 0.042050000000000004, "completion_tokens": 347, "turns": 2, "seconds": 4.6, "model": "reader", "attempts": 1, "page": "p0336"}

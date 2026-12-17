@@ -1,9 +1,0 @@
-{"find": "eventful, all-important", "replace": "eventful, all-important"}
-
-Wait, the image reads "strange, eventful" — the draft has "strange, eventful", so the first line was a no-op. I found one real difference.
-
-{"find": "a strange, eventful, all-important", "replace": "a strange, eventful, all-important"}
-
-I'm correcting that output to a clean list.
-
-NONE
