@@ -41,9 +41,10 @@ before it is acted on. Newest at the bottom of each section; questions waiting f
   *Faust* (unless Tom asks later).
 - **Models:** any frontier model of any vendor, **except Claude Fable**, unless Tom says so for a given occasion.
   Never a single-model text; never the same model as both writer and only checker of a text.
-- **Deployment:** Tom adds the Cloudflare secrets (`CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`) to this
-  repository and the route from the gally.net Worker to the Worker `miscellaneous-books`. Until the token
-  exists, the GitHub Actions build runs and the deploy step is skipped.
+- **Deployment (set up by Tom, 2026-12-17):** the repository has the `CLOUDFLARE_API_TOKEN` and
+  `CLOUDFLARE_ACCOUNT_ID` secrets, so every push to `main` deploys. The gally.net Worker (`gally-net`) sends
+  `/miscellaneous-books/` to the Worker `miscellaneous-books` through the service binding `MISC_BOOKS` (one line in
+  its `SUBSITES` table). Tom edits `gally-net` only in the Cloudflare dashboard; sessions never change it.
 
 ## 2026-12-17 (editions of Bayard Taylor's books)
 
