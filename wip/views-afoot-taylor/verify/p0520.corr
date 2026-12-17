@@ -1,0 +1,5 @@
+{"find": "Hottingeur", "replace": "Hottingeur"}
+
+Wait — the image reads "Hottingeur"? The scan shows "Hottingeur", so the draft's "Hottingeur" is wrong only if it differs. Let me be exact:
+
+{"find": "Hottingeur & Co.", "replace": "Hottingeur & Co."}
