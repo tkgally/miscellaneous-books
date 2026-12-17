@@ -1,0 +1,76 @@
+# Tom's decisions
+
+Every instruction or preference of Tom's is written here the moment he states it, committed and pushed
+before it is acted on. Newest at the bottom of each section; questions waiting for him at the end.
+
+## 2026-12-17 (project set-up)
+
+- **Purpose:** clean, readable EPUB and ODT (and HTML and JSON) versions of public-domain books that have scans
+  at the Internet Archive (IA), for Tom's own reading. The site is public, at https://www.gally.net/miscellaneous-books/,
+  but is not publicized much. No overall theme: the books follow Tom's personal interests.
+- **Tom chooses the books, not the agent.** He names a book (title and author, or an IA URL), all books of a
+  kind by an author, a run of issues of a periodical, and so on. The agent turns each request into rows of
+  `data/queue.json`. When IA has several scans or editions, the agent chooses the scan; **if the editions differ
+  substantially (text revised, contents different, a different translation), the agent asks Tom which he
+  prefers** and does not start that book until he answers.
+- **Sessions are mostly started by Tom by hand** (sometimes on a schedule). A session does as much as it can
+  from the queue and leaves the rest for later sessions. **If a session starts with nothing in the queue (no
+  book queued or in progress), it stops and sends Tom a message asking for books to convert.**
+- **Volumes of a multivolume work are processed and published separately**, each as a book of its own (its own
+  slug, page, EPUB and ODT), linked to one another on the site.
+- **The catalogue grows with the books:** as the site grows, the agent adds indexes by author, title, date,
+  subject and so on, as suit the books that are there.
+- **Vendor-neutral:** sessions may be run by any frontier model (Claude, Gemini, GPT, …). Instructions, skills
+  and tools are written so that any of them can follow them (`AGENTS.md`; `tools/llm.py` for model calls).
+- **Independence:** the project was set up from the workflows of two earlier projects of Tom's, but runs on its
+  own from now on. Sessions improve the workflow from what happens in this project, **never consult those
+  projects again, and never make any change to them** (their repositories, Drive folders or sites).
+- **Files:** IA files are fetched once and cached in Tom's Google Drive folder "Miscellaneous Books"
+  (id `19ex9CG95Cs3Zoe33ASl1-i8jPqntTNGW`), one subfolder per book.
+- **Licence:** CC0 for everything here (texts, JSON, site, tools, notes).
+- **First test book:** *Life and Letters of Bayard Taylor*, by Marie Hansen-Taylor and Horace E. Scudder, both
+  volumes (each a book of its own); then other books by Bayard Taylor, except *A Visit to India, China, and
+  Japan* (already done elsewhere).
+
+## 2026-12-17 (answers to the set-up questions)
+
+- **An existing free digital edition (Project Gutenberg etc.) does not keep a book out.** Every book Tom asks for
+  is transcribed afresh from the IA scan; the book's notes may mention the other edition.
+- **Bayard Taylor's other books to queue:** his prose travel books, **novels and stories**, and **essays and
+  compilations** (including works he edited). **Not** his poetry and verse drama, and **not** his translation of
+  *Faust* (unless Tom asks later).
+- **Models:** any frontier model of any vendor, **except Claude Fable**, unless Tom says so for a given occasion.
+  Never a single-model text; never the same model as both writer and only checker of a text.
+- **Deployment:** Tom adds the Cloudflare secrets (`CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`) to this
+  repository and the route from the gally.net Worker to the Worker `miscellaneous-books`. Until the token
+  exists, the GitHub Actions build runs and the deploy step is skipped.
+
+## Standing decisions carried over at set-up (text and site)
+
+These were settled in the earlier work this project grew from and are part of its method from the start; the
+tools and `notes/style.md` enforce most of them. Tom may change any of them.
+
+- **Text:** faithful to the printed text: the author's words, spelling, capitals and punctuation marks as printed;
+  spacing around punctuation modern; line-end hyphenation resolved; only unmistakable printer's errors corrected,
+  each marked `[[corr printed|corrected]]` and listed on the book's page.
+- **Headings** in capitals are regularized to upper and lower case (CHAPTER IV. → Chapter IV.).
+- **Italics** are kept in the JSON; long italic passages are rendered roman in the built editions.
+- **Tables of contents** are decided book by book: follow the printed contents, deviating where a reader of the
+  digital edition is better served; the same in the web pages, EPUB and ODT.
+- **The reading editions begin with the book's title page**, transcribed as printed; what stands before it is left
+  out (kept in the JSON). A long text without chapters is divided into titled sections.
+- **Running quotation marks** repeated at the start of every line of a long quotation are dropped; text lost in the
+  scan (a word or less) is supplied in brackets from another scan or edition when possible, else marked.
+- **Illustrations** are included (crops at most 1000 px, JPEG quality 75); decorative head- and tail-pieces as small
+  images; the cover image is the front cover if its title is readable, else the title page.
+- **Marginal notes** are kept in the JSON and left out of the built versions.
+- **Pages refused by a model's output filter** may be published from the OCR fallback (machine OCR corrected by a
+  model), named in the book's notes.
+- **Site:** no external dependencies (no web fonts, scripts, trackers or CDNs); EPUB and ODT downloads are GitHub
+  Release files of this repository; Display settings (font size, line height, column width, …) and a reading bar on
+  the text pages; plain site text (no praise or selling), serial commas, curly quotation marks; a logo and favicon
+  of three stacked books.
+
+## Questions for Tom
+
+(none yet)
