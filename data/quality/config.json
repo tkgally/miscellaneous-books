@@ -1,8 +1,10 @@
 {
- "weekly_pages": 240,
+ "weekly_pages": 60,
  "readers": [
   "reader"
  ],
  "book_check_pages": 20,
- "book_check_why": "20 pages to start with (set-up, 2026-12-17); adjust from this project's own error rates"
+ "book_check_why": "20 pages to start with (set-up, 2026-12-17); adjust from this project's own error rates",
+ "weekly_why": "Pages per periodic audit run (the key keeps its old name; tools/quality_audit.py). Set-up value, 2026-12-17.",
+ "audit_every": 10
 }
