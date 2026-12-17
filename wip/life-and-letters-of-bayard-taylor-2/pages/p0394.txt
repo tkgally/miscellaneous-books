@@ -18,4 +18,4 @@ It combines the excellences of fidelity to the text and of poetic expression in 
 
 [[center]] HOUGHTON, MIFFLIN AND COMPANY,
 
-[[center]] 4 P<sc>ark</sc> S<sc>t., </sc>B<sc>oston</sc>; 11 E<sc>ast</sc> 17<sc>th</sc> S<sc>t., </sc>N<sc>ew</sc> Y<sc>ork.</sc>
+[[center]] 4 P<sc>ark</sc> S<sc>t.</sc>, B<sc>oston</sc>; 11 E<sc>ast</sc> 17<sc>th</sc> S<sc>t.</sc>, N<sc>ew</sc> Y<sc>ork</sc>.
