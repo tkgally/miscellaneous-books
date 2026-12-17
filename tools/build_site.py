@@ -338,7 +338,7 @@ def num(x, d=2):
 
 
 def trend_svg(entries):
-    """The rate of each weekly check with its 95% interval, as a plain SVG chart (no script; the table has the data)."""
+    """The rate of each periodic check with its 95% interval, as a plain SVG chart (no script; the table has the data)."""
     W, H, L, R, T, B = 640, 240, 56, 16, 16, 44
     top = max([e["high"] for e in entries] + [0.1])
     step = next(s for s in (0.05, 0.1, 0.2, 0.25, 0.5, 1, 2, 5, 10, 20, 50) if top / s <= 6)
@@ -359,7 +359,7 @@ def trend_svg(entries):
     if n > 1:
         pts = " ".join(f'{x(i):.1f},{y(e["rate"]):.1f}' for i, e in enumerate(entries))
         g.insert(0, f'<polyline points="{pts}" class="line"/>')
-    label = ("Errors per 1,000 words found in each weekly check, with 95% intervals: "
+    label = ("Errors per 1,000 words found in each periodic check, with 95% intervals: "
              + "; ".join(f'{e["date"]}: {num(e["rate"])} ({num(e["low"])}–{num(e["high"])})' for e in entries))
     return (f'<svg class="trend" viewBox="0 0 {W} {H}" role="img" aria-label="{attr(label)}" xmlns="http://www.w3.org/2000/svg">'
             f'<style>.trend text{{font-size:12px;fill:currentColor}}.trend .grid{{stroke:currentColor;opacity:.15}}'
@@ -370,13 +370,13 @@ def trend_svg(entries):
 
 
 def build_quality(out, entries=None, method_md=None):
-    """How accurate the texts are: the latest weekly re-transcription check, the trend, and how it is done
+    """How accurate the texts are: the latest periodic re-transcription check, the trend, and how it is done
     (Tom, 2026-12-06; notes/quality.md). Figures from data/quality/audits.jsonl, the method from site/quality.md."""
     entries = load_audits() if entries is None else entries
     method_md = method_md if method_md is not None else open(os.path.join(REPO, "site", "quality.md"), encoding="utf-8").read()
     parts = ["<h1>How accurate the texts are</h1>"]
     if not entries:
-        parts.append("<p>The first weekly check of the published texts has not yet been finished. Its results will be shown here.</p>")
+        parts.append("<p>The first periodic check of the published texts has not yet been finished. Its results will be shown here.</p>")
     else:
         e = entries[-1]
         parts.append(f'<p>In the latest check ({esc(e["date"])}), {e["pages"]} pages from {e["books"]} books ({e["words"]:,} words) '

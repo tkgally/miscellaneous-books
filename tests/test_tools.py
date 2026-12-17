@@ -1065,6 +1065,11 @@ def shelf_book(i, **kw):
 class SiteLists(unittest.TestCase):
     """The home page and the lists of books as the shelf grows (notes/site.md)."""
 
+    def test_settings_are_stored_under_this_sites_own_keys(self):
+        """Every site on www.gally.net shares one localStorage: this site's keys must be its own (2026-12-17)."""
+        js = open(os.path.join(REPO, "site", "assets", "site.js"), encoding="utf-8").read()
+        self.assertIn("var KEY = 'mb-display', PLACES = 'mb-place'", js)
+
     def setUp(self):
         self.out = tempfile.mkdtemp()
         self.addCleanup(shutil.rmtree, self.out, True)
@@ -3192,6 +3197,13 @@ class QualityAudit(unittest.TestCase):
         self.assertTrue(preflight.audit_problems({"version": 1, "audit": dict(new, fixed=1)}))
         self.assertTrue(preflight.audit_problems({"version": 2, "audit": new}))
         self.assertTrue(preflight.audit_problems({"version": 1, "audit": {k: v for k, v in new.items() if k != "words"}}))
+
+    def test_allocate_fits_many_strata_in_a_small_sample(self):
+        """A periodic audit of 60 pages over more than four strata: the floors of 15 would sum past 60 (2026-12-17)."""
+        sizes = {f"s{k}": (1000 * (k + 1), 50) for k in range(6)}
+        alloc = self.qa.allocate(sizes, 60)
+        self.assertEqual(sum(alloc.values()), 60)
+        self.assertTrue(all(v >= 10 for v in alloc.values()))
 
     def test_ledger_quality_lines(self):
         """The audit is due every `audit_every` books published (data/quality/config.json; notes/quality.md)."""

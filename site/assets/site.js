@@ -5,7 +5,7 @@
 // browser does not run scripts sees no control that does nothing. Styles: site.css, "Display settings".
 (function () {
   'use strict';
-  var KEY = 'tb-display', PLACES = 'tb-place', KEEP = 100;
+  var KEY = 'mb-display', PLACES = 'mb-place', KEEP = 100;  // keys of this site: other sites share www.gally.net's storage
   var root = document.documentElement;
   var DEF = { theme: 'auto', font: 'serif', align: 'justify', para: 'indent', size: 1, lh: 1.6, width: 36, ls: 0, ws: 0,
               corr: 1, links: 1, pb: 0, place: 1, bar: 1 };

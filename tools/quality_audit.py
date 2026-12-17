@@ -309,6 +309,7 @@ def period_of(date, cuts):
 def allocate(sizes, n, floor=MIN_PER_STRATUM):
     """Pages per stratum: proportional to words, at least `floor` (or all the stratum has), summing to n."""
     total = sum(w for w, _ in sizes.values())
+    floor = min(floor, n // max(1, len(sizes)))      # many strata, a small sample: the floors must fit in n
     alloc = {h: min(npages, max(floor, round(n * w / total))) for h, (w, npages) in sizes.items()}
     keys = sorted(sizes, key=lambda h: -sizes[h][0])
     while sum(alloc.values()) > n:
