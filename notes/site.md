@@ -8,8 +8,8 @@ had shaped them; the dates before 2026-12-17 below are his decisions there. Chan
 is wrong.
 
 Served at https://www.gally.net/miscellaneous-books/ by Cloudflare (Worker `miscellaneous-books`, `wrangler.jsonc`),
-deployed by `.github/workflows/pages.yml` on every push to `main` once the `CLOUDFLARE_API_TOKEN` and
-`CLOUDFLARE_ACCOUNT_ID` secrets exist (until then the build runs and the deploy is skipped). Limits: at most 100,000
+deployed by `.github/workflows/pages.yml` on every push to `main` (secrets `CLOUDFLARE_API_TOKEN` and
+`CLOUDFLARE_ACCOUNT_ID`; the gally.net Worker passes the path on: `preferences.md`). Live since 2026-12-17. Limits: at most 100,000
 files, none over 25 MiB (the workflow warns above 90,000 files and fails on a file over 25 MiB).
 
 ## Pages
