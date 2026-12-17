@@ -1,0 +1,25 @@
+{
+ "id": "views-afoot-taylor",
+ "version": 1,
+ "date": "2026-12-17",
+ "title": "Views A-foot",
+ "subtitle": "Or, Europe Seen with Knapsack and Staff",
+ "short_title": "Views A-foot",
+ "authors": [
+  {"name": "Bayard Taylor", "sort": "Taylor, Bayard", "born": 1825, "died": 1878}
+ ],
+ "place": "New York",
+ "publisher": "G. P. Putnam’s Sons",
+ "year": 1892,
+ "edition_statement": "Household Edition, revised (first published 1846; revised text of 1855; copyright 1882), New York and London, 1892",
+ "subjects": ["Travel", "Europe"],
+ "summary": "",
+ "source": {"ia_identifier": "viewsafootoreuro00tayluoft", "contributor": "University of Toronto (Robarts Library)", "hidden_leaves": []},
+ "omitted_from_reading": "",
+ "notes_on_text": [],
+ "history": [{"version": 1, "date": "2026-12-17", "note": "First publication."}],
+ "divisions": [
+  {"at": "p0015", "kind": "titlepage"}
+ ],
+ "frontispiece": ["p0010-1", "p0013-1"]
+}

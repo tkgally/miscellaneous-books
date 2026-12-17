@@ -5,7 +5,7 @@ Request: r002 (Taylor's other books). Edition: Tom chose the revised edition (20
 
 ## Status
 Stage reached: (a) done; draft (reader) running, pages 7-522.      Next step: when the draft is done, normalize, grep 〓, corrections pass (workflow §3).
-Drive cache: folder 1HcmBkZHTPUwCpYvAk2UZOYP4xyusmG0W, 48 parts, uploading (subagent)      Context used: 9%
+Drive cache: folder 1HcmBkZHTPUwCpYvAk2UZOYP4xyusmG0W, all 48 parts uploaded 2026-12-17      Context used: 9%
 
 ## Page map
 p0001 cover (cloth, "Bayard Taylor's Works") · p0002–p0003 black · p0004 IA card · p0005–p0006 blank · p0007 series half-title ("Prose Writings of Bayard Taylor. Revised Edition. Views A-foot.") · p0008 its verso · p0009 blank (show-through) · p0010 frontispiece (portrait, facsimile signature "Ever faithfully yours Bayard Taylor") · p0011–p0012 tissue guards (not text) · p0013 engraved title (vignette "The Homestead, Chester Co. Penn.") · p0014 blank · p0015 title page · p0016 verso (copyright) · p0017 dedication · p0018 blank · p0019–p0023 Preface (v–ix) · p0024 blank · p0025–p0032 Contents (xi–xviii) · p0033–p0522 text pp. 17–506 (offset 16 throughout; p0522 ends "The End" after the table of expenses) · p0523–p0527 blank endleaves · p0528 inside board · p0529 library pocket · p0530 back cover · (no p0531: IA's numbering skips it) · p0532–p0535 colour cards, blanks.
