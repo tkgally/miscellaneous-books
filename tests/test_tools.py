@@ -127,6 +127,9 @@ class Compile(unittest.TestCase):
         b = {"authors": [{"name": "A. Writer"}, {"name": "E. Ditor", "role": "editor"}]}
         self.assertEqual(rh.authors_text(b), "A. Writer; edited by E. Ditor")
         self.assertEqual(rh.authors_text({"authors": []}), "Anonymous")
+        # editors only: a compilation of letters (Life and Letters of Bayard Taylor, 2026-12-17)
+        b = {"authors": [{"name": "M. One", "role": "editor"}, {"name": "H. Two", "role": "editor"}]}
+        self.assertEqual(rh.authors_text(b), "Edited by M. One and H. Two")
 
     def test_frontispiece(self):
         pages = ["[[page ?]]\n[[image: a portrait]]", "[[page ?]]\nTITLE", "[[page 1]]\n# ONE\n\nText."]
