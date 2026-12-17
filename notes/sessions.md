@@ -21,3 +21,4 @@ Reviews (`improvement.md`) set the table in `RESUME.md` §3 from the context fig
 | Start | End | Hours | Context at the close | Sum. | Agent/model | Model backend | Work (context share after each piece) | Cost, API-equivalent |
 |---|---|---|---|---|---|---|---|---|
 | 2026-12-17 | 2026-12-17 | | | | Claude Code | claude (reader = opus, checker = sonnet) | Project set-up from Tom's brief (pipeline adapted, vendor-neutral llm.py, request-driven queue, docs); test run: both volumes of Life and Letters of Bayard Taylor published | about $93 (drafts $60.26, corrections $28.39, judge $0.32, checks $4.16) |
+| 2026-12-17 17:32 UTC | | | | | Claude Code (scheduled) | claude (reader = opus, checker = sonnet) | Views A-foot | |
