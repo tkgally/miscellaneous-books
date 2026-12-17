@@ -1,0 +1,52 @@
+{
+ "id": "life-and-letters-of-bayard-taylor-2",
+ "version": 1,
+ "date": "2026-12-17",
+ "title": "Life and Letters of Bayard Taylor",
+ "short_title": "Life and Letters of Bayard Taylor",
+ "authors": [
+  {
+   "name": "Marie Hansen-Taylor",
+   "sort": "Hansen-Taylor, Marie",
+   "born": 1829,
+   "died": 1925,
+   "role": "editor"
+  },
+  {
+   "name": "Horace E. Scudder",
+   "sort": "Scudder, Horace E.",
+   "born": 1838,
+   "died": 1902,
+   "role": "editor"
+  }
+ ],
+ "place": "Boston",
+ "publisher": "Houghton, Mifflin and Company",
+ "year": 1885,
+ "edition_statement": "Fourth edition, 1885 (copyright 1884), volume II of two",
+ "series": {
+  "id": "life-and-letters-of-bayard-taylor",
+  "volume": 2,
+  "volumes": 2,
+  "title": "Life and Letters of Bayard Taylor"
+ },
+ "subjects": [
+  "Biography",
+  "Letters"
+ ],
+ "summary": "",
+ "source": {
+  "ia_identifier": "lifelettersofbay02tayluoft",
+  "contributor": "University of Toronto (Robarts Library)"
+ },
+ "omitted_from_reading": "",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-17",
+   "note": "First publication."
+  }
+ ],
+ "divisions": []
+}

@@ -1,0 +1,5 @@
+{"find": "[[fn 1]] See", "replace": "[[fn 1]] See"}
+
+Wait — the footnote marker format needs `[[fn 1]]`, which the draft already has, so no change is needed there. The image shows no other differences.
+
+NONE
