@@ -23,6 +23,33 @@ XHTML = """<?xml version="1.0" encoding="UTF-8"?>
 MEDIA = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".gif": "image/gif", ".svg": "image/svg+xml"}
 
 
+
+
+def epub_series(book):
+    """EPUB 3 collection metadata for a volume of a series (Apple Books and others group the volumes by it)."""
+    s = book.get("series") or {}
+    if not s.get("volume"):
+        return ""
+    return (f'<meta property="belongs-to-collection" id="series">{rh.esc(s.get("title") or book["title"])}</meta>\n'
+            '<meta refines="#series" property="collection-type">series</meta>\n'
+            f'<meta refines="#series" property="group-position">{s["volume"]}</meta>')
+
+def epub_creators(authors):
+    """dc:creator for each author, dc:contributor for each editor, with the MARC role and the sort name.
+    A book with editors only (a compilation of letters) has its editors as dc:creator, role edt: reading apps
+    show dc:creator as the author, and without one Apple Books says "Unknown Author" (Tom, 2026-12-17)."""
+    e = rh.esc
+    editors_only = not any(a.get("role") != "editor" for a in authors)
+    out = []
+    for i, a in enumerate(authors, 1):
+        ed = a.get("role") == "editor"
+        tag = "creator" if (not ed or editors_only) else "contributor"
+        out.append(f'<dc:{tag} id="au{i}">{e(a["name"])}</dc:{tag}>')
+        out.append(f'<meta refines="#au{i}" property="role" scheme="marc:relators">{"edt" if ed else "aut"}</meta>')
+        if a.get("sort"):
+            out.append(f'<meta refines="#au{i}" property="file-as">{e(a["sort"])}</meta>')
+    return "\n".join(out)
+
 def title_page(book, transcribed=False):
     """The page about this edition. With transcribed=True the book's own title page is in the reading text (it
     is the page before this one: Tom, 2026-11-22) and this page has the note only; otherwise it is also a title
@@ -55,7 +82,7 @@ def render(book, images_dir):
     if cover:
         files["images/" + cover] = open(os.path.join(images_dir, cover), "rb").read()
         manifest.append(f'<item id="cover-image" href="images/{cover}" media-type="{MEDIA[os.path.splitext(cover)[1]]}" properties="cover-image"/>')
-        files["text/cover.xhtml"] = XHTML.format(title=e(book["title"]), battr=' cover-page',
+        files["text/cover.xhtml"] = XHTML.format(title=e(rh.full_title(book)), battr=' cover-page',
             body=f'<div class="cover-page"><img src="../images/{cover}" alt="Cover of the book"/></div>')
         manifest.append('<item id="cover" href="text/cover.xhtml" media-type="application/xhtml+xml"/>')
         spine.append('<itemref idref="cover"/>')
@@ -64,7 +91,7 @@ def render(book, images_dir):
 
     def edition_pages():
         """The page about this edition and the contents: after the book's title page, or first if it has none."""
-        files["text/title.xhtml"] = XHTML.format(title="This edition" if transcribed else e(book["title"]), battr="",
+        files["text/title.xhtml"] = XHTML.format(title="This edition" if transcribed else e(rh.full_title(book)), battr="",
                                                  body=title_page(book, transcribed))
         manifest.append('<item id="title" href="text/title.xhtml" media-type="application/xhtml+xml"/>')
         spine.append('<itemref idref="title"/>')
@@ -102,13 +129,13 @@ def render(book, images_dir):
     uid = str(uuid.uuid5(uuid.NAMESPACE_URL, "miscellaneous-books/" + book["id"]))
     src = book.get("source", {})
     source = f'<dc:source>https://archive.org/details/{e(src["ia_identifier"])}</dc:source>' if src.get("ia_identifier") else ""
-    creators = "\n".join(f'<dc:{"contributor" if a.get("role") == "editor" else "creator"}>{e(a["name"])}'
-                         f'</dc:{"contributor" if a.get("role") == "editor" else "creator"}>' for a in book.get("authors", []))
+    creators = epub_creators(book.get("authors", []))
     opf = f"""<?xml version="1.0" encoding="UTF-8"?>
 <package xmlns="http://www.idpf.org/2007/opf" version="3.0" xml:lang="en" unique-identifier="pub-id">
 <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 <dc:identifier id="pub-id">urn:uuid:{uid}</dc:identifier>
-<dc:title>{e(book['title'])}</dc:title>
+<dc:title>{e(rh.full_title(book))}</dc:title>
+{epub_series(book)}
 <dc:language>en</dc:language>
 {creators}
 <dc:date>{book.get('year', '')}</dc:date>

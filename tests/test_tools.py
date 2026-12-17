@@ -130,6 +130,23 @@ class Compile(unittest.TestCase):
         # editors only: a compilation of letters (Life and Letters of Bayard Taylor, 2026-12-17)
         b = {"authors": [{"name": "M. One", "role": "editor"}, {"name": "H. Two", "role": "editor"}]}
         self.assertEqual(rh.authors_text(b), "Edited by M. One and H. Two")
+        # the EPUB names the editors as dc:creator (Apple Books showed "Unknown Author", 2026-12-17)
+        import render_epub
+        opf = render_epub.epub_creators(b["authors"])
+        self.assertIn('<dc:creator id="au1">M. One</dc:creator>', opf)
+        self.assertIn('<meta refines="#au2" property="role" scheme="marc:relators">edt</meta>', opf)
+        self.assertNotIn("dc:contributor", opf)
+        mixed = render_epub.epub_creators([{"name": "A. Writer"}, {"name": "E. Ditor", "role": "editor"}])
+        self.assertIn('<dc:creator id="au1">A. Writer</dc:creator>', mixed)
+        self.assertIn('<dc:contributor id="au2">E. Ditor</dc:contributor>', mixed)
+
+    def test_volume_in_title(self):
+        b = {"title": "Life", "series": {"id": "life", "volume": 2, "volumes": 2, "title": "Life"}}
+        self.assertEqual(rh.full_title(b), "Life, Volume 2")
+        self.assertEqual(rh.full_title({"title": "Life"}), "Life")
+        import render_epub
+        self.assertIn('property="group-position">2<', render_epub.epub_series(b))
+        self.assertEqual(render_epub.epub_series({"title": "Life"}), "")
 
     def test_frontispiece(self):
         pages = ["[[page ?]]\n[[image: a portrait]]", "[[page ?]]\nTITLE", "[[page 1]]\n# ONE\n\nText."]
