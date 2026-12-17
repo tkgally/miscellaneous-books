@@ -32,7 +32,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 tools/releases.py _site --upload --remove
-      # Since 2026-12-12 the site is served by Cloudflare at https://www.gally.net/travel-books/ (no GitHub Pages).
+      # The site is served by Cloudflare at https://www.gally.net/miscellaneous-books/ (Worker miscellaneous-books; wrangler.jsonc).
       # Cloudflare's limits: at most 100,000 files, and no file over 25 MiB; there is no limit on the total size.
       - name: Size of the site
         run: |
