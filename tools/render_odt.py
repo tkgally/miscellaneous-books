@@ -349,7 +349,7 @@ def render(book, images_dir):
     content = o.content()
     meta = f"""<?xml version="1.0" encoding="UTF-8"?>
 <office:document-meta {NS}><office:meta>
-<dc:title>{escape(book["title"])}</dc:title>
+<dc:title>{escape(rh.full_title(book))}</dc:title>
 <meta:initial-creator>{escape(rh.authors_text(book))}</meta:initial-creator>
 <dc:creator>{escape(rh.authors_text(book))}</dc:creator>
 <dc:date>{book["date"]}T00:00:00</dc:date>

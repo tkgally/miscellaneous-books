@@ -407,6 +407,13 @@ def nav_list(book, names, prefix=""):
     return "<ol>" + "\n".join(li(n) for n in toc_tree(book)) + "</ol>"
 
 
+def full_title(book):
+    """The title with the volume of a series: 'Life and Letters of Bayard Taylor, Volume 1'. The title the
+    EPUB and ODT give reading apps, so that the volumes of a set differ in a library (Tom, 2026-12-17)."""
+    v = (book.get("series") or {}).get("volume")
+    return f'{book["title"]}, Volume {v}' if v else book["title"]
+
+
 def authors_text(book):
     """'A, B' for the authors; '; edited by C' for those with "role": "editor"."""
     au = book.get("authors", [])
