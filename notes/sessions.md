@@ -1,0 +1,22 @@
+# Sessions
+
+One row per session, added at the session's first commit (start time, end empty) and completed at its close
+(`RESUME.md` §4 and §5). `python3 tools/session_meter.py --row` prints the first five cells (Claude Code transcripts only;
+other agents give their own measure). Times are UTC. Columns:
+
+- **Start**, **End**, **Hours**.
+- **Context at the close**: tokens in the context window at the close and their share of the window, or the agent's
+  own measure (say which).
+- **Sum.**: how many times the conversation was summarized (compacted).
+- **Agent/model**: the agent that ran the session and the model it ran on, as the agent reports them (for example
+  "Claude Code, <model>", "Gemini CLI, <model>", "Codex CLI, <model>"), and who started it (Tom by hand, or a
+  schedule).
+- **Model backend**: the backend and roles `tools/llm.py which` reported for the headless calls, if any were made.
+- **Work**: what was done, with the context share after each piece, so that the cost of a book in context can be
+  read off.
+- **Cost, API-equivalent**: the sum of the headless runs' `cost`, where the backend reports it.
+
+Reviews (`improvement.md`) set the table in `RESUME.md` §3 from the context figures.
+
+| Start | End | Hours | Context at the close | Sum. | Agent/model | Model backend | Work (context share after each piece) | Cost, API-equivalent |
+|---|---|---|---|---|---|---|---|---|

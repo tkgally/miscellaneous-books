@@ -1,0 +1,27 @@
+# Notes — index
+
+The project's memory. Read `preferences.md`, `workflow.md` and `lessons.md` (“Always” and the matching triggers)
+every session; the others when the work needs them.
+
+| File | What |
+|---|---|
+| `preferences.md` | what Tom has decided, newest at the foot of each section; questions waiting for him |
+| `workflow.md` | the pipeline, stage by stage, with commands; §Verification; §"Choosing the pipeline"; §0 Environment |
+| `selection.md` | how a request of Tom's becomes queue rows: choosing the scan, editions, public domain, slugs, the row's keys |
+| `style.md` | the text policy, editorial decisions, what goes in the reading editions, site text |
+| `page-markup.md` | the markup of the page files |
+| `book-json.md` | keys of `book.json` and `source.json`; the book-log template |
+| `lessons.md` | checklist of things that went wrong, keyed to what a book has |
+| `quality.md` | how accurate the texts are: the check of each book before publishing, the periodic re-transcription audit, applying confirmed errors, the log |
+| `site.md` | the pages of the site, how the catalogue grows with the books, the carousel, Display settings, the reading bar |
+| `improvement.md` | how the method itself is reviewed and changed (a review every fifth published book) |
+| `metrics.md` | one row per published version; model selftests; preflight check history |
+| `sessions.md` | one row per session: start, end, hours, agent and model, context used, what was done, cost |
+| `errata.md` | errors reported after publication and what was done |
+
+Outside `notes/`: `data/models.json` says which model does each job (the roles `reader`, `checker`, `light`) for
+each vendor's backend, used through `tools/llm.py`; `data/queue.json` holds Tom's requests and the book rows
+(`tools/ledger.py`); `data/quality/config.json` the sizes of the quality checks.
+
+The public descriptions are `site/about.md`, `site/quality.md` and `site/json-format.md`; keep them in step with these
+notes.

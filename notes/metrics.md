@@ -1,0 +1,47 @@
+# Metrics
+
+Records of this project from its set-up (2026-12-17). Figures from the earlier work it grew from are quoted in
+`workflow.md` and `quality.md` where they bear on the method; they are not repeated here.
+
+## Published versions
+
+One row per published version (`workflow.md` §8), newest first. Columns:
+
+- **Book and version**: short title (author) and version; a volume of a series with its number.
+- **Date**: the date of publication of this version.
+- **Leaves**: leaves in the scan (and how many were drafted, if fewer).
+- **Pipeline**: what was run, by role and model (reader `backend:model` draft → checker `backend:model` corrections →
+  reader judge; scan check, crops, spot-reads, rendered look, Drive uploads, and who did each: session or subagent).
+- **Spots judged**: the spots `review.py` sent to the judge.
+- **Judge sided with draft / verifier / neither**.
+- **Scan checks that overturned the judge**: how many, and what.
+- **Cost $ (API-equivalent)**: the sum of `cost` in the runs' `log.jsonl` where the backend reports it; else "n/a".
+- **OpenRouter $**: second opinions bought through `tools/ocr_openrouter.py`.
+- **Preflight**: PASS and the number of waivers.
+- **Check**: the re-transcription check before publishing: errors / pages / words (differences), and what the errors
+  were.
+- **Errors reported after publication**: from `errata.md` and the periodic audits, added when they come.
+
+| Book and version | Date | Leaves | Pipeline | Spots judged | Judge sided with draft / verifier / neither | Scan checks that overturned the judge | Cost $ (API-equivalent) | OpenRouter $ | Preflight | Check (errors / pages / words) | Errors reported after publication |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+
+## Calibrations
+
+Benchmarks before changing a model in a role or the pipeline (`workflow.md` §"Choosing the pipeline"): date, scan and
+pages, what was compared, result.
+
+| Date | Scan | What | Result |
+|---|---|---|---|
+
+## Model selftests
+
+`python3 tools/llm.py selftest --model <role>` the first time a backend or a model name is used (`workflow.md` §0).
+
+| Date | Backend | Roles | Result |
+|---|---|---|---|
+| 2026-12-17 | claude | reader = opus, checker = sonnet | selftest OK (checker run seen: transcribed the invented test page correctly) |
+
+## Preflight checks: false alarms and promotions
+
+| Date | Check | What happened |
+|---|---|---|
