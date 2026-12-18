@@ -91,6 +91,7 @@ published (it is the URL and the Drive folder's name).
 |---|---|
 | `order` | the order of work (Tom's priority; otherwise after the existing rows) |
 | `request` | the id of the request it came from |
+| `priority` | `high` or `medium`, where Tom gave one (request r003 and after); `order` already follows it |
 | `ia` | the chosen IA identifier (required unless `waiting` or `rejected`) |
 | `slug` | as above; becomes `wip/<slug>/`, `books/<slug>/` and the Drive folder |
 | `series`, `volume`, `volumes` | for a volume of a multivolume work |

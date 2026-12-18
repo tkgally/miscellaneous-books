@@ -56,6 +56,25 @@ before it is acted on. Newest at the bottom of each section; questions waiting f
   of Travel volumes Taylor compiled, *Picturesque Europe*, *A School History of Germany* and *The Echo Club*:
   **no answer (question skipped): not queued** until he says so.
 
+## 2026-12-18 (request r003: books from Tom's IA bookmarks)
+
+- **Priority levels.** Tom rated books from his IA bookmarks High, Medium or Do Not Add (`data/requests/r003.csv`
+  holds the High and Medium ones with his comments). **Queue order: the High books first, ahead of the Bayard Taylor
+  books; the queued Bayard Taylor books are Medium priority; then the Medium books of r003.** Rows carry
+  `"priority": "high"` or `"medium"`.
+- **Multivolume works he did not comment on: volume 1 of each series** (not necessarily the volume he bookmarked).
+- **"Add only if all volumes are available"** (Mad, The Mysteries of the Court of London, Pilkington's Memoirs): all
+  volumes are queued if IA has a usable scan of every one; otherwise none.
+- **Use non-Google scans** where one exists (his words for The Literature of Roguery; already the rule in
+  `selection.md`).
+
+- **Editions chosen for r003 (Tom, 2026-12-18):** the Webbs' *History of Trade Unionism*, the 1920 revised edition;
+  Barnum's *Struggles and Triumphs*, a later enlarged edition (the latest up to 1889), not the 1869 first; *The
+  Mongols* (Loewe's chapter of the Cambridge Medieval History, vol. 4, 1923), the chapter alone as a short book;
+  Milton's *History of Britain* alone, not the Ward Lock volume bound with More and Bacon; Howitt's *Rural Life of
+  England*, the 1840 one-volume second edition; Myers's *History of Tammany Hall*, the 1917 revised edition;
+  Baldwin's *Guide to Systematic Readings in the Encyclopaedia Britannica*, the 1902 edition revised by F. T. Jones.
+
 ## Standing decisions carried over at set-up (text and site)
 
 These were settled in the earlier work this project grew from and are part of its method from the start; the
