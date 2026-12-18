@@ -68,6 +68,13 @@ before it is acted on. Newest at the bottom of each section; questions waiting f
 - **Use non-Google scans** where one exists (his words for The Literature of Roguery; already the rule in
   `selection.md`).
 
+- **Editions chosen for r003 (Tom, 2026-12-18):** the Webbs' *History of Trade Unionism*, the 1920 revised edition;
+  Barnum's *Struggles and Triumphs*, a later enlarged edition (the latest up to 1889), not the 1869 first; *The
+  Mongols* (Loewe's chapter of the Cambridge Medieval History, vol. 4, 1923), the chapter alone as a short book;
+  Milton's *History of Britain* alone, not the Ward Lock volume bound with More and Bacon; Howitt's *Rural Life of
+  England*, the 1840 one-volume second edition; Myers's *History of Tammany Hall*, the 1917 revised edition;
+  Baldwin's *Guide to Systematic Readings in the Encyclopaedia Britannica*, the 1902 edition revised by F. T. Jones.
+
 ## Standing decisions carried over at set-up (text and site)
 
 These were settled in the earlier work this project grew from and are part of its method from the start; the
