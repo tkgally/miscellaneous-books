@@ -3274,9 +3274,10 @@ class Llm(unittest.TestCase):
 
     def test_roles_resolve_per_backend(self):
         from unittest import mock
+        roles = json.load(open(os.path.join(REPO, "data", "models.json")))["claude"]["roles"]
         with mock.patch.dict(os.environ, {"MB_BACKEND": "claude"}):
-            self.assertEqual(self.llm.resolve("reader"), ("claude", "opus"))
-            self.assertEqual(self.llm.resolve("checker"), ("claude", "sonnet"))
+            self.assertEqual(self.llm.resolve("reader"), ("claude", roles["reader"]))
+            self.assertEqual(self.llm.resolve("checker"), ("claude", roles["checker"]))
             self.assertEqual(self.llm.resolve("haiku"), ("claude", "haiku"))          # a bare model name
         with mock.patch.dict(os.environ, {"MB_BACKEND": "gemini"}):
             self.assertEqual(self.llm.resolve("reader")[0], "gemini")
@@ -3322,6 +3323,71 @@ class Llm(unittest.TestCase):
             self.assertEqual(t, "[[page 1]]\nText.")
             self.assertEqual(seen["cmd"][seen["cmd"].index("-i") + 1], img)
             self.assertEqual(rec["model"], "codex:gpt-x")
+
+
+class LlmPinnedAndServed(unittest.TestCase):
+    """tools/llm.py and data/models.json (Tom, 2026-12-18, part A): claude roles pinned to exact IDs, an effort per
+    role passed as --effort, and the model that actually served each call recorded and flagged when it differs."""
+
+    def setUp(self):
+        import llm
+        self.llm = llm
+        self.cfg = json.load(open(os.path.join(REPO, "data", "models.json")))["claude"]
+
+    def test_claude_roles_pinned_with_an_effort_each(self):
+        for role, model in self.cfg["roles"].items():
+            self.assertRegex(model, r"^claude-[a-z]+-\d", f"{role}: an exact model ID, not an alias")
+            self.assertIn(self.cfg["effort"][role], self.llm.EFFORTS, role)
+
+    def test_effort_from_the_role_or_the_spec(self):
+        from unittest import mock
+        with mock.patch.dict(os.environ, {"MB_BACKEND": "claude"}), \
+                mock.patch.object(self.llm, "config", lambda: {"claude": {
+                    "roles": {"reader": "claude-x-1", "checker": "claude-y-1"},
+                    "effort": {"reader": "medium", "checker": "high"}}}):
+            self.assertEqual(self.llm.resolve_full("reader"), ("claude", "claude-x-1", "medium"))
+            self.assertEqual(self.llm.resolve_full("checker"), ("claude", "claude-y-1", "high"))
+            self.assertEqual(self.llm.resolve_full("reader@low"), ("claude", "claude-x-1", "low"))
+            self.assertEqual(self.llm.resolve_full("claude:claude-x-1"), ("claude", "claude-x-1", "medium"))
+            self.assertEqual(self.llm.resolve_full("claude-z-2"), ("claude", "claude-z-2", None))
+            self.assertEqual(self.llm.resolve("reader@low"), ("claude", "claude-x-1"))
+            self.assertEqual(self.llm.resolve_full("codex:gpt-x@high"), ("codex", "gpt-x", None))
+            with self.assertRaises(SystemExit):
+                self.llm.resolve_full("reader@extreme")
+
+    def _fake_claude(self, served, seen):
+        def fake_run(cmd, **kw):
+            seen["cmd"] = cmd
+            out = {"result": "[[page 1]]\nText.", "is_error": False, "total_cost_usd": 0.01, "num_turns": 2,
+                   "usage": {"output_tokens": 9},
+                   "modelUsage": {"claude-haiku-5-5": {"outputTokens": 3}, served: {"outputTokens": 40}}}
+            return subprocess.CompletedProcess(cmd, 0, json.dumps(out), "")
+        return fake_run
+
+    def test_effort_on_the_command_line_and_the_model_served(self):
+        import io
+        from unittest import mock
+        seen = {}
+        with mock.patch.object(self.llm.subprocess, "run", self._fake_claude("claude-x-1[1m]", seen)), \
+                mock.patch.object(sys, "stderr", io.StringIO()) as err:
+            t, rec = self.llm.run("Read.", "claude:claude-x-1@low", cwd=tempfile.gettempdir())
+        self.assertEqual(seen["cmd"][seen["cmd"].index("--effort") + 1], "low")
+        self.assertEqual((rec["model"], rec["effort"], rec["served"]),
+                         ("claude:claude-x-1", "low", "claude:claude-x-1[1m]"))
+        self.assertNotIn("served_differs", rec)
+        self.assertEqual(err.getvalue(), "")
+
+    def test_a_different_model_served_is_said_plainly(self):
+        import io
+        from unittest import mock
+        seen = {}
+        with mock.patch.object(self.llm.subprocess, "run", self._fake_claude("claude-x-2", seen)), \
+                mock.patch.object(sys, "stderr", io.StringIO()) as err:
+            t, rec = self.llm.run("Read.", "claude:claude-x-1", cwd=tempfile.gettempdir())
+        self.assertNotIn("--effort", seen["cmd"])            # no effort named: the command line's default
+        self.assertTrue(rec["served_differs"])
+        self.assertEqual(rec["served"], "claude:claude-x-2")
+        self.assertIn("MODEL DIFFERS: asked for claude:claude-x-1, served by claude:claude-x-2", err.getvalue())
 
 
 class Guard(unittest.TestCase):

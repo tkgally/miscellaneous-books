@@ -43,6 +43,7 @@ pages, what was compared, result.
 | Date | Backend | Roles | Result |
 |---|---|---|---|
 | 2026-12-17 | claude | reader = opus, checker = sonnet | selftest OK (checker run seen: transcribed the invented test page correctly) |
+| 2026-12-18 | claude (CLI 2.1.352) | reader = claude-opus-5-5, checker = claude-sonnet-5-5, light = claude-haiku-5-5, each at effort medium | the aliases opus, sonnet and haiku resolved to these IDs (the CLI's `modelUsage`); with `--setting-sources ""` and no `--effort` the headless calls ran at medium (`$CLAUDE_EFFORT` read inside a call). Selftest of all three roles OK: the invented test page transcribed correctly, `served` equal to the model asked for. IDs and effort pinned in `data/models.json` |
 
 ## Preflight checks: false alarms and promotions
 

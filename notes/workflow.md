@@ -104,6 +104,14 @@ LibreOffice (`soffice`) is in the image; preflight needs it for the ODT check. T
 read the replies, fix the names in `data/models.json` if needed, set `tested`, and add a row to `metrics.md` §"Model
 selftests". A role may name another vendor's model (`backend:model`) if that vendor's command line is installed.
 
+**Exact model IDs, not aliases** (Tom, 2026-12-18): `data/models.json` names each claude role by its full ID
+(`claude-opus-5-5`, not `opus`), because an alias can move to a new model that no selftest has seen. Every call's
+record in `log.jsonl` has `model` (asked for), `effort` and `served` (the model that answered, from the command
+line's own report). **`MODEL DIFFERS` on stderr, or `served_differs` in a log**, means a fallback or a moved name
+answered instead: stop the run, selftest the model that served, and record it before going on. Each role's
+`effort` (claude: `--effort`) is in `data/models.json`; a spec may override it for one run (`--model reader@low`),
+for measurements only: the effort used for books is Tom's decision (`metrics.md` §"Effort calibration").
+
 ## 1. Start a book
 
 1. Choose it (RESUME.md §2; `python3 tools/ledger.py`). Its scan is chosen and any question of edition settled
