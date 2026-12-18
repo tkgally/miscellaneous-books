@@ -1,0 +1,40 @@
+{
+ "id": "america-as-i-saw-it-tweedie",
+ "version": 1,
+ "date": "2026-12-19",
+ "title": "America as I Saw It",
+ "subtitle": "Or, America Revisited",
+ "short_title": "America as I Saw It",
+ "authors": [
+  {
+   "name": "Mrs. Alec-Tweedie",
+   "sort": "Alec-Tweedie, Mrs.",
+   "born": 1862,
+   "died": 1940
+  }
+ ],
+ "place": "London",
+ "publisher": "Hutchinson & Co.",
+ "year": 1913,
+ "edition_statement": "First edition, London, 1913",
+ "subjects": [
+  "Travel",
+  "United States"
+ ],
+ "summary": "",
+ "source": {
+  "ia_identifier": "mrsamerica00tweerich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-19",
+   "note": "First publication."
+  }
+ ],
+ "divisions": []
+}
