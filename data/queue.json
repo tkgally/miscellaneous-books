@@ -94,10 +94,12 @@
    "place": "London",
    "publisher": "Hutchinson & Co.",
    "images": 472,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-18",
    "note": "Scan: University of California Libraries. Alternatives: americaasisawito00alec (bookmarked; US Macmillan ed., LoC, good); americaasisawito00tweeuoft (US ed.); americasisawitor00alecrich (US ed.); americaasisawit00ethgoog/01ethgoog/00tweegoog (Google); in.ernet.dli.2015.179839 (DLI). Chose the London Hutchinson edition (author's own British publisher; 54 illustrations incl. 16 Haselden cartoons and a photogravure); the bookmarked New York Macmillan edition of the same year (LoC scan, 538 images) is equally good if Tom prefers it. Same text as far as seen (same preface). Scan chosen by a search subagent (2026-12-18); scan check passed 2026-12-19.",
-   "started": "2026-12-19"
+   "started": "2026-12-19",
+   "version": 1,
+   "published": "2026-12-18"
   },
   {
    "order": 5,

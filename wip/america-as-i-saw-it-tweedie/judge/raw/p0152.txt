@@ -1,1 +1,0 @@
-{"n": 1, "is": "A", "print": "\n[[caption]] MENU OF A NEW YORK HOTEL", "sure": "medium"}

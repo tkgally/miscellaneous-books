@@ -1,3 +1,0 @@
-The page number "1" is printed at the bottom left.
-
-{"n": 1, "is": "B", "print": "[[page 1]]", "sure": "high"}

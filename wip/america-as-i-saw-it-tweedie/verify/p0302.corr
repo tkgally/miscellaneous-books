@@ -1,3 +1,0 @@
-Italic period after Christmas.
-
-{"find": "<i>Christmas</i>.", "replace": "<i>Christmas.</i>"}

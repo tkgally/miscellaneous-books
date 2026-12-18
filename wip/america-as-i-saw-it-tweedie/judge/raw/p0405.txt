@@ -1,2 +1,0 @@
-{"n": 1, "is": "B", "print": "n this House\n\n[[image: Admission card to the reserved gallery of the United States Senate Chamber]]\n\n[[cont]]there are on", "sure": "medium"}
-{"n": 2, "is": "A", "print": "", "sure": "medium"}

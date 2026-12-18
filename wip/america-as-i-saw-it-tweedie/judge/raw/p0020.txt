@@ -1,7 +1,0 @@
-{"n": 1, "is": "B", "print": "NIAGARA UP TO DATE", "sure": "high"}
-{"n": 2, "is": "A", "print": "A MISSISSIPPI NIGGER CAKE-WALK", "sure": "high"}
-{"n": 3, "is": "B", "print": "PRAIRIE PEEPS", "sure": "high"}
-{"n": 4, "is": "B", "print": "WONDERFUL WASHINGTON", "sure": "high"}
-{"n": 5, "is": "B", "print": "HETEROGENEOUS", "sure": "high"}
-{"n": 6, "is": "B", "print": "CHRISTMAS AND EDISON", "sure": "high"}
-{"n": 7, "is": "B", "print": "WHAT IS IT ALL ABOUT?", "sure": "high"}
