@@ -85,6 +85,18 @@ before it is acted on. Newest at the bottom of each section; questions waiting f
   are shortened, each rule stated once with its reason. Not approved yet (proposed only): one book per fresh session,
   pinning the model names and the effort of the model calls, skills under `.claude/skills/`, a `REVIEW.md`.
 
+- **Tom's go-ahead (2026-12-18, second message) to the four changes above that were “not approved yet”**, in this
+  order, each its own pull request: (A) the claude roles in `data/models.json` pinned to exact model IDs, selftested
+  and recorded in `metrics.md`; `llm.py` records the model that served each call and says when it differs from the
+  one asked for; an effort level per role, passed as `--effort`, default what runs today (the effort used for books
+  is not changed: a calibration on 12–16 published pages, at most $10, is reported and Tom decides); (B) **one piece
+  of work per fresh session** (one book, the audit, or a batch of small jobs), brought to publication or a
+  checkpoint, then close; backstop for a long book: checkpoint and close past 65% context or after a summary.
+  **This replaces his decision of 2026-11-20 that sessions run longer and take several books.** Sessions run one
+  after another, not in parallel; no schedule is created or changed by the session; (C) the skills made available
+  under `.claude/skills/` without a second copy, plus a skill `verify` for the rendered look (`workflow.md` §7);
+  (D) a `REVIEW.md` under 40 lines for pull requests that change tools, tests, workflows or `.claude/`.
+
 ## Standing decisions carried over at set-up (text and site)
 
 These were settled in the earlier work this project grew from and are part of its method from the start; the
