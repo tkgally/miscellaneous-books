@@ -75,6 +75,16 @@ before it is acted on. Newest at the bottom of each section; questions waiting f
   England*, the 1840 one-volume second edition; Myers's *History of Tammany Hall*, the 1917 revised edition;
   Baldwin's *Guide to Systematic Readings in the Encyclopaedia Britannica*, the 1902 edition revised by F. T. Jones.
 
+## 2026-12-18 (how sessions are kept on the rails)
+
+- **Tom's go-ahead (“Apply items 1 to 4”)** to four changes proposed after a reading of Anthropic's article
+  “Rethinking Claude Code best practices” (2026-12-16) against this repository: (1) the tests and the repository's
+  guards run on every pull request, so that Tom can require them before a merge; (2) the cloud environment is set up
+  for this project (its own setup script; keys kept out of plain variables); (3) `.claude/settings.json` blocks the
+  commands that cannot be undone and a hook checks the work before a Claude Code session stops; (4) the instructions
+  are shortened, each rule stated once with its reason. Not approved yet (proposed only): one book per fresh session,
+  pinning the model names and the effort of the model calls, skills under `.claude/skills/`, a `REVIEW.md`.
+
 ## Standing decisions carried over at set-up (text and site)
 
 These were settled in the earlier work this project grew from and are part of its method from the start; the

@@ -27,7 +27,7 @@ begun in the same step); a short one may share a session with other work. Read `
    books is tested without (on a sample, with `score.py`) before it is dropped; a stage that is often wrong
    gets a second look at its prompt.
 3. **Checks:** promote `observe` checks whose alarms were mostly real; fix or drop the noisy ones.
-4. **Notes:** prune `lessons.md` (delete what tools enforce, merge duplicates); bring the skills and
+4. **Notes:** prune `lessons.md` (what tools now enforce moves to `checks.md`; merge duplicates); bring the skills and
    `workflow.md` to the current procedure; make sure `site/about.md` still describes what is done.
 5. **Earlier books:** does any published book now differ visibly from the current style, or would the
    current pipeline fix a significant number of errors in it? If so, add a row to the queue to redo it.

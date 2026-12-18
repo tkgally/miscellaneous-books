@@ -1,5 +1,5 @@
-"""Recognize the API's output-filter refusal, which is never retried (RESUME.md §4: "no retries, rephrasing
-or chunking"). Used by the retry loops in ocr_model.py, judge.py and audit_sample.py."""
+"""Recognize the API's output-filter refusal, which is never retried (AGENTS.md "The output filter": no retries,
+rephrasing or chunking). Used by the retry loops in ocr_model.py, judge.py and audit_sample.py."""
 
 MARK = "content filtering"
 

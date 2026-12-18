@@ -7,10 +7,10 @@ cited with dates before 2026-12-17 are books of that work, not of this site.
 **Models are named by role** (`data/models.json`, `tools/llm.py`): the **reader** model (the vendor's strongest
 reader of scans: drafts, judging, re-transcription checks, spot-reads on crops), the **checker** model (a different
 model: the corrections pass), the **light** model (work that reads no scan). Every tool takes `--model reader`,
-`--model checker`, `--model light` or `backend:model`. Never a single-model text; never the same model as both writer
-and only checker; never Claude Fable (`preferences.md`). Where a step says "a subagent", use your agent's subagents;
-if your agent has none, do the same work with headless `reader` calls through `tools/llm.py` (a prompt naming the
-crops by absolute path), and check what comes back the same way.
+`--model checker`, `--model light` or `backend:model`. The rule on which models may do what is AGENTS.md “Models”.
+Where a step says "a subagent", use your agent's subagents; if your agent has none, do the same work with headless
+`reader` calls through `tools/llm.py` (a prompt naming the crops by absolute path), and check what comes back the
+same way.
 
 ## Choosing the pipeline
 
@@ -77,10 +77,24 @@ one note; plates moved by the compiler). What to do, so that neither the book no
 
 ## 0. Environment (once per container)
 
+A Claude Code cloud session gets this from its environment (claude.ai/code → the environment's settings), which
+should hold, and which only Tom can change:
+
+- setup script: `if [ -d miscellaneous-books ]; then miscellaneous-books/tools/setup_env.sh /opt/epubcheck; fi`
+  (about ten seconds; its result is cached with the container image);
+- variable: `EPUBCHECK_JAR=/opt/epubcheck/epubcheck-5.1.0/epubcheck.jar`;
+- keys (OpenRouter, if used) as network secrets of their hosts, not as plain variables.
+
+Anywhere else, or when `$EPUBCHECK_JAR` names no file or `tesseract` is missing:
+
 ```bash
 $R/tools/setup_env.sh $S/epubcheck          # tesseract, epubcheck 5.1.0, Pillow
 export EPUBCHECK_JAR=$S/epubcheck/epubcheck-5.1.0/epubcheck.jar
-$R/tools/run_tests.sh                       # must say OK
+```
+Then, in every session:
+
+```bash
+$R/tools/check.sh                           # the tests and the guard on the change; must say OK
 python3 $R/tools/llm.py which               # the model backend in use and what each role resolves to
 ```
 LibreOffice (`soffice`) is in the image; preflight needs it for the ODT check. The backend is the first of `claude`,
@@ -313,11 +327,17 @@ python3 $R/tools/quality_audit.py report $C --final                   # once eve
 ## 8. Publish
 
 1. `python3 $R/tools/publish.py <slug>` (runs preflight again; moves `wip/<slug>` → `books/<slug>`; queue row; for
-   version 1, the time in `data/published.json`, which orders the Books page's Newest — commit it).
+   version 1, the time in `data/published.json`, which orders the Books page's Newest — commit it). The request is
+   set `done` when all its books are published or rejected.
 2. `log.md`: versions row with the preflight stamp and the check result; waivers and reasons; known issues.
    `notes/metrics.md`: one row.
-3. Tests, commit, push, PR, merge. When the deploy finishes, open the live book page once.
-4. `git fetch origin main && git merge --no-edit origin/main`, check the context measure (RESUME.md §3), and go on
+3. What was learned, written down now: a test or a check where a script can catch it, otherwise a line in
+   `lessons.md`; the skill, prompt or tool it affects fixed (a tool edit with its test). A change to a check
+   itself (`tools/preflight.py` and the others AGENTS.md “Checks are not edited by the work they judge” lists) is
+   noted in the book's log and made after this book is merged, in a pull request of its own: `tools/guard.py pr`
+   fails a pull request that changes a check and publishes a book.
+4. Merge as RESUME.md §5 “Merging” says. When the deploy finishes, open the live book page once.
+5. `git fetch origin main && git merge --no-edit origin/main`, check the context measure (RESUME.md §3), and go on
    to the next piece of work or close the session. Final message as RESUME.md §5.
 
 ## New version of a published book

@@ -12,6 +12,7 @@ sys.path.insert(0, os.path.join(REPO, "tools"))
 import text_widths  # noqa: E402
 import build_site, carousel, compile_book, releases, ledger, running_quotes, corrections, crop_image, drive_cache, inline, judge, normalize, preflight, render_epub, render_odt, review, session_meter  # noqa: E402
 import render_html as rh  # noqa: E402
+import guard  # noqa: E402
 
 SAMPLE = os.path.join(REPO, "tests", "sample")
 CFG = {"id": "t", "version": 1, "date": "2026-01-01", "title": "T", "authors": [{"name": "A", "sort": "A"}]}
@@ -3321,3 +3322,104 @@ class Llm(unittest.TestCase):
             self.assertEqual(t, "[[page 1]]\nText.")
             self.assertEqual(seen["cmd"][seen["cmd"].index("-i") + 1], img)
             self.assertEqual(rec["model"], "codex:gpt-x")
+
+
+class Guard(unittest.TestCase):
+    """tools/guard.py: three rules of AGENTS.md that were prose only until 2026-12-18 (Tom's go-ahead of that day):
+    scans stay out of the repository, the site loads nothing from outside, a check is not changed with a book it judges."""
+
+    def test_files(self):
+        ok = [("books/a-book/images/p0012-1.jpg", 150_000), ("wip/a-book/images/cover.jpg", 90_000), ("site/assets/logo.svg", 500),
+              ("tests/sample/selftest.png", 13_000), ("books/a-book/pages/p0012.txt", 2_000), ("data/queue.json", 140_000)]
+        self.assertEqual(guard.file_problems(ok), [])
+        bad = guard.file_problems([("wip/a-book/src/abook_jp2.zip", 1000), ("wip/a-book/draft/p0012.jpg", 200_000),
+                                   ("books/a-book/a-book.epub", 1000), ("notes/scan.PDF", 1000),
+                                   ("books/a-book/images/p0012-1.jpg", guard.MAX_BYTES + 1)])
+        self.assertEqual(len(bad), 5)
+        self.assertIn("page images stay in the session scratchpad", bad[1])
+        self.assertIn("over the limit", bad[4])
+
+    def test_site_loads(self):
+        fine = """<link rel="stylesheet" href="../assets/site.css"><link rel="canonical" href="https://www.gally.net/miscellaneous-books/">
+            <script src="../assets/site.js"></script><img src="images/cover.jpg" alt=""><img src="data:image/png;base64,AAAA" alt="">
+            <a href="https://archive.org/details/abook">the scan</a> <a href="https://github.com/o/r/releases/download/a/a.epub">EPUB</a>
+            <details><summary>Pages</summary><iframe src="https://archive.org/embed/abook" loading="lazy"></iframe></details>
+            <svg xmlns="http://www.w3.org/2000/svg"></svg><p style="background: url(images/x.jpg)">x</p>"""
+        self.assertEqual(guard.html_problems(fine), [])
+        for bad in ['<script src="https://cdn.example.org/x.js"></script>', "<script src='//cdn.example.org/x.js'></script>",
+                    '<link href="https://fonts.example.org/css?f=A" rel="stylesheet">', '<link rel="preconnect" href="https://fonts.example.org">',
+                    '<img alt="" src="https://tracker.example.org/p.gif">', '<img alt="" srcset="a.jpg 1x, https://img.example.org/b.jpg 2x">',
+                    '<iframe src="https://video.example.org/embed/1"></iframe>', '<style>@import url("https://fonts.example.org/a.css");</style>',
+                    '<p style="background: url(https://img.example.org/a.png)">x</p>',
+                    '<script>fetch("https://api.example.org/count")</script>']:
+            self.assertEqual(len(guard.html_problems(bad)), 1, bad)
+        self.assertEqual(guard.css_problems("a { background: url(../img/a.png) } @font-face { src: url('fonts/a.woff2') }"), [])
+        self.assertEqual(len(guard.css_problems("@font-face { src: url(https://fonts.example.org/a.woff2) }")), 1)
+        self.assertEqual(guard.script_problems('f.src = "https://archive.org/embed/" + id; // a/b, x//y'), [])
+
+    def test_the_site_as_built(self):
+        """The site's own assets, and the sample book built as a site."""
+        self.assertEqual(guard.site_problems(os.path.join(REPO, "site")), [])
+        tmp = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, tmp, True)
+        build_site.build_book(tmp, SAMPLE)
+        self.assertTrue(any(n.endswith(".html") for _, _, names in os.walk(tmp) for n in names))
+        self.assertEqual(guard.site_problems(tmp), [])
+        open(os.path.join(tmp, "x.html"), "w").write('<script src="https://cdn.example.org/x.js"></script>')
+        self.assertEqual(guard.site_problems(tmp), ["x.html: <script src> loads https://cdn.example.org/x.js"])
+
+    def test_a_check_is_not_changed_with_a_book_it_judges(self):
+        def versions(table):
+            return lambda path, where: table.get((path, where))
+        new = versions({("books/b/book.json", "head"): 1})
+        bump = versions({("books/b/book.json", "base"): 1, ("books/b/book.json", "head"): 2})
+        same = versions({("books/b/book.json", "base"): 1, ("books/b/book.json", "head"): 1})
+        book, check, test_added, test_cut = ("books/b/book.json", 40, 0), ("tools/preflight.py", 3, 1), ("tests/test_tools.py", 12, 0), ("tests/test_tools.py", 12, 2)
+        self.assertEqual(guard.pr_problems([book, ("tools/render_html.py", 5, 2), test_added], new), [])      # a tool fix with its test, and a book
+        self.assertEqual(guard.pr_problems([check, test_cut], new), [])                                        # a check fixed on its own
+        self.assertEqual(guard.pr_problems([book, check], same), [])                                           # the book is not published by this change
+        for changes, v in (([book, check], new), ([book, test_cut], bump), ([book, (".github/workflows/pages.yml", 1, 1)], new),
+                           ([book, (".claude/settings.json", 0, 3)], bump), ([book, ("data/quality/config.json", 1, 1)], new)):
+            got = guard.pr_problems(changes, v)
+            self.assertEqual(len(got), 1, changes)
+            self.assertIn("b (version", got[0])
+
+    def test_changes_read_from_git(self):
+        tmp = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, tmp, True)
+
+        def git(*a):
+            subprocess.run(["git", "-C", tmp, "-c", "user.name=t", "-c", "user.email=t@example.org", "-c", "commit.gpgsign=false", *a],
+                           check=True, capture_output=True)
+
+        def put(path, text):
+            os.makedirs(os.path.dirname(os.path.join(tmp, path)), exist_ok=True)
+            open(os.path.join(tmp, path), "w").write(text)
+        git("init", "-q", "-b", "main")
+        put("tools/preflight.py", "a = 1\nb = 2\n")
+        put("books/old/book.json", '{"id": "old", "version": 1}')
+        git("add", "-A"); git("commit", "-q", "-m", "base")
+        git("checkout", "-q", "-b", "work")
+        put("books/new/book.json", '{"id": "new", "version": 1}')
+        put("books/old/book.json", '{"id": "old", "version": 1, "summary": "s"}')
+        git("add", "-A"); git("commit", "-q", "-m", "a book")
+        changes, version_at = guard.git_changes("main", tmp)
+        self.assertEqual(sorted(p for p, _, _ in changes), ["books/new/book.json", "books/old/book.json"])
+        self.assertEqual((version_at("books/new/book.json", "base"), version_at("books/new/book.json", "head")), (None, 1))
+        self.assertEqual(guard.pr_problems(changes, version_at), [])
+        put("tools/preflight.py", "a = 1\n")
+        git("add", "-A"); git("commit", "-q", "-m", "and the check")
+        got = guard.pr_problems(*guard.git_changes("main", tmp))
+        self.assertEqual(len(got), 1)
+        self.assertIn("new (version 1, new)", got[0])
+        self.assertNotIn("old (", got[0])
+        self.assertIn("tools/preflight.py", got[0])
+
+
+class RepoFiles(unittest.TestCase):
+    """AGENTS.md "Scans never enter the repo": every tracked file of this repository, as git lists them."""
+    def test_this_repository(self):
+        if not os.path.exists(os.path.join(REPO, ".git")):
+            self.skipTest("not a git checkout")
+        self.assertEqual(guard.file_problems(guard.tracked()), [])
+

@@ -1,0 +1,29 @@
+name: Checks
+# Every pull request: the tests and the repository's guards (tools/check.sh), then the site as it would be built.
+# No secrets, no deploy. Tom can require the job "checks" before a merge to main (Settings > Rules); the job has
+# no condition, because a skipped job counts as passed.
+on:
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: checks-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0       # tools/guard.py pr compares with the base of the pull request
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test dependencies
+        run: python3 -m pip install --quiet Pillow
+      - name: Tests and guards
+        run: tools/check.sh ${{ github.event.pull_request.base.sha }}
+      - name: Build
+        run: python3 tools/build_site.py --out _site
+      - name: The site loads nothing from outside
+        run: python3 tools/guard.py site _site

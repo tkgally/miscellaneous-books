@@ -32,10 +32,9 @@ where it says "a subagent", use your agent's own, or headless `reader` calls thr
 
 Reader-model draft (`ocr_model.py --model reader`) → `normalize.py` → checker-model corrections
 (`--model checker`, a different model) → `normalize.py` → `review.py` → `judge.py` (reader) → scan checks.
-Never a single-model text; never Claude Fable. Commit after each run. While runs go, do the page map, crops and
-metadata. Draft pages refused by the output filter: `tools/ocr_fallback.py` straight after the draft run; never retry
-them and never type them yourself (in at least one agent it ended the session). Name them in the log and proofread
-them against the scan (workflow §2).
+Commit after each run. While runs go, do the page map, crops and metadata. Draft pages refused by the output
+filter (AGENTS.md “The output filter”): `tools/ocr_fallback.py` straight after the draft run; name them in the log
+and proofread them against the scan (workflow §2).
 
 ## Where these books go wrong (check each)
 
@@ -71,7 +70,7 @@ candidates: read them). Published after 1930: `public_domain_note` with Tom's co
 ## Verify and publish
 
 `preflight.py` PASS → browser look at the built pages → the re-transcription check (`quality_audit.py`, workflow §7:
-start its `read` early, in the background), every spot confirmed on a crop, every error fixed, record in `book.json` → `publish.py` → log, metrics → tests, commit, PR, merge → open the live page. The queue row is `published`; the request is `done` when all its books are published or rejected.
+start its `read` early, in the background), every spot confirmed on a crop, every error fixed, record in `book.json` → all of workflow §8 (`publish.py`, log, metrics, what was learned, merge, the live page).
 A preflight item that is the check's mistake, not the book's: `notes/workflow.md` §"When a check is wrong"
 (waive one item; for a kind of book, leave the book ready, fix the check with a test, and the next session
 publishes). Three failed attempts at a cause in the book: the book waits.

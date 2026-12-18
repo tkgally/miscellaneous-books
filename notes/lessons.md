@@ -4,69 +4,8 @@ Read **Always**, then only the sections whose trigger matches the book. Every li
 once. **Lessons dated up to 2026-12-16 were learned on the earlier work this project grew from (and on the project
 before that); their examples are books not on this site.** They are kept because they apply to transcribing any
 printed book. Models are named by role (`data/models.json`): the reader, the checker. Rules for this file: a
-lesson a script can check goes into `tools/preflight.py` or a test instead, and is listed under "Now checked by
-tools"; otherwise one or two lines under the right trigger; when a section passes ~12 items, merge or delete.
-
-## Now checked by tools
-
-| What went wrong | Caught by |
-|---|---|
-| Markup showing in the book; `〓` left in | preflight `markup`, `stray-markup` |
-| Straight quotes | compiler; preflight `straight-quotes` |
-| Notes without references and the reverse | compiler; preflight `compile` |
-| Text lost or reordered between page files and an edition | preflight `conservation` |
-| A missing `[[cont]]` at a page top | preflight `joins` (observe; its other half, "[[cont]] after a closed sentence", was dropped at the review of 2026-11-20: 65 alarms, 0 real) |
-| Misread or misprinted page numbers | preflight `folios` (observe) |
-| Headings that differ from the printed contents | preflight `contents` (observe) |
-| Small capitals typed as capitals; old spacing left in | `normalize.py`; preflight `sc-caps`, `spacing` |
-| A builder change breaking an earlier book | test `Books` |
-| An invisible character in a page file (a judge’s soft hyphen in “Mac\u00adDonnell”, *The Antipodes* v2) | preflight `invisible` (observe, review of 2026-12-07) |
-| A compound split at a line end typed closed up (“sightseeing” where the book prints “sight-seeing”; *From Hong-Kong to the Himalayas*, three) | preflight `closed-compounds` (observe, 2026-12-07): settle each on the scan in the spot-read |
-| A sentence running on after a verse or quotation left without `[[cont]]` (spot-reads found 8–25 a book) | preflight `after-block` (observe, review of 2026-12-07): paragraphs after a block that start in lower case |
-| Lines above the `#` heading of a left-out division (a catalogue's address, a date) ending the last reading page; catalogue `#` parts without a divisions entry becoming reading chapters (*Picnic Party*, *Finland*, *Canaries*, *Jamaica*) | preflight `omitted-edges` (observe; review after 125 books) |
-| Headings, chapter titles or captions left in capitals | preflight `heading-caps` |
-| A missing illustration file crashing the EPUB build [found by the tests, 2026-11-19] | compiler warning; test |
-| A finished book failing `conservation` because the compiler moved a plate or a captioned frontispiece [*Sketches Awheel*, 2026-11-19] | preflight compares image captions apart from the text; test `MovedImages` |
-| A draft page refused by the output filter and left out unnoticed | `ocr_model.py` says so at the end of the run; `ocr_fallback.py`; preflight `leaves` |
-| A frontispiece left in the front matter, so missing from the reading editions [first book, 2026-11-19] | book.json `frontispiece`; test (set it whenever the book has one) |
-| `setup_env.sh`'s https rewrite of the apt mirrors matched nothing (`\|` inside `s|…|`), so apt hung on plain http for 20 min [2026-11-19] | fixed; test `SetupEnv` |
-| `drive_cache.py fetch --pages p2029b` refused leaves with a letter (added from another scan) [*Embassy*, 2026-11-20] | accepted; test `DrivePages` |
-| `drive_cache.py fetch --pages a,b,c` read the list as one name and fetched the wrong parts without a word [2026-11-19] | lists and ranges accepted, anything else refused; test `DrivePages` |
-| A part title with a `[[subtitle]]` ("Flying Leaves. / From the East.") taken for a chapter, so its chapters did not nest under it [*Flying Leaves*, found 2026-11-19] | compiler; test `Contents` |
-| Side-notes (marginal notes) lost between page files and JSON, or shown in the editions [*Embassy to China*, 2026-11-20, before the first run] | preflight `conservation` (side-notes apart); test `SideNotes` |
-| A paragraph moved by the verifier (before a picture → after its caption) judged one way at one end and the other way at the other, so `judge.py` dropped it [*Rambles*, p0092, 2026-11-20] | `judge.py` keeps the verifier's reading at both ends; test `test_judge_move_judged_both_ways_keeps_text` |
-| A paragraph interrupted by an engraving in the middle of a page split in two (`[[cont]]` dropped) [*South by West*, 2026-11-19] | compiler joins it; test `ImageInParagraph` |
-| A paragraph cut in two by an engraving mid-sentence: no `[[cont]]` after the caption, so the compiler cannot join it [*South by West* v1, four pages, found at the review of 2026-11-20] | preflight `image-splits` (enforce since the review after fifteen books); test `ImageSplits` |
-| Straight apostrophes in book.json text written by hand (summary, subtitle, contents titles), shown on the site as written [*West Coast of Africa*, 2026-11-20; three earlier books] | preflight `site-text` (enforce since the review after twenty books); test `SiteText` |
-| A word spelled with different accents in different places, misread by every stage [*Land of the North Wind*, 35 pages, 2026-11-20] | preflight `accents` (observe: a list of groups to look at on the scan); test `Accents` |
-| The verifier dropped a letter's heading at a page top and the judge agreed, sure, taking it for a running head, so the spot never reached report.txt [*Summer Greetings from Japan*, 2026-11-20] | `judge.py` always reports a spot that touches a `#` line; test `test_judge_heading_spot_always_reported` |
-| A footnote's table and second paragraph typed after the note on lines of their own, so set as body text [*My Life in Mongolia and Siberia*, 2026-11-20: caught only by the rendered look] | preflight `note-tail` (observe); test `NoteTail` |
-| A correction on an unnumbered page listed by its leaf name on the book page | the division's title ("Contents, unnumbered page"); test `CorrectionPage` |
-| The verifier left out a picture and the judge agreed, "sure: medium" [*Zephyrus* p0171, 2026-11-20] | `judge.py` keeps the draft's `[[image:]]` line unless the verifier put it elsewhere, and reports the spot; test `test_judge_never_drops_a_picture` |
-| The verifier left out a plate's caption line and the judge agreed [*Western Wanderings* p0312, 2026-11-22] | `judge.py` keeps `[[caption]]` lines like pictures; test `JudgeKeepsCaptions` |
-| Captions with a straight apostrophe or a leading tag made `conservation` (captions) fail though nothing was lost [*Alaska*, 2026-11-20] | captions sorted by their squashed text; test `CaptionOrder` |
-| A stanza ending at a page foot joined to the next page's first stanza by `[[cont]]` [*Twelve Years in Canterbury*, 2026-11-20: caught by the rendered look] | preflight `verse-joins` (observe: stanza lengths on both sides); test `VerseJoins` |
-| A book without `images/cover.jpg` | preflight `cover` (enforce since the review after thirty books) |
-| The verifier dropped two page-top `[[cont]]` marks, applied unjudged as a markup change [*Nile without a Dragoman*, 2026-11-21]; its `[[cont]]` changes were wrong 13 times in 15 by the review after 110 books | `corrections.py` does not apply a change that only adds or removes `[[cont]]`; `review.py` lists the proposals and every other `[[cont]]` change; tests `test_review_cont_changes`, `test_corrections_keep_draft_cont`, `test_review_lists_unapplied_cont` |
-| A printed turned or wrong letter in a common word (“ean” for “can”, “aud”, “iu”, “conld”) copied faithfully by draft, verifier and judge and never marked [*Trans-Caspia*, a reader's report, 2026-11-21; 7 more in 6 books; “iustead”, “wc”, “ofl ive” in *The Bridal and the Bridle*, found only by the spot-read, 2026-11-22]; “th” for “the” at a line end, *Cordillera and Pampa* and *Bridal*, a reader's report | preflight `misprints` (observe: every item looked at on the scan); test `Misprints` |
-| Printed misprints in less common words (“hnndred”, “numher”, “entranee”, “pertorm”) kept faithfully and never marked: 15 in 11 books [review after forty books]; a dropped or transposed letter (“magificent”, “clegyman”): 36 in 22 books [review after fifty-five books] | preflight `rare-forms` (observe: the collection as dictionary; confusable letters, and for words seen once a dropped or transposed letter); test `RareForms` |
-| A picture's lettered title put only in its description, and cropped away [*To the Golden East*, 9 sketches, 2026-11-29] | preflight `image-titles` (observe; review after 140 books); test `ImageTitles` |
-| A word repeated across a line end (“of | of”), copied by every stage [*A Journey to Marocco*, seven, found by a spot-read's sweep, 2026-11-28] | preflight `doubled-words` (observe; review after 135 books); test `DoubledWords` |
-| A full stop left out in print (“hard work and privation His orders”) copied faithfully by every stage and never marked [*The Golden Dagon*, a reader's report, 2026-11-21; 15 more in 12 books] | preflight `missing-stop` (observe: every item looked at on the scan); test `MissingStop` |
-| A plate's cross-reference (“[*See* page 107.”) or “To face p. N” typed as a line of its own after the caption, so the next page's `[[cont]]` text was right-aligned under the picture [*Uganda for a Holiday*, 3 plates; *Argentine Plains*, 26 lines: caught by the rendered look] | preflight `caption-tail` (observe); test `CaptionTail` |
-| A picture printed above a chapter's title on the same page put at the end of the division before [*Present-Day Japan*, six chapters, 2026-11-22: caught by the rendered look] | preflight `image-before-heading` (observe: move the picture after the title and subtitle); test `ImageBeforeHeading` |
-| Chapter openings typed in small capitals where the print has full capitals (or the reverse) [*Mexican Trails* 2, *Japan As We Saw It* 5, 2026-11-26] | preflight `openings` (observe: every item looked at on the scan); test `Openings` |
-| Printed misprints silently corrected by every model (“scentific”, “disre-pect”), misreadings, and whole pages of small-type quotation typed as body text (*Round about Armenia* 3, *From Japan to Jerusalem* 2, *Gentle Japs* 4): found by hand-written tesseract and line-pitch scripts in the spot-reads [2026-11-22 to 2026-11-26] | `tools/tess_compare.py` (lists for the spot-read; on *Armenia* pp. 140–270: all 7 small-type pages, no false pitch item); test `TessCompare` |
-| Part pages of quotation one size smaller (pitch 42 against 45) typed as body text, missed by the page pitch test [*Islam Lands*, 5 pages, found by the spot-read's own measure, 2026-11-26] | `tess_compare.py` runs of close lines (review after a hundred books: on *Islam Lands* with the blockquotes taken out, 13 of its 18 blockquote pages listed, 1 false item in the chapters); test `test_run_items` |
-| A table running over a page shown as two tables (the last row alone) [*Five Months in Labrador* p0092, caught by the rendered look, 2026-11-27] | `[[cont]]` before the first row on the next page (compiler; test `TableAcrossPages`) |
-| A stray line break splitting a paragraph in two [*Five Months in Labrador* p0029, caught by the rendered look, 2026-11-27] | preflight `line-breaks` (observe); test `LineBreaks` |
-| A blank verso with show-through typed by the draft as a whole page of contents (made-up entries), kept by the corrections pass and the judge [*Five Months in Labrador* p0016, found by the spot-read, 2026-11-27] | `tess_compare.py` lists pages tesseract finds nearly empty (0 items on *Islam Lands*); test `test_empty_items` |
-| The corrections pass filled 12 blank plate versos with pictures it saw through the leaf (*Our Neighbourhood*, 2026-11-27; the length outliers showed it) | `corrections.py` does not replace a `[[blank]]`; `review.py` lists the proposal; test `test_corrections_keep_blank` |
-| Pictures typed mid-paragraph by the corrections pass or the draft (four books, by hand) | `tools/move_pictures.py` (run in stage 3); test `MovePictures` |
-| The compiler crashed (KeyError `leaf_end`) on a stray `[[caption]]` (a plate's credit line typed as a second caption) followed by the next page's `[[cont]]` [*Islam Lands*, 2026-11-26] | fixed; test `StrayCaptionThenCont`. Credit lines go in the one `[[caption]]`, after the caption and a full stop (as in *An Autumn Tour in Western Persia*) |
-| A part page with an epigraph (verse or a quotation under `# Part I` and its `[[subtitle]]`) compiled as a chapter, so the contents were flat [*The Burden of the Balkans*, 2026-11-29: caught by the rendered look] | compiler (a part when a chapter follows); test `test_part_with_epigraph` |
-| A word split at a page break inside italics or small capitals (“<i>Sun-</i>” \| “<i>day</i>”) shown as “Sun- day” (*Recollections of Four Years in Venezuela*, *Casuals in the Caucasus*, *A Visit to India, China, and Japan*; 38 places in 33 published books) | compiler `hyphen_outside` (review after 231 books); test `ItalicHyphenJoin`. A compound still needs `keep_hyphens` |
-| A `compile` waiver passed preflight, but test `Books` failed once the book was merged and stopped the deploy of the site; the cause was two footnote tables set as body text (preflight `note-tail`, read and not acted on) [*Brown Men and Women* v1, 2026-11-22] | `publish.py` refuses compile warnings other than hyphen joins; test `test_publish_refuses_compile_warnings`. A table in a footnote is made one line of its note |
+lesson a script can check goes into `tools/preflight.py` or a test instead, and is listed in `checks.md`;
+otherwise one or two lines under the right trigger; when a section passes ~12 items, merge or delete.
 
 ## Always
 
@@ -422,7 +361,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 - A subagent that found its tesseract calls slow ran `pkill tesseract`, killing another subagent's crops (2026-12-14, Herbert and Taylor spot-reads at once); that one re-ran them. Put “never kill processes you did not start” in every brief that runs tesseract alongside another agent.
 - Never `git stash` while a subagent is writing a file in the repo (Drive `setid`, a spot-read): the stash took four part ids and the subagent's later writes went to the reverted file; merged by hand (2026-12-03). Commit with `git add` instead.
-- CI (`pages.yml`) installs only Pillow before the tests: a test that needs another package must add it there (a test importing `crop_image` broke the deploy on 2026-11-19).
+- CI (`pages.yml` and `checks.yml`) installs only Pillow before the tests: a test that needs another package must add it to both (a test importing `crop_image` broke the deploy on 2026-11-19).
 - `sleep` in a foreground command is blocked: run long commands in the background and do other work meanwhile.
 - `publish.py` runs preflight again: `export EPUBCHECK_JAR=…` in the same command, or it fails on epubcheck.
 - `tools/setup_env.sh` first (it switches apt to https mirrors: plain-http mirrors hang behind the session proxy). It
