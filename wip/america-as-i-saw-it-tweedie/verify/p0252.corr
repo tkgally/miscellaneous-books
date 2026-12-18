@@ -1,0 +1,3 @@
+{"find": "but ‘I am <i>Joseph</i>.’ Very", "replace": "but ‘I am <i>Joseph.</i>’ Very"}
+{"find": "gentle—‘I am <i>Joseph</i>.’", "replace": "gentle—‘I am <i>Joseph.</i>’"}
+{"find": "<i>Joseph</i>, your brother", "replace": "<i>Joseph,</i> your brother"}

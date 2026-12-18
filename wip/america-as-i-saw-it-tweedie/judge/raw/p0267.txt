@@ -1,0 +1,2 @@
+{"n": 1, "is": "A", "print": "magnificent\n\n[[image: a man in a bowler hat reading a newspaper in a raised chair while a bootblack shines his boots]]\n[[caption]] An American Boot-Shine.\n\n[[cont]]stores.", "sure": "high"}
+{"n": 2, "is": "A", "print": "imagine that", "sure": "high"}

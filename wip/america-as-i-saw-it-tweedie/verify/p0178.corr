@@ -1,0 +1,12 @@
+{"find": "Admirals Sampson", "replace": "Admirals Sampson"}
+{"find": "see Admiral Dewey", "replace": "see Admiral Dewey"}
+
+Wait — I need to be precise. The draft has "Admiral Dewey" already, and the image has "Admiral Dewey". Only the following correction applies:
+
+{"find": "Paul Jones across", "replace": "Paul Jones across"}
+
+Cleaner final list:
+
+{"find": "It recalls the memories", "replace": "It recalls the memories"}
+
+NONE

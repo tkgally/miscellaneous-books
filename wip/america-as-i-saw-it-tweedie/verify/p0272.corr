@@ -1,0 +1,6 @@
+{"find": "Mackee", "replace": "Mackee"}
+{"find": "Gilderdersleeve", "replace": "Gilderdersleeve"}
+
+Checking the draft against the image: "Mackee" and "Gilderdersleeve" both match the print, so those two lines change nothing. The only real difference is the semicolon spacing, which the rules treat as spacing. So the draft is correct.
+
+NONE

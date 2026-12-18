@@ -1,0 +1,495 @@
+{
+ "p0010": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>Mrs.</sc> Alec-Tweedie",
+   "replace": "<sc>Mrs.</sc> ALEC-TWEEDIE",
+   "draft": ">Mrs.</sc> Alec-Tweedie",
+   "verified": ">Mrs.</sc> ALEC-TWEEDIE",
+   "context": "e wrap, beside a table with a bowl of flowers]] ⏎ [[caption]] <sc>Mrs.</sc> Alec-Tweedie ⏎ [[caption]] From a painting by <sc>Percy Anderson</sc> ⏎ "
+  }
+ ],
+ "p0013": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] BY",
+   "replace": "[[center]] <sc>by</sc>",
+   "draft": "[[center]] BY",
+   "verified": "[[center]] <sc>by</sc>",
+   "context": "A AS I SAW IT ⏎  ⏎ [[center]] OR ⏎  ⏎ [[center]] AMERICA REVISITED ⏎  ⏎ [[center]] BY ⏎  ⏎ [[center]] MRS. ALEC-TWEEDIE ⏎  ⏎ [[center]] <sc>author of “me"
+  }
+ ],
+ "p0019": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>preface</sc>",
+   "replace": "Preface",
+   "draft": "<sc>preface</sc>",
+   "verified": "Preface",
+   "context": "[[page ix]] ⏎  ⏎ # Contents. ⏎  ⏎ [[center]] <sc>preface</sc> <pref>v</pref> ⏎  ⏎ [[center]] Chapter I. ⏎  ⏎ [[center]] <sc>noisy"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "<sc>noisy new york</sc>",
+   "replace": "Noisy New York",
+   "draft": "<sc>noisy new york</sc>",
+   "verified": "Noisy New York",
+   "context": "] Preface <pref>v</pref> ⏎  ⏎ [[center]] Chapter I. ⏎  ⏎ [[center]] <sc>noisy new york</sc> <pref>1</pref> ⏎  ⏎ [[center]] Chapter II. ⏎  ⏎ [[center]] <sc>wher"
+  },
+  {
+   "n": 3,
+   "kind": "words",
+   "find": "<sc>where are the men? (cultured chicago)</sc>",
+   "replace": "Where are the Men? (Cultured Chicago)",
+   "draft": "<sc>where are the men? (cultured chicago)</sc>",
+   "verified": "Where are the Men? (Cultured Chicago)",
+   "context": "New York <pref>1</pref> ⏎  ⏎ [[center]] Chapter II. ⏎  ⏎ [[center]] <sc>where are the men? (cultured chicago)</sc> <pref>27</pref> ⏎  ⏎ [[center]] Chapter III. ⏎  ⏎ [[center]] <sc>ou"
+  },
+  {
+   "n": 4,
+   "kind": "words",
+   "find": "<sc>our american sisters</sc>",
+   "replace": "Our American Sisters",
+   "draft": "<sc>our american sisters</sc>",
+   "verified": "Our American Sisters",
+   "context": "icago) <pref>27</pref> ⏎  ⏎ [[center]] Chapter III. ⏎  ⏎ [[center]] <sc>our american sisters</sc> <pref>51</pref> ⏎  ⏎ [[center]] Chapter IV. ⏎  ⏎ [[center]] <sc>dis"
+  },
+  {
+   "n": 5,
+   "kind": "words",
+   "find": "<sc>disappearing home-life</sc>",
+   "replace": "Disappearing Home-Life",
+   "draft": "<sc>disappearing home-life</sc>",
+   "verified": "Disappearing Home-Life",
+   "context": "Sisters <pref>51</pref> ⏎  ⏎ [[center]] Chapter IV. ⏎  ⏎ [[center]] <sc>disappearing home-life</sc> <pref>75</pref> ⏎  ⏎ [[center]] Chapter V. ⏎  ⏎ [[center]] <sc>club"
+  },
+  {
+   "n": 6,
+   "kind": "words",
+   "find": "<sc>clubland and chatter</sc>",
+   "replace": "Clubland and Chatter",
+   "draft": "<sc>clubland and chatter</sc>",
+   "verified": "Clubland and Chatter",
+   "context": "ome-Life <pref>75</pref> ⏎  ⏎ [[center]] Chapter V. ⏎  ⏎ [[center]] <sc>clubland and chatter</sc> <pref>89</pref> ⏎  ⏎ [[center]] Chapter VI. ⏎  ⏎ [[center]] <sc>ent"
+  },
+  {
+   "n": 7,
+   "kind": "words",
+   "find": "<sc>entertaining in the dark</sc>",
+   "replace": "Entertaining in the Dark",
+   "draft": "<sc>entertaining in the dark</sc>",
+   "verified": "Entertaining in the Dark",
+   "context": "Chatter <pref>89</pref> ⏎  ⏎ [[center]] Chapter VI. ⏎  ⏎ [[center]] <sc>entertaining in the dark</sc> <pref>101</pref> ⏎  ⏎ [[center]] Chapter VII. ⏎  ⏎ [[center]] <sc>s"
+  },
+  {
+   "n": 8,
+   "kind": "words",
+   "find": "<sc>scramble for knowledge</sc>",
+   "replace": "Scramble for Knowledge",
+   "draft": "<sc>scramble for knowledge</sc>",
+   "verified": "Scramble for Knowledge",
+   "context": " Dark <pref>101</pref> ⏎  ⏎ [[center]] Chapter VII. ⏎  ⏎ [[center]] <sc>scramble for knowledge</sc> <pref>123</pref> ⏎  ⏎ [[center]] Chapter VIII. ⏎  ⏎ [[center]] <sc>"
+  },
+  {
+   "n": 9,
+   "kind": "words",
+   "find": "<sc>three elections and some reflections</sc>",
+   "replace": "Three Elections and Some Reflections",
+   "draft": "<sc>three elections and some reflections</sc>",
+   "verified": "Three Elections and Some Reflections",
+   "context": "edge <pref>123</pref> ⏎  ⏎ [[center]] Chapter VIII. ⏎  ⏎ [[center]] <sc>three elections and some reflections</sc> <pref>145</pref> ⏎  ⏎ [[center]] Chapter IX. ⏎  ⏎ [[center]] <sc>wh"
+  },
+  {
+   "n": 10,
+   "kind": "words",
+   "find": "<sc>what is an american?</sc>",
+   "replace": "What is an American?",
+   "draft": "<sc>what is an american?</sc>",
+   "verified": "What is an American?",
+   "context": "ctions <pref>145</pref> ⏎  ⏎ [[center]] Chapter IX. ⏎  ⏎ [[center]] <sc>what is an american?</sc> <pref>165</pref> ⏎  ⏎ [[center]] Chapter X. ⏎  ⏎ [[center]] <sc>the"
+  },
+  {
+   "n": 11,
+   "kind": "words",
+   "find": "<sc>the land of assimilation (amusements)</sc>",
+   "replace": "The Land of Assimilation (Amusements)",
+   "draft": "<sc>the land of assimilation (amusements)</sc>",
+   "verified": "The Land of Assimilation (Amusements)",
+   "context": "erican? <pref>165</pref> ⏎  ⏎ [[center]] Chapter X. ⏎  ⏎ [[center]] <sc>the land of assimilation (amusements)</sc> <pref>200</pref> ⏎  ⏎ [[center]] Chapter XI. ⏎  ⏎ [[center]] <sc>tr"
+  },
+  {
+   "n": 12,
+   "kind": "words",
+   "find": "<sc>transportation</sc>",
+   "replace": "Transportation",
+   "draft": "<sc>transportation</sc>",
+   "verified": "Transportation",
+   "context": "ments) <pref>200</pref> ⏎  ⏎ [[center]] Chapter XI. ⏎  ⏎ [[center]] <sc>transportation</sc> <pref>218</pref> ⏎  ⏎ [[center]] Chapter XII. ⏎  ⏎ [[center]] <sc>a"
+  },
+  {
+   "n": 13,
+   "kind": "words",
+   "find": "<sc>an english woman’s first night on an american sleeping-car</sc>",
+   "replace": "An English Woman’s First Night on an American Sleeping-Car",
+   "draft": "<sc>an english woman’s first night on an american sleeping-car</sc>",
+   "verified": "An English Woman’s First Night on an American Sleeping-Car",
+   "context": "ation <pref>218</pref> ⏎  ⏎ [[center]] Chapter XII. ⏎  ⏎ [[center]] <sc>an english woman’s first night on an american sleeping-car</sc> <pref>235</pref> ⏎  ⏎ [[center]] Chapter XIII. ⏎  ⏎ [[center]] <sc>"
+  },
+  {
+   "n": 14,
+   "kind": "words",
+   "find": "<sc>the other america (busy boston)</sc>",
+   "replace": "The Other America (Busy Boston)",
+   "draft": "<sc>the other america (busy boston)</sc>",
+   "verified": "The Other America (Busy Boston)",
+   "context": "-Car <pref>235</pref> ⏎  ⏎ [[center]] Chapter XIII. ⏎  ⏎ [[center]] <sc>the other america (busy boston)</sc> <pref>247</pref> ⏎  ⏎ [[center]] Chapter XIV. ⏎  ⏎ [[center]] <sc>a"
+  },
+  {
+   "n": 15,
+   "kind": "words",
+   "find": "<sc>ambassador reid and eugenics</sc>",
+   "replace": "Ambassador Reid and Eugenics",
+   "draft": "<sc>ambassador reid and eugenics</sc>",
+   "verified": "Ambassador Reid and Eugenics",
+   "context": "ston) <pref>247</pref> ⏎  ⏎ [[center]] Chapter XIV. ⏎  ⏎ [[center]] <sc>ambassador reid and eugenics</sc> <pref>263</pref> ⏎  ⏎ [[center]] Chapter XV. ⏎  ⏎ [[center]] <sc>ma"
+  },
+  {
+   "n": 16,
+   "kind": "words",
+   "find": "<sc>manners and customs</sc>",
+   "replace": "Manners and Customs",
+   "draft": "<sc>manners and customs</sc>",
+   "verified": "Manners and Customs",
+   "context": "genics <pref>263</pref> ⏎  ⏎ [[center]] Chapter XV. ⏎  ⏎ [[center]] <sc>manners and customs</sc> <pref>275</pref> ⏎ "
+  }
+ ],
+ "p0020": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "NIAGARA UP TO DATE",
+   "replace": "Niagara Up to Date",
+   "draft": "NIAGARA UP TO DATE",
+   "verified": "Niagara Up to Date",
+   "context": "[[page x]] ⏎  ⏎ [[center]] Chapter XVI. ⏎  ⏎ [[center]] NIAGARA UP TO DATE <pref>287</pref> ⏎  ⏎ [[center]] Chapter XVII. ⏎  ⏎ [[center]] A MI"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "A MISSISSIPPI NIGGER CAKE-WALK",
+   "replace": "A Mississippi Nigger Cake-Walk",
+   "draft": "A MISSISSIPPI NIGGER CAKE-WALK",
+   "verified": "A Mississippi Nigger Cake-Walk",
+   "context": "Date <pref>287</pref> ⏎  ⏎ [[center]] Chapter XVII. ⏎  ⏎ [[center]] A MISSISSIPPI NIGGER CAKE-WALK <pref>295</pref> ⏎  ⏎ [[center]] Chapter XVIII. ⏎  ⏎ [[center]] PRA"
+  },
+  {
+   "n": 3,
+   "kind": "words",
+   "find": "PRAIRIE PEEPS",
+   "replace": "Prairie Peeps",
+   "draft": "PRAIRIE PEEPS",
+   "verified": "Prairie Peeps",
+   "context": "alk <pref>295</pref> ⏎  ⏎ [[center]] Chapter XVIII. ⏎  ⏎ [[center]] PRAIRIE PEEPS <pref>313</pref> ⏎  ⏎ [[center]] Chapter XIX. ⏎  ⏎ [[center]] WONDE"
+  },
+  {
+   "n": 4,
+   "kind": "words",
+   "find": "WONDERFUL WASHINGTON",
+   "replace": "Wonderful Washington",
+   "draft": "WONDERFUL WASHINGTON",
+   "verified": "Wonderful Washington",
+   "context": "Peeps <pref>313</pref> ⏎  ⏎ [[center]] Chapter XIX. ⏎  ⏎ [[center]] WONDERFUL WASHINGTON <pref>330</pref> ⏎  ⏎ [[center]] Chapter XX. ⏎  ⏎ [[center]] HETERO"
+  },
+  {
+   "n": 5,
+   "kind": "words",
+   "find": "HETEROGENEOUS",
+   "replace": "Heterogeneous",
+   "draft": "HETEROGENEOUS",
+   "verified": "Heterogeneous",
+   "context": "ington <pref>330</pref> ⏎  ⏎ [[center]] Chapter XX. ⏎  ⏎ [[center]] HETEROGENEOUS <pref>353</pref> ⏎  ⏎ [[center]] Chapter XXI. ⏎  ⏎ [[center]] CHRIS"
+  },
+  {
+   "n": 6,
+   "kind": "words",
+   "find": "CHRISTMAS AND EDISON",
+   "replace": "Christmas and Edison",
+   "draft": "CHRISTMAS AND EDISON",
+   "verified": "Christmas and Edison",
+   "context": "neous <pref>353</pref> ⏎  ⏎ [[center]] Chapter XXI. ⏎  ⏎ [[center]] CHRISTMAS AND EDISON <pref>365</pref> ⏎  ⏎ [[center]] Chapter XXII. ⏎  ⏎ [[center]] WHAT"
+  },
+  {
+   "n": 7,
+   "kind": "words",
+   "find": "WHAT IS IT ALL ABOUT?",
+   "replace": "What is it all About?",
+   "draft": "WHAT IS IT ALL ABOUT?",
+   "verified": "What is it all About?",
+   "context": "ison <pref>365</pref> ⏎  ⏎ [[center]] Chapter XXII. ⏎  ⏎ [[center]] WHAT IS IT ALL ABOUT? <pref>383</pref> ⏎ "
+  }
+ ],
+ "p0025": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page 1]]",
+   "replace": "[[page ?]]",
+   "draft": "[[page 1]]",
+   "verified": "[[page ?]]",
+   "context": "[[page 1]] ⏎ # America as I Saw It ⏎  ⏎ # Chapter I ⏎  ⏎ [[subtitle]] Noisy New "
+  }
+ ],
+ "p0039": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]",
+   "replace": "[[page 101]]",
+   "draft": "[[page ?]]",
+   "verified": "[[page 101]]",
+   "context": "[[page ?]] ⏎ [[image: Photograph of a man painting the suspender cables "
+  }
+ ],
+ "p0077": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]",
+   "replace": "[[page 42]]",
+   "draft": "[[page ?]]",
+   "verified": "[[page 42]]",
+   "context": "[[page ?]] ⏎ [[image: Street scene of Randolph Street, Chicago, with tal"
+  }
+ ],
+ "p0120": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "hearths ot Britain",
+   "replace": "hearths of Britain",
+   "draft": "hearths ot Britain",
+   "verified": "hearths of Britain",
+   "context": "hat; so those delightfully convivial hours round the family hearths ot Britain are not so well known on the Western continent, where only "
+  }
+ ],
+ "p0152": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "\n[[caption]] Menu of a New York Hotel",
+   "replace": "",
+   "draft": "\n[[caption]] Menu of a New York Hotel",
+   "verified": "",
+   "context": "s, crab meats, frogs' legs, entrées and roasts with prices]] ⏎ [[caption]] Menu of a New York Hotel ⏎ "
+  }
+ ],
+ "p0171": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "found peace....”",
+   "replace": "found peace...”",
+   "draft": "und peace....”",
+   "verified": "und peace...”",
+   "context": "that they, too, turned to America. They founded Boston, and found peace....” ⏎ </blockquote> ⏎  ⏎ [[break]] ⏎  ⏎ But that American history book do"
+  }
+ ],
+ "p0185": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]",
+   "replace": "[[page 148]]",
+   "draft": "[[page ?]]",
+   "verified": "[[page 148]]",
+   "context": "[[page ?]] ⏎ [[image: Pen-and-ink portrait of President McKinley, head a"
+  }
+ ],
+ "p0205": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]",
+   "replace": "[[page 166]]",
+   "draft": "[[page ?]]",
+   "verified": "[[page 166]]",
+   "context": "[[page ?]] ⏎ [[image: Ellis Island immigration station, a large towered "
+  }
+ ],
+ "p0215": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "in fact, at the rate",
+   "replace": "at the rate",
+   "draft": "in fact, at the rate",
+   "verified": "at the rate",
+   "context": "grating into the north-west of Canada in tens of thousands; in fact, at the rate of a hundred thousand a year. Scandinavians who went to the"
+  }
+ ],
+ "p0251": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "himselt",
+   "replace": "himself",
+   "draft": "himselt",
+   "verified": "himself",
+   "context": " the actors were, the finest of them all was the playwright himselt. ⏎  ⏎ “A cry of soft surprise, please, gentlemen; remember you "
+  }
+ ],
+ "p0267": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "magnificent stores.",
+   "replace": "magnificent\n\n[[image: a man in a bowler hat reading a newspaper in a raised chair while a bootblack shines his boots]]\n[[caption]] An American Boot-Shine.\n\n[[cont]]stores.",
+   "draft": "magnificent stores.",
+   "verified": "magnificent\n\n[[image: a man in a bowler hat reading a newspaper in a raised chair while a bootblack shines his boots]]\n[[caption]] An American Boot-Shine.\n\n[[cont]]stores.",
+   "context": "oroughfares, and they have more darkies than ever, and more magnificent stores. They still talk of us as “mighty slow,” and themselves as “"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "imagine that\n\n[[image: a man in a bowler hat reading a newspaper in a raised chair while a bootblack shines his boots]]\n[[caption]] An American Boot-Shine.",
+   "replace": "imagine that",
+   "draft": "imagine that\n\n[[image: a man in a bowler hat reading a newspaper in a raised chair while a bootblack shines his boots]]\n[[caption]] An American Boot-Shine.",
+   "verified": "imagine that",
+   "context": " day. They still think that we are very slow in London, and imagine that ⏎  ⏎ [[image: a man in a bowler hat reading a newspaper in a raised chair while a bootblack shines his boots]] ⏎ [[caption]] An American Boot-Shine. ⏎ "
+  }
+ ],
+ "p0317": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]",
+   "replace": "[[page 271]]",
+   "draft": "[[page ?]]",
+   "verified": "[[page 271]]",
+   "context": "[[page ?]] ⏎  ⏎ [[image: Cartoon in five panels of a wedding: the bride en"
+  }
+ ],
+ "p0341": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]",
+   "replace": "[[page 292]]",
+   "draft": "[[page ?]]",
+   "verified": "[[page 292]]",
+   "context": "[[page ?]] ⏎  ⏎ [[image: Photograph of Niagara Falls in summer, with spray"
+  }
+ ],
+ "p0365": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]",
+   "replace": "[[page 314]]",
+   "draft": "[[page ?]]",
+   "verified": "[[page 314]]",
+   "context": "[[page ?]] ⏎ [[image: Photograph looking down on the Hudson River, with "
+  }
+ ],
+ "p0391": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]",
+   "replace": "[[page 336]]",
+   "draft": "[[page ?]]",
+   "verified": "[[page 336]]",
+   "context": "[[page ?]] ⏎  ⏎ [[image: Portrait photograph of Theodore Roosevelt, half-l"
+  }
+ ],
+ "p0404": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[caption]] Sixty-Second Congress",
+   "replace": "[[caption]] Sixty-Second Congress\n[[caption]] Hon. James S. Sherman, <i>Vice President and President of the Senate.</i> ——, <i>President of the Senate pro tempore.</i> <sc>Charles G. Bennett</sc>, <i>Secretary.</i> <sc>Daniel M. Ransdell</sc>, <i>Sergeant at Arms.</i> <sc>Henry M. Rose</sc>, <i>Assistant Secretary.</i> <sc>Rev. Ulysses G. B. Pierce</sc>, <i>Chaplain.</i>",
+   "draft": "ond Congress",
+   "verified": "ond Congress\n[[caption]] Hon. James S. Sherman, <i>Vice President and President of the Senate.</i> ——, <i>President of the Senate pro tempore.</i> <sc>Charles G. Bennett</sc>, <i>Secretary.</i> <sc>Daniel M. Ransdell</sc>, <i>Sergeant at Arms.</i> <sc>Henry M. Rose</sc>, <i>Assistant Secretary.</i> <sc>Rev. Ulysses G. B. Pierce</sc>, <i>Chaplain.</i>",
+   "context": "the officers' seats]] ⏎ [[caption]] The United States Senate, ⏎ [[caption]] Sixty-Second Congress ⏎  ⏎ To my mind, and I was only a bird of passage, Mr. Elihu Ro"
+  }
+ ],
+ "p0405": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "In this House there are only",
+   "replace": "In this House\n\n[[image: Admission card to the reserved gallery of the United States Senate Chamber]]\n\n[[cont]]there are only",
+   "draft": "n this House there are on",
+   "verified": "n this House\n\n[[image: Admission card to the reserved gallery of the United States Senate Chamber]]\n\n[[cont]]there are on",
+   "context": "every man not only has a seat but a little desk.[[fnref 1]] In this House there are only four hundred and thirty-five members; in the Upper House (S"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "[[image: Facsimile of an admission card to the reserved gallery of the United States Senate Chamber, dated Washington, D.C., December 3, 1912, made out by hand to Mrs Alec Tweedie for the session, with an engraving of the Capitol, a flag and an eagle with shield, signed by the Vice President, J. S. Sherman, and countersigned]]\n\n",
+   "replace": "",
+   "draft": "[[image: Facsimile of an admission card to the reserved gallery of the United States Senate Chamber, dated Washington, D.C., December 3, 1912, made out by hand to Mrs Alec Tweedie for the session, with an engraving of the Capitol, a flag and an eagle with shield, signed by the Vice President, J. S. Sherman, and countersigned]]\n\n",
+   "verified": "",
+   "context": "ll to get a seat at the same time, and they have no desks. ⏎  ⏎ [[image: Facsimile of an admission card to the reserved gallery of the United States Senate Chamber, dated Washington, D.C., December 3, 1912, made out by hand to Mrs Alec Tweedie for the session, with an engraving of the Capitol, a flag and an eagle with shield, signed by the Vice President, J. S. Sherman, and countersigned]] ⏎  ⏎ [[fn 1]] Benches have now been substituted for the desks. ⏎ "
+  }
+ ],
+ "p0417": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]",
+   "replace": "[[page 356]]",
+   "draft": "[[page ?]]",
+   "verified": "[[page 356]]",
+   "context": "[[page ?]] ⏎ [[image: Photograph of the Metropolitan Museum of Art seen "
+  }
+ ],
+ "p0427": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]",
+   "replace": "[[page 364]]",
+   "draft": "[[page ?]]",
+   "verified": "[[page 364]]",
+   "context": "[[page ?]] ⏎ [[image: Photographic portrait of Thomas A. Edison seated i"
+  }
+ ],
+ "p0439": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]",
+   "replace": "[[page 374]]",
+   "draft": "[[page ?]]",
+   "verified": "[[page 374]]",
+   "context": "[[page ?]] ⏎ [[image: The Woolworth Building, a Gothic skyscraper tower,"
+  }
+ ],
+ "p0447": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]",
+   "replace": "[[page 380]]",
+   "draft": "[[page ?]]",
+   "verified": "[[page 380]]",
+   "context": "[[page ?]] ⏎ [[image: Photograph of St. Patrick's Cathedral, its twin sp"
+  }
+ ],
+ "p0456": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] <sc>hypersensitiveness is the american sin.</sc>",
+   "replace": "[[center]] HYPERSENSITIVENESS IS THE AMERICAN SIN.",
+   "draft": "[[center]] <sc>hypersensitiveness is the american sin.</sc>",
+   "verified": "[[center]] HYPERSENSITIVENESS IS THE AMERICAN SIN.",
+   "context": "ness of spirit, she will be more than ever convinced that— ⏎  ⏎ [[center]] <sc>hypersensitiveness is the american sin.</sc> ⏎ "
+  }
+ ]
+}

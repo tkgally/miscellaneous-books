@@ -1,0 +1,16 @@
+{"n": 1, "is": "A", "print": "PREFACE", "sure": "medium"}
+{"n": 2, "is": "B", "print": "NOISY NEW YORK", "sure": "medium"}
+{"n": 3, "is": "B", "print": "WHERE ARE THE MEN? (CULTURED CHICAGO)", "sure": "medium"}
+{"n": 4, "is": "B", "print": "OUR AMERICAN SISTERS", "sure": "medium"}
+{"n": 5, "is": "A", "print": "DISAPPEARING HOME-LIFE", "sure": "medium"}
+{"n": 6, "is": "B", "print": "CLUBLAND AND CHATTER", "sure": "medium"}
+{"n": 7, "is": "A", "print": "ENTERTAINING IN THE DARK", "sure": "medium"}
+{"n": 8, "is": "B", "print": "SCRAMBLE FOR KNOWLEDGE", "sure": "medium"}
+{"n": 9, "is": "B", "print": "THREE ELECTIONS AND SOME REFLECTIONS", "sure": "medium"}
+{"n": 10, "is": "B", "print": "WHAT IS AN AMERICAN?", "sure": "medium"}
+{"n": 11, "is": "A", "print": "THE LAND OF ASSIMILATION (AMUSEMENTS)", "sure": "medium"}
+{"n": 12, "is": "B", "print": "TRANSPORTATION", "sure": "medium"}
+{"n": 13, "is": "B", "print": "AN ENGLISH WOMAN’S FIRST NIGHT ON AN AMERICAN SLEEPING-CAR", "sure": "medium"}
+{"n": 14, "is": "B", "print": "THE OTHER AMERICA (BUSY BOSTON)", "sure": "medium"}
+{"n": 15, "is": "B", "print": "AMBASSADOR REID AND EUGENICS", "sure": "medium"}
+{"n": 16, "is": "A", "print": "MANNERS AND CUSTOMS", "sure": "medium"}

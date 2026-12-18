@@ -1,0 +1,5 @@
+{"find": "<sc>The London County Council</sc>", "replace": "<sc>The London County Council</sc>"}
+
+Correction: the heading's capitals need fixing.
+
+{"find": "[[fn para]] <sc>The London County Council</sc>", "replace": "[[fn para]] T<sc>he</sc> L<sc>ondon</sc> C<sc>ounty</sc> C<sc>ouncil</sc>"}

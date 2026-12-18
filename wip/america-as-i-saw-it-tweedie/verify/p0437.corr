@@ -1,0 +1,8 @@
+{"find": "work of Muybridge, Marey", "replace": "work of Muybridge, Marey"}
+{"find": "Dickson, Muybride, Marey", "replace": "Dickson, Muybride, Marey"}
+
+Wait — checking the image: "Muybridge" appears in the first mention, "Muybride" in the second. The draft has "Muybride, Marey, and others who" correctly, but also has "Dickson, Muybride". Both match the image. The other differences are:
+
+{"find": "progress but", "replace": "progress but"}
+
+NONE
