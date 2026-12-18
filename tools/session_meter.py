@@ -5,9 +5,9 @@
                               conversation has been summarized (compacted), start time and hours elapsed
   session_meter.py --row      the same as the first cells of a row for notes/sessions.md
 
-RESUME.md §"How long a session runs" says what to do with the numbers. Tom (2026-11-20): sessions run longer,
-several books where possible, up to a reasonable fraction of the context window; he sets the routine's interval
-from the clock time the sessions report.
+RESUME.md §3 "How long a session runs" says what to do with the numbers. A session takes one piece of work (Tom,
+2026-12-18); the meter is its backstop for a long book (checkpoint and close past 65% or after a summary) and gives
+the first cells of the session's row in notes/sessions.md, from which Tom sets a schedule's interval.
 
 Only Claude Code sessions have such a transcript; a session of another vendor's agent finds none and follows
 RESUME.md §3 "no meter" (or its own agent's measure of context, if it has one).
