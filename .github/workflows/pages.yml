@@ -26,6 +26,8 @@ jobs:
         run: tools/run_tests.sh
       - name: Build
         run: python3 tools/build_site.py --out _site
+      - name: The site loads nothing from outside
+        run: python3 tools/guard.py site _site
       # The EPUB and ODT files go to GitHub Releases (one per book; only changed files are uploaded) and are removed
       # from the site (Tom, 2026-11-23; tools/releases.py).
       - name: EPUB and ODT to GitHub Releases
