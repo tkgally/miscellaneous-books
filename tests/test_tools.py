@@ -3325,6 +3325,27 @@ class Llm(unittest.TestCase):
             self.assertEqual(rec["model"], "codex:gpt-x")
 
 
+class ScoreAgainstPublishedPages(unittest.TestCase):
+    """tools/score.py score with a published book's page files as the gold (notes/improvement.md "Benchmarks"):
+    until 2026-12-18 the gold was not normalized, and a draft identical in its words scored about 3.5% CER."""
+
+    def test_page_files_as_gold(self):
+        d = tempfile.mkdtemp(); self.addCleanup(shutil.rmtree, d)
+        gold, run = os.path.join(d, "gold"), os.path.join(d, "runs", "r1")
+        os.makedirs(gold); os.makedirs(run)
+        open(os.path.join(gold, "p0001.txt"), "w").write(
+            "[[page 12]]\n[[cont]]said <i>he</i>, \u201cin the [[corr tewn|town]]\u201d\n\nand so on.[[fnref 1]]\n\n[[fn 1]] A note.\n")
+        open(os.path.join(run, "p0001.txt"), "w").write(
+            "[[page 12]]\nsaid <i>he</i>, \"in the tewn\" and so on.[[fnref 1]]\n\n[[fn 1]] A note.\n")
+        out = subprocess.run([sys.executable, os.path.join(REPO, "tools", "score.py"), "score", "--runs",
+                              os.path.join(d, "runs"), "--gold", gold, "--lang", "en"],
+                             capture_output=True, text=True, check=True).stdout
+        row = next(l for l in out.splitlines() if l.startswith("r1"))
+        cer, sub, ins, dele = row.split()[3:7]
+        self.assertEqual((float(cer), sub, ins, dele), (0.0, "0", "0", "0"), out)
+        self.assertIn("100.0% 100.0%", row)              # italics compared against the gold's own
+
+
 class LlmPinnedAndServed(unittest.TestCase):
     """tools/llm.py and data/models.json (Tom, 2026-12-18, part A): claude roles pinned to exact IDs, an effort per
     role passed as --effort, and the model that actually served each call recorded and flagged when it differs."""

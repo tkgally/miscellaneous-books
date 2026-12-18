@@ -7,9 +7,14 @@
       (normalized text) and GOLD_DIR/contested.tsv listing every spot where the
       vote was not decisive, for manual adjudication against the page image.
 
-  score.py score --runs RUNS_DIR --gold GOLD_DIR --lang en|ja [--fixes FILE]
+  score.py score --runs RUNS_DIR --gold GOLD_DIR --lang en|ja [--fixes FILE] [--voters a,b]
       Print character error rate (CER) of every run against the gold text, plus
-      ruby (furigana) / italic recall+precision against the voters' majority.
+      ruby (furigana) / italic recall+precision against the voters' majority, or,
+      with no --voters, against the gold's own markup. The gold may be the
+      consensus above or a published book's page files (books/<slug>/pages/,
+      notes/improvement.md "Benchmarks"): it is normalized like the runs, and a
+      correction [[corr printed|corrected]] counts as the printed reading. --fixes
+      lines (page TAB old TAB new) apply to the normalized gold.
 
 Normalization strips page markup so that only the transcribed characters are
 compared: tags, [[markers]], heading #s; whitespace is collapsed (en) or removed
@@ -25,6 +30,7 @@ def read(p):
 
 def strip_markup(t, lang, keep_rt=False):
     t = re.sub(r"\[\[page [^\]]*\]\]", "", t)
+    t = re.sub(r"\[\[corr ([^|\]]*)\|[^\]]*\]\]", r"\1", t)     # a draft gives what is printed
     t = re.sub(r"\[\[image:[^\]]*\]\]", "", t)
     t = re.sub(r"\[\[fnref ([^\]]*)\]\]", "", t)
     t = re.sub(r"\[\[fn ([^\]]*)\]\]", r"\1 ", t)
@@ -212,8 +218,11 @@ def cmd_score(a):
             if line.strip() and not line.startswith("#"):
                 p, old, new = line.split("\t")
                 fixes.append((p, old, new))
-    gold = {os.path.basename(p): apply_fixes(read(p), fixes, os.path.basename(p))
-            for p in glob.glob(os.path.join(a.gold, "p*.txt"))}
+    gold_raw = {os.path.basename(p): read(p) for p in glob.glob(os.path.join(a.gold, "p*.txt"))}
+    # normalized like the runs (before 2026-12-18 the gold was taken as it stood: right for the consensus, which
+    # is written normalized, but published page files with their markup scored about 3.5% CER on pages without
+    # a single error)
+    gold = {pg: apply_fixes(normalize(t, a.lang), fixes, pg) for pg, t in gold_raw.items()}
     voters = a.voters.split(",") if a.voters else []
     # majority ruby / italic reference from voters
     ref_feat = {}
@@ -230,6 +239,10 @@ def cmd_score(a):
                 for k, c in collections.Counter(feats).items():
                     cnt[k] += 1  # presence vote
         ref_feat[pg] = [k for k, c in cnt.items() if n and c * 2 > n]
+        if not voters:                       # the gold's own italics (and ruby) are the reference
+            t = gold_raw[pg]
+            ref_feat[pg] = ([("r",) + x for x in rubies(t)] if a.lang == "ja" else []) + \
+                [("i", x) for x in italics(t)] + [("e", x) for x in emphs(t)]
     rows = []
     for run in sorted(os.listdir(a.runs)):
         d = os.path.join(a.runs, run)

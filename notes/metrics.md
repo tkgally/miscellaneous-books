@@ -35,6 +35,7 @@ pages, what was compared, result.
 
 | Date | Scan | What | Result |
 |---|---|---|---|
+| 2026-12-18 | 16 pages of the three published books, from their Drive caches: *Life and Letters* I p0060, p0104, p0250, p0375, p0393; II p0041, p0132, p0172, p0308, p0373; *Views A-foot* p0176, p0218, p0235, p0344, p0425, p0439 (seeded random choice among body pages over 1,200 characters: per book one with a footnote, two with italics, the rest plain) | **Effort calibration** (Tom, 2026-12-18, part A): the reader's draft (`ocr_model.py`, `prompts/transcribe.md`, whole page) at today's effort `medium` and one level lower, `low` (`--model reader@low`), both `claude-opus-5-5`, scored with `score.py score` against the published page files (27,037 characters after normalization) | **No reading error at either effort.** CER 0.018% each, all of it small-capital markup on dateline addresses (counted as a case difference): medium left out `<sc>` that the published text has on 2 pages (p0172, p0439); low added `<sc>` that it has not on 1 (p0308); italics recall and precision 100% for both. Cost per page $0.068 (medium) and $0.042 (low, 39% less); seconds per call 7.0 and 6.0; output tokens 12,400 and 10,913. Served model = asked for on all 32 calls. These are clean nineteenth-century pages on which even medium makes no error, so the sample cannot show a difference in accuracy; it shows only the saving. Total cost of the calibration $1.76 |
 
 ## Model selftests
 
