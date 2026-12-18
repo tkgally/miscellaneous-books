@@ -1,6 +1,6 @@
 [[page ix]]
 
-# Contents.
+# Contents
 
 [[center]] <sc>preface</sc> <pref>v</pref>
 

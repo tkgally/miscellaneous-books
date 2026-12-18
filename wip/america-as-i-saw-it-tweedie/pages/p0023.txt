@@ -42,7 +42,7 @@
 
 <sc>the niagara falls—winter</sc> <i>facing</i> <pref>288</pref>
 
-<sc>the niagara falls—summer</sc> ,, <pref>292</pref>
+<sc>the niagara falls—summer</sc> „ <pref>292</pref>
 
 <sc>americans the victims of souvenir hunting</sc> <pref>307</pref>
 

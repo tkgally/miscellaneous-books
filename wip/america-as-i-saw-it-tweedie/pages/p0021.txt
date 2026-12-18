@@ -8,7 +8,7 @@
 
 <sc>erecting a gigantic steel upright</sc> <i>facing</i> <pref>6</pref>
 
-<sc>brooklyn bridge</sc> ,, <pref>10</pref>
+<sc>brooklyn bridge</sc> „ <pref>10</pref>
 
 <sc>americans as we see them in their own plays</sc> <pref>15</pref>
 
@@ -26,7 +26,7 @@
 
 <sc>the financial district and curb market, new york</sc> <i>facing</i> <pref>34</pref>
 
-<sc>skyscrapers of steel and stone, chicago</sc> ,, <pref>42</pref>
+<sc>skyscrapers of steel and stone, chicago</sc> „ <pref>42</pref>
 
 <sc>what could she do with 300 dollars if she wanted to see america?</sc> <pref>49</pref>
 

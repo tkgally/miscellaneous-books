@@ -5,7 +5,6 @@ Every now and then the darkie porter came in to ask if I wanted anything. I let 
 
 And while Boston was making merry, fire was aflame. Fires are so constant and so important that they are reported daily in the Press, as below:
 
-<blockquote>
 [[center]] YESTERDAY’S FIRES
 | Box. | Time. A.M. | Loss |
 | 53 | 8:30—78 Essex street; M. J. Mirey | Slight |
@@ -18,7 +17,7 @@ And while Boston was making merry, fire was aflame. Fires are so constant and so
 | | A.M. | |
 | 336 | 1:15—28 Erie street, Dorchester; Samuel Kurlinsky | $500 |
 | 372 | 1:20—Given for the same fire. | |
-</blockquote>
+
 
 [[break]]
 

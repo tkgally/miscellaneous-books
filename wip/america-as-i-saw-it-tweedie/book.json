@@ -21,14 +21,20 @@
   "Travel",
   "United States"
  ],
- "summary": "",
+ "summary": [
+  "Mrs. Alec-Tweedie (Ethel Brilliana Tweedie, 1862–1940), an English writer of travel books, wrote this account of her third visit to the United States, made in the autumn and winter of 1912–1913, after earlier visits in 1900–1901 and 1904 on her way to Mexico. It is a book of impressions rather than a narrative of travel: its chapters deal with New York, Chicago, Boston, Niagara, and Washington, and with American women, home life, clubs, schools, elections, immigration, transport, manners, and amusements, comparing them throughout with England.",
+  "She saw the presidential election of 1912 and sat in the galleries of Congress in December, and she called on Thomas Edison at his works in the Christmas season. The book is illustrated with photographs, two portraits of the author, sixteen cartoons by W. K. Haselden from the Daily Mirror, and others from American newspapers. It uses some words for Black Americans that were common in her day and are offensive now."
+ ],
  "source": {
   "ia_identifier": "mrsamerica00tweerich",
   "contributor": "University of California Libraries",
   "hidden_leaves": []
  },
- "omitted_from_reading": "",
- "notes_on_text": [],
+ "omitted_from_reading": "The half-title, the list of the author’s other books, the printed contents, the list of illustrations, and the index are in the JSON only; so is the running title “America as I Saw It” above Chapter I. The frontispiece portrait is shown with the title page.",
+ "notes_on_text": [
+  "The two pages of a hotel menu (pp. 116–117) are shown as pictures, not typed out. Newspaper clippings and a restaurant card printed in the text are typed as text.",
+  "Chapter XXII is printed without its number, under its title alone; the printed contents numbers it."
+ ],
  "history": [
   {
    "version": 1,
@@ -36,5 +42,75 @@
    "note": "First publication."
   }
  ],
- "divisions": []
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0008",
+   "kind": "front",
+   "title": "By the Same Author"
+  },
+  {
+   "at": "p0013",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface"
+  },
+  {
+   "at": "p0019",
+   "kind": "contents",
+   "title": "Contents"
+  },
+  {
+   "at": "p0021",
+   "kind": "illustrations",
+   "title": "List of Illustrations"
+  },
+  {
+   "at": "p0025",
+   "kind": "front",
+   "title": "America as I Saw It",
+   "n": 1
+  },
+  {
+   "at": "p0457",
+   "kind": "index",
+   "title": "Index"
+  }
+ ],
+ "frontispiece": [
+  "p0010-1"
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0011",
+   "why": "tissue guard before the title page (not drafted)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0012",
+   "why": "tissue guard before the title page (not drafted)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0297",
+   "why": "tissue guard over the photogravure p0299 (not drafted)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0298",
+   "why": "tissue guard over the photogravure p0299 (not drafted)"
+  }
+ ],
+ "keep_hyphens": [
+  "p0143",
+  "p0210",
+  "p0246"
+ ]
 }

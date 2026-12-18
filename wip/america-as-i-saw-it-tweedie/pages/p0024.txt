@@ -2,7 +2,7 @@
 
 <sc>united states capitol, washington</sc> <i>facing</i> <pref>330</pref>
 
-<sc>president roosevelt</sc> ,, <pref>336</pref>
+<sc>president roosevelt</sc> „ <pref>336</pref>
 
 <sc>what an american candidate has to speak against.</sc> <pref>343</pref>
 
@@ -16,11 +16,11 @@
 
 <sc>grand staircase, library of congress, washington</sc> <i>facing</i> <pref>352</pref>
 
-<sc>metropolitan museum of art, new york</sc> ,, <pref>356</pref>
+<sc>metropolitan museum of art, new york</sc> „ <pref>356</pref>
 
-<sc>mr. thomas edison</sc> ,, <pref>364</pref>
+<sc>mr. thomas edison</sc> „ <pref>364</pref>
 
-<sc>fifty-five-stories-high house—woolworth building, new york</sc> ,, <pref>374</pref>
+<sc>fifty-five-stories-high house—woolworth building, new york</sc> „ <pref>374</pref>
 
 “<sc>all this talk of american hustle is froth</sc>” <pref>379</pref>
 
