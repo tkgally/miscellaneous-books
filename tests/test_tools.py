@@ -3325,6 +3325,51 @@ class Llm(unittest.TestCase):
             self.assertEqual(rec["model"], "codex:gpt-x")
 
 
+def _has_playwright():
+    if not shutil.which("node"):
+        return False
+    return subprocess.run(["node", "-e", "require('playwright')"], capture_output=True).returncode == 0
+
+
+class Look(unittest.TestCase):
+    """tools/look.py, the rendered look of notes/workflow.md §7 (skill `verify`, Tom 2026-12-18 part C)."""
+
+    def _site(self, pages):
+        d = tempfile.mkdtemp(); self.addCleanup(shutil.rmtree, d)
+        b = os.path.join(d, "books", "bk"); os.makedirs(b)
+        open(os.path.join(b, "index.html"), "w").write("<html><body><h1>Book</h1></body></html>")
+        for name, body in pages.items():
+            open(os.path.join(b, name), "w").write(f"<html><body>{body}</body></html>")
+        return d, b
+
+    def test_the_pages_chosen(self):
+        import look
+        pages = {f"{i:02d}.html": "<p>Text.</p>" for i in range(1, 13)}
+        pages["05.html"] = '<p>Text.</p><figure><img src="images/x.jpg"></figure>'
+        pages["07.html"] = '<p>Text.</p><section class="notes"><p>A note.</p></section>'
+        d, b = self._site(pages)
+        got = [(x["file"], x["why"]) for x in look.choose_pages(b)]
+        self.assertEqual(got, [("index.html", "book page"), ("01.html", "first"), ("02.html", "second"),
+                               ("05.html", "illustration"), ("07.html", "notes"), ("10.html", "late"),
+                               ("12.html", "last")])
+        d, b = self._site({"01.html": "<p>Only.</p>"})          # a short book: each page once
+        self.assertEqual([x["file"] for x in look.choose_pages(b)], ["index.html", "01.html"])
+
+    @unittest.skipUnless(_has_playwright(), "needs node with Playwright (the cloud container has both)")
+    def test_problems_seen_in_the_browser(self):
+        import look
+        d, b = self._site({"01.html": "<p>Fine.</p>",
+                           "02.html": '<figure><img src="images/missing.jpg"></figure><div style="width:3000px">wide</div>'})
+        out = os.path.join(d, "out")
+        recs = {(r["page"], r["width"]): r for r in look.look(d, "bk", out)}
+        self.assertEqual(recs[("01.html", 390)]["problems"], [])
+        narrow = " ".join(recs[("02.html", 390)]["problems"])
+        self.assertIn("picture not loaded: images/missing.jpg", narrow)
+        self.assertIn("wider than the window", narrow)
+        self.assertTrue(os.path.exists(os.path.join(out, "02-1280.png")))
+        self.assertTrue(os.path.exists(os.path.join(out, "look.json")))
+
+
 class ScoreAgainstPublishedPages(unittest.TestCase):
     """tools/score.py score with a published book's page files as the gold (notes/improvement.md "Benchmarks"):
     until 2026-12-18 the gold was not normalized, and a draft identical in its words scored about 3.5% CER."""
@@ -3501,6 +3546,24 @@ class Guard(unittest.TestCase):
         self.assertIn("new (version 1, new)", got[0])
         self.assertNotIn("old (", got[0])
         self.assertIn("tools/preflight.py", got[0])
+
+
+class SkillLinks(unittest.TestCase):
+    """The skills have one home, .agents/skills/ (any vendor's agent reads them); .claude/skills/ holds only links to
+    them, because Claude Code loads skills from there (Tom, 2026-12-18, part C). A link left behind by a renamed
+    skill, or a second copy that drifts, would go unnoticed: Claude Code says nothing about a skill it cannot load."""
+
+    def test_every_skill_linked_once(self):
+        home, links = os.path.join(REPO, ".agents", "skills"), os.path.join(REPO, ".claude", "skills")
+        skills = sorted(n for n in os.listdir(home) if os.path.isfile(os.path.join(home, n, "SKILL.md")))
+        self.assertIn("verify", skills)
+        self.assertEqual(sorted(os.listdir(links)), skills)
+        for n in skills:
+            link = os.path.join(links, n)
+            self.assertTrue(os.path.islink(link), f".claude/skills/{n}: a link, not a copy")
+            self.assertEqual(os.readlink(link), f"../../.agents/skills/{n}")
+            text = open(os.path.join(link, "SKILL.md"), encoding="utf-8").read()
+            self.assertRegex(text, rf"^---\nname: {re.escape(n)}\ndescription: .+\n---\n")
 
 
 class RepoFiles(unittest.TestCase):

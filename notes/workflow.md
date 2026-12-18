@@ -315,7 +315,8 @@ python3 $R/tools/quality_audit.py report $C --final                   # once eve
   `look` list once: a real item there is fixed like any other. `leaves` is enforced: a refused draft page is never
   published. Leaves IA hides (`source.hidden_leaves`) do not count; any other leaf left out on purpose (an IA
   card) gets a waiver in `book.json` saying what it is, and a line in the log's page map.
-- **Rendered look** (browser screenshots of `$S/site`, e.g. Playwright): the book page, the first chapter, one with
+- **Rendered look** (skill `verify`; `tools/look.py $S/site <slug> --out $S/look` takes the screenshots in the
+  container's Chromium and lists pictures not loaded, failed requests and pages wider than the window): the book page, the first chapter, one with
   illustrations and notes, a late one; narrow and wide. For a volume of a series, built with the other volume
   (`--bookdir` once for each, or after the first is published), check the "Volumes" row links. Open the EPUB's
   chapters the same way if anything in the web pages looked wrong. Layout only: screenshots prove nothing about the

@@ -69,7 +69,7 @@ candidates: read them). Published after 1930: `public_domain_note` with Tom's co
 
 ## Verify and publish
 
-`preflight.py` PASS → browser look at the built pages → the re-transcription check (`quality_audit.py`, workflow §7:
+`preflight.py` PASS → the rendered look (skill `verify`) → the re-transcription check (`quality_audit.py`, workflow §7:
 start its `read` early, in the background), every spot confirmed on a crop, every error fixed, record in `book.json` → all of workflow §8 (`publish.py`, log, metrics, what was learned, merge, the live page).
 A preflight item that is the check's mistake, not the book's: `notes/workflow.md` §"When a check is wrong"
 (waive one item; for a kind of book, leave the book ready, fix the check with a test, and the next session

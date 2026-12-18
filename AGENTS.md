@@ -13,8 +13,9 @@ step says what to do instead.
 
 - **A session starts from `RESUME.md`**: what to read, which work comes first, how long to go on, how to close.
 - `notes/README.md` is the index of the notes, which are the project’s memory. `notes/workflow.md` is the pipeline,
-  stage by stage, with its commands. `.agents/skills/digitize-book` and `.agents/skills/add-request` are the two
-  main jobs, written as plain instructions.
+  stage by stage, with its commands. `.agents/skills/` holds the skills, written as plain instructions:
+  `digitize-book` and `add-request`, the two main jobs, and `verify`, the rendered look before publishing.
+  `.claude/skills/` only links to them (Claude Code loads skills from there): edit the originals.
 - `python3 tools/ledger.py` prints Tom’s requests, the state of every book, and what is due.
 - `tools/check.sh` runs the tests and the guard on the change (about ten seconds). Run it after any edit under
   `tools/` and before every push. The same script runs on every pull request, as the job `checks`.
