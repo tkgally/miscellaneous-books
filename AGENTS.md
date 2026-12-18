@@ -17,6 +17,8 @@ step says what to do instead.
   `digitize-book` and `add-request`, the two main jobs, and `verify`, the rendered look before publishing.
   `.claude/skills/` only links to them (Claude Code loads skills from there): edit the originals.
 - `python3 tools/ledger.py` prints Tom’s requests, the state of every book, and what is due.
+- `REVIEW.md`: what a reviewer looks for in a pull request that changes the tools, the tests, the workflows or
+  `.claude/`.
 - `tools/check.sh` runs the tests and the guard on the change (about ten seconds). Run it after any edit under
   `tools/` and before every push. The same script runs on every pull request, as the job `checks`.
 
