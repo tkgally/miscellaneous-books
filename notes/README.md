@@ -1,7 +1,7 @@
 # Notes — index
 
-The project's memory. Read `preferences.md`, `workflow.md` and `lessons.md` (“Always” and the matching triggers)
-every session; the others when the work needs them.
+The project's memory. `RESUME.md` §1 says which of these are read at the start of every session; the others are
+read when the work needs them.
 
 | File | What |
 |---|---|
@@ -11,7 +11,8 @@ every session; the others when the work needs them.
 | `style.md` | the text policy, editorial decisions, what goes in the reading editions, site text |
 | `page-markup.md` | the markup of the page files |
 | `book-json.md` | keys of `book.json` and `source.json`; the book-log template |
-| `lessons.md` | checklist of things that went wrong, keyed to what a book has |
+| `lessons.md` | checklist of things that went wrong, keyed to what a book has: “Always”, then the sections whose trigger matches the book |
+| `checks.md` | what went wrong once and a tool, a preflight check or a test now catches; read when a check's message needs explaining |
 | `quality.md` | how accurate the texts are: the check of each book before publishing, the periodic re-transcription audit, applying confirmed errors, the log |
 | `site.md` | the pages of the site, how the catalogue grows with the books, the carousel, Display settings, the reading bar |
 | `improvement.md` | how the method itself is reviewed and changed (a review every fifth published book) |

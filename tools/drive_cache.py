@@ -2,7 +2,7 @@
 """The Google Drive cache of a book's working files (page images, IA metadata, IA OCR text).
 
 Why: so that the Internet Archive is asked for a book's files once, and the repository holds no scans.
-Drive folder "Miscellaneous Books" (id in AGENTS.md) / one subfolder per book id.
+Drive folder "Miscellaneous Books" (id in notes/workflow.md §1) / one subfolder per book id.
 
   drive_cache.py pack PAGES_DIR OUT_DIR --source SOURCE.json [--extra FILE ...] [--append]
         Zips the page images (and extra small files) into independent parts of at most 3 MB each

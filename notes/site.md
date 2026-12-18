@@ -11,6 +11,9 @@ Served at https://www.gally.net/miscellaneous-books/ by Cloudflare (Worker `misc
 deployed by `.github/workflows/pages.yml` on every push to `main` (secrets `CLOUDFLARE_API_TOKEN` and
 `CLOUDFLARE_ACCOUNT_ID`; the gally.net Worker passes the path on: `preferences.md`). Live since 2026-12-17. Limits: at most 100,000
 files, none over 25 MiB (the workflow warns above 90,000 files and fails on a file over 25 MiB).
+Every pull request runs `.github/workflows/checks.yml` (job `checks`, about a minute, no secrets): `tools/check.sh`,
+a build of the site, and `tools/guard.py site` on the result. A pull request is merged only when it has passed
+(`RESUME.md` §5); the deploy runs the same guard on what it built before it uploads.
 
 ## Pages
 
