@@ -65,6 +65,7 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
 - `ocr_model.py --pages` takes leaf numbers (`7-355`), not names.
 - A plate whose picture is missing (blank in the scan) with only its caption as text: the caption lines on the plate leaf take in the paragraph continued on the next page (`[[cont]]` joins to the last block before it). Move them after that paragraph on the next text page and leave the plate leaf empty (*Winter Wanderings*, 2026-12-06: 18 plates; caught by the rendered look).
 - Tissue guards: the draft transcribes what shows through them (the whole title page; the frontispiece as an `[[image:]]` with its caption), so the text appears twice (*Sunny Australia*, 2026-11-23: seen as a length change on p0010). Empty those leaves to `[[page ?]]` and say so in `notes_on_text`; better, leave them out of `--pages` when the scan check names them.
+- Plates with a bracketed folio of the page they face at the foot (“336]”, *America as I Saw It*, 2026-12-18): the verifier and the judge typed it as `[[page 336]]` on four plates and the draft on ten; preflight `folios` lists them as repeats. Set every plate leaf `[[page ?]]` after the judge.
 - Captions printed in small capitals: drafts type some as `<sc>…</sc>` in lower case and the rest in upper and lower
   case; grep `[[caption]] <sc>` and make all upper and lower case (12 of 148 in *Via Rhodesia*).
 
