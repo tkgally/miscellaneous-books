@@ -13,6 +13,12 @@
    "date": "2026-12-17",
    "words": "Other books by Bayard Taylor, except the one already done elsewhere (A Visit to India, China, and Japan): his prose travel books, novels and stories, and essays and compilations (including works he edited); not his poetry or verse drama, not his Faust translation.",
    "status": "open"
+  },
+  {
+   "id": "r003",
+   "date": "2026-12-18",
+   "words": "Books from Tom's own Internet Archive bookmarks, rated by him on a rating page: 35 High and 82 Medium (the list, with his comment on each book, is data/requests/r003.csv; Do Not Add books left out). Per-book comments: Catlin, add both volumes; Macaulay's History of England and Brougham's Contributions to the Edinburgh Review, volume 1 only for the time being; The Literature of Roguery, use non-Google scans and include volume 2; Oxford English Prize Essays, include other volumes if available; London Assurance, add if a public-domain version is available; Mad (Fenn), The Mysteries of the Court of London and Pilkington's Memoirs, add only if all volumes are available. Other multivolume works: volume 1 of each series. Order: the High books first, ahead of the queued Bayard Taylor books; the Taylor books are Medium priority; then the Medium books.",
+   "status": "open"
   }
  ],
  "books": [
@@ -89,7 +95,8 @@
    "images": 478,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "Tom chose the revised one-volume edition (2026-12-17; 44 chapters, without T. Butler King's report). This California copy is that edition though IA dates it 1850: confirm on the title page and contents. Alternates: cu31924031248374 (1856), eldoradooradvent00taylrich (1859). Scan found by a search subagent; scan check not yet done."
+   "note": "Tom chose the revised one-volume edition (2026-12-17; 44 chapters, without T. Butler King's report). This California copy is that edition though IA dates it 1850: confirm on the title page and contents. Alternates: cu31924031248374 (1856), eldoradooradvent00taylrich (1859). Scan found by a search subagent; scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 5,
@@ -104,7 +111,8 @@
    "images": 570,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "Library of Congress copy, 'Tenth edition' (copyright 1854), same text as the first. Alternates: cu31924031270824 (1857, Cornell). Scan found by a search subagent; scan check not yet done."
+   "note": "Library of Congress copy, 'Tenth edition' (copyright 1854), same text as the first. Alternates: cu31924031270824 (1857, Cornell). Scan found by a search subagent; scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 6,
@@ -119,7 +127,8 @@
    "images": 476,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "Library of Congress, 600 ppi. Alternates: landsofsaracenor00tayl (UC 1856), cu31924031496882 (1857). Scan found by a search subagent; scan check not yet done."
+   "note": "Library of Congress, 600 ppi. Alternates: landsofsaracenor00tayl (UC 1856), cu31924031496882 (1857). Scan found by a search subagent; scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 7,
@@ -134,7 +143,8 @@
    "images": 454,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "IA dates it 1851; the title page reads 1858 (copyright 1857): the first edition. Alternates: northerntravelsu00tayl (BPL 1859; its metadata says pp. 424–429 are skipped), northerntravels00tayluoft (1869). Scan found by a search subagent; scan check not yet done."
+   "note": "IA dates it 1851; the title page reads 1858 (copyright 1857): the first edition. Alternates: northerntravelsu00tayl (BPL 1859; its metadata says pp. 424–429 are skipped), northerntravels00tayluoft (1869). Scan found by a search subagent; scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 8,
@@ -149,7 +159,8 @@
    "images": 458,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "Toronto. Alternate: travelsgreecerussia00taylrich. Scan found by a search subagent; scan check not yet done."
+   "note": "Toronto. Alternate: travelsgreecerussia00taylrich. Scan found by a search subagent; scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 9,
@@ -164,7 +175,8 @@
    "images": 528,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "First series, 1860 printing (copyright 1859). Alternates: cu31924031296340 (1864, Cornell). Not athomeabroadsket1859tayl, which is an 1889 Household edition. Scan found by a search subagent; scan check not yet done."
+   "note": "First series, 1860 printing (copyright 1859). Alternates: cu31924031296340 (1864, Cornell). Not athomeabroadsket1859tayl, which is an 1889 Household edition. Scan found by a search subagent; scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 10,
@@ -179,7 +191,8 @@
    "images": 530,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "Library of Congress. Alternates: athomeabroadsket00tayliala (UC), cu31924031215035 (Cornell). Scan found by a search subagent; scan check not yet done."
+   "note": "Library of Congress. Alternates: athomeabroadsket00tayliala (UC), cu31924031215035 (Cornell). Scan found by a search subagent; scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 11,
@@ -194,7 +207,8 @@
    "images": 210,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "Library of Congress, 650 ppi. Alternate: coloradosummertr00taylrich (UC). Scan found by a search subagent; scan check not yet done."
+   "note": "Library of Congress, 650 ppi. Alternate: coloradosummertr00taylrich (UC). Scan found by a search subagent; scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 12,
@@ -209,7 +223,8 @@
    "images": 488,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "Library of Congress. Alternate: bywaysofeurope00taylrich (UC). Scan found by a search subagent; scan check not yet done."
+   "note": "Library of Congress. Alternate: bywaysofeurope00taylrich (UC). Scan found by a search subagent; scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 13,
@@ -224,7 +239,8 @@
    "images": 294,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "Library of Congress, 600 ppi. Scan found by a search subagent; scan check not yet done."
+   "note": "Library of Congress, 600 ppi. Scan found by a search subagent; scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 14,
@@ -239,7 +255,8 @@
    "images": 478,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "Title page 1864 (preface dated August 1863). Alternate: cu31924022187771 (1864, Cornell). Scan found by a search subagent; scan check not yet done."
+   "note": "Title page 1864 (preface dated August 1863). Alternate: cu31924022187771 (1864, Cornell). Scan found by a search subagent; scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 15,
@@ -254,7 +271,8 @@
    "images": 532,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "Library of Congress. Alternate: godfreysfortune00taylrich (UC). Scan found by a search subagent; scan check not yet done."
+   "note": "Library of Congress. Alternate: godfreysfortune00taylrich (UC). Scan found by a search subagent; scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 16,
@@ -269,7 +287,8 @@
    "images": 448,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "Toronto. Alternate: storyofkennett00taylrich (UC). Scan found by a search subagent; scan check not yet done."
+   "note": "Toronto. Alternate: storyofkennett00taylrich (UC). Scan found by a search subagent; scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 17,
@@ -284,7 +303,8 @@
    "images": 388,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "California. Alternate: josephhisfriends00tayliala. Scan found by a search subagent; scan check not yet done."
+   "note": "California. Alternate: josephhisfriends00tayliala. Scan found by a search subagent; scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 18,
@@ -299,7 +319,8 @@
    "images": 362,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "California. Alternate: beautybeasttales00tayl (LoC). Scan found by a search subagent; scan check not yet done."
+   "note": "California. Alternate: beautybeasttales00tayl (LoC). Scan found by a search subagent; scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 19,
@@ -314,7 +335,8 @@
    "images": 316,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "Tom chose the enlarged edition (2026-12-17): seven pieces, with 'Studies of Animal Nature' and 'A Robber Region of Southern California'. Library of Congress copy of a 1912 printing. Scan found by a search subagent; scan check not yet done."
+   "note": "Tom chose the enlarged edition (2026-12-17): seven pieces, with 'Studies of Animal Nature' and 'A Robber Region of Southern California'. Library of Congress copy of a 1912 printing. Scan found by a search subagent; scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 20,
@@ -329,7 +351,8 @@
    "images": 444,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "California. Introduction by George H. Boker. Alternate: cu31924026129779 (Cornell). Scan found by a search subagent; scan check not yet done."
+   "note": "California. Introduction by George H. Boker. Alternate: cu31924026129779 (Cornell). Scan found by a search subagent; scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 21,
@@ -344,7 +367,8 @@
    "images": 408,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "Toronto. Alternate: criticalessaysli00taylrich (UC). Scan found by a search subagent; scan check not yet done."
+   "note": "Toronto. Alternate: criticalessaysli00taylrich (UC). Scan found by a search subagent; scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 22,
@@ -359,7 +383,8 @@
    "images": 988,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "UC. 1856 first edition (enlarged later editions 1860, 1869); a compilation prepared and arranged by Taylor. Queued at Tom's word (2026-12-17); scan check not yet done."
+   "note": "UC. 1856 first edition (enlarged later editions 1860, 1869); a compilation prepared and arranged by Taylor. Queued at Tom's word (2026-12-17); scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 23,
@@ -374,7 +399,8 @@
    "images": 680,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "UC. With George Ripley. Queued at Tom's word (2026-12-17); scan check not yet done."
+   "note": "UC. With George Ripley. Queued at Tom's word (2026-12-17); scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 24,
@@ -389,7 +415,8 @@
    "images": 396,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "Toronto. Illustrated Library of Travel; compiled and arranged by Taylor. Queued at Tom's word (2026-12-17); scan check not yet done."
+   "note": "Toronto. Illustrated Library of Travel; compiled and arranged by Taylor. Queued at Tom's word (2026-12-17); scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 25,
@@ -404,7 +431,8 @@
    "images": 376,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "LC. Illustrated Library of Travel; compiled and arranged by Taylor. Queued at Tom's word (2026-12-17); scan check not yet done."
+   "note": "LC. Illustrated Library of Travel; compiled and arranged by Taylor. Queued at Tom's word (2026-12-17); scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 26,
@@ -419,7 +447,8 @@
    "images": 414,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "LC. Illustrated Library of Travel; compiled and arranged by Taylor. Queued at Tom's word (2026-12-17); scan check not yet done."
+   "note": "LC. Illustrated Library of Travel; compiled and arranged by Taylor. Queued at Tom's word (2026-12-17); scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 27,
@@ -434,7 +463,8 @@
    "images": 446,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "LC. Illustrated Library of Travel; compiled and arranged by Taylor. Queued at Tom's word (2026-12-17); scan check not yet done."
+   "note": "LC. Illustrated Library of Travel; compiled and arranged by Taylor. Queued at Tom's word (2026-12-17); scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 28,
@@ -449,7 +479,8 @@
    "images": 480,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "Princeton Theological Seminary. Illustrated Library of Travel; 1873 first edition not on IA. Queued at Tom's word (2026-12-17); scan check not yet done."
+   "note": "Princeton Theological Seminary. Illustrated Library of Travel; 1873 first edition not on IA. Queued at Tom's word (2026-12-17); scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 29,
@@ -470,7 +501,8 @@
     "volume": 1,
     "volumes": 3,
     "title": "Picturesque Europe"
-   }
+   },
+   "priority": "medium"
   },
   {
    "order": 30,
@@ -491,7 +523,8 @@
     "volume": 2,
     "volumes": 3,
     "title": "Picturesque Europe"
-   }
+   },
+   "priority": "medium"
   },
   {
    "order": 31,
@@ -506,7 +539,8 @@
    "images": 642,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "LC. Queued at Tom's word (2026-12-17); scan check not yet done."
+   "note": "LC. Queued at Tom's word (2026-12-17); scan check not yet done.",
+   "priority": "medium"
   },
   {
    "order": 32,
@@ -521,7 +555,8 @@
    "images": 202,
    "status": "queued",
    "checked": "2026-12-17",
-   "note": "LC. Queued at Tom's word (2026-12-17); scan check not yet done."
+   "note": "LC. Queued at Tom's word (2026-12-17); scan check not yet done.",
+   "priority": "medium"
   }
  ]
 }
