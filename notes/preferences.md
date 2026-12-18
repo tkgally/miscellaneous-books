@@ -96,6 +96,10 @@ before it is acted on. Newest at the bottom of each section; questions waiting f
   after another, not in parallel; no schedule is created or changed by the session; (C) the skills made available
   under `.claude/skills/` without a second copy, plus a skill `verify` for the rendered look (`workflow.md` §7);
   (D) a `REVIEW.md` under 40 lines for pull requests that change tools, tests, workflows or `.claude/`.
+- **Effort of the model calls (Tom, 2026-12-18): keep `medium` for every role for now.** The calibration
+  (`metrics.md` §"Calibrations", 2026-12-18) found no reading error at medium or low on 16 clean pages, so it could
+  not show a difference in accuracy. Next step: a 12-page sample of a harder book (older or smaller type), reader
+  drafts at medium and low scored the same way (about $1–2), reported to Tom; he decides again from that.
 
 ## Standing decisions carried over at set-up (text and site)
 
