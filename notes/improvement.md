@@ -41,8 +41,9 @@ begun in the same step); a short one may share a session with other work. Read `
    groups of subjects, by language, author pages, the queue on its own page)? Add it (builder, test, `site.md`), or
    write in the review row why not yet. Look at the `subjects` of all books: the same thing called by one name.
 7. **Session length:** read `sessions.md`. What does a book cost in context and in hours; did any session get
-   summarized, end without closing, or meet another session; were books begun that had to be left half-way?
-   Change the table in `RESUME.md` §3 (and tell Tom if a scheduled session's interval no longer fits the hours).
+   summarized, end without closing, or find another still running; how many sessions did the long books take?
+   Tell Tom if the hours no longer fit a scheduled session's interval (one piece of work per session, `RESUME.md` §3:
+   the rule is his, and so is the schedule).
    Compare sessions run by different agents and vendors (the "agent/model" column): context per book, hours, errors.
 8. **Models** (`data/models.json`): are the roles still the best each vendor offers (model names change)? Did a
    book check or audit show one model's readings worse than another's? A change of model in a role is tried on a
@@ -54,10 +55,11 @@ begun in the same step); a short one may share a session with other work. Read `
 Benchmarks before changing models or pipeline: 12–16 pages of a published book whose text has been through
 the re-transcription check and errata (the best ground truth available), `tools/score.py`, results in `metrics.md`.
 
-- **A session may start a book up to 50% of the context** (`RESUME.md` §3; from the earlier work). At each review,
-  compare the re-transcription checks (errors per 1,000 words) and the errata of the books begun above 40% (the context
-  share after each book is in `sessions.md`) with the earlier ones; if they are worse, lower the thresholds of
-  `RESUME.md` §3 and tell Tom. Agents measure their context differently: note which measure each session used.
+- **One piece of work per session; checkpoint and close past 65% of the context or after a summary** (`RESUME.md`
+  §3; Tom, 2026-12-18). At each review, look at the context share at the close of the book sessions (`sessions.md`):
+  if ordinary books often reach the backstop, or books carried over several sessions have more errors in the
+  re-transcription check than the others, tell Tom. Agents measure their context differently: note which measure
+  each session used.
 
 ## Review log
 

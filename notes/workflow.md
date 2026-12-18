@@ -345,8 +345,8 @@ python3 $R/tools/quality_audit.py report $C --final                   # once eve
    noted in the book's log and made after this book is merged, in a pull request of its own: `tools/guard.py pr`
    fails a pull request that changes a check and publishes a book.
 4. Merge as RESUME.md §5 “Merging” says. When the deploy finishes, open the live book page once.
-5. `git fetch origin main && git merge --no-edit origin/main`, check the context measure (RESUME.md §3), and go on
-   to the next piece of work or close the session. Final message as RESUME.md §5.
+5. `git fetch origin main && git merge --no-edit origin/main`, write the context measure in the session’s row, and
+   close the session: one piece of work per session (RESUME.md §3). Final message as RESUME.md §5.
 
 ## New version of a published book
 
