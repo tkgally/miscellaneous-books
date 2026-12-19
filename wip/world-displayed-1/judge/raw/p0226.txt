@@ -1,0 +1,12 @@
+{"n": 1, "is": "B", "print": "who opprefed his tributaries, and caufed himfelf to be adored by his fubjects,", "sure": "high"}
+{"n": 2, "is": "A", "print": "obferving, that he did not wifh to engage Cortes in a quarrel with fuch a potent emperor, whofe power was irrefiftible.", "sure": "high"}
+{"n": 3, "is": "A", "print": "le he had juftice on his fide he fhould pay", "sure": "high"}
+{"n": 4, "is": "A", "print": "to Quiabiflan, where the injured and oppreffed fhould find him ready to redrefs their wrongs, and that in the mean time he might affure his", "sure": "high"}
+{"n": 5, "is": "B", "print": "In fhort, having continued the converfation for fome time, the Cacique took his leave highly fatisfied, while Cortes was equally pleafed at the profpect of ftrengthening his intereft by fuch a powerf", "sure": "high"}
+{"n": 6, "is": "A", "print": "and provifions, and to help to conduct the artillery. Thefe carriers", "sure": "high"}
+{"n": 7, "is": "A", "print": "five or fix leagues", "sure": "high"}
+{"n": 8, "is": "B", "print": "ile and pleafant, a part", "sure": "high"}
+{"n": 9, "is": "A", "print": "and the reft covered with trees. They ftaid all nig", "sure": "high"}
+{"n": 10, "is": "B", "print": "deferted, and the next morning arrived at Quiabiflan, a town ftrongly fituated upon a rock with the avenues to it narrow and fteep.", "sure": "high"}
+{"n": 11, "is": "B", "print": "naturally ftrong they entered it without oppofition, nor did they perceive any perfon till, coming to a fquare", "sure": "high"}
+{"n": 12, "is": "A", "print": "handfomely adorne", "sure": "high"}

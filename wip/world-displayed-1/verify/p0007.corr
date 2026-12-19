@@ -1,0 +1,10 @@
+{"find": "<i>Introduction.", "replace": "[[center]] <i>Introduction."}
+{"find": "<i>Columbus’s First", "replace": "[[center]] <i>Columbus’s First"}
+{"find": "<i>——Second", "replace": "[[center]] <i>——Second"}
+{"find": "<i>——Third", "replace": "[[center]] <i>——Third"}
+{"find": "<i>——Fourth", "replace": "[[center]] <i>——Fourth"}
+{"find": "<i>A Digression", "replace": "[[center]] <i>A Digression"}
+{"find": "<i>Discoveries by", "replace": "[[center]] <i>Discoveries by"}
+{"find": "<i>Conquest of Mexico", "replace": "[[center]] <i>Conquest of Mexico"}
+{"find": "<i>Discovery of Golden", "replace": "[[center]] <i>Discovery of Golden"}
+{"find": "<i>Conquest of Peru", "replace": "[[center]] <i>Conquest of Peru"}

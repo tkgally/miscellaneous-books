@@ -1,0 +1,3 @@
+{"find": "Voyages AND Travels,", "replace": "Voyages AND Travels,"}
+{"find": "WRITERS of all NATIONS;", "replace": "WRITERS of all NATIONS;"}
+{"find": "<i>FIRST AMERICAN EDITION,</i>", "replace": "<i>FIRST AMERICAN EDITION,</i>"}

@@ -7,7 +7,7 @@ Edition: the first American edition, “corrected & enlarged, in eight volumes�
 Simpson, 1795), as Tom's bookmark; vol. I runs from Johnson's introduction to the conquest of Peru.
 
 ## Status
-Stage reached: (a) done, draft committed; corrections pass running.   Next step: when it ends, `normalize.py $W/verify`, `review.py`, `judge.py` (workflow §3).
+Stage reached: (b) judge done, `pages/` made and judge spots settled on crops; re-transcription check `read` running.   Next step: structure pass (book.json divisions, contents), preflight lists, spot-read (workflow §4).
 Drive cache: folder 1zt46j019759eXYgD5O7pJApIpf5WcUIA, all 67 parts uploaded (subagent; `drive_cache.py todo`: 0 left).   Context used: 8% at start.
 
 ## Page map
@@ -26,10 +26,22 @@ Draft: leaves 4–522.
 - Authors as on the engraved title page: “Smart, Goldsmith, & Johnson” (the attributions are the publishers'; Johnson's
   share is the introduction).
 
+- Judge spots (all looked at on crops, 2026-12-20): p0226 was drafted with long s typed as f (12 spots; the judge sided with
+  the draft each time): the page taken from the corrections pass, which has none; no other page has such words (grep of
+  common long-s words). Printer's errors marked: Portuguse (p0022), Colombus (p0087), perfidous (p0296), receceived
+  (p0325, a line-end “re-” then “ceceived”), ventered (p0509), the heading “Chaper XVIII” for Chapter XVII (p0390). Kept as
+  printed (period or variant spellings): vengence, lightening, endevouring, “30 south latitude” (p0448).
+- Chapter openings are a large initial and small capitals: all made `X<sc>…</sc>` by script (the stages varied);
+  p0371 “A Ship” is printed in lower case after the initial and kept so.
+- The corrections pass centred every line of the printed contents (p0007): the draft's page kept.
+- Plate captions printed over two lines (“COLUMBUS / describing …”) are one caption line.
+
 ## Runs
 | Stage | Date | Model (role, backend:model) | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
 | draft | 2026-12-20 | reader, claude:claude-opus-5-5 (medium) | 519 (leaves 4–522) | 35.36 | no errors, no refusals, no 〓 |
+| corrections | 2026-12-20 | checker, claude:claude-sonnet-5-5 (medium) | 519 | 17.57 | 52 changes (38 words); no outliers |
+| judge | 2026-12-20 | reader, claude:claude-opus-5-5 | 40 spots / 28 pages | 1.16 | 30 draft, 9 verified, 1 by hand |
 | sample draft | 2026-12-20 | reader, claude:claude-opus-5-5 | 5 | 0.36 | pp. 1–2, 27, p0250–p0251; scratch only |
 
 ## Versions

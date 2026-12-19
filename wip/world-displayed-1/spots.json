@@ -1,0 +1,418 @@
+{
+ "p0009": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "NAVIGATION, like",
+   "replace": "N<sc>avigation</sc>, like",
+   "draft": "NAVIGATION, like",
+   "verified": "N<sc>avigation</sc>, like",
+   "context": "[[page ?]] ⏎  ⏎ # <i>Introduction.</i> ⏎  ⏎ NAVIGATION, like other arts, has been perfected by degrees. It is not easy t"
+  }
+ ],
+ "p0015": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[cont]]same,)",
+   "replace": "[[cont]]fame,)",
+   "draft": "[[cont]]same,)",
+   "verified": "[[cont]]fame,)",
+   "context": "[[page 7]] ⏎  ⏎ [[cont]]same,) brought away seventy captives and some commodities of the p"
+  }
+ ],
+ "p0022": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "The Portuguse uttered",
+   "replace": "The Portuguese uttered",
+   "draft": "The Portuguse uttered",
+   "verified": "The Portuguese uttered",
+   "context": "s an interview was appointed between Caramansa and Azambue. The Portuguse uttered by his interpreter a pompous speech, in which he made the N"
+  }
+ ],
+ "p0033": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "CHRISTOPHER COLUMBUS was",
+   "replace": "C<sc>hristopher Columbus</sc> was",
+   "draft": "CHRISTOPHER COLUMBUS was",
+   "verified": "C<sc>hristopher Columbus</sc> was",
+   "context": "h the Reception he met with from their Catholic Majesties. ⏎  ⏎ CHRISTOPHER COLUMBUS was born in the territory of Genoa, and being early taught navi"
+  }
+ ],
+ "p0087": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Christopher Colombus rejoiced",
+   "replace": "Christopher Columbus rejoiced",
+   "draft": "istopher Colombus rejoice",
+   "verified": "istopher Columbus rejoice",
+   "context": "le of Adelantado, or Lord Lieutenant of the Indies. ⏎  ⏎ Though Christopher Colombus rejoiced at having the company and assistance of his brother, he was"
+  }
+ ],
+ "p0123": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "COLUMBUS, having",
+   "replace": "C<sc>olumbus</sc>, having",
+   "draft": "COLUMBUS, having",
+   "verified": "C<sc>olumbus</sc>, having",
+   "context": "s <sc>dies</sc>. Some account of his Person and Character. ⏎  ⏎ COLUMBUS, having received his instructions, sailed from Cadiz with four smal"
+  }
+ ],
+ "p0174": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "THOUGH the governments",
+   "replace": "T<sc>hough</sc> the governments",
+   "draft": "THOUGH the governm",
+   "verified": "T<sc>hough</sc> the governm",
+   "context": "z to plant a colony in Cuba. A discription of that island. ⏎  ⏎ THOUGH the governments bestowed upon the above adventurers, were so many violation"
+  }
+ ],
+ "p0184": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "NOTWITHSTANDING Cordova’s",
+   "replace": "N<sc>otwithstanding</sc> Cordova’s",
+   "draft": "NOTWITHSTANDING Cordova’s",
+   "verified": "N<sc>otwithstanding</sc> Cordova’s",
+   "context": "z, for not disobeying the Orders he himself had given him. ⏎  ⏎ NOTWITHSTANDING Cordova’s ill success, his account of this voyage gave great pleasuae"
+  }
+ ],
+ "p0211": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "ON Good Friday",
+   "replace": "O<sc>n</sc> Good Friday",
+   "draft": "ON Good Friday",
+   "verified": "O<sc>n</sc> Good Friday",
+   "context": " Cortes artfully puts a stop to the murmurs of the people. ⏎  ⏎ ON Good Friday the Spaniards landed, and having got their horses and artil"
+  }
+ ],
+ "p0226": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "who opprefed his tributaries, and caufed himfelf to be adored by his fubjects,",
+   "replace": "who oppresed his tributaries, and caused himself to be adored by his subjects,",
+   "draft": "who opprefed his tributaries, and caufed himfelf to be adored by his fubjects,",
+   "verified": "who oppresed his tributaries, and caused himself to be adored by his subjects,",
+   "context": "ighbouring Caciques groaned under the tyranny of Montezuma, who opprefed his tributaries, and caufed himfelf to be adored by his fubjects, as if he had been one of their Gods; and concluded with obf"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "obferving, that he did not wifh to engage Cortes in a quarrel with fuch a potent emperor, whofe power was irrefiftible.",
+   "replace": "observing, that he did not wish to engage Cortes in a quarrel with such a potent emperor, whose power was irresistible.",
+   "draft": "obferving, that he did not wifh to engage Cortes in a quarrel with fuch a potent emperor, whofe power was irrefiftible.",
+   "verified": "observing, that he did not wish to engage Cortes in a quarrel with such a potent emperor, whose power was irresistible.",
+   "context": "ts, as if he had been one of their Gods; and concluded with obferving, that he did not wifh to engage Cortes in a quarrel with fuch a potent emperor, whofe power was irrefiftible. Cortes immediately replied, that while he had juftice on hi"
+  },
+  {
+   "n": 3,
+   "kind": "words",
+   "find": "that while he had juftice on his fide he fhould pay",
+   "replace": "that while he had justice on his side he should pay",
+   "draft": "le he had juftice on his fide he fhould pay",
+   "verified": "le he had justice on his side he should pay",
+   "context": ", whose power was irresistible. Cortes immediately replied, that while he had juftice on his fide he fhould pay but little regard to Montezuma’s power: but that he was on "
+  },
+  {
+   "n": 4,
+   "kind": "words",
+   "find": "to Quiabiflan, where the injured and oppreffed fhould find him ready to redrefs their wrongs, and that in the mean time he might affure his",
+   "replace": "to Quiabislan, where the injured and oppressed should find him ready to redress their wrongs, and that in the mean time he might assure his",
+   "draft": "to Quiabiflan, where the injured and oppreffed fhould find him ready to redrefs their wrongs, and that in the mean time he might affure his",
+   "verified": "to Quiabislan, where the injured and oppressed should find him ready to redress their wrongs, and that in the mean time he might assure his",
+   "context": "e regard to Montezuma’s power: but that he was on his march to Quiabiflan, where the injured and oppreffed fhould find him ready to redrefs their wrongs, and that in the mean time he might affure his friends and confederates, that he would willingly undertake"
+  },
+  {
+   "n": 5,
+   "kind": "words",
+   "find": "In fhort, having continued the converfation for fome time, the Cacique took his leave highly fatisfied, while Cortes was equally pleafed at the profpect of ftrengthening his intereft by fuch a powerful alliance.",
+   "replace": "In short, having continued the conversation for some time, the Cacique took his leave highly satisfied, while Cortes was equally pleased at the prospect of strengthening his interest by such a powerful alliance.",
+   "draft": "In fhort, having continued the converfation for fome time, the Cacique took his leave highly fatisfied, while Cortes was equally pleafed at the profpect of ftrengthening his intereft by fuch a powerf",
+   "verified": "In short, having continued the conversation for some time, the Cacique took his leave highly satisfied, while Cortes was equally pleased at the prospect of strengthening his interest by such a powerf",
+   "context": "federates, that he would willingly undertake their defence. In fhort, having continued the converfation for fome time, the Cacique took his leave highly fatisfied, while Cortes was equally pleafed at the profpect of ftrengthening his intereft by fuch a powerful alliance. ⏎  ⏎ When the troops were ready to march, they found 400 Indian"
+  },
+  {
+   "n": 6,
+   "kind": "words",
+   "find": "and provifions, and to help to conduct the artillery. Thefe carriers",
+   "replace": "and provisions, and to help to conduct the artillery. These carriers",
+   "draft": "and provifions, and to help to conduct the artillery. Thefe carriers",
+   "verified": "and provisions, and to help to conduct the artillery. These carriers",
+   "context": "rch, they found 400 Indians provided to carry their baggage and provifions, and to help to conduct the artillery. Thefe carriers were called Tamens, and were able to travel five or fix lea"
+  },
+  {
+   "n": 7,
+   "kind": "words",
+   "find": "five or fix leagues",
+   "replace": "five or six leagues",
+   "draft": "five or fix leagues",
+   "verified": "five or six leagues",
+   "context": " These carriers were called Tamens, and were able to travel five or fix leagues in a day, with three-quarters of a hundred weight on their "
+  },
+  {
+   "n": 8,
+   "kind": "words",
+   "find": "was fertile and pleafant, a part",
+   "replace": "was fertile and pleasant, a part",
+   "draft": "ile and pleafant, a part",
+   "verified": "ile and pleasant, a part",
+   "context": "hundred weight on their backs. The country they now entered was fertile and pleafant, a part of it was laid out in corn fields, and the reft covered wit"
+  },
+  {
+   "n": 9,
+   "kind": "words",
+   "find": "and the reft covered with trees. They ftaid all night",
+   "replace": "and the rest covered with trees. They staid all night",
+   "draft": "and the reft covered with trees. They ftaid all nig",
+   "verified": "and the rest covered with trees. They staid all nig",
+   "context": "ile and pleasant, a part of it was laid out in corn fields, and the reft covered with trees. They ftaid all night at a little village they found deferted, and the next morni"
+  },
+  {
+   "n": 10,
+   "kind": "words",
+   "find": "deferted, and the next morning arrived at Quiabiflan, a town ftrongly fituated upon a rock with the avenues to it narrow and fteep.",
+   "replace": "deserted, and the next morning arrived at Quiabislan, a town strongly situated upon a rock with the avenues to it narrow and steep.",
+   "draft": "deferted, and the next morning arrived at Quiabiflan, a town ftrongly fituated upon a rock with the avenues to it narrow and fteep.",
+   "verified": "deserted, and the next morning arrived at Quiabislan, a town strongly situated upon a rock with the avenues to it narrow and steep.",
+   "context": " trees. They staid all night at a little village they found deferted, and the next morning arrived at Quiabiflan, a town ftrongly fituated upon a rock with the avenues to it narrow and fteep. But though this place was naturally ftrong they entered it "
+  },
+  {
+   "n": 11,
+   "kind": "words",
+   "find": "naturally ftrong they entered it without oppofition, nor did they perceive any perfon till, coming to a fquare",
+   "replace": "naturally strong they entered it without opposition, nor did they perceive any person till, coming to a square",
+   "draft": "naturally ftrong they entered it without oppofition, nor did they perceive any perfon till, coming to a fquare",
+   "verified": "naturally strong they entered it without opposition, nor did they perceive any person till, coming to a square",
+   "context": "e avenues to it narrow and steep. But though this place was naturally ftrong they entered it without oppofition, nor did they perceive any perfon till, coming to a fquare in which the Indian temples were placed, fourteen or fiftee"
+  },
+  {
+   "n": 12,
+   "kind": "words",
+   "find": "handfomely adorned with feathers",
+   "replace": "handsomely adorned with feathers",
+   "draft": "handfomely adorne",
+   "verified": "handsomely adorne",
+   "context": "ian temples were placed, fourteen or fifteen of the natives handfomely adorned with feathers came out to meet them. Cortes encouraged them by his affabi"
+  }
+ ],
+ "p0231": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "vengence",
+   "replace": "vengeance",
+   "draft": "vengence",
+   "verified": "vengeance",
+   "context": "ad received of his behaviour had induced him to suspend his vengence; that he however hoped he would soon quit that country, sin"
+  }
+ ],
+ "p0258": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "lightening on",
+   "replace": "lightning on",
+   "draft": "lightening on",
+   "verified": "lightning on",
+   "context": "s, observed that his soldiers by appearing in the city with lightening on their shoulders, gave more offence by such a mark of suspic"
+  }
+ ],
+ "p0274": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "EARLY in the morning",
+   "replace": "E<sc>arly</sc> in the morning",
+   "draft": "EARLY in the morn",
+   "verified": "E<sc>arly</sc> in the morn",
+   "context": "or, and the religion and policy of the Mexican government. ⏎  ⏎ EARLY in the morning the Spaniards left the city of Iztapalapa, and beginning th"
+  }
+ ],
+ "p0296": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "perfidous",
+   "replace": "perfidious",
+   "draft": "perfidous",
+   "verified": "perfidious",
+   "context": "a Spaniard in cold blood, and endeavouring to vindicate his perfidous conduct, by declaring that he acted in obedience to his maj"
+  }
+ ],
+ "p0323": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "de Aylion",
+   "replace": "de Ayllon",
+   "draft": "de Aylion",
+   "verified": "de Ayllon",
+   "context": "se a numerous army. ⏎  ⏎ Olmedo having taken his leave, visited de Aylion, and the secretary Andres de Duero, who promised to exert a"
+  }
+ ],
+ "p0325": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "receceived",
+   "replace": "received",
+   "draft": "receceived",
+   "verified": "received",
+   "context": "e discourse, and at his saying, he had from different parts receceived information, that the Spanish general at Zempoalla was come"
+  }
+ ],
+ "p0382": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "CORTES, in order",
+   "replace": "C<sc>ortes</sc>, in order",
+   "draft": "CORTES, in order",
+   "verified": "C<sc>ortes</sc>, in order",
+   "context": " exposed to great Danger; whereupon he returns to Tezeuco. ⏎  ⏎ CORTES, in order to facilitate his enterprize upon Mexico, and to employ his"
+  }
+ ],
+ "p0390": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "ABOUT this time",
+   "replace": "A<sc>bout</sc> this time",
+   "draft": "ABOUT this time",
+   "verified": "A<sc>bout</sc> this time",
+   "context": "here he narrowly escapes being carried prisoner to Mexico. ⏎  ⏎ ABOUT this time the Caciques of Chalco and Thumanalco sending messengers to"
+  }
+ ],
+ "p0396": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "# <i>Chapter</i> XVIII.",
+   "replace": "# <i>Chapter</i> XVIII",
+   "draft": "er</i> XVIII.",
+   "verified": "er</i> XVIII",
+   "context": "[[page 380]] ⏎  ⏎ # <i>Chapter</i> XVIII. ⏎  ⏎ [[subtitle]] The brigantines got ready for sailing on the "
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "SOON after",
+   "replace": "S<sc>oon</sc> after",
+   "draft": "SOON after",
+   "verified": "S<sc>oon</sc> after",
+   "context": "rwards invent several stratagems to destroy the Spaniards. ⏎  ⏎ SOON after Cortes’s return to Tezeuco, a soldier who had been long in "
+  }
+ ],
+ "p0424": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "endevouring",
+   "replace": "endeavouring",
+   "draft": "endevouring",
+   "verified": "endeavouring",
+   "context": " coasts and islands, in behalf of the king of Spain; but in endevouring to navigate a bay, is in danger of being lost with 80 other"
+  }
+ ],
+ "p0448": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "in 30 south latitude",
+   "replace": "in 3° south latitude",
+   "draft": "in 30 south latit",
+   "verified": "in 3° south latit",
+   "context": "gona, and sailed along the coast till they found themselves in 30 south latitude, having spent about two years in a voyage which, now the cu"
+  }
+ ],
+ "p0473": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "THE events that",
+   "replace": "T<sc>he</sc> events that",
+   "draft": "THE events that",
+   "verified": "T<sc>he</sc> events that",
+   "context": "es the government of Cuzco; but is persuaded to resign it. ⏎  ⏎ THE events that followed the death of the Inca Atabaliba, plainly shew that"
+  }
+ ],
+ "p0483": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "ALMAGRO having resolved",
+   "replace": "A<sc>lmagro</sc> having resolved",
+   "draft": "ALMAGRO having reso",
+   "verified": "A<sc>lmagro</sc> having reso",
+   "context": "en prisoner, and afterwards tried, condemned and executed. ⏎  ⏎ ALMAGRO having resolved upon his southern expedition, the Inca Manco, in hopes of o"
+  }
+ ],
+ "p0484": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "allso lost",
+   "replace": "also lost",
+   "draft": "allso lost",
+   "verified": "also lost",
+   "context": "d toes, though the Spaniards were very warmly clothed. They allso lost all or the greatest part of their baggage. However they, at"
+  }
+ ],
+ "p0504": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "AFTER the marquis",
+   "replace": "A<sc>fter</sc> the marquis",
+   "draft": "AFTER the marquis",
+   "verified": "A<sc>fter</sc> the marquis",
+   "context": "y to Almagro’s followers occasions his being assassinated. ⏎  ⏎ AFTER the marquis Pizarro had sent his brother Gonzalo on the above expeditio"
+  }
+ ],
+ "p0509": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "he ventered with",
+   "replace": "he ventured with",
+   "draft": "he ventered with",
+   "verified": "he ventured with",
+   "context": "ch a governor, either before or since. Upon this expedition he ventered with little money, and but few followers; but after being thus s"
+  }
+ ],
+ "p0513": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "<i>Chapter</i> IX.",
+   "replace": "<i>Chapter</i> IX",
+   "draft": "apter</i> IX.",
+   "verified": "apter</i> IX",
+   "context": "shed the rebellion, but eradicated the very seeds of it. ⏎  ⏎ # <i>Chapter</i> IX. ⏎  ⏎ [[subtitle]] De Castro’s wise regulations after the suppre"
+  }
+ ],
+ "p0516": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "CHARLES V. being",
+   "replace": "C<sc>harles</sc> V. being",
+   "draft": "CHARLES V. being",
+   "verified": "C<sc>harles</sc> V. being",
+   "context": "g perplexed about the division of lands, returns to Spain. ⏎  ⏎ CHARLES V. being uneasy at hearing of these dangerous divisions, now sent Pe"
+  }
+ ]
+}
