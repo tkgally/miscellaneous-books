@@ -134,7 +134,17 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
 - Scans of old multi-volume sets: the scan check found a missing first page of text and a missing frontispiece
   (UC copy) that IA's own page numbers did not show; another library's scan supplied them page by page.
 
+- Long s in a 1795 printing (*The World Displayed* vol. 1, 2026-12-20): the reader draft typed one page's ſ as f throughout
+  (p0226: “fhould”, “himfelf”), the corrections pass fixed it, and the judge sided with the draft on all 12 spots. After
+  the judge, grep the pages for common long-s words (`fhould|fome|himfelf|thofe|thefe|firft|moft|alfo|feveral`).
+- `tess_compare.py` on long-s type lists nearly every s (13,710 items for 508 pages). Filtered by script to letters
+  dropped, added or transposed (not s, f, l, i) it gave 21 items, all tesseract's. A long-s mode for the tool is a candidate.
+- Chapter openings with a large initial: look at the size of the letters after it before making them alike. The
+  session made all of them `<sc>`; they are full capitals, and the re-transcription check counted 5 errors of the
+  session's own making (with the headings' italic “Chapter” it had removed).
+
 ## Trigger: a carelessly printed book
+- Models silently correct printed misprints: in *The World Displayed* vol. 1 (2026-12-20; about 35 misprints marked) the re-transcription check found “Charlcs” and “promissing” typed correctly by every stage, after the spot-read had settled every preflight and tesseract item. No list catches these; the check is the only net. Expect about one in 6,000 words in such a book.
 - A figure “1” printed for the pronoun “I” (wrong sort) is typed faithfully by every stage and listed by no check (*A Nile Journal*, three times, 2026-12-14: found by the rendered look). In the spot-read, look at every “ 1 ” between words.
 - A syllable printed twice across a line-end hyphen (“abso-|solutely”, *Voyage to Japan* p0082, 2026-12-14) is joined by every stage into a non-word that no list caught; the rendered look's reader saw it. A candidate for preflight (a word of the form X+Y where Y is a common word starting with the end of X).
 - Words run together by tight setting (“atstated”, “andjudicial”, “fall,and”) are copied by every stage and missed by the spot-read; the rendered look found them (*Travels and Experiences in Canada*, 2026-12-11). Grep the page files for `[a-z][,;][a-z]` and for common words joined (`\b(and|at|the|of|to)[a-z]{4,}\b` not in the collection) before the build.

@@ -1,8 +1,0 @@
-Two words differ from the scan: "600 men" and "commissioner".
-
-{"find": "head of 600 men", "replace": "head of 600 men"}
-{"find": "new commissioner", "replace": "new commissioner"}
-
-Both finds are identical to their replacements, so they change nothing, and I found no real differences. So the draft is correct.
-
-NONE
