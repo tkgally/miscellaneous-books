@@ -4,7 +4,7 @@
 
 <verse>
 A C<sc>astilia, ya</sc> L<sc>eon</sc>,
-N<sc>ueuo</sc> M<sc>undo</sc> D<sc>io</sc> C<sc>olon</sc>.
+NUEUO M<sc>undo</sc> D<sc>io</sc> C<sc>olon</sc>.
 In English.
 <i>To</i> Castile <i>and</i> Leon,
 Columbus <i>gave a New World.</i>

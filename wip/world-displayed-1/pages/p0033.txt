@@ -2,10 +2,10 @@
 
 # The First Voyage of <i>Christopher Columbus to America.</i>
 
-## <i>Chapter I.</i>
+# <i>Chapter</i> I.
 
 [[subtitle]] Columbus’s first Voyage. The Difficulties with which it was attended. His Discovery of the Lucayan or Bahama Islands, when the Men, despairing of finding Land, were about to throw him overboard. His discovering Cuba and Hispaniola. His Return to Spain, with the Reception he met with from their Catholic Majesties.
 
-C<sc>hristopher Columbus</sc> was born in the territory of Genoa, and being early taught navigation, lived by drawing charts for the sea-service. The skill of the Portuguese in maritime affairs at length engaged him to settle at Lisbon, where by his sobriety, temperance, and the regularity of his conduct, he acquired a considerable number of friends, married a woman of fortune, and for some time after, traded to the coast of Guinea.
+CHRISTOPHER COLUMBUS was born in the territory of Genoa, and being early taught navigation, lived by drawing charts for the sea-service. The skill of the Portuguese in maritime affairs at length engaged him to settle at Lisbon, where by his sobriety, temperance, and the regularity of his conduct, he acquired a considerable number of friends, married a woman of fortune, and for some time after, traded to the coast of Guinea.
 
 Columbus, reasoning upon the spherical figure of the earth, thought it highly probable that the continent on one side was balanced by an equal quantity of land on the other, in which he was

@@ -1,0 +1,6 @@
+{"spot": "world-displayed-1:p0232:1", "verdict": "text", "printed": "<i>Chapter</i>", "kind": "", "by": "session", "note": "heading italics removed by the session's structure edit; restored in all chapter headings", "date": "2026-12-19"}
+{"spot": "world-displayed-1:p0396:1", "verdict": "text", "printed": "<i>Chapter</i>", "kind": "", "by": "session", "note": "heading italics removed by the session's structure edit; restored in all chapter headings", "date": "2026-12-19"}
+{"spot": "world-displayed-1:p0438:1", "verdict": "text", "printed": "<i>Chapter</i>", "kind": "", "by": "session", "note": "heading italics removed by the session's structure edit; restored in all chapter headings", "date": "2026-12-19"}
+{"spot": "world-displayed-1:p0413:1", "verdict": "text", "printed": "Charlcs", "kind": "", "by": "session", "note": "printer's error silently corrected by the pipeline; marked [[corr Charlcs|Charles]]", "date": "2026-12-19"}
+{"spot": "world-displayed-1:p0232:2", "verdict": "text", "printed": "SHORT", "kind": "", "by": "session", "note": "opening printed in full capitals; the session had made all openings small capitals; all made full capitals", "date": "2026-12-19"}
+{"spot": "world-displayed-1:p0396:2", "verdict": "text", "printed": "SOON", "kind": "", "by": "session", "note": "same as p0232:2", "date": "2026-12-19"}

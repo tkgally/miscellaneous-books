@@ -1,0 +1,180 @@
+{
+ "kind": "book",
+ "book": "world-displayed-1",
+ "bookdir": "wip/world-displayed-1",
+ "version": 1,
+ "seed": "world-displayed-1 v1",
+ "readers": [
+  "reader"
+ ],
+ "corpus_words": 150843,
+ "strata": {
+  "book": {
+   "words": 150843,
+   "pages": 500,
+   "sampled": 20
+  }
+ },
+ "pages": [
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0021",
+   "words": 312,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0045",
+   "words": 302,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0054",
+   "words": 321,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0111",
+   "words": 308,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0151",
+   "words": 329,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0185",
+   "words": 311,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0206",
+   "words": 318,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0214",
+   "words": 301,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0232",
+   "words": 230,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0280",
+   "words": 292,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0282",
+   "words": 301,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0351",
+   "words": 314,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0353",
+   "words": 306,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0355",
+   "words": 322,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0396",
+   "words": 260,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0413",
+   "words": 281,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0436",
+   "words": 322,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0438",
+   "words": 263,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0461",
+   "words": 312,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0492",
+   "words": 316,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
