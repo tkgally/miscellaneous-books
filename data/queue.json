@@ -116,9 +116,10 @@
    "place": "Philadelphia",
    "publisher": "Dobelbower, Key, and Simpson",
    "images": 532,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-18",
-   "note": "Scan: John Adams Library at the Boston Public Library. Alternatives: worlddisplayedo02smargoog and other ...smargoog/...unkngoog (London 1759-61 first ed., 20 vols, Google scans); worlddisplayedo0Njohngoog (1814-15, Google). First edition is London (Newbery) 1759-61 in 20 small volumes, on IA only as Google scans; chose the BPL (John Adams's copy) scan of the 1795 first American edition in 8 vols, whose vol. 1 (Columbus to Pizarro) groups the contents differently from the London vol. 1. Same compilation, so printing difference only; John Adams copy may have owner marks. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
+   "note": "Scan: John Adams Library at the Boston Public Library. Alternatives: worlddisplayedo02smargoog and other ...smargoog/...unkngoog (London 1759-61 first ed., 20 vols, Google scans); worlddisplayedo0Njohngoog (1814-15, Google). First edition is London (Newbery) 1759-61 in 20 small volumes, on IA only as Google scans; chose the BPL (John Adams's copy) scan of the 1795 first American edition in 8 vols, whose vol. 1 (Columbus to Pizarro) groups the contents differently from the London vol. 1. Same compilation, so printing difference only; John Adams copy may have owner marks. Scan chosen by a search subagent (2026-12-18); scan check not yet done.",
+   "started": "2026-12-20"
   },
   {
    "order": 6,
