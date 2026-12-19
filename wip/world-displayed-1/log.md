@@ -7,8 +7,8 @@ Edition: the first American edition, “corrected & enlarged, in eight volumes�
 Simpson, 1795), as Tom's bookmark; vol. I runs from Johnson's introduction to the conquest of Peru.
 
 ## Status
-Stage reached: (a) scan check PASS; reader draft running (leaves 4–522).   Next step: when the draft ends, check log.jsonl for errors, `ocr_fallback.py` for refused pages, `normalize.py`, commit; then the corrections pass (workflow §3).
-Drive cache: folder 1zt46j019759eXYgD5O7pJApIpf5WcUIA, upload running (67 parts).   Context used: 8% at start.
+Stage reached: (a) done, draft committed; corrections pass running.   Next step: when it ends, `normalize.py $W/verify`, `review.py`, `judge.py` (workflow §3).
+Drive cache: folder 1zt46j019759eXYgD5O7pJApIpf5WcUIA, all 67 parts uploaded (subagent; `drive_cache.py todo`: 0 left).   Context used: 8% at start.
 
 ## Page map
 p0000 hidden (IA) · p0001 front cover · p0002 bookplate (John Adams Library, BPL) · p0003 blank flyleaf · p0004 frontispiece (Columbus describing the countries he had discovered; Thackara sc.) · p0005 engraved title page (W. Harrison sen. sculp.; library mark "3608/2" by hand) · p0006 verso (shelf mark by hand) · p0007 Contents · p0008 Directions for placing the plates · p0009–p0042 Introduction pp. 1–34 (offset 8) · p0043 blank, p0044 plate (St. Salvadore, faces p. 35) · p0045–p0088 pp. 35–78 (offset 10) · p0089 blank, p0090 plate (200 foot, 20 horse, faces p. 79) · p0091–p0200 pp. 79–188 (offset 12) · p0201 plate (Tabasco), p0202 blank · p0203–p0300 pp. 189–286 (offset 14) · p0301 plate (Montezuma in irons), p0302 blank · p0303–p0424 pp. 287–408 (offset 16; p. 400 = p0416 blank) · p0425 blank, p0426 plate (Cacique Quarequa, faces p. 409) · p0427–p0522 pp. 409–504 (offset 18; ends "End of the first volume", printer's imprint) · p0523–p0527 blank endleaves · p0528 back cover · p0529–p0533 hidden (IA).
@@ -29,6 +29,7 @@ Draft: leaves 4–522.
 ## Runs
 | Stage | Date | Model (role, backend:model) | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-20 | reader, claude:claude-opus-5-5 (medium) | 519 (leaves 4–522) | 35.36 | no errors, no refusals, no 〓 |
 | sample draft | 2026-12-20 | reader, claude:claude-opus-5-5 | 5 | 0.36 | pp. 1–2, 27, p0250–p0251; scratch only |
 
 ## Versions
@@ -36,3 +37,14 @@ Draft: leaves 4–522.
 |---|---|---|---|---|
 
 ## Known issues
+
+## Illustrations (crop subagent, 2026-12-20; crops looked at)
+| Image | Caption as printed | Alt |
+|---|---|---|
+| p0004-1 | (above: Frontispiece.) Columbus describing the Countries he had discovered. (Thackara Sc.) | Columbus and companions seated at a table over a map |
+| p0044-1 | Columbus taking possession of S<sup>t</sup>. Salvadore in America. (Thackara Sc.) | Armoured Spaniards with a cross banner land among kneeling men on a shore |
+| p0090-1 | (above: Vol. I.) Columbus with 200 Foot, 20 Horse, & 20 Wolf Dogs, assisted by a body of the Islanders defeats 100,000 Indians. (Scot & Allardice sc.) | Mounted Spaniards and dogs charging and routing feather-clad Indians |
+| p0201-1 | (above: Vol. I.) The Engagement between the Spaniards and People of Tabasco & their manner of fortifying themselves. | Armoured Spaniards fighting Indians in a marsh, palisaded village behind |
+| p0301-1 | Cortes orders Montezuma to be put in Irons (no stop) | Montezuma slumped in a chair before Cortes and soldiers with halberds |
+| p0426-1 | The Cacique Quarequa & his Indians fall upon Nunez and his Spaniards but are defeated and great numbers torn to pieces by Dogs (no stop) | Spanish soldiers and dogs attacking Indians, bodies lying before houses |
+| cover | the engraved title page p0005 (the cloth cover has no title) | |

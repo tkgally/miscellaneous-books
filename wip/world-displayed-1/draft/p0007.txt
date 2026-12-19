@@ -1,0 +1,23 @@
+[[page ?]]
+
+# Contents of the First Volume.
+
+<i>Introduction.</i> <pref>1</pref>
+
+<i>Columbus’s First Voyage to America,</i> <pref>25</pref>
+
+<i>——Second Voyage to ditto,</i> <pref>57</pref>
+
+<i>——Third Voyage to ditto,</i> <pref>87</pref>
+
+<i>——Fourth Voyage to ditto,</i> <pref>111</pref>
+
+<i>A Digression, containing the Discoveries made by other Spaniards, while Columbus was engaged in the Third Voyage,</i> <pref>105</pref>
+
+<i>Discoveries by the Spaniards from the Death of Columbus to Cortes’s Expedition,</i> <pref>149</pref>
+
+<i>Conquest of Mexico by Hernando Cortes,</i> <pref>180</pref>
+
+<i>Discovery of Golden Castile,</i> <pref>401</pref>
+
+<i>Conquest of Peru by Francis Pizarro.</i> <pref>425</pref>
