@@ -135,9 +135,10 @@
    "place": "New York",
    "publisher": "Dodd, Mead & Company",
    "images": 356,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-18",
-   "note": "Scan: The Library of Congress. Alternatives: bohemiainlondon00ransiala (same US ed., UC); bohemiainlondon0000arth (London: Chapman & Hall 1907, the British first, IA scan of an ex-Deptford public library copy with stamps); McGillLibrary-mucc_bohemia-london_DA688R21907-52828 (Toronto: Musson); bohemiainlondon00ransuoft (1912 reissue); bohemiainlondon00ransgoog (Google). London Chapman & Hall 1907 (same text, same Fred Taylor illustrations) is the British first and is on IA (bohemiainlondon0000arth, 342 images, library stamps); kept the cleaner LoC copyright-deposit scan of the US edition. Tom may prefer the London issue. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
+   "note": "Scan: The Library of Congress. Alternatives: bohemiainlondon00ransiala (same US ed., UC); bohemiainlondon0000arth (London: Chapman & Hall 1907, the British first, IA scan of an ex-Deptford public library copy with stamps); McGillLibrary-mucc_bohemia-london_DA688R21907-52828 (Toronto: Musson); bohemiainlondon00ransuoft (1912 reissue); bohemiainlondon00ransgoog (Google). London Chapman & Hall 1907 (same text, same Fred Taylor illustrations) is the British first and is on IA (bohemiainlondon0000arth, 342 images, library stamps); kept the cleaner LoC copyright-deposit scan of the US edition. Tom may prefer the London issue. Scan chosen by a search subagent (2026-12-18); scan check not yet done.",
+   "started": "2026-12-21"
   },
   {
    "order": 7,
