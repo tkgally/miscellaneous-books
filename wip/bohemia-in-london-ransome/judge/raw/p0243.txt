@@ -1,1 +1,0 @@
-{"n": 1, "is": "A", "print": "# Ways and Means\n\nA LITTLE", "sure": "medium"}
