@@ -120,6 +120,8 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
   `[[image:]]` (158 in 157 pages), inconsistently; remove them after the judge with a script that keeps the plates by
   leaf, and say so in `notes_on_text` (ask Tom whether to show them).
 
+- Chapters opened by a half-title leaf with a drawing, the title repeated on the first text page: one `#` division from the half-title, the repeat left out (said in `notes_on_text`); the re-transcription check then lists the repeat as a difference: record it as not an error. Small vignettes of objects (title page, half-titles) render at the full column width unless listed in `ornaments` (*Bohemia in London*, 2026-12-21: caught by the rendered look).
+
 ## Trigger: eighteenth-century printing
 
 - Quotations with “ repeated at every line start: models keep the repeats, which then stand mid-sentence once lines
@@ -298,7 +300,7 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
 ## Trigger: verse and quotations over page breaks
 - A spot-reader told to look at `after-block` items may add `[[cont]]` before every flush paragraph after verse, new sentences with a capital included (*A Nile Journal*, three of five, 2026-12-09): `[[cont]]` only where the sentence runs on; the editions set a paragraph after a block flush anyway.
 
-- A stanza that ends at a page foot: drafts put `[[cont]]` on the next page's first stanza, so the editions run two stanzas together (*Twelve Years in Canterbury*): preflight `verse-joins` lists each such join with the stanza lengths; look at every item on the scan.
+- A stanza that ends at a page foot: drafts put `[[cont]]` on the next page's first stanza, so the editions run two stanzas together (*Twelve Years in Canterbury*): preflight `verse-joins` lists each such join with the stanza lengths; look at every item on the scan. Again in *Bohemia in London* (2026-12-21): 4 of 7 verse joins wrong, settled by the spot-read on crops.
 - `[[cont]]` goes on the first line inside the second block, not before `<blockquote>`.
 - A sentence that runs on after verse in the middle of a page (next line set flush): no draft marks it `[[cont]]` (*Travels in the Sandwich and Society Islands*, 2026-12-06: 8 such lines, all found by the spot-read). Give the spot-read every verse page and ask for the indent of the line after each block.
 - Again in *Our Journey Around the World* (2026-12-06): 10 run-ons after verse, none marked by draft, corrections or judge. A candidate for preflight: list every paragraph after `</verse>` mid-page that starts in lower case or with a conjunction, for a look on the scan.
