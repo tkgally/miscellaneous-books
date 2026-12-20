@@ -1,9 +1,6 @@
 [       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-[ FAIL (3)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
-            - [[cont]] with nothing to continue, treated as a new block: p0121
-            - [[cont]] not at the top of a page, dropped: p0201
-            - [[cont]] with nothing to continue, treated as a new block: p0271
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
@@ -24,7 +21,7 @@
             - hyphen join at p0171: …nt race of mis-|guided editors … (hyphen removed; check)
             - hyphen join at p0187: …ome in Farring-|don Street, whe… (hyphen removed; check)
             - hyphen join at p0329: …ur and the Mab-|inogion, that u… (hyphen removed; check)
-            - (and 21 joins giving a word the book prints whole elsewhere: not listed)
+            - (and 22 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
 [       ok] folios: printed page numbers that break the sequence
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
@@ -101,4 +98,4 @@
             - p0108: “when He” in …Lord to mean insurance, when He said usury. It…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: bohemia-in-london-ransome v1 — 4 to fix, 0 waived; to look at: hyphen-joins 7, contents 17, verse-joins 7, accents 3, rare-forms 6, serial-commas 2, doubled-words 3, image-titles 1, closed-compounds 3, after-block 2, missing-stop 1 — tools@7ba8e3f 2026-12-20
+preflight FAIL: bohemia-in-london-ransome v1 — 1 to fix, 0 waived; to look at: hyphen-joins 7, contents 17, verse-joins 7, accents 3, rare-forms 6, serial-commas 2, doubled-words 3, image-titles 1, closed-compounds 3, after-block 2, missing-stop 1 — tools@6813ac9 2026-12-20
