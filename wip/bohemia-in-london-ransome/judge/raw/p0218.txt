@@ -1,0 +1,2 @@
+{"n": 1, "is": "A", "print": "o more . . .\n\n[[image: A man in evening dress seated at a restaurant table, reading a large newspaper, with an empty bench and coat-rack behind him]]\n\n[[cont]]a careless f", "sure": "high"}
+{"n": 2, "is": "B", "print": "passed to", "sure": "high"}
