@@ -1,0 +1,16 @@
+# tess_compare: 280 pages; 2 word items; 10 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0127: pitch 38 against the book's 44 (0.86): small type typed as body text?
+p0128: pitch 37 against the book's 44 (0.84): small type typed as body text?
+p0130: pitch 37 against the book's 44 (0.84): small type typed as body text?
+p0208: pitch 37 against the book's 44 (0.84): small type typed as body text?
+p0209: pitch 38 against the book's 44 (0.86): small type typed as body text?
+p0251: pitch 38 against the book's 44 (0.86): small type typed as body text?
+p0264: pitch 37 against the book's 44 (0.84): small type typed as body text?
+p0266: pitch 36 against the book's 44 (0.82): small type typed as body text?
+p0267: pitch 34 against the book's 44 (0.77): small type typed as body text?
+p0283: pitch 38 against the book's 44 (0.86): small type typed as body text?
+## Words
+p0136: print?   file “long”, tesseract “Jong-”
+p0272: print?   file “wine”, tesseract “winer”

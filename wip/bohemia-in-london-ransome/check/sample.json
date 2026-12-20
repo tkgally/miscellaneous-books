@@ -1,0 +1,180 @@
+{
+ "kind": "book",
+ "book": "bohemia-in-london-ransome",
+ "bookdir": "wip/bohemia-in-london-ransome",
+ "version": 1,
+ "seed": "bohemia-in-london-ransome v1",
+ "readers": [
+  "reader"
+ ],
+ "corpus_words": 53963,
+ "strata": {
+  "book": {
+   "words": 53963,
+   "pages": 237,
+   "sampled": 20
+  }
+ },
+ "pages": [
+  {
+   "book": "bohemia-in-london-ransome",
+   "leaf": "p0027",
+   "words": 204,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bohemia-in-london-ransome",
+   "leaf": "p0030",
+   "words": 252,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bohemia-in-london-ransome",
+   "leaf": "p0043",
+   "words": 258,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bohemia-in-london-ransome",
+   "leaf": "p0048",
+   "words": 267,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bohemia-in-london-ransome",
+   "leaf": "p0049",
+   "words": 246,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bohemia-in-london-ransome",
+   "leaf": "p0079",
+   "words": 197,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bohemia-in-london-ransome",
+   "leaf": "p0110",
+   "words": 240,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bohemia-in-london-ransome",
+   "leaf": "p0120",
+   "words": 378,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bohemia-in-london-ransome",
+   "leaf": "p0134",
+   "words": 223,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bohemia-in-london-ransome",
+   "leaf": "p0136",
+   "words": 251,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bohemia-in-london-ransome",
+   "leaf": "p0138",
+   "words": 141,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bohemia-in-london-ransome",
+   "leaf": "p0145",
+   "words": 233,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bohemia-in-london-ransome",
+   "leaf": "p0153",
+   "words": 196,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bohemia-in-london-ransome",
+   "leaf": "p0161",
+   "words": 241,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bohemia-in-london-ransome",
+   "leaf": "p0185",
+   "words": 222,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bohemia-in-london-ransome",
+   "leaf": "p0247",
+   "words": 234,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bohemia-in-london-ransome",
+   "leaf": "p0268",
+   "words": 182,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bohemia-in-london-ransome",
+   "leaf": "p0276",
+   "words": 110,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bohemia-in-london-ransome",
+   "leaf": "p0298",
+   "words": 221,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bohemia-in-london-ransome",
+   "leaf": "p0346",
+   "words": 260,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
