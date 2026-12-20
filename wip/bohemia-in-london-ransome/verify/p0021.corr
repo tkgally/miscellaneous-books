@@ -1,0 +1,1 @@
+{"find": "[[page ?]]\n[[center]] OLD AND NEW", "replace": "[[page ?]]\n# Contents.\n\n[[center]] OLD AND NEW"}

@@ -1,0 +1,35 @@
+[[page ?]]
+
+# Illustrations
+
+A <sc>Soho Restaurant</sc> <i>Frontispiece</i>
+
+<sc>The Coffee Stall</sc> <i>Facing page</i> <pref>16</pref>
+
+<sc>Rossetti’s House in Cheyne Walk</sc> ““<pref>42</pref>
+
+<sc>Work</sc> ““<pref>74</pref>
+
+<sc>The Artist’s Model</sc> ““<pref>94</pref>
+
+<sc>In the Moorish Café</sc> ““<pref>124</pref>
+
+“<sc>Comfort and Secluded Luxury</sc>” ““<pref>128</pref>
+
+<sc>The Wild Bohemian</sc> ““<pref>130</pref>
+
+A <sc>Bookshop</sc> ““<pref>140</pref>
+
+<sc>The Bookstalls of the Charing Cross Road</sc> ““<pref>148</pref>
+
+<sc>Doctor Johnson’s House in Gough Square</sc> ““<pref>154</pref>
+
+<sc>Fleet Street</sc> ““<pref>158</pref>
+
+<sc>The Old Cheshire Cheese</sc> ““<pref>164</pref>
+
+<sc>The Editor</sc> ““<pref>176</pref>
+
+<sc>The Novelist</sc> ““<pref>256</pref>
+
+<sc>The River from Battersea Bridge</sc> ““<pref>278</pref>
