@@ -101,6 +101,11 @@ before it is acted on. Newest at the bottom of each section; questions waiting f
   not show a difference in accuracy. Next step: a 12-page sample of a harder book (older or smaller type), reader
   drafts at medium and low scored the same way (about $1–2), reported to Tom; he decides again from that.
 
+## 2026-12-22
+
+- ***Homes of the London Poor* (Octavia Hill): the New York State Charities Aid Association pamphlet (No. 8, 1875)**
+  will do (the Cornell scan `cu31924024861209`), not the London Macmillan book.
+
 ## Standing decisions carried over at set-up (text and site)
 
 These were settled in the earlier work this project grew from and are part of its method from the start; the
@@ -131,7 +136,4 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
 
 ## Questions for Tom
 
-- **(2026-12-22) *Homes of the London Poor*, Octavia Hill:** IA's only library scan (Cornell, `cu31924024861209`)
-  is the New York State Charities Aid Association pamphlet (No. 8, 1875), which reprints Hill's magazine articles
-  with a preface by Louisa Lee Schuyler. The London book (Macmillan, 1875; 2nd ed. 1883) may hold more essays and
-  has no library scan on IA. Will the New York pamphlet do? The book is `waiting` until Tom answers.
+(none open)
