@@ -1,0 +1,196 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[FAIL (12)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - [[cont]] with nothing to continue, treated as a new block: p0039
+            - [[cont]] with nothing to continue, treated as a new block: p0040
+            - note reference '1' (occurrence 14) has no note in division d011 (p0099…)
+            - note '2' on p0118 has no reference in division d011
+            - missing image file for p0182-2 (Obverse and reverse of a coffee-house token, a bust of a man in a turban with the legend “Morat ye Great men did mee call”, and an inscription on coffee, tobacco, sherbet, tea and chocolate at retail in Exchange Alley)
+            - missing image file for p0182-3 (A coffee-house token inscribed “Union in Cornhil” with stars and the figure 3)
+            - missing image file for p0182-4 (Obverse and reverse of a coffee-house token, a woman's head in profile with the legend “The Sultaness a Coffee Hovse”, and a shield of arms with the legend “In Sweetings Rents Cornhill”)
+            - missing image file for p0183-2 (Token with the figure 3 above lettering)
+            - missing image file for p0183-3 (Obverse and reverse of a token: a rose, and a half-penny inscription)
+            - missing image file for p0183-4 (Token with a mitre between two stars and the figure 3 below)
+            - note '*' on p0269 has no reference in division d017
+            - missing image file for p0281-1 (Publisher's device: two trees with a banner reading "Arbor Scientiæ" and "Arbor Vitæ")
+[ FAIL (8)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+            - pages→JSON text: insert …ment;amongstthenames[]→[1]…
+            - JSON→ODT text: insert …Rainbow.FleetStreet.[]→[[Illustration:Obverseandreverseofacoffeehousetoken,abustofam]No.2.MoratyeGreat,Ex…
+            - JSON→ODT text: insert …Great,ExchangeAlley.[]→[[Illustration:Acoffeehousetokeninscribed"UnioninCornhil"with]No.3.Union,Cornhill.…
+            - JSON→ODT text: insert …No.3.Union,Cornhill.[]→[[Illustration:Obverseandreverseofacoffeehousetoken,awoman'sh]No.4.Sultaness,Sweet…
+            - JSON→ODT text: insert …rewVincent,FridaySt.[]→[[Illustration:Tokenwiththefigure3abovelettering]]No.6.Robins,OldJewry…
+            - JSON→ODT text: insert …o.6.Robins,OldJewry.[]→[[Illustration:Obverseandreverseofatoken:arose,andahalfpennyi]No.7.MaryLong,Russel…
+            - JSON→ODT text: insert …yLong,RussellStreet.[]→[[Illustration:Tokenwithamitrebetweentwostarsandthefigure3bel]…
+            - JSON→ODT notes: the footnotes of the ODT are not the notes of the JSON
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[ FAIL (6)] links: every link inside the book's web pages and EPUB has a target
+            - web 10.html: missing image 'images/p0182-2.jpg'
+            - web 10.html: missing image 'images/p0182-3.jpg'
+            - web 10.html: missing image 'images/p0182-4.jpg'
+            - web 10.html: missing image 'images/p0183-2.jpg'
+            - web 10.html: missing image 'images/p0183-3.jpg'
+            - web 10.html: missing image 'images/p0183-4.jpg'
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[ FAIL (6)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+            - ERROR(RSC-007): /tmp/preflight-xjwhyrgv/books/coffee-houses-robinson/coffee-houses-robinson.epub/OEBPS/text/10.xhtml(30,267): Referenced resource "OEBPS/images/p0182-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-xjwhyrgv/books/coffee-houses-robinson/coffee-houses-robinson.epub/OEBPS/text/10.xhtml(31,127): Referenced resource "OEBPS/images/p0182-3.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-xjwhyrgv/books/coffee-houses-robinson/coffee-houses-robinson.epub/OEBPS/text/10.xhtml(32,235): Referenced resource "OEBPS/images/p0182-4.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-xjwhyrgv/books/coffee-houses-robinson/coffee-houses-robinson.epub/OEBPS/text/10.xhtml(35,89): Referenced resource "OEBPS/images/p0183-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-xjwhyrgv/books/coffee-houses-robinson/coffee-houses-robinson.epub/OEBPS/text/10.xhtml(36,118): Referenced resource "OEBPS/images/p0183-3.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-xjwhyrgv/books/coffee-houses-robinson/coffee-houses-robinson.epub/OEBPS/text/10.xhtml(37,109): Referenced resource "OEBPS/images/p0183-4.jpg" could not be found in the EPUB.
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[ look (6)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0069: … view to satis-|fying an inordi… (hyphen removed; check)
+            - hyphen join at p0094: …dache, for con-|sumptions, coug… (hyphen removed; check)
+            - hyphen join at p0153: … of a long con-|tinuance was to… (hyphen removed; check)
+            - hyphen join at p0192: …re other Apart-|ments, where, I… (hyphen removed; check)
+            - hyphen join at p0249: …wise insupport-|able,” and alto… (hyphen removed; check)
+            - (and 15 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (2)] folios: printed page numbers that break the sequence
+            - p0063: page 37 after page 30 (p0056)
+            - p0284: page 4 after page 240 (p0280)
+[ FAIL (2)] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+            - p0131: no page file
+            - p0132: no page file
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[ look (8)] contents: entries of the printed contents with no matching heading
+            - p0023: 'Religious character of the early legends—Their probable origin—Two dis'
+            - p0023: 'An Arabic manuscript—Misquoted—Earliest reliable date—Coffee introduce'
+            - p0023: 'Early accounts by distinguished Frenchmen—Explorations in Arabia—A lit'
+            - p0024: 'Biblical and classical quotations—The learned Avicenna—Mistaken identi'
+            - p0024: 'Oxford—Under Puritan supervision—“Outlandish” coffee men—Cromwell and '
+            - p0025: 'The Coffee House a social and Temperance factor—“Rules of the Coffee H'
+            - p0025: 'The Restoration—Taxation—System of espionage—Half-hearted persecution—'
+            - p0026: 'Many-sided development—Commercial aspect—Lloyd’s News and Coffee House'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[ look (1)] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+            - p0237: after the notes: '<verse>'
+[ look (1)] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+            - p0182: after the caption: '[[right]] See pp. <pref>146</pref>-8 and App. G.'
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[look (10)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0039: verse continued from p0038: stanzas before [] | here [2] (a stanza ending at the page foot needs no [[cont]])
+            - p0087: verse continued from p0086: stanzas before [19] | here [4] (a stanza ending at the page foot needs no [[cont]])
+            - p0118: verse continued from p0117: stanzas before [2] | here [4] (a stanza ending at the page foot needs no [[cont]])
+            - p0141: verse continued from p0140: stanzas before [28] | here [4] (a stanza ending at the page foot needs no [[cont]])
+            - p0187: verse continued from p0186: stanzas before [8, 14] | here [4, 1, 8] (a stanza ending at the page foot needs no [[cont]])
+            - p0233: verse continued from p0232: stanzas before [6] | here [12] (a stanza ending at the page foot needs no [[cont]])
+            - p0260: verse continued from p0259: stanzas before [5] | here [30] (a stanza ending at the page foot needs no [[cont]])
+            - p0265: verse continued from p0264: stanzas before [15] | here [35] (a stanza ending at the page foot needs no [[cont]])
+            - p0266: verse continued from p0265: stanzas before [35] | here [3, 1, 22] (a stanza ending at the page foot needs no [[cont]])
+            - p0267: verse continued from p0266: stanzas before [22, 1, 7] | here [20] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (19)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0011, p0012, p0015, p0016, p0017, p0018…); à (p0018, p0040, p0095, p0100, p0113, p0297…)
+            - bibliotheque: bibliotheque (p0258); bibliothèque (p0041)
+            - cafe: cafe (p0256, p0258); café (p0024, p0070, p0076, p0113, p0257, p0258…)
+            - coffa: coffa (p0057, p0073); coffâ (p0257)
+            - coffe: coffe (p0269, p0271, p0273, p0274, p0275, p0276); coffé (p0113)
+            - e: e (p0020, p0021, p0032, p0042, p0043, p0046…); è (p0095)
+            - gujarati: gujarati (p0295); gujarātī (p0296)
+            - hindustani: hindustani (p0297); hindūstānī (p0295)
+            - kalidasa: kalidasa (p0286); kalidasá (p0287)
+            - la: la (p0040, p0058, p0063, p0080, p0113, p0257…); là (p0040)
+            - lavalle: lavalle (p0074); lavallè (p0114)
+            - levi: levi (p0335); lévi (p0315)
+            - maha: maha (p0288); mahá (p0285)
+            - mesnevi: mesnevi (p0292); mesnevī (p0292)
+            - ou: ou (p0159); où (p0113)
+            - panjabi: panjabi (p0295); panjābī (p0295)
+            - rosee: rosee (p0093, p0113, p0114, p0117, p0280); rósee (p0115)
+            - the: the (p0011, p0012, p0015, p0016, p0017, p0018…); thé (p0257)
+            - theodore: theodore (p0159, p0308, p0320, p0326); théodore (p0300)
+[ look (3)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0300: “Th” in …Military Expressions. By Th. Karcher. Fourth Edition…
+            - p0334: “Th” in …Psychology. By Professor Th. Ribot. Third Edition. C…
+            - p0334: “Th” in …nsequences. By Professor Th. Ribot. Second Edition.…
+[look (17)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0055: “succesful” — “successful” is common (79; a letter dropped or transposed?)
+            - p0060: “sec” — “see” is common (828)
+            - p0067: “seene” — “scene” is common (163)
+            - p0070: “crosse” — “crossed” is common (69; a letter dropped or transposed?)
+            - p0073: “leasure” — “pleasure” is common (135; a letter dropped or transposed?)
+            - p0103: “curios” — “curious” is common (86; a letter dropped or transposed?)
+            - p0113: “imply” — “simply” is common (71; a letter dropped or transposed?)
+            - p0133: “turne” — “turned” is common (150; a letter dropped or transposed?)
+            - p0158: “sould” — “should” is common (965; a letter dropped or transposed?)
+            - p0158: “harty” — “hearty” is common (48; a letter dropped or transposed?)
+            - p0191: “minuets” — “minutes” is common (66; a letter dropped or transposed?)
+            - p0192: “xtraordinary” — “extraordinary” is common (70; a letter dropped or transposed?)
+            - p0229: “prais” — “praise” is common (40; a letter dropped or transposed?)
+            - p0230: “imagin” — “imagine” is common (44; a letter dropped or transposed?)
+            - p0235: “lettres” — “letters” is common (359; a letter dropped or transposed?)
+            - p0259: “statu” — “statue” is common (49; a letter dropped or transposed?)
+            - p0343: “shoer” — “shore” is common (161; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …ccounts of European travellers, and the medical arguments for and against it.…
+            - book.json summary: … London under the Commonwealth, among them Pasqua Rosee’s and the Rota club of Jam…
+            - book.json summary: …nth-century writings on coffee, appendices reprinting broadsides and verse, a list of cof…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (3)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0023: “Zem Zem” in …Coffee and the waters of Zem Zem—Adversarie…
+            - p0053: “Zem Zem” in …the miraculous waters of Zem Zem, the same…
+            - p0053: “Zem Zem” in …coffee and the waters of Zem Zem,” but this…
+[ look (1)] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+            - p0241: 'Woodcut titled “Coffee House Jests”: men in long coats, wide-brimmed h'
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (4)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0150: “halfpenny” (the book also has it hyphenated, 2×)
+            - p0203: “newsletter” (the book also has it hyphenated, 3×)
+            - p0259: “alehouses” (the book also has it hyphenated, 2×)
+            - p0340: “rewritten” (the book also has it hyphenated, 1×)
+[ look (3)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+            - p0089: 'yet they are, in foreign parts, more universally adopted tha'
+            - p0148: 'adding with a note of triumph “no sack is here drunk.” In si'
+            - p0148: 'and, as if to make the parallel complete, this same verse co'
+[look (32)] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+            - p0291: “8vo” in …y <sc>Hargrave Jennings</sc>. <i>8vo</i>, 10<i>s.</i> 6…
+            - p0291: “8vo” in …es. By N. B. <sc>Dennys</sc>. <i>8vo</i>, 10<i>s.</i> 6…
+            - p0299: “8vo” in …endorff. By C<sc>arreño</sc>. <i>8vo</i>, 4<i>s.</i> 6<…
+            - p0299: “8vo” in …. By S. S. H<sc>aldeman</sc>. <i>8vo</i>, 3<i>s.</i> 6<…
+            - p0305: “8vo” in …sc>Canon Cheyne</sc>. Elzevir <i>8vo</i> (Parchment Lib…
+            - p0310: “8vo” in …ed by A. E. <sc>Kroeger</sc>. <i>8vo</i>, 6<i>s.</i> S…
+            - p0312: “8vo” in …mberley</sc>. 2 <i>vols.</i>, <i>8vo</i>, 30<i>s.</i>…
+            - p0312: “8vo” in …id Ward</sc>. 2 <i>vols.</i>, <i>8vo</i>, 21<i>s.</i>…
+            - p0317: “8vo” in …S. Cook</sc>. Sixteen Plates. <i>8vo</i>, 7<i>s.</i> 6<…
+            - p0317: “8vo” in …my. By <sc>Rosa Baughan</sc>. <i>8vo</i>, 5<i>s.</i> C…
+            - p0322: “8vo” in …<sc>Major Alfred Heales</sc>. <i>8vo</i>, 14<i>s.</i>…
+            - p0322: “8vo” in …in Rule</sc>. 2 <i>vols.</i>, <i>8vo</i>, 32<i>s.</i>…
+            - p0322: “8vo” in …. By C. H. <sc>Collette</sc>. <i>8vo</i>, 7<i>s.</i> 6<…
+            - p0324: “8vo” in …cs of. By R. <sc>Willis</sc>. <i>8vo</i>, 21<i>s</i>.…
+            - p0324: “8vo” in …With numerous Illustrations. <i>8vo</i>, 12<i>s</i>.…
+            - p0324: “8vo” in …Illustrations and Facsimiles. <i>8vo</i>, 12<i>s</i>.…
+            - p0325: “8vo” in …</sc>. With Portrait and Map. <i>8vo</i>, 14<i>s.</i>…
+            - p0325: “8vo” in …las Home</sc>. With Portrait. <i>8vo</i>, 10<i>s.</i>…
+            - p0325: “8vo” in …>Sinnett</sc>. With Portrait. <i>8vo</i>, 10<i>s.</i> 6…
+            - p0326: “8vo” in …s Son, <sc>Edmund Gosse</sc>. <i>8vo</i>, 15<i>s</i>.…
+            - p0326: “8vo” in …ortraits and 2 Illustrations. <i>8vo</i>, 15<i>s</i>.…
+            - p0326: “8vo” in …With Portrait and Facsimile. <i>8vo</i>, 16<i>s</i>.…
+            - p0326: “8vo” in …Sir C. <sc>Gavan Duffy</sc>. <i>8vo</i>, 12<i>s</i>.…
+            - p0326: “8vo” in …By <sc>R. Barry O'Brien</sc>. <i>8vo</i>, 14<i>s</i>.…
+            - p0326: “8vo” in …r. Charles Henry Bowden</sc>. <i>8vo</i>, 9<i>s</i>. A…
+            - p0327: “8vo” in …Edition.</i> With Portraits, <i>8vo</i>, <i>6s.</i> B…
+            - p0327: “8vo” in …By <sc>Robert Galloway.</sc> <i>8vo</i>, <i>10s. 6d.</…
+            - p0333: “8vo” in …By L. C. W<sc>ooldridge</sc>. <i>8vo</i>, 16<i>s.</i>…
+            - p0333: “18mo” in …and Nurses. By P<sc>ye</sc>. <i>18mo</i>, 2<i>s.</i> G…
+            - p0348: “8vo” in …The Wind and the Whirlwind. <i>8vo</i>, 1<i>s.</i> 6<…
+            - p0348: “8vo” in …Ching, metrically translated. <i>8vo</i>, 16<i>s.</i>…
+            - p0360: “8vo” in …ociety of Bengal, Journal of. <i>8vo</i> 3<i>s. per num…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: coffee-houses-robinson v1 — 35 to fix, 0 waived; to look at: hyphen-joins 6, folios 2, contents 8, note-tail 1, caption-tail 1, verse-joins 10, accents 19, misprints 3, rare-forms 17, serial-commas 3, doubled-words 3, image-titles 1, closed-compounds 4, after-block 3, italic-figures 32 — tools@f1d9ab4 2026-12-21

@@ -1,0 +1,2 @@
+{"find": "<sc>Mead, D.D.</sc>", "replace": "<sc>Mead</sc>, D.D."}
+{"find": "<sc>E. von Hartmann</sc>", "replace": "E. von <sc>Hartmann</sc>"}

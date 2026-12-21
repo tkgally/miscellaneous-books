@@ -4,8 +4,8 @@ IA: earlyhistoryofco00robi (Robarts - University of Toronto; 368 leaves, 500 ppi
 Request: r003 (Tom's IA bookmarks, rated High). Edition: the only edition (London: Kegan Paul, Trench, Trübner, 1893).
 
 ## Status
-Stage reached: (a) scan checked, Drive cache uploaded, draft running.
-Next step: when the draft is in, `normalize.py $W/draft`, `grep -l 〓 $W/draft/*.txt`, commit; then the corrections pass (workflow §3).
+Stage reached: (b) draft, corrections, judge done; `pages/` made; structure pass done; spot-read and catalogue proofreading by subagents in progress; re-transcription check `read` started.
+Next step: settle the spot-read results; preflight; rendered look; check `compare`/`decide`/`todo`/`confirm`/`report --final`; publish.
 Drive cache: folder 1j7ZpUh_08QEL8D0UXlvZhkY_ukEHNAFM, all 24 parts uploaded.      Context used: 13% at start of draft.
 
 ## Page map
@@ -19,10 +19,20 @@ Scan check (subagent, 2026-12-21): PASS. All sheets; folios read on every leaf 1
 Draft: leaves 8, 11–130, 133–360.
 
 ## Decisions
+- p0103–p0104 (pp. 75–76): a folded corner hides the ends of three note lines on p. 75 and the beginnings of two on p. 76; the five words read from the BSB copy (IA 11576540bsb, n100–n101; same edition) and typed as printed there (said in `notes_on_text`).
+- Appendix G and the Index (p0269–p0280, two columns of small type) redrafted at 3000 px with `--quarters` and used as the draft; small-capital street names made one `<sc>` span each.
+- p0073 (Facsimile of Black Letter, a photographic reproduction of a passage from Biddulph in Purchas): shown as a picture, with its transcription kept after it as a quotation (assumed).
+- Coffee-house tokens: one crop per token (p0182-1…4, p0183-1…4), the printed No. and legend lines as captions.
+- Structure: the running title “The Early History of Coffee Houses” above Chapter I dropped; Appendix A–F as `##` entries of one Appendix division (their own titles `###`); Appendix G (tokens) a division of its own; the Index and the publisher's catalogue (80 pp.) kept in the JSON only (the catalogue's own headings set `##`).
+- Contents: chapter titles only; the printed contents gives a summary of each chapter that is not printed at the chapter heads (kept in the JSON).
 
 ## Runs
 | Stage | Date | Model (role, backend:model) | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-21 | reader, claude:claude-opus-5-5 (medium) | 349 (leaves 8, 11–130, 133–360) | 26.32 | no errors, no refusals; 〓 only on p0103–p0104 (folded corner) |
+| draft, quarters | 2026-12-21 | reader, claude:claude-opus-5-5 (medium) | 11 (p0269–p0277, p0279–p0280, 3000 px) | 2.00 | replaces those pages of the draft |
+| corrections | 2026-12-21 | checker, claude:claude-sonnet-5-5 (medium) | 349 | 12.58 | 106 changes (93 markup); no length outliers |
+| judge | 2026-12-21 | reader, claude:claude-opus-5-5 | 13 spots / 7 pages | 0.33 | 9 draft, 3 verified, 1 neither |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

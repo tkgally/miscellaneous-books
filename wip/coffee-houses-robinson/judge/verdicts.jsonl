@@ -1,0 +1,13 @@
+{"page": "p0259", "n": 1, "who": "draft", "draft": "# Appendix.", "verified": "# Appendix", "judge": {"n": 1, "is": "B", "print": "# Appendix.", "sure": "high"}}
+{"page": "p0264", "n": 1, "who": "draft", "draft": ". . . . . . .\n", "verified": ". . . . . .\n", "judge": {"n": 1, "is": "B", "print": ". . . . . . .\n", "sure": "medium"}}
+{"page": "p0265", "n": 1, "who": "verified", "draft": "\n. . . . . . .\nBut", "verified": "\n. . . . . .\nBut", "judge": {"n": 1, "is": "B", "print": "\n. . . . . .\nBut", "sure": "medium"}}
+{"page": "p0265", "n": 2, "who": "verified", "draft": "\n. . . . . . .\nThere", "verified": "\n. . . . . .\nThere", "judge": {"n": 2, "is": "A", "print": "\n. . . . . .\nThere", "sure": "medium"}}
+{"page": "p0265", "n": 3, "who": "verified", "draft": "\n. . . . . . .\nAs", "verified": "\n. . . . . .\nAs", "judge": {"n": 3, "is": "B", "print": "\n. . . . . .\nAs", "sure": "medium"}}
+{"page": "p0266", "n": 1, "who": "neither", "draft": ". . . . . . . ", "verified": ". . . . . . ", "judge": {"n": 1, "is": "neither", "print": ". . . . . . . .", "sure": "low"}}
+{"page": "p0270", "n": 1, "who": "draft", "draft": "Checquer Yard", "verified": "Chequer Yard", "judge": {"n": 1, "is": "A", "print": "Checquer Yard", "sure": "high"}}
+{"page": "p0304", "n": 1, "who": "draft", "draft": "the Rev. T. <sc>Randall", "verified": "the Rev. T <sc>Randall", "judge": {"n": 1, "is": "A", "print": "the Rev. T. <sc>Randall", "sure": "medium"}}
+{"page": "p0333", "n": 1, "who": "draft", "draft": "5<i>s.</i> [<sc>i. s. s.</sc>", "verified": "5<i>s.</i> [I. S. S.", "judge": {"n": 1, "is": "A", "print": "5<i>s.</i> [<sc>i. s. s.</sc>", "sure": "medium"}}
+{"page": "p0333", "n": 2, "who": "draft", "draft": "5<i>s.</i> [<sc>i. s. s.</sc>", "verified": "5<i>s.</i> [I. S. S.", "judge": {"n": 2, "is": "B", "print": "5<i>s.</i> [<sc>i. s. s.</sc>", "sure": "medium"}}
+{"page": "p0333", "n": 3, "who": "draft", "draft": "5<i>s.</i> [<sc>i. s. s.</sc>", "verified": "5<i>s.</i> [I. S. S.", "judge": {"n": 3, "is": "B", "print": "5<i>s.</i> [<sc>i. s. s.</sc>", "sure": "medium"}}
+{"page": "p0333", "n": 4, "who": "draft", "draft": "5<i>s.</i> [<sc>i. s. s.</sc>", "verified": "5<i>s.</i> [I. S. S.", "judge": {"n": 4, "is": "A", "print": "5<i>s.</i> [<sc>i. s. s.</sc>", "sure": "medium"}}
+{"page": "p0333", "n": 5, "who": "draft", "draft": "5<i>s.</i> [<sc>i. s. s.</sc>", "verified": "5<i>s.</i> [I. S. S.", "judge": {"n": 5, "is": "A", "print": "5<i>s.</i> [<sc>i. s. s.</sc>", "sure": "medium"}}

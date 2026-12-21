@@ -1,0 +1,5 @@
+{"find": "This much may be gathered", "replace": "This much may be gathered"}
+
+Correction needed: "gathering" paragraph start is fine. Real differences:
+
+{"find": "gathered from the admission", "replace": "gathered from the admission"}

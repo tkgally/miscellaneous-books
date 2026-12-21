@@ -1,0 +1,16 @@
+{"find": "Portraits, 8<i>vo</i>, 6<i>s.</i>", "replace": "Portraits, <i>8vo</i>, <i>6s.</i>"}
+{"find": "Paul.</sc> <i>Crown</i> 8<i>vo</i>, 7<i>s.</i> 6<i>d.</i>", "replace": "Paul.</sc> <i>Crown 8vo</i>, <i>7s. 6d.</i>"}
+{"find": "<i>Post</i> 8<i>vo</i>, 2<i>s.</i>", "replace": "<i>Post 8vo</i>, <i>2s.</i>"}
+{"find": "<i>Fcap.</i> 8<i>vo</i>, 2<i>s.</i>", "replace": "<i>Fcap. 8vo</i>, <i>2s.</i>"}
+{"find": "<i>Third Edition. Large crown</i> 8<i>vo</i>, 7<i>s.</i> 6<i>d.</i>", "replace": "<i>Third Edition. Large crown 8vo</i>, <i>7s. 6d.</i>"}
+{"find": "<i>Ninth Edition. Crown</i> 8<i>vo</i>, 2<i>s.</i> 6<i>d.</i>", "replace": "<i>Ninth Edition. Crown 8vo</i>, <i>2s. 6d.</i>"}
+{"find": "<i>New and cheaper Edition. Crown</i> 8<i>vo</i>, 3<i>s.</i> 6<i>d.</i>", "replace": "<i>New and cheaper Edition. Crown 8vo</i>, <i>3s. 6d.</i>"}
+{"find": "Simcox.</sc> <i>Crown</i> 8<i>vo</i>, 7<i>s.</i> 6<i>d.</i>", "replace": "Simcox.</sc> <i>Crown 8vo</i>, <i>7s. 6d.</i>"}
+{"find": "<i>Crown</i> 8<i>vo</i>, 5<i>s.</i>\n", "replace": "<i>Crown 8vo</i>, <i>5s.</i>\n"}
+{"find": "<i>Second Edition.</i> 3<i>s.</i> 6<i>d.</i> [Education", "replace": "<i>Second Edition.</i> <i>3s. 6d.</i> [Education"}
+{"find": "<i>Seventh Edition. Crown</i> 8<i>vo</i>, 5<i>s.</i> [I. S. S.", "replace": "<i>Seventh Edition. Crown 8vo</i>, <i>5s.</i> [I. S. S."}
+{"find": "8<i>vo</i>, 10<i>s.</i> 6<i>d.</i>", "replace": "<i>8vo</i>, <i>10s. 6d.</i>"}
+{"find": "Magnus.</sc> 6<i>s.</i>", "replace": "Magnus.</sc> <i>6s.</i>"}
+{"find": "<i>Second Edition. Crown</i> 8<i>vo</i>, 3<i>s.</i> 6<i>d.</i>", "replace": "<i>Second Edition. Crown 8vo</i>, <i>3s. 6d.</i>"}
+{"find": "Pfeiffer.</sc> <i>Crown</i> 8<i>vo</i>, 6<i>s.</i>", "replace": "Pfeiffer.</sc> <i>Crown 8vo</i>, <i>6s.</i>"}
+{"find": "<i>Seventh Edition. Crown</i> 8<i>vo</i>, 6<i>s.</i> [Education Library.", "replace": "<i>Seventh Edition. Crown 8vo</i>, <i>6s.</i> [Education Library."}

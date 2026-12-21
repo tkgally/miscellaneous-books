@@ -1,0 +1,4 @@
+{"find": "<sc>W. Wright.</sc>", "replace": "W. <sc>Wright.</sc>"}
+{"find": "<sc>W. S. Blunt.</sc>", "replace": "W. S. <sc>Blunt.</sc>"}
+{"find": "<sc>E. B. Eastwick.</sc>", "replace": "E. B. <sc>Eastwick.</sc>"}
+{"find": "<sc>W. H. Haggard</sc>", "replace": "W. H. <sc>Haggard</sc>"}
