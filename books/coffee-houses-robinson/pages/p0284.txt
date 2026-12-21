@@ -1,0 +1,29 @@
+[[page 4]]
+
+<sc>Works on Military Science</sc> <pref>48</pref>
+
+<sc>Botany and Natural History</sc> <pref>50</pref>
+
+<sc>Anthropology</sc> <pref>52</pref>
+
+<sc>Physiology and Medicine</sc> <pref>53</pref>
+
+<sc>Mental and Moral Science</sc> <pref>54</pref>
+
+<sc>Law, Politics, and Sociology</sc> <pref>55</pref>
+
+<sc>Works on the Physical Sciences, Mineralogy, Geology, Etc.</sc> <pref>58</pref>
+
+<sc>Technology</sc> <pref>61</pref>
+
+<sc>Art and Music</sc> <pref>63</pref>
+
+<sc>Poetry and Belles-Lettres</sc> <pref>64</pref>
+
+<sc>Novels and Works of Fiction</sc> <pref>71</pref>
+
+<sc>Bibliography</sc> <pref>75</pref>
+
+<sc>Gastronomy and Diet, Chess Manuals, and Miscellaneous Works</sc> <pref>76</pref>
+
+<sc>Periodicals</sc> <pref>80</pref>
