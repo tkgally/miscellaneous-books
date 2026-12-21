@@ -131,4 +131,7 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
 
 ## Questions for Tom
 
-(none open)
+- **(2026-12-22) *Homes of the London Poor*, Octavia Hill:** IA's only library scan (Cornell, `cu31924024861209`)
+  is the New York State Charities Aid Association pamphlet (No. 8, 1875), which reprints Hill's magazine articles
+  with a preface by Louisa Lee Schuyler. The London book (Macmillan, 1875; 2nd ed. 1883) may hold more essays and
+  has no library scan on IA. Will the New York pamphlet do? The book is `waiting` until Tom answers.

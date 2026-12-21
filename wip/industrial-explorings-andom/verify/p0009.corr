@@ -1,0 +1,5 @@
+{"find": "<sc>Industrial</sc>", "replace": "I<sc>ndustrial</sc>"}
+{"find": "<sc>Explorings</sc>", "replace": "E<sc>xplorings</sc>"}
+{"find": "<sc>In and Around London.</sc>", "replace": "I<sc>n and</sc> A<sc>round</sc> L<sc>ondon.</sc>"}
+{"find": "[[center]] BY", "replace": "[[center]] <sc>by</sc>"}
+{"find": "<sc>With nearly One Hundred Illustrations by T. M. R. Whitwell.</sc>", "replace": "W<sc>ith nearly</sc> O<sc>ne</sc> H<sc>undred</sc> I<sc>llustrations by</sc>\n\n[[center]] T. M. R. W<sc>hitwell.</sc>"}

@@ -173,9 +173,10 @@
    "place": "New York",
    "publisher": "[State Charities Aid Association] (No. 8)",
    "images": 84,
-   "status": "queued",
+   "status": "waiting",
    "checked": "2026-12-18",
-   "note": "Scan: Cornell University Library. Alternatives: homeslondonpoor00hillgoog (same NY pamphlet, Google, tif only); isbn_9781409966364 (modern reprint). Edition question: this is the New York State Charities Aid Association pamphlet (No. 8), reprinting Hill's articles from the Fortnightly Review and Macmillan's Magazine with a preface by Louisa Lee Schuyler. The London book (Macmillan, 1875; 2nd ed. 1883) may contain more essays and is not on IA as a library scan. Tom to decide whether the NY pamphlet will do. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
+   "note": "Scan: Cornell University Library. Alternatives: homeslondonpoor00hillgoog (same NY pamphlet, Google, tif only); isbn_9781409966364 (modern reprint). Edition question: this is the New York State Charities Aid Association pamphlet (No. 8), reprinting Hill's articles from the Fortnightly Review and Macmillan's Magazine with a preface by Louisa Lee Schuyler. The London book (Macmillan, 1875; 2nd ed. 1883) may contain more essays and is not on IA as a library scan. Tom to decide whether the NY pamphlet will do. Scan chosen by a search subagent (2026-12-18); scan check not yet done.",
+   "waiting_for": "Edition: the only library scan is the New York State Charities Aid Association pamphlet (No. 8, 1875), a reprint of Hill's magazine articles with a preface by Louisa Lee Schuyler; the London book (Macmillan, 1875; 2nd ed. 1883) may hold more essays and has no library scan on IA. Will the New York pamphlet do?"
   },
   {
    "order": 9,
@@ -189,9 +190,10 @@
    "place": "London",
    "publisher": "James Clarke & Co.",
    "images": 328,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-18",
-   "note": "Scan: University of California Libraries. Title page undated; 1895 from catalogue. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
+   "note": "Scan: University of California Libraries. Title page undated; 1895 from catalogue. Scan chosen by a search subagent (2026-12-18); scan check not yet done.",
+   "started": "2026-12-22"
   },
   {
    "order": 10,
