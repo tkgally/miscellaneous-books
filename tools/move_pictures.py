@@ -6,7 +6,8 @@ picture at the exact line: `text… | [[image:]] + [[caption]] | [[cont]]rest…
 editions read better with the picture after the paragraph, and preflight `image-splits` fails the second form. This
 joins the two halves and puts the picture (with its caption) after the joined paragraph. Done by hand in *Vacation
 Days*, *Sunny Lands and Seas*, *Norway Nights* and *The Land of the Muskeg* before it was a tool (2026-11-26).
-Pictures at the top of a page before the paragraph that continues from the page before go after it (2026-11-29).
+Pictures at the top of a page before the paragraph that continues from the page before go after it (2026-11-29),
+also when typed on the line straight after `[[page N]]` (2026-12-22).
 
     python3 tools/move_pictures.py PAGES_DIR [--pages p0059,p0107]    rewrites the files; prints what it moved
 """
@@ -27,6 +28,9 @@ def _is_text(line):
 def move(text):
     """(new text, number of pictures moved)."""
     tail = text[len(text.rstrip()):]
+    # a picture typed on the line right after the page marker, with no blank line between (*Industrial Explorings*,
+    # 2026-12-22: 14 pages): split it into a block of its own, so the page-top rule below sees it
+    text = re.sub(r"\A(\[\[page [^\]\n]*\]\])\n(?=\[\[image:)", r"\1\n\n", text)
     blocks = text.rstrip().split("\n\n")
     out, i, n = [], 0, 0
     while i < len(blocks):
