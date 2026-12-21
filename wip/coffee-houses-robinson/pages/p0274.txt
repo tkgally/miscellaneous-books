@@ -38,7 +38,7 @@ A leather groat. Another different and smaller in size, but also leather and gil
 
 <sc>Russell Street, Covent Garden</sc>.
 
-Timothy. Child. at. ye. Coffe.—Turk’s head.
+Timothy. Child. at. y<sup>e</sup>. Coffe.—Turk’s head.
 
 <i>Rev.</i> Hovse. in. Rvssell. Street.=His halfe peny.
 
@@ -58,7 +58,7 @@ There is a mention of <i>Peter’s</i> Coffee House in the <i>State Trials</i>, 
 
 * <sc>St. Ann’s Lane, Aldersgate Street</sc>.
 
-Nich. Strainge. at. ye. Coffee.—Turk’s head.
+Nich. Strainge. at. y<sup>e</sup>. Coffee.—Turk’s head.
 
 <i>Rev.</i> Hovse. in. St. Anns. Lane. [16]69.—Hand pouring coffee.
 

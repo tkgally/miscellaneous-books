@@ -9,7 +9,7 @@ This bustling coffee club was probably never honoured by the august presence of 
 <blockquote>
 “The Censure of the Rota upon Mr. Miltons Book, entituled, The Ready and Easie way to Establish A Free Commonwealth.
 “Die Lunae 26 Martii, 1660.
-“Ordered by the Rota that M. Harrington be desired to draw up a Narrative of this dayes proceeding upon Mr. Milton’s book . . . and to cause the same to be forthwith printed and pub shed, and a copy thereof to be sent to Mr. Milton.
+“Ordered by the Rota that M. Harrington be desired to draw up a Narrative of this dayes proceeding upon Mr. Milton’s book . . . and to cause the same to be forthwith printed and [[corr pub shed|published]], and a copy thereof to be sent to Mr. Milton.
 [[right]] “Trundle Wheeler, Clerk to the Rota.
 “Lon. Printed by Paul Giddy, Printer to the Rota, at the sign of the Windmill in Turne-againe Lane. 1660.”
 </blockquote>

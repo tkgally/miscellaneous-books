@@ -106,5 +106,12 @@
    "match": "p0132",
    "why": "the verso of the tipped-in clipping (p0131), not part of the book"
   }
+ ],
+ "omitted_from_reading": "The printed contents (which gives a summary of each chapter), the list of illustrations, the index of coffee houses, and the publisher’s catalogue of eighty pages bound at the end are in the JSON only. The frontispiece is shown with the title page.",
+ "notes_on_text": [
+  "The page of black-letter type after Chapter III, which the book reproduces by photography, is shown as a picture, with a transcription of it after the picture.",
+  "Each of the coffee-house tokens on the two plates of tokens is shown as a picture of its own, with the number and legend printed beside it as its caption.",
+  "In the copy scanned, a folded corner hides a few words at the foot of pages 75 and 76; they are given from another copy of the same edition (Bayerische Staatsbibliothek, Internet Archive 11576540bsb).",
+  "A newspaper clipping of 1798 that an owner pasted into the copy scanned is not part of the book and is left out."
  ]
 }
