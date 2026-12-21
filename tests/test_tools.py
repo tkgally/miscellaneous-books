@@ -3023,6 +3023,10 @@ class MovePictures(unittest.TestCase):
         self.assertEqual(mp.move(page), ("[[page 6]]\n\n[[cont]]to go by train, for the sea was rough.\n\n"
                                           "[[image: a street]]\n[[caption]] A Street\n\n[[image: a bay]]\n[[caption]] A Bay\n\n"
                                           "The trip was quiet.\n", 2))
+        # *Industrial Explorings* (2026-12-22): the picture typed on the line right after the page marker
+        page = "[[page 25]]\n[[image: a wheel]]\n[[caption]] Driving.\n\n[[cont]]yard to be received.\n\nIn olden days.\n"
+        self.assertEqual(mp.move(page), ("[[page 25]]\n\n[[cont]]yard to be received.\n\n[[image: a wheel]]\n"
+                                          "[[caption]] Driving.\n\nIn olden days.\n", 1))
         # a picture at the top before a new paragraph stays
         page = "[[page 6]]\n\n[[image: a street]]\n[[caption]] A Street\n\nThe trip was quiet.\n"
         self.assertEqual(mp.move(page), (page, 0))
