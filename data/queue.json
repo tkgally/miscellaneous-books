@@ -173,10 +173,12 @@
    "place": "New York",
    "publisher": "[State Charities Aid Association] (No. 8)",
    "images": 84,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-18",
    "note": "Scan: Cornell University Library. Alternatives: homeslondonpoor00hillgoog (same NY pamphlet, Google, tif only); isbn_9781409966364 (modern reprint). Edition question: this is the New York State Charities Aid Association pamphlet (No. 8), reprinting Hill's articles from the Fortnightly Review and Macmillan's Magazine with a preface by Louisa Lee Schuyler. The London book (Macmillan, 1875; 2nd ed. 1883) may contain more essays and is not on IA as a library scan. Tom chose the NY pamphlet (2026-12-22). Scan chosen by a search subagent (2026-12-18); scan check done 2026-12-22 (preface leaf from the Harvard copy).",
-   "started": "2026-12-22"
+   "started": "2026-12-22",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "order": 9,
