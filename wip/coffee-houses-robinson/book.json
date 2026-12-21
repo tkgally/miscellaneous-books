@@ -1,0 +1,26 @@
+{
+ "id": "coffee-houses-robinson",
+ "version": 1,
+ "date": "2026-12-21",
+ "title": "The Early History of Coffee Houses in England",
+ "short_title": "Coffee Houses in England",
+ "authors": [
+  {
+   "name": "Edward Forbes Robinson",
+   "sort": "Robinson, Edward Forbes"
+  }
+ ],
+ "place": "London",
+ "publisher": "Kegan Paul, Trench, Trübner & Co.",
+ "year": 1893,
+ "source": {
+  "ia_identifier": "earlyhistoryofco00robi",
+  "contributor": "Robarts - University of Toronto",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   367
+  ]
+ }
+}
