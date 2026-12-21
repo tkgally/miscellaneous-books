@@ -1,2 +1,0 @@
-{"n": 1, "is": "B", "print": "however, one\n\n[[image: A workman seated on the floor cutting a large block of soap into slabs with a wire, beside the opened side of a wooden frame]]\n[[caption]] Cutting up the Soap.\n\n[[cont]]of their num", "sure": "high"}
-{"n": 2, "is": "A", "print": "scene.", "sure": "high"}

@@ -1,2 +1,0 @@
-{"n": 1, "is": "B", "print": "spurn\n\n[[image: Two Europeans in tropical dress, one pointing ahead, with African porters carrying boxes on their heads following through tall grass and forest]]\n\nthe sand of ", "sure": "high"}
-{"n": 2, "is": "A", "print": "led to", "sure": "high"}
