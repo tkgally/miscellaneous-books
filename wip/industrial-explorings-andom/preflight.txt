@@ -1,0 +1,279 @@
+[ FAIL (1)] meta: book.json: required fields present and sane
+            - book.json: missing 'summary'
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[FAIL (79)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - missing image file for p0013-1 (Two armoured knights on horseback halt on either side of a tree from which a shield hangs, each pointing at it)
+            - missing image file for p0014-1 (two stout gentlemen in top hats sitting side by side on a railway carriage seat, each reading a booklet; one has a bag and stick beside him, the other holds a cigar)
+            - missing image file for p0019-1 (Two Europeans in tropical dress, one pointing ahead, with African porters carrying boxes on their heads following through tall grass and forest)
+            - missing image file for p0022-1 (Two men, one carrying a portfolio under his arm and pointing, the other in a top hat and long coat holding an umbrella, entering a doorway with posters on the walls beside it)
+            - missing image file for p0025-1 (a decorative initial I formed by a raised piano lid, with a young man seated on a stool playing an upright piano)
+            - missing image file for p0029-1 (Workmen at trestle benches in a workshop, preparing piano frames)
+            - missing image file for p0033-1 (a workman at a radial drilling machine drilling holes in a piano frame)
+            - missing image file for p0037-1 (A workman standing at a band saw, cutting a board on its table)
+            - missing image file for p0041-1 (Two workmen in a piano workshop bending and fixing long curved go-bars over a sounding-board on a bench)
+            - missing image file for p0047-1 (Decorated initial letter A with a tightrope walker holding a balancing pole)
+            - missing image file for p0049-1 (Engraving of a large grooved driving-wheel with ropes running to a pulley overhead, in an engine-house)
+            - missing image file for p0053-1 (A woman feeding fibre into a long machine with rollers and a lever)
+            - missing image file for p0055-1 (A woman feeding fibre into a large carding machine driven by belts and pulleys)
+            - missing image file for p0057-1 (A woman leaning over a twisting machine, holding a tuft of fibre)
+            - missing image file for p0061-1 (a young woman at a twine-balling machine with a large wheel, bobbins of twine beside her)
+            - missing image file for p0065-1 (A woman tending a braiding machine with many bobbins set in a circle on a table, driven by belts and pulley wheels)
+            - missing image file for p0069-1 (decorated initial T with a horse-drawn tram)
+            - missing image file for p0073-1 (Pen drawing of an engine-room interior: a stationary steam engine with a flywheel behind railings, steam pipes and valves on the right, and iron railings and steps in the foreground)
+            - missing image file for p0077-1 (A workman feeding a plank through a large band-saw, with boards stacked and lying around the machine)
+            - missing image file for p0081-1 (A workman carrying a board in a tramcar workshop, with a half-built tramcar on rails and timber stacked along the wall)
+            - missing image file for p0085-1 (A double-decker tram car raised on trestles in a works shed, with its wheels being fitted beneath it)
+            - missing image file for p0087-1 (Decorated initial N beside a lighted candle in a candlestick, with a box of matches)
+            - missing image file for p0093-1 (A woman worker leaning over large wooden vats in a factory, stirring the contents, with pipes and steam behind her)
+            - missing image file for p0097-1 (A workman carrying pails past a row of tall vertical condensing pipes, with overhead piping and a large tank to the right)
+            - missing image file for p0101-1 (A candle-moulding machine with rows of moulds, pipes and a trough of candles)
+            - missing image file for p0105-1 (a candle-dipping machine with wheels, pulleys and a frame of hanging wicks above a trough, with a workman beside it)
+            - missing image file for p0109-1 (A workman in a cap and apron operating a candle-moulding machine, with rows of moulds and overhead pipes)
+            - missing image file for p0111-1 (A boy pouring from a can into rows of night-light cases set out on a large tray)
+            - missing image file for p0113-1 (decorated initial letter F with a gas burner and its flame)
+            - missing image file for p0117-1 (a workman holding a long rake stands in front of rows of retort doors, with tall vertical pipes rising to an overhead main and roof girders above)
+            - missing image file for p0121-1 (Four workmen with a long scoop charging a retort in the gas-works furnace)
+            - missing image file for p0125-1 (Pumping engine in a gasworks engine-room, with an attendant standing beside it)
+            - missing image file for p0129-1 (Two tall cylindrical towers at a gas-works, with sheds, a large wheel, a street lamp and a man walking past)
+            - missing image file for p0135-1 (decorative initial P with a newsboy holding out a newspaper and carrying a bundle of papers under his arm)
+            - missing image file for p0137-1 (a woman with a pitchfork beside a large revolving drum machine heaped with rags, another woman working at a table behind)
+            - missing image file for p0141-1 (Pen drawing of a boiler room: the domed, riveted top of a large boiler with valves, levers and pipes, steam rising, and a workman in a cap walking past at the left)
+            - missing image file for p0145-1 (Two workmen beside a large circular pulp-making machine with a heavy roller, lit by a hanging electric lamp)
+            - missing image file for p0149-1 (A man in a cap stands on a plank floor beside a paper-making machine, with a row of valves along its trough and a large wheel in the foreground)
+            - missing image file for p0153-1 (A workman standing beside a large paper-making machine, with the finished paper being wound onto big reels)
+            - missing image file for p0158-1 (decorative initial letter J, drawn with a soap-dish, a cake of soap and a scrubbing-brush)
+            - missing image file for p0161-1 (A workman in cap and apron standing on a walkway beside a large soap-boiling copper, with a winch and chain at its rim and pipes and shafting overhead)
+            - missing image file for p0165-1 (A workman standing beside large riveted alkali pans under overhead shafting and pulleys)
+            - missing image file for p0169-1 (A workman pushing a trolley loaded with a block of soap past tall frames, with overhead beams and pulleys)
+            - missing image file for p0173-1 (A workman seated on the floor cutting a large block of soap into slabs with a wire, beside the opened side of a wooden frame)
+            - missing image file for p0177-1 (A workman in an apron turning the large flywheel of a stamping press, with bars and tablets of soap stacked on the bench before it)
+            - missing image file for p0181-1 (A workman in cap and apron standing beside a large milling machine with rollers, a belt and wheels, soap shavings falling into a trough)
+            - missing image file for p0184-1 (decorated initial letter W with a jug standing before a dark square)
+            - missing image file for p0189-1 (Workmen in a pottery works beside belt-driven machinery; one man in the foreground pushes a truck loaded with clay along rails)
+            - missing image file for p0193-1 (a potter seated at a treadle-driven wheel, throwing a pot, with a long-necked bottle on the bench beside him and templates hanging on the wall)
+            - missing image file for p0197-1 (A potter standing at a lathe in a workshop, turning a piece of clay)
+            - missing image file for p0201-1 (Two women seated at a long table, painting decoration on pottery vases)
+            - missing image file for p0205-1 (A workman carrying a board of pottery on his head stands in the open doorway of a kiln; inside, shelves are stacked with jugs and pots, and a basket hangs from a chain)
+            - missing image file for p0209-1 (decorated initial letter I with an open box of matches and loose matches)
+            - missing image file for p0213-1 (Two men at a long horizontal box-making machine, one standing at its end feeding it)
+            - missing image file for p0217-1 (A steam cutting machine with a wooden frame, wheels and belts, threads of wax taper running from it to a large drum at the right)
+            - missing image file for p0221-1 (a rectangular frame filled with rows of wax matches, with clamping screws at the corners)
+            - missing image file for p0225-1 (A young man in a cap, waistcoat and apron leaning over a table, spreading a board of matches; pots of brushes and a roller beside him)
+            - missing image file for p0229-1 (A workman in a cap and apron sliding a tray into tall racks of shelves, with a revolving shaft and spokes overhead)
+            - missing image file for p0233-1 (A young woman standing at a braiding machine with tall bobbins of thread, guiding the braided strands along a long table)
+            - missing image file for p0235-1 (decorative initial letter I, with a man in a bowler hat and long caped coat, smoking a pipe, leaning against it in the rain)
+            - missing image file for p0241-1 (A man holding a sheet of rubber beside a machine with large geared rollers, a hand-wheel and steam pipes)
+            - missing image file for p0245-1 (A workman standing behind a large rubber-masticating machine, a horizontal drum with ribbed rollers on a heavy iron frame, with pipes and tubs beside it)
+            - missing image file for p0249-1 (A workman in a cap and apron feeding rubber between the rollers of a large mixing machine)
+            - missing image file for p0253-1 (A workman in an apron standing at a large machine with rollers, feeding cloth through it)
+            - missing image file for p0257-1 (Two workmen at a tubing machine, one guiding the rubber tubing onto a large round table)
+            - missing image file for p0260-1 (decorated initial T drawn as a gateway between wire-netted enclosures)
+            - missing image file for p0265-1 (A man in a cap and suit standing with his hands on his hips beside a large ropemaking machine with spoked wheels carrying bobbins)
+            - missing image file for p0269-1 (A workman stands beside a long cable-laying machine with a row of large rotating drums; the finished cable runs off over a large wheel in the foreground, and a second man stands at the far end)
+            - missing image file for p0273-1 (A workman in a striped suit standing beside a long galvanising bath in a works, with wires running overhead and stacks of plates on the bench)
+            - missing image file for p0277-1 (Workmen and boys seated and standing in a shop, knotting wire rings into torpedo nets)
+            - missing image file for p0281-1 (Pen drawing of a wire-netting machine, with a man standing behind it, spools of wire in the foreground)
+            - missing image file for p0288-1 (two boys and a dog looking in at a shop window)
+            - missing image file for p0293-1 (A confectioner in a cap and apron stirring a pan of boiling sugar on one of a row of round stoves, with large copper pans in the foreground and gas lights overhead)
+            - missing image file for p0297-1 (A woman in a cap and apron stands at a long table, using a hand-held tray with spouts to deposit sweets into a board pierced with rows of holes; paper lanterns hang from the ceiling and a doorway is behind her)
+            - missing image file for p0301-1 (Three women at a table of trays of sweets, one spraying the sweets with a hose while another holds up a tray)
+            - missing image file for p0305-1 (Women at long tables by a window stamping out lozenges from sheets of paste laid in trays)
+            - missing image file for p0309-1 (A workman in cap and apron stirring the contents of a large tilted revolving pan, with more pans driven by belts and pulleys behind him and stacked trays at the right)
+            - missing image file for p0313-1 (Women packing chocolates into boxes at a long table, with slatted trays and stacked boxes around them)
+            - missing image file for p0319-1 (Two men bowing beneath a radiant word “Finis”, one in a long coat holding a top hat and umbrella, the other in knickerbockers holding a cap and a large portfolio)
+[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+            - JSON→ODT text: texts differ from character 660: …ositionIamatalosstounderstand."Goodmorning,"saidthefirsttrav… / …ositionIamatalosstounderstand.[Illustration:Twoarmouredknigh…
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[FAIL (79)] links: every link inside the book's web pages and EPUB has a target
+            - web 12.html: missing image 'images/p0184-1.jpg'
+            - web 12.html: missing image 'images/p0189-1.jpg'
+            - web 12.html: missing image 'images/p0193-1.jpg'
+            - web 12.html: missing image 'images/p0197-1.jpg'
+            - web 12.html: missing image 'images/p0201-1.jpg'
+            - web 12.html: missing image 'images/p0205-1.jpg'
+            - web 05.html: missing image 'images/p0025-1.jpg'
+            - web 05.html: missing image 'images/p0029-1.jpg'
+            - web 05.html: missing image 'images/p0033-1.jpg'
+            - web 05.html: missing image 'images/p0037-1.jpg'
+            - web 05.html: missing image 'images/p0041-1.jpg'
+            - web 03.html: missing image 'images/p0013-1.jpg'
+            - web 03.html: missing image 'images/p0014-1.jpg'
+            - web 08.html: missing image 'images/p0087-1.jpg'
+            - web 08.html: missing image 'images/p0093-1.jpg'
+            - web 08.html: missing image 'images/p0097-1.jpg'
+            - web 08.html: missing image 'images/p0101-1.jpg'
+            - web 08.html: missing image 'images/p0105-1.jpg'
+            - web 08.html: missing image 'images/p0109-1.jpg'
+            - web 08.html: missing image 'images/p0111-1.jpg'
+            - web 09.html: missing image 'images/p0113-1.jpg'
+            - web 09.html: missing image 'images/p0117-1.jpg'
+            - web 09.html: missing image 'images/p0121-1.jpg'
+            - web 09.html: missing image 'images/p0125-1.jpg'
+            - web 09.html: missing image 'images/p0129-1.jpg'
+            - web 04.html: missing image 'images/p0019-1.jpg'
+            - web 04.html: missing image 'images/p0022-1.jpg'
+            - web 07.html: missing image 'images/p0069-1.jpg'
+            - web 07.html: missing image 'images/p0073-1.jpg'
+            - web 07.html: missing image 'images/p0077-1.jpg'
+            - web 07.html: missing image 'images/p0081-1.jpg'
+            - web 07.html: missing image 'images/p0085-1.jpg'
+            - web 11.html: missing image 'images/p0158-1.jpg'
+            - web 11.html: missing image 'images/p0161-1.jpg'
+            - web 11.html: missing image 'images/p0165-1.jpg'
+            - web 11.html: missing image 'images/p0169-1.jpg'
+            - web 11.html: missing image 'images/p0173-1.jpg'
+            - web 11.html: missing image 'images/p0177-1.jpg'
+            - web 11.html: missing image 'images/p0181-1.jpg'
+            - web 14.html: missing image 'images/p0235-1.jpg'
+            - web 14.html: missing image 'images/p0241-1.jpg'
+            - web 14.html: missing image 'images/p0245-1.jpg'
+            - web 14.html: missing image 'images/p0249-1.jpg'
+            - web 14.html: missing image 'images/p0253-1.jpg'
+            - web 14.html: missing image 'images/p0257-1.jpg'
+            - web 15.html: missing image 'images/p0260-1.jpg'
+            - web 15.html: missing image 'images/p0265-1.jpg'
+            - web 15.html: missing image 'images/p0269-1.jpg'
+            - web 15.html: missing image 'images/p0273-1.jpg'
+            - web 15.html: missing image 'images/p0277-1.jpg'
+            - web 15.html: missing image 'images/p0281-1.jpg'
+            - web 10.html: missing image 'images/p0135-1.jpg'
+            - web 10.html: missing image 'images/p0137-1.jpg'
+            - web 10.html: missing image 'images/p0141-1.jpg'
+            - web 10.html: missing image 'images/p0145-1.jpg'
+            - web 10.html: missing image 'images/p0149-1.jpg'
+            - web 10.html: missing image 'images/p0153-1.jpg'
+            - web 13.html: missing image 'images/p0209-1.jpg'
+            - web 13.html: missing image 'images/p0213-1.jpg'
+            - web 13.html: missing image 'images/p0217-1.jpg'
+            - web 13.html: missing image 'images/p0221-1.jpg'
+            - web 13.html: missing image 'images/p0225-1.jpg'
+            - web 13.html: missing image 'images/p0229-1.jpg'
+            - web 13.html: missing image 'images/p0233-1.jpg'
+            - web 16.html: missing image 'images/p0288-1.jpg'
+            - web 16.html: missing image 'images/p0293-1.jpg'
+            - web 16.html: missing image 'images/p0297-1.jpg'
+            - web 16.html: missing image 'images/p0301-1.jpg'
+            - web 16.html: missing image 'images/p0305-1.jpg'
+            - web 16.html: missing image 'images/p0309-1.jpg'
+            - web 16.html: missing image 'images/p0313-1.jpg'
+            - web 16.html: missing image 'images/p0319-1.jpg'
+            - web 06.html: missing image 'images/p0047-1.jpg'
+            - web 06.html: missing image 'images/p0049-1.jpg'
+            - web 06.html: missing image 'images/p0053-1.jpg'
+            - web 06.html: missing image 'images/p0055-1.jpg'
+            - web 06.html: missing image 'images/p0057-1.jpg'
+            - web 06.html: missing image 'images/p0061-1.jpg'
+            - web 06.html: missing image 'images/p0065-1.jpg'
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[FAIL (30)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/03.xhtml(9,160): Referenced resource "OEBPS/images/p0013-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/03.xhtml(14,214): Referenced resource "OEBPS/images/p0014-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/04.xhtml(9,193): Referenced resource "OEBPS/images/p0019-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/04.xhtml(15,224): Referenced resource "OEBPS/images/p0022-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/05.xhtml(8,179): Referenced resource "OEBPS/images/p0025-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/05.xhtml(23,114): Referenced resource "OEBPS/images/p0029-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/05.xhtml(29,120): Referenced resource "OEBPS/images/p0033-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/05.xhtml(39,112): Referenced resource "OEBPS/images/p0037-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/05.xhtml(51,153): Referenced resource "OEBPS/images/p0041-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/06.xhtml(8,142): Referenced resource "OEBPS/images/p0047-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/06.xhtml(16,152): Referenced resource "OEBPS/images/p0049-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/06.xhtml(22,116): Referenced resource "OEBPS/images/p0053-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/06.xhtml(26,128): Referenced resource "OEBPS/images/p0055-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/06.xhtml(29,114): Referenced resource "OEBPS/images/p0057-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/06.xhtml(38,138): Referenced resource "OEBPS/images/p0061-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/06.xhtml(45,164): Referenced resource "OEBPS/images/p0065-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/07.xhtml(8,110): Referenced resource "OEBPS/images/p0069-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/07.xhtml(18,231): Referenced resource "OEBPS/images/p0073-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/07.xhtml(26,150): Referenced resource "OEBPS/images/p0077-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/07.xhtml(35,168): Referenced resource "OEBPS/images/p0081-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/07.xhtml(44,150): Referenced resource "OEBPS/images/p0085-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/08.xhtml(8,150): Referenced resource "OEBPS/images/p0087-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/08.xhtml(29,164): Referenced resource "OEBPS/images/p0093-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/08.xhtml(35,171): Referenced resource "OEBPS/images/p0097-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/08.xhtml(42,126): Referenced resource "OEBPS/images/p0101-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/08.xhtml(45,165): Referenced resource "OEBPS/images/p0105-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/08.xhtml(58,154): Referenced resource "OEBPS/images/p0109-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/08.xhtml(62,129): Referenced resource "OEBPS/images/p0111-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/09.xhtml(8,125): Referenced resource "OEBPS/images/p0113-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-mpbpdzh7/books/industrial-explorings-andom/industrial-explorings-andom.epub/OEBPS/text/09.xhtml(19,278): Referenced resource "OEBPS/images/p0117-1.jpg" could not be found in the EPUB.
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[look (11)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0065: …big and preten-|tious is requir… (hyphen removed; check)
+            - hyphen join at p0071: …wly and sorrow-|fully may be, t… (hyphen removed; check)
+            - hyphen join at p0076: …sky little com-|bination of iro… (hyphen removed; check)
+            - hyphen join at p0085: … minor rolling-|stock which the… (hyphen removed; check)
+            - hyphen join at p0100: …ssion of immer-|sions in tanks … (hyphen removed; check)
+            - hyphen join at p0204: …tically design-|ing patterns on… (hyphen removed; check)
+            - hyphen join at p0261: …eir spare half-|hours, and the … (hyphen removed; check) — the book hyphenates other “half-” words: keep_hyphens?
+            - hyphen join at p0283: …ith the engine-|house. They dod… (hyphen removed; check) — the book prints “engine-house” elsewhere: keep_hyphens?
+            - hyphen join at p0291: …rs to the show-|rooms, where th… (hyphen removed; check)
+            - hyphen join at p0318: …d I was travel-|stained and wea… (hyphen removed; check)
+            - (and 9 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (3)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0022: closing ” with no opening “: 'Kamtschatka, go to Kentish Town and describe that. Failing B'
+            - p0135: closing ” with no opening “: 'PLEASE, I’ve come.”'
+            - p0260: closing ” with no opening “: 'TAKE a ticket to the West India Dock Station,” said Mr. Pelh'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[ look (2)] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+            - p0041: after the caption: '“It is not cheapness; it is necessity,”'
+            - p0049: after the caption: 'In olden days—and I believe Mr. Davis'
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (2)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0013: opening in small capitals ('I<sc>n</sc> days of yore two men rode in'); most chapters open in full capitals
+            - p0019: opening in small capitals ('T<sc>he</sc> travelling instinct has alw'); most chapters open in full capitals
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[ FAIL (1)] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+            - images/cover.jpg is missing (the front cover if the title is clearly readable on it, otherwise the title page)
+[ look (2)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0009, p0013, p0014, p0015, p0020, p0021…); à (p0143)
+            - bona: boná (p0030); bonâ (p0045)
+[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0101: “aud” in …s by a brief preparation aud the lifting of a lever.…
+[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0027: “bis” — “his” is common (7025)
+            - p0050: “cased” — “caused” is common (88; a letter dropped or transposed?)
+            - p0096: “super” — “supper” is common (43; a letter dropped or transposed?)
+            - p0098: “bung” — “hung” is common (84)
+            - p0101: “aud” — “and” is common (30051)
+            - p0306: “laces” — “places” is common (176; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (3)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0026: “it it” in …e, when they first found it it may have be…
+            - p0026: “on on” in …ided the work is carried on on sanitary pr…
+            - p0212: “in in” in …f phosphorus, that comes in in sticks pack…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (9)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0115: “notebook” (the book also has it hyphenated, 2×)
+            - p0190: “teacup” (the book also has it hyphenated, 2×)
+            - p0216: “sawmills” (the book also has it hyphenated, 4×)
+            - p0238: “indiarubber” (the book also has it hyphenated, 2×)
+            - p0240: “indiarubber” (the book also has it hyphenated, 2×)
+            - p0246: “handscrews” (the book also has it hyphenated, 1×)
+            - p0250: “notebook” (the book also has it hyphenated, 2×)
+            - p0298: “sweetstuff” (the book also has it hyphenated, 2×)
+            - p0303: “sweetstuff” (the book also has it hyphenated, 2×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: industrial-explorings-andom v1 — 192 to fix, 0 waived; to look at: hyphen-joins 11, quote-balance 3, caption-tail 2, openings 2, accents 2, misprints 1, rare-forms 6, doubled-words 3, closed-compounds 9 — tools@0b03418 2026-12-21

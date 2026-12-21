@@ -21,9 +21,21 @@ p0170 at full size: clean, large type. text_widths: 30 leaves, all pages with dr
 Draft: leaves 7–320.
 
 ## Decisions
+- Pictorial initials (12 chapter openings): the drawing is an `[[image:]]` listed in `ornaments` (shown small), and the letter is also typed in the text (assumed; easily changed).
+- The book's title printed above “In Piano-Land” (p0025) left out, as a running title (the verifier dropped it, the judge agreed); said in `notes_on_text`.
+- Prologue: kind introduction; the Preface's and Prologue's slightly smaller type is the division's own type, not a quotation.
+- Contents: the printed contents (twelve chapters plus the Prologue), no entries of the editor's: each chapter is about 22 pages.
+- Judge spots on crops: p0128 “cn” and p0194 “neighbocrhood” are broken letters (o, u), typed as set (“on”, “neighbourhood”); p0080 “why” lower case as printed (the verifier's capital not applied).
+- p0013: the draft dropped a line beside the picture (“what earthly use … understand.”); the corrections pass restored it.
+- 14 pages had `[[page N]]` and a picture on consecutive lines, so `move_pictures.py` left the picture before the continued paragraph (preflight `compile`: [[cont]] not at the page top); split by hand, then the tool moved them. The tool now does this itself (test `MovePictures`).
 
 ## Runs
 | Stage | Date | Model (role, backend:model) | Pages | Cost $ | Notes |
+|---|---|---|---|---|---|
+| draft | 2026-12-22 | reader, claude:claude-opus-5-5 | 314 | 20.73 | no refusals, no errors |
+| corrections | 2026-12-22 | checker, claude:claude-sonnet-5-5 | 314 | 10.56 | 40 changes; 1 not applied |
+| judge | 2026-12-22 | reader, claude:claude-opus-5-5 | 25 spots | 0.77 | 20 verified, 5 draft |
+| check (read) | 2026-12-22 | reader, claude:claude-opus-5-5 | 20 | 2.04 | 3,934 words, 0 differences |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
