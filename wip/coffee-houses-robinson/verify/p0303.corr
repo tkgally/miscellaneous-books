@@ -1,5 +1,0 @@
-{"find": "<sc>Canon G. Rawlinson.</sc> <i>Seventh", "replace": "<sc>Canon</sc> G. <sc>Rawlinson.</sc> <i>Seventh"}
-{"find": "<sc>Canon G. Rawlinson.</sc> <i>Second", "replace": "<sc>Canon</sc> G. <sc>Rawlinson.</sc> <i>Second"}
-{"find": "<sc>Canon G. Rawlinson.</sc> 21", "replace": "<sc>Canon</sc> G. <sc>Rawlinson.</sc> 21"}
-{"find": "<sc>Joseph S. Exell.</sc>", "replace": "<sc>Joseph</sc> S. <sc>Exell.</sc>"}
-{"find": "<sc>Dean E. Bickersteth</sc>", "replace": "<sc>Dean</sc> E. <sc>Bickersteth</sc>"}

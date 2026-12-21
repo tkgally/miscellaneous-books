@@ -152,7 +152,7 @@ for measurements only: the effort used for books is Tom's decision (`metrics.md`
    `disableConversionToGoogleType: true`, `base64Content` = the `sha256:…:path` string printed), recording
    each returned id: `drive_cache.py setid $W/source.json pages-003.zip <id>`. About 20 uploads for a 300-page
    book. **Give the uploads to a subagent** (a light model is enough: the `todo` list, the folder id, the `setid`
-   command): each upload costs the session about 700 tokens of context, and 83 uploads done in a session took 15%
+   command) — give it the exact command `drive_cache.py todo $W/source.json $B/parts`: run with another directory, `todo` prints references to files that do not exist, and the connector refuses them (2026-12-21; the session then did the 24 uploads itself, eight at a time in parallel, about 1% of its context): each upload costs the session about 700 tokens of context, and 83 uploads done in a session took 15%
    of its window (2026-12-03). **A session with no Drive connector** leaves `drive_folder_id` unset, says so in the
    log's Status ("Drive cache: not uploaded, no connector"), and goes on; the next session that has a connector
    uploads (`drive_cache.py todo`). Keep `$B/src` until the full-size leaves for illustrations are extracted (step 6).

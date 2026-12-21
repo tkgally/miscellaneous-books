@@ -1,6 +1,0 @@
-{"find": "<sc>A. Egmont Hake</sc>", "replace": "A. <sc>Egmont Hake</sc>"}
-{"find": "<sc>Sir H. W. Gordon</sc>", "replace": "<sc>Sir</sc> H. W. <sc>Gordon</sc>"}
-{"find": "<sc>E. Gambier Parry</sc>", "replace": "E. <sc>Gambier Parry</sc>"}
-{"find": "<sc>F. H. Mason</sc>", "replace": "F. H. <sc>Mason</sc>"}
-{"find": "<sc>Anne C. Morris</sc>", "replace": "<sc>Anne</sc> C. <sc>Morris</sc>"}
-{"find": "<sc>A. P. Sinnett</sc>", "replace": "A. P. <sc>Sinnett</sc>"}

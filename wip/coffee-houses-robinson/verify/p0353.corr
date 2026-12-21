@@ -1,6 +1,0 @@
-{"find": "<sc>Dale.</sc>", "replace": "D<sc>ale.</sc>"}
-{"find": "<sc>Thackeray.</sc> Now", "replace": "T<sc>hackeray.</sc> Now"}
-{"find": "<sc>Andrew Lang.</sc>", "replace": "A<sc>ndrew</sc> L<sc>ang.</sc>"}
-{"find": "<sc>Cable.</sc>", "replace": "C<sc>able.</sc>"}
-{"find": "By <sc>Louise Vescelius-Sheldon.</sc> Illustrated. <i>Crown 8vo,</i> 7", "replace": "By L<sc>ouise</sc> V<sc>escelius-Sheldon.</sc> Illustrated. <i>Crown 8vo,</i> 7"}
-{"find": "By <sc>Louise Vescelius-Sheldon.</sc> Illustrated. <i>Crown 8vo,</i> 5s.", "replace": "By L<sc>ouise</sc> V<sc>escelius-Sheldon.</sc> Illustrated. <i>Crown 8vo,</i> 5<i>s.</i>"}
