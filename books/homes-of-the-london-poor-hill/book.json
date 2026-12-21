@@ -1,0 +1,83 @@
+{
+ "id": "homes-of-the-london-poor-hill",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "Homes of the London Poor",
+ "short_title": "Homes of the London Poor",
+ "authors": [
+  {
+   "name": "Octavia Hill",
+   "sort": "Hill, Octavia",
+   "born": 1838,
+   "died": 1912
+  }
+ ],
+ "place": "New York",
+ "publisher": "State Charities Aid Association",
+ "year": 1875,
+ "edition_statement": "The New York State Charities Aid Association’s reprint (its publication No. 8)",
+ "source": {
+  "ia_identifier": "cu31924024861209",
+  "contributor": "Cornell University Library",
+  "extra_leaves": {
+   "p0005a": {
+    "ia_identifier": "homeslondonpoor00hillgoog",
+    "n": 8,
+    "what": "the Association’s prefatory note (missing from the Cornell copy)"
+   }
+  }
+ },
+ "subjects": [
+  "London",
+  "Housing",
+  "Poverty",
+  "Essays"
+ ],
+ "summary": [
+  "Octavia Hill (1838–1912) was an English housing reformer. With money advanced by John Ruskin she took over run-down houses in Marylebone, London, in the 1860s and managed them as landlord, repairing them out of the rents, which she and other women volunteers collected each week. This pamphlet, published in New York in 1875 by the State Charities Aid Association with a prefatory note by its president, Louisa Lee Schuyler, reprints five of her pieces.",
+  "“Cottage Property in London” (1866), “Organized Work Among the Poor” (1869), and “Blank Court; or, Landlords and Tenants” (1871) describe the houses, the tenants, the accounts, and the rules she worked by. “The Work of Volunteers in the Organization of Charity” and a letter of January 1874 to James Stansfeld, M.P., explain how volunteer visitors, the Charity Organization Society, and the Poor Law officers shared the work of relief in a Marylebone district."
+ ],
+ "omitted_from_reading": "The printed wrapper, which repeats the title page, is left out.",
+ "notes_on_text": [
+  "The scanned copy lacks the leaf with the prefatory note by Louisa Lee Schuyler; the note was transcribed from a scan of another copy of the same pamphlet (Harvard University).",
+  "Two footnotes in the last piece say that forms are appended to the letter; the pamphlet does not print them."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0004",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0005a",
+   "kind": "preface",
+   "title": "Prefatory Note"
+  },
+  {
+   "at": "p0016",
+   "kind": "chapter",
+   "toc_title": "Organized Work Among the Poor"
+  }
+ ],
+ "keep_hyphens": [
+  "p0007"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-21",
+  "pages": 20,
+  "words": 7193,
+  "differences": 3,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "homes-of-the-london-poor-hill v1"
+ }
+}
