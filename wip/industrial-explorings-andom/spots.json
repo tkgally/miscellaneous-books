@@ -1,0 +1,261 @@
+{
+ "p0009": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] BY",
+   "replace": "[[center]] <sc>by</sc>",
+   "draft": "[[center]] BY",
+   "verified": "[[center]] <sc>by</sc>",
+   "context": "[center]] I<sc>n and</sc> A<sc>round</sc> L<sc>ondon.</sc> ⏎  ⏎ [[center]] BY ⏎  ⏎ [[center]] R. ANDOM, ⏎  ⏎ [[center]] <i>Author of</i> “<i>We T"
+  }
+ ],
+ "p0013": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "though what earthly use it could serve in that position I am at a loss to understand.",
+   "replace": "though",
+   "draft": "though what earthly use it could serve in that position I am at a loss to understand.",
+   "verified": "though",
+   "context": "d on either side of a shield that was set up on high there, though what earthly use it could serve in that position I am at a loss to understand. ⏎  ⏎ [[image: Two armoured knights on horseback halt on either "
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "each pointing at it]]",
+   "replace": "each pointing at it]]\n\n[[cont]] what earthly use it could serve in that position I am at a loss to understand.",
+   "draft": "ting at it]]",
+   "verified": "ting at it]]\n\n[[cont]] what earthly use it could serve in that position I am at a loss to understand.",
+   "context": "ck halt on either side of a tree from which a shield hangs, each pointing at it]] ⏎  ⏎ “Good morning,” said the first traveller, ⏎ "
+  }
+ ],
+ "p0014": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "the matter in the blunt, old-fashioned manner that inspired respect, even if it did not always carry conviction.\n\n[[image: two stout gentlemen in top hats sitting side by side on a railway carriage seat, each reading a booklet; one has a bag and stick beside him, the other holds a cigar]]",
+   "replace": "the matter\n\n[[image: two stout gentlemen in top hats sitting side by side on a railway carriage seat, each reading a booklet; one has a bag and stick beside him, the other holds a cigar]]\n\n[[cont]]in the blunt, old-fashioned manner that inspired respect, even if it did not always carry conviction.",
+   "draft": "the matter in the blunt, old-fashioned manner that inspired respect, even if it did not always carry conviction.\n\n[[image: two stout gentlemen in top hats sitting side by side on a railway carriage seat, each reading a booklet; one has a bag and stick beside him, the other holds a cigar]]",
+   "verified": "the matter\n\n[[image: two stout gentlemen in top hats sitting side by side on a railway carriage seat, each reading a booklet; one has a bag and stick beside him, the other holds a cigar]]\n\n[[cont]]in the blunt, old-fashioned manner that inspired respect, even if it did not always carry conviction.",
+   "context": "expect he was a humorist. ⏎  ⏎ And then they proceeded to argue the matter in the blunt, old-fashioned manner that inspired respect, even if it did not always carry conviction. ⏎  ⏎ [[image: two stout gentlemen in top hats sitting side by side on a railway carriage seat, each reading a booklet; one has a bag and stick beside him, the other holds a cigar]] ⏎ "
+  }
+ ],
+ "p0019": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "spurn the sand of Sahara’s",
+   "replace": "spurn\n\n[[image: Two Europeans in tropical dress, one pointing ahead, with African porters carrying boxes on their heads following through tall grass and forest]]\n\nthe sand of Sahara’s",
+   "draft": "spurn the sand of ",
+   "verified": "spurn\n\n[[image: Two Europeans in tropical dress, one pointing ahead, with African porters carrying boxes on their heads following through tall grass and forest]]\n\nthe sand of ",
+   "context": "at one time I used to look forward to the day when I should spurn the sand of Sahara’s desert, which makes good, soft spurning material I have bee"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "led to\n\n[[image: Two Europeans in tropical dress, one pointing ahead, with African porters carrying boxes on their heads following through tall grass and forest]]",
+   "replace": "led to",
+   "draft": "led to\n\n[[image: Two Europeans in tropical dress, one pointing ahead, with African porters carrying boxes on their heads following through tall grass and forest]]",
+   "verified": "led to",
+   "context": "esert, which makes good, soft spurning material I have been led to ⏎  ⏎ [[image: Two Europeans in tropical dress, one pointing ahead, with African porters carrying boxes on their heads following through tall grass and forest]] ⏎ "
+  }
+ ],
+ "p0025": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] INDUSTRIAL EXPLORINGS.\n\n",
+   "replace": "",
+   "draft": "[[center]] INDUSTRIAL EXPLORINGS.\n\n",
+   "verified": "",
+   "context": "[[page 1]] ⏎  ⏎ [[center]] INDUSTRIAL EXPLORINGS. ⏎  ⏎ # In Piano-Land. ⏎  ⏎ [[image: a decorative initial I formed by "
+  }
+ ],
+ "p0047": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "A THICK FOG, as dark",
+   "replace": "THICK FOG, as dark",
+   "draft": "A THICK FOG, a",
+   "verified": "THICK FOG, a",
+   "context": "etter A with a tightrope walker holding a balancing pole]] ⏎  ⏎ A THICK FOG, as dark as Erebus and as pliant as the tide of the silvery Thames o"
+  }
+ ],
+ "p0065": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "the process is repeated, only, in the place of strands or threads, ropes of quite respectable size and",
+   "replace": "the pro-",
+   "draft": "the process is repeated, only, in the place of strands or threads, ropes of quite respectable size and",
+   "verified": "the pro-",
+   "context": "e, we will say! Then, as in the case of making the strands, the process is repeated, only, in the place of strands or threads, ropes of quite respectable size and ⏎  ⏎ [[image: A woman tending a braiding machine with many bobb"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "Plaiting the Rubber Core.",
+   "replace": "Plaiting the Rubber Core.\n\n[[cont]]cess is repeated, only, in the place of strands or threads, ropes of quite respectable size and",
+   "draft": "Rubber Core.",
+   "verified": "Rubber Core.\n\n[[cont]]cess is repeated, only, in the place of strands or threads, ropes of quite respectable size and",
+   "context": "on a table, driven by belts and pulley wheels]] ⏎ [[caption]] Plaiting the Rubber Core. ⏎ "
+  }
+ ],
+ "p0085": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Mr. Norris in his spacious office anent Tram-Land and trams generally, as I prepared to leave.",
+   "replace": "Mr. Norris",
+   "draft": "Mr. Norris in his spacious office anent Tram-Land and trams generally, as I prepared to leave.",
+   "verified": "Mr. Norris",
+   "context": " and consequently to build. ⏎  ⏎ I had a few minutes’ chat with Mr. Norris in his spacious office anent Tram-Land and trams generally, as I prepared to leave. ⏎  ⏎ [[image: A double-decker tram car raised on trestles in a "
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "[[caption]] Mounting Cars on Wheels.",
+   "replace": "[[caption]] Mounting Cars on Wheels.\n\n[[cont]]in his spacious office anent Tram-Land and trams generally, as I prepared to leave.",
+   "draft": "s on Wheels.",
+   "verified": "s on Wheels.\n\n[[cont]]in his spacious office anent Tram-Land and trams generally, as I prepared to leave.",
+   "context": " in a works shed, with its wheels being fitted beneath it]] ⏎ [[caption]] Mounting Cars on Wheels. ⏎  ⏎ In speaking of the future of the tramway companies, I sugg"
+  }
+ ],
+ "p0111": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "now and again to keep their hand in.",
+   "replace": "now and again\n\n[[image: A boy pouring from a can into rows of night-light cases set out on a large tray]]\n[[caption]] Filling night lights.\n\n[[cont]] to keep their hand in.",
+   "draft": "ow and again to keep the",
+   "verified": "ow and again\n\n[[image: A boy pouring from a can into rows of night-light cases set out on a large tray]]\n[[caption]] Filling night lights.\n\n[[cont]] to keep the",
+   "context": "d amusement the company turn out a few hundred tons of soap now and again to keep their hand in. As I had formulated a plan to explore an independent Soap-L"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "im-\n\n[[image: A boy pouring from a can into rows of night-light cases set out on a large tray]]\n[[caption]] Filling night lights.",
+   "replace": "im-",
+   "draft": "im-\n\n[[image: A boy pouring from a can into rows of night-light cases set out on a large tray]]\n[[caption]] Filling night lights.",
+   "verified": "im-",
+   "context": " that, carried to a successful issue, has given the firm an im- ⏎  ⏎ [[image: A boy pouring from a can into rows of night-light cases set out on a large tray]] ⏎ [[caption]] Filling night lights. ⏎ "
+  }
+ ],
+ "p0121": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "operations. The “retorts” have",
+   "replace": "operations. The\n\n[[image: Four workmen with a long scoop charging a retort in the gas-works furnace]]\n[[caption]] Charging a Retort.\n\n[[cont]]“retorts” have",
+   "draft": "rations. The “retorts” ha",
+   "verified": "rations. The\n\n[[image: Four workmen with a long scoop charging a retort in the gas-works furnace]]\n[[caption]] Charging a Retort.\n\n[[cont]]“retorts” ha",
+   "context": "ot to be too eager to get a near sight at this stage of the operations. The “retorts” have a spiteful habit of blowing out a huge sheet of flame and g"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "The coke is\n\n[[image: Four workmen with a long scoop charging a retort in the gas-works furnace]]\n[[caption]] Charging a Retort.",
+   "replace": "The coke is",
+   "draft": "The coke is\n\n[[image: Four workmen with a long scoop charging a retort in the gas-works furnace]]\n[[caption]] Charging a Retort.",
+   "verified": "The coke is",
+   "context": "ecting it the surprise is apt to be unpleasant and painful. The coke is ⏎  ⏎ [[image: Four workmen with a long scoop charging a retort in the gas-works furnace]] ⏎ [[caption]] Charging a Retort. ⏎ "
+  }
+ ],
+ "p0128": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "themselves on the results",
+   "replace": "themselves cn the results",
+   "draft": "themselves on the result",
+   "verified": "themselves cn the result",
+   "context": " coffee plantations, and the officials have reason to pride themselves on the results of their stupendous mental effort. ⏎  ⏎ Freed from the retardin"
+  }
+ ],
+ "p0169": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "In the Frame Room.",
+   "replace": "In the Frame Room",
+   "draft": "e Frame Room.",
+   "verified": "e Frame Room",
+   "context": " tall frames, with overhead beams and pulleys]] ⏎ [[caption]] In the Frame Room. ⏎  ⏎ [[cont]]filling it presents the appearance of a deep, oblo"
+  }
+ ],
+ "p0173": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "however, one of their number",
+   "replace": "however, one\n\n[[image: A workman seated on the floor cutting a large block of soap into slabs with a wire, beside the opened side of a wooden frame]]\n[[caption]] Cutting up the Soap.\n\n[[cont]]of their number",
+   "draft": "however, one of their num",
+   "verified": "however, one\n\n[[image: A workman seated on the floor cutting a large block of soap into slabs with a wire, beside the opened side of a wooden frame]]\n[[caption]] Cutting up the Soap.\n\n[[cont]]of their num",
+   "context": "oney factories as themselves. ⏎  ⏎ One bright summer’s morning, however, one of their number flew by chance into Soap-Land, and came unto the stamping a"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "scene.\n\n[[image: A workman seated on the floor cutting a large block of soap into slabs with a wire, beside the opened side of a wooden frame]]\n[[caption]] Cutting up the Soap.",
+   "replace": "scene.",
+   "draft": "scene.\n\n[[image: A workman seated on the floor cutting a large block of soap into slabs with a wire, beside the opened side of a wooden frame]]\n[[caption]] Cutting up the Soap.",
+   "verified": "scene.",
+   "context": " and packing room. It felt sick and dizzy as it watched the scene. ⏎  ⏎ [[image: A workman seated on the floor cutting a large block of soap into slabs with a wire, beside the opened side of a wooden frame]] ⏎ [[caption]] Cutting up the Soap. ⏎ "
+  }
+ ],
+ "p0194": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "neighbocrhood",
+   "replace": "neighbourhood",
+   "draft": "neighbocrhood",
+   "verified": "neighbourhood",
+   "context": "ch even Mr. Jerry, a celebrated and extensive builder in my neighbocrhood, would not be guilty of. As a seesaw the construction would"
+  }
+ ],
+ "p0235": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "\nI FOUND Rubber-Land",
+   "replace": "\nFOUND Rubber-Land",
+   "draft": "\nI FOUND Rubber",
+   "verified": "\nFOUND Rubber",
+   "context": "aped coat, smoking a pipe, leaning against it in the rain]] ⏎  ⏎ I FOUND Rubber-Land at the close of one bright but chilly afternoon in March—th"
+  }
+ ],
+ "p0245": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "consistency, though it is of a deep black colour and redolent of naphtha and warmed-up goloshes.",
+   "replace": "consistency,",
+   "draft": "consistency, though it is of a deep black colour and redolent of naphtha and warmed-up goloshes.",
+   "verified": "consistency,",
+   "context": "the “dough” is ready for use. It does resemble dough in its consistency, though it is of a deep black colour and redolent of naphtha and warmed-up goloshes. ⏎  ⏎ [[image: A workman standing behind a large rubber-masticat"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "[[caption]] The Masticator.",
+   "replace": "[[caption]] The Masticator.\n\n[[cont]]though it is of a deep black colour and redolent of naphtha and warmed-up goloshes.",
+   "draft": " Masticator.",
+   "verified": " Masticator.\n\n[[cont]]though it is of a deep black colour and redolent of naphtha and warmed-up goloshes.",
+   "context": "lers on a heavy iron frame, with pipes and tubs beside it]] ⏎ [[caption]] The Masticator. ⏎ "
+  }
+ ],
+ "p0260": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[image: decorated initial T drawn as a gateway between wire-netted enclosures]]\n\n",
+   "replace": "",
+   "draft": "[[image: decorated initial T drawn as a gateway between wire-netted enclosures]]\n\n",
+   "verified": "",
+   "context": "[[page ?]] ⏎  ⏎ # In Wire-Land. ⏎  ⏎ [[image: decorated initial T drawn as a gateway between wire-netted enclosures]] ⏎  ⏎ TAKE a ticket to the West India Dock Station,” said Mr. Pelh"
+  }
+ ]
+}
