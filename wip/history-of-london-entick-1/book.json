@@ -1,0 +1,41 @@
+{
+ "id": "history-of-london-entick-1",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "A New and Accurate History and Survey of London, Westminster, Southwark, and Places Adjacent",
+ "subtitle": "Containing Whatever Is Most Worthy of Notice in Their Ancient and Present State",
+ "short_title": "A New and Accurate History and Survey of London",
+ "authors": [
+  {
+   "name": "John Entick",
+   "sort": "Entick, John",
+   "born": 1703,
+   "died": 1773
+  }
+ ],
+ "place": "London",
+ "publisher": "Edward and Charles Dilly",
+ "year": 1766,
+ "edition_statement": "First edition. Volume I",
+ "series": {
+  "id": "history-of-london-entick",
+  "volume": 1,
+  "volumes": 4,
+  "title": "A New and Accurate History and Survey of London"
+ },
+ "subjects": [
+  "London",
+  "History"
+ ],
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_a-new-and-accurate-histo_entick-john_1766_1",
+  "contributor": "Internet Archive (microfilm)"
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ]
+}
