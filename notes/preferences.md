@@ -110,6 +110,12 @@ before it is acted on. Newest at the bottom of each section; questions waiting f
   the same day about quality.html), not only those of the first.
 - **Models: claude-opus-5-6 and claude-sonnet-5-6** have been released; wherever the model names are written into
   scripts or documentation, update them to the new ones (Tom, 2026-12-22).
+- ***Doctor Syntax through London*: the author listing is fine as it is** (“Doctor Syntax” (pseudonym), with the
+  catalogue’s attribution to Combe in the summary) (Tom, 2026-12-22).
+- **Long poems are set without indentation at the starts of lines** (Tom, 2026-12-22): “For this book and any others
+  that contain long poems, format the poems so that the starts of lines are not indented; this will reduce the number
+  of lines that wrap in the middle on phones and other small screens. Indentation can remain on poem excerpts,
+  poetic epigraphs, etc.”
 
 ## Standing decisions carried over at set-up (text and site)
 
@@ -141,4 +147,4 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
 
 ## Questions for Tom
 
-- **2026-12-22, *Doctor Syntax through London* (published):** the catalogue and your list give it to William Combe, but the book is signed only “Doctor Syntax” and its preface speaks of Combe’s earlier Tour as another author’s. The site shows the author as “Doctor Syntax” (pseudonym), with the catalogue attribution said in the summary (assumed). Would you rather have it listed under Combe?
+(none open)

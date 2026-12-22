@@ -19,6 +19,8 @@
 .book .verse p { text-indent: 0; text-align: left; margin: 0 0 0.8em 0; -webkit-hyphens: none; hyphens: none; }
 .book .verse .line { display: block; padding-left: 1.5em; text-indent: -1.5em; }
 .book .verse p:last-child { margin-bottom: 0; }
+/* a long poem: lines start at the margin of the text, so that fewer wrap on a phone; a wrapped line keeps its hanging indent */
+.book .verse.flush { margin-left: 0; margin-right: 0; }
 /* a glossary or vocabulary: entries flush with a hanging indent; phrases typed as <blockquote> runs indented under
    their headwords (Japan As We Saw It, 2026-11-26) */
 .book .glossary p, .book .glossary blockquote p:first-child { text-indent: -1.5em; padding-left: 1.5em; text-align: left;

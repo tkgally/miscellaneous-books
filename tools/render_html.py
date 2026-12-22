@@ -131,6 +131,25 @@ def page_starts(div):
 LONG_ITALIC_WORDS = 30     # a wholly italic paragraph or quotation of at least this many words is set in roman
 LONG_ITALIC_LINES = 4      # a wholly italic piece of verse of at least this many lines likewise
 ITALIC_SHARE = 0.9
+LONG_POEM_LINES = 60       # a poem of at least this many lines is set without indentation (Tom, 2026-12-22)
+
+
+def flush_long_poems(div):
+    """A copy of a division with the verse blocks of long poems marked `flush` (Tom, 2026-12-22: no indentation at
+    the starts of lines, so that fewer lines wrap on a phone; excerpts and epigraphs stay indented). All the verse of
+    a division that is mostly a poem (at least LONG_POEM_LINES lines, and more words in verse than in prose), and
+    elsewhere a single block of that length. Not stored in the JSON."""
+    def words(x):
+        return len(inline.plain(x).split())
+    verse = [b for b in div["blocks"] if b["type"] == "verse"]
+    lines = [x for b in verse for s in b["stanzas"] for x in s]
+    prose = [p["text"] for b in div["blocks"] if b["type"] == "quote" for p in b["paragraphs"]]
+    prose += [b["text"] for b in div["blocks"] if b["type"] == "paragraph" and not b.get("align")]
+    poem = len(lines) >= LONG_POEM_LINES and sum(map(words, lines)) > sum(map(words, prose))
+    out = dict(div)
+    out["blocks"] = [dict(b, flush=True) if b["type"] == "verse" and
+                     (poem or sum(len(s) for s in b["stanzas"]) >= LONG_POEM_LINES) else b for b in div["blocks"]]
+    return out
 
 
 def roman_long_italics(div):
@@ -273,7 +292,7 @@ class Ctx:
         return "".join(out)
 
     def blocks(self, div):
-        div = roman_long_italics(div)
+        div = flush_long_poems(roman_long_italics(div))
         body, prev = [], "paragraph" if div.get("runs_on") else None
         targets = section_targets(div)
         tp, leaf0 = div["kind"] == "titlepage", None
@@ -312,7 +331,8 @@ class Ctx:
                 for i, s in enumerate(b["stanzas"]):
                     lines = "".join(f'<span class="line">{pbs if i == 0 and j == 0 else ""}{self.inline(x)}</span>' for j, x in enumerate(s))
                     st.append(f'<p>{lines}</p>')
-                body.append('<div class="verse">' + "".join(st) + "</div>")
+                cls = "verse flush" if b.get("flush") else "verse"
+                body.append(f'<div class="{cls}">' + "".join(st) + "</div>")
             elif t == "image":
                 # a caption of several printed lines has them separated by "\n" (compile_book)
                 cap = (f'<figcaption>{"<br/>".join(self.inline(x) for x in b["caption"].split(chr(10)))}</figcaption>'
