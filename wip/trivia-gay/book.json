@@ -1,0 +1,124 @@
+{
+ "id": "trivia-gay",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "Trivia",
+ "subtitle": "or, the Art of Walking the Streets of London",
+ "short_title": "Trivia",
+ "authors": [
+  {
+   "name": "John Gay",
+   "sort": "Gay, John",
+   "born": 1685,
+   "died": 1732
+  },
+  {
+   "name": "W. H. Williams",
+   "sort": "Williams, W. H.",
+   "role": "editor"
+  }
+ ],
+ "place": "London",
+ "publisher": "Daniel O’Connor",
+ "year": 1922,
+ "edition_statement": "The first edition’s text of 1716, with an introduction and notes by W. H. Williams",
+ "subjects": [
+  "London",
+  "Poetry"
+ ],
+ "summary": [
+  "John Gay (1685–1732), the English poet and dramatist who later wrote The Beggar’s Opera, published this poem in 1716. In three books of rhymed couplets it gives mock-serious advice to people who go about London on foot: what to wear and how to read the weather, how to walk the streets by day, and how to walk them safely by night, among shopkeepers, chairmen, coachmen, pickpockets, and fire.",
+  "This edition of 1922 reprints the text of the first edition, with W. H. Williams’s introduction, bibliography, and notes, and plates of London in the poet’s time."
+ ],
+ "source": {
+  "ia_identifier": "triviaorartofwal00gayjrich",
+  "contributor": "University of California Libraries"
+ },
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front"
+  },
+  {
+   "at": "p0013",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0015",
+   "kind": "front",
+   "title": "Title Page of the First Edition",
+   "reading": true
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0023",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0033",
+   "kind": "preface"
+  },
+  {
+   "at": "p0034",
+   "kind": "preface"
+  },
+  {
+   "at": "p0035",
+   "kind": "preface"
+  },
+  {
+   "at": "p0113",
+   "kind": "index"
+  },
+  {
+   "at": "p0123",
+   "kind": "notes"
+  },
+  {
+   "at": "p0153",
+   "kind": "index"
+  },
+  {
+   "at": "p0156",
+   "kind": "back"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "frontispiece": "p0010-1",
+ "ornaments": [
+  "p0039-1",
+  "p0057-1",
+  "p0089-1",
+  "p0113-1",
+  "p0053-1",
+  "p0086-1",
+  "p0112-1",
+  "p0121-1"
+ ],
+ "omitted_from_reading": "The half-title, printed contents, list of illustrations, the poem’s index, the index to the notes, and the printer’s imprint are in the JSON only.",
+ "notes_on_text": [
+  "The poem’s line numbers, printed in the margin, are left out of the reading editions; they are in the JSON. The editor’s notes refer to lines by book and line number.",
+  "The edition reprints the first edition’s list of errata in the Advertisement. Its three changes (“along” for “around”, “move” for “roll”, and “tinsell’d” for “tinsilled”) are made in the text here.",
+  "The line “Trivia” above the heading of each of the three books is left out."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "keep_hyphens": [
+  "p0135"
+ ]
+}
