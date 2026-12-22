@@ -214,7 +214,8 @@
    "place": "London",
    "publisher": "Edward and Charles Dilly",
    "images": 520,
-   "status": "queued",
+   "status": "in progress",
+   "started": "2026-12-22",
    "checked": "2026-12-18",
    "note": "Scan: Internet Archive (microfilm). Alternatives: anewandaccurate00entigoog..05entigoog incl. bookmarked 04entigoog (Google scans, Oxford/Harvard, tif only, no jp2). Only jp2 scan of vol. 1 is from microfilm (bim_eighteenth-century, 800 ppi, bilevel-looking, OCR poor); plates may be poor. Google scans have tif images only. Volume number from metadata; check plates/completeness at scan check. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
