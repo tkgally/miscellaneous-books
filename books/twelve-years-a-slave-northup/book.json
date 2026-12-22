@@ -1,0 +1,138 @@
+{
+ "id": "twelve-years-a-slave-northup",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "Twelve Years a Slave",
+ "subtitle": "Narrative of Solomon Northup, a Citizen of New-York, Kidnapped in Washington City in 1841, and Rescued in 1853, from a Cotton Plantation near the Red River, in Louisiana",
+ "short_title": "Twelve Years a Slave",
+ "authors": [
+  {
+   "name": "Solomon Northup",
+   "sort": "Northup, Solomon",
+   "born": 1808
+  },
+  {
+   "name": "David Wilson",
+   "sort": "Wilson, David",
+   "role": "editor"
+  }
+ ],
+ "place": "London; Auburn",
+ "publisher": "Sampson Low, Son & Co.; Derby & Miller",
+ "year": 1853,
+ "edition_statement": "First edition, with the London imprint",
+ "subjects": [
+  "Biography",
+  "Slavery",
+  "United States"
+ ],
+ "summary": [
+  "Solomon Northup, born free in New York State in 1808, was a farmer, laborer, and violinist living at Saratoga Springs when two men engaged him in 1841 to play for a circus. In Washington he was drugged, seized, and sold into slavery, and he spent twelve years as a slave on plantations near the Red River in Louisiana.",
+  "The narrative, prepared for the press by David Wilson, tells of the slave pens, the voyage to New Orleans, the work of the cotton and sugar harvests, the masters under whom he lived and the people enslaved with him, and his rescue in 1853. An appendix prints the New York law under which he was recovered and the petitions and affidavits used."
+ ],
+ "source": {
+  "ia_identifier": "twelveyearslave00nort",
+  "contributor": "The Johns Hopkins University Sheridan Libraries",
+  "hidden_leaves": [
+   0,
+   349,
+   350,
+   351,
+   352,
+   353
+  ],
+  "extra_leaves": {
+   "p0006a": {
+    "ia_identifier": "twelveyearsslavenort",
+    "n": 9,
+    "what": "plate missing from the scan, from the University of North Carolina copy (1853, Auburn imprint)"
+   },
+   "p0050a": {
+    "ia_identifier": "twelveyearsslavenort",
+    "n": 55,
+    "what": "plate missing from the scan, from the University of North Carolina copy (1853, Auburn imprint)"
+   },
+   "p0094a": {
+    "ia_identifier": "twelveyearsslavenort",
+    "n": 100,
+    "what": "plate missing from the scan, from the University of North Carolina copy (1853, Auburn imprint)"
+   },
+   "p0120a": {
+    "ia_identifier": "twelveyearsslavenort",
+    "n": 129,
+    "what": "plate missing from the scan, from the University of North Carolina copy (1853, Auburn imprint)"
+   },
+   "p0262a": {
+    "ia_identifier": "twelveyearsslavenort",
+    "n": 272,
+    "what": "plate missing from the scan, from the University of North Carolina copy (1853, Auburn imprint)"
+   },
+   "p0310a": {
+    "ia_identifier": "twelveyearsslavenort",
+    "n": 322,
+    "what": "plate missing from the scan, from the University of North Carolina copy (1853, Auburn imprint)"
+   },
+   "p0326a": {
+    "ia_identifier": "twelveyearsslavenort",
+    "n": 340,
+    "what": "plate missing from the scan, from the University of North Carolina copy (1853, Auburn imprint)"
+   }
+  }
+ },
+ "omitted_from_reading": "The printed contents and list of illustrations are in the JSON only.",
+ "notes_on_text": [
+  "The scanned copy (Johns Hopkins University) has none of the seven plates named in the list of illustrations. They are taken from a scan of another copy of the 1853 book, at the University of North Carolina, and placed where they are bound in that copy.",
+  "One letter that did not print in the scanned copy (the first of “minutes” on p. 61) is supplied from the University of North Carolina copy.",
+  "The book quotes the offensive words for Black people used by slaveholders and others of its time; they are kept as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": [
+  "p0006a-2",
+  "p0006a-1"
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0020",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0021",
+   "kind": "preface"
+  },
+  {
+   "at": "p0329",
+   "kind": "appendix"
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-22",
+  "pages": 31,
+  "words": 7890,
+  "differences": 3,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "twelve-years-a-slave-northup v1"
+ }
+}
