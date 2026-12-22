@@ -216,7 +216,7 @@ class Odt:
                 f'<svg:title>{escape(b["alt"])}</svg:title></draw:frame>')
 
     def division(self, d):
-        d = rh.roman_long_italics(d)
+        d = rh.flush_long_poems(rh.roman_long_italics(d))
         self.notes = {n["id"]: n for n in d["notes"]}
         out, prev = [], "paragraph" if d.get("runs_on") else None
         marks = {i: f'div-{d["id"]}-{v}' for i, v in rh.section_targets(d).items()}
@@ -261,6 +261,8 @@ class Odt:
                 for i, stz in enumerate(b["stanzas"]):
                     for j, line in enumerate(stz):
                         st = "VerseFirst" if j == 0 and i > 0 else "Verse"
+                        if b.get("flush"):
+                            st = "Flush" + st
                         out.append(self.p(st, (pbs if i == 0 and j == 0 else "") + self.inline(line)))
                 out.append(self.p("VerseEnd", ""))
             elif t == "image":
@@ -331,6 +333,8 @@ class Odt:
         auto = """<style:style style:name="QuoteRight" style:family="paragraph" style:parent-style-name="Quotation"><style:paragraph-properties fo:text-align="end"/></style:style>
 <style:style style:name="QuoteCenter" style:family="paragraph" style:parent-style-name="Quotation"><style:paragraph-properties fo:text-align="center"/></style:style>
 <style:style style:name="VerseFirst" style:family="paragraph" style:parent-style-name="Verse"><style:paragraph-properties fo:margin-top="0.3cm"/></style:style>
+<style:style style:name="FlushVerse" style:family="paragraph" style:parent-style-name="Verse"><style:paragraph-properties fo:margin-left="0.5cm" fo:text-indent="-0.5cm"/></style:style>
+<style:style style:name="FlushVerseFirst" style:family="paragraph" style:parent-style-name="Verse"><style:paragraph-properties fo:margin-left="0.5cm" fo:text-indent="-0.5cm" fo:margin-top="0.3cm"/></style:style>
 <style:style style:name="VerseEnd" style:family="paragraph" style:parent-style-name="Verse"><style:text-properties fo:font-size="4pt"/></style:style>"""
         return f"""<?xml version="1.0" encoding="UTF-8"?>
 <office:document-content {NS}>

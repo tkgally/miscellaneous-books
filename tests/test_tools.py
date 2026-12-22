@@ -655,6 +655,29 @@ class TableAcrossPages(unittest.TestCase):
         self.assertEqual(res["conservation"], [], report)
 
 
+class FlushLongPoems(unittest.TestCase):
+    """Long poems are set without indentation at the starts of lines; excerpts keep it (Tom, 2026-12-22). Invented."""
+
+    def flags(self, *blocks):
+        div = {"blocks": list(blocks)}
+        return [bool(b.get("flush")) for b in rh.flush_long_poems(div)["blocks"] if b["type"] == "verse"]
+
+    def verse(self, n):
+        return {"type": "verse", "stanzas": [["a line of the song"] * n]}
+
+    def test_poem_division_all_flush(self):
+        self.assertEqual(self.flags(self.verse(50), {"type": "image"}, self.verse(12)), [True, True])
+
+    def test_excerpt_in_prose_stays_indented(self):
+        prose = {"type": "paragraph", "text": "word " * 900}
+        self.assertEqual(self.flags(prose, self.verse(12)), [False])
+        self.assertEqual(self.flags(prose, self.verse(30), prose, self.verse(31)), [False, False])
+
+    def test_long_poem_inside_prose(self):
+        prose = {"type": "paragraph", "text": "word " * 900}
+        self.assertEqual(self.flags(prose, self.verse(60), self.verse(8)), [True, False])
+
+
 class RunOnAfterVerse(unittest.TestCase):
     """A sentence that goes on after a quoted verse or quotation, flush left in print: `[[cont]]` on the paragraph after
     the block marks it `continues` in the JSON (22 published books had it as a known issue: the markup could not say it;

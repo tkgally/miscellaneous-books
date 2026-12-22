@@ -79,6 +79,10 @@ left out of the reading editions if it is not narrative; say so.
   outside the text); the JSON keeps the division whole.
 - **Paragraph indents follow the scan** (Tom, 2026-11-22): a paragraph after a picture is indented like any other; the
   first paragraph after a heading, a break, a quotation, verse or a table is not.
+- **Long poems are set without indentation at the starts of lines** (Tom, 2026-12-22), in the web pages, EPUB and
+  ODT, so that fewer lines wrap on a phone; a wrapped line keeps its hanging indent. Excerpts and epigraphs stay
+  indented. The renderers decide (`render_html.flush_long_poems`): all the verse of a division that is mostly a poem
+  (60 lines or more, more words in verse than in prose), and elsewhere any single block of 60 lines or more.
 - Web: one page per division (or section of a split division); page numbers of the printed book hidden until the reader asks, each linking to
   that page of the scan at IA.
 - EPUB: EPUB 3, epubcheck-clean, page list, pop-up footnotes. ODT: real footnotes, bookmarks at page starts.
@@ -111,3 +115,4 @@ Plain and minimal. Say what the thing is; a reader should learn the facts and de
 - 2026-11-20: text lost in the scan: `[[supplied …]]` and `[[gap]]` (Tom).
 - 2026-11-22: the title page opens the editions; long undivided texts in sections; indents after pictures; serial commas (Tom).
 - 2026-12-17: taken over as this project's policy at set-up; site-text rules widened to books of any kind (summaries, `subjects` in place of regions).
+- 2026-12-22: long poems set without indentation at the starts of lines (Tom).
