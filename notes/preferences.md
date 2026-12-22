@@ -151,4 +151,8 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
 
 ## Questions for Tom
 
-(none open)
+- **2026-12-22, *A Wanderer in London* (E. V. Lucas): which text?** (a) the 1906 first edition (New York issue,
+  Library of Congress scan, `wandererinlondon01luca`), or (b) the Twenty-third Edition, Revised (Methuen 1923, the
+  copy you bookmarked). Its new preface says it follows the rearrangement of the galleries and takes note of many
+  changes in London; long passages differ. The session would choose (a): the book as first written, in the better
+  scan. The book waits; the queue goes on.
