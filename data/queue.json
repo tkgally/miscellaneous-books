@@ -252,10 +252,12 @@
    "place": "London",
    "publisher": "Daniel O'Connor",
    "images": 166,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-22",
    "checked": "2026-12-18",
-   "note": "Scan: University of California Libraries. Alternatives: triviaorartofwal00gayjuoft (same 1922 ed., Toronto, 500 ppi, 168 images, good alternative); cu31924013183276, triviaorartofwal00gayj (same ed.); gaytrivia (1716 first ed., 600 ppi); bim_eighteenth-century_trivia... 1716/1727/1730 (microfilm). Edition question: the 1922 O'Connor edition, edited with introduction and notes by W. H. Williams, with illustrations, vs. the 1716 first edition (Lintott; gaytrivia, 110 images, a good-looking scan). Chose 1922 as bookmarked (adds introduction, notes, illustrations); Tom may prefer the bare 1716 first. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
+   "note": "Scan: University of California Libraries. Alternatives: triviaorartofwal00gayjuoft (same 1922 ed., Toronto, 500 ppi, 168 images, good alternative); cu31924013183276, triviaorartofwal00gayj (same ed.); gaytrivia (1716 first ed., 600 ppi); bim_eighteenth-century_trivia... 1716/1727/1730 (microfilm). Edition question: the 1922 O'Connor edition, edited with introduction and notes by W. H. Williams, with illustrations, vs. the 1716 first edition (Lintott; gaytrivia, 110 images, a good-looking scan). Chose 1922 as bookmarked (adds introduction, notes, illustrations); Tom may prefer the bare 1716 first. Scan chosen by a search subagent (2026-12-18); scan check not yet done.",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "order": 13,

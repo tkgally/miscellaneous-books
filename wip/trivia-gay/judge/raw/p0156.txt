@@ -1,2 +1,0 @@
-{"n": 1, "is": "B", "print": "<sc>london: charles whittingham and griggs (printers), ltd.</sc>", "sure": "medium"}
-{"n": 2, "is": "A", "print": "<sc>chiswick press, tooks court, chancery lane.</sc>", "sure": "medium"}

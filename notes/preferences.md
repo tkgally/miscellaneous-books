@@ -147,4 +147,6 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
 
 ## Questions for Tom
 
-(none open)
+- **Line numbers of poems** (*Trivia*, 2026-12-22): the margin line numbers (every fifth line) are kept in the JSON
+  and left out of the web pages, EPUB and ODT, like other marginal notes, though the editor’s notes refer to lines
+  by number. Should the editions show them (small, in the margin)? No new transcription would be needed. (assumed: left out)
