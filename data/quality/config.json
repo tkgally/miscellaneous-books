@@ -1,10 +1,11 @@
 {
  "weekly_pages": 60,
  "readers": [
-  "reader"
+  "reader",
+  "checker"
  ],
- "book_check_pages": 20,
- "book_check_why": "20 pages to start with (set-up, 2026-12-17); adjust from this project's own error rates",
+ "book_check_pages": 40,
+ "book_check_why": "40 pages: about two errors expected at 0.05 per 1,000 words (last 1 weekly runs) and 319 words a page; kept between 10 and 40",
  "weekly_why": "Pages per periodic audit run (the key keeps its old name; tools/quality_audit.py). Set-up value, 2026-12-17.",
  "audit_every": 10
 }
