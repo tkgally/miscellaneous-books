@@ -1,0 +1,268 @@
+{
+ "kind": "book",
+ "book": "wanderer-in-london-lucas",
+ "bookdir": "wip/wanderer-in-london-lucas",
+ "version": 1,
+ "seed": "wanderer-in-london-lucas v1",
+ "readers": [
+  "reader"
+ ],
+ "corpus_words": 93997,
+ "strata": {
+  "book": {
+   "words": 93997,
+   "pages": 306,
+   "sampled": 31
+  }
+ },
+ "pages": [
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0033",
+   "words": 313,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0036",
+   "words": 312,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0046",
+   "words": 290,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0055",
+   "words": 328,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0085",
+   "words": 227,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0105",
+   "words": 221,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0110",
+   "words": 322,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0128",
+   "words": 285,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0142",
+   "words": 303,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0156",
+   "words": 331,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0174",
+   "words": 308,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0180",
+   "words": 317,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0187",
+   "words": 230,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0192",
+   "words": 311,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0205",
+   "words": 301,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0209",
+   "words": 235,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0210",
+   "words": 324,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0224",
+   "words": 269,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0232",
+   "words": 316,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0240",
+   "words": 308,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0254",
+   "words": 320,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0267",
+   "words": 326,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0271",
+   "words": 315,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0341",
+   "words": 329,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0350",
+   "words": 318,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0353",
+   "words": 342,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0378",
+   "words": 321,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0381",
+   "words": 313,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0388",
+   "words": 328,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0433",
+   "words": 289,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0435",
+   "words": 172,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
