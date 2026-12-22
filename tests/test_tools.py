@@ -2207,6 +2207,26 @@ class DoubledWords(unittest.TestCase):
                  ("p0004", "[[cont]]a new page")]
         self.assertEqual(preflight.check_doubled_words(pages), [])
 
+    def test_catchwords_at_page_joins(self):
+        """*History of London* vol. 1 (1766 printing, 2026-12-22): 23 catchwords typed as the page's last word, of which the
+        check listed one: a side-note after [[cont]], notes at the page foot, and italics hid the rest."""
+        pages = [("p0001", "[[page 1]]\n\nhis harbour[[fnref a]], which, it appears from\n\n[[fn a]] Various names."),
+                 ("p0002", "[[page 2]]\n\n[[cont]][[side: A. D. 49.]] from <i>Tacitus</i>, and shall have and may peace-"),
+                 ("p0003", "[[page 3]]\n\n[[cont]][[side: Tolls.]] peaceably hold them, by a mis-"),
+                 ("p0004", "[[page 4]]\n\n[[cont]] a mistimed seizure. <i>Liberties confirmed</i>"),
+                 ("p0005", "[[page 5]]\n\n[[cont]]<i>confirmed in parliament.</i> To all his subjects, &c. greeting."),
+                 ("p0006", "[[page 6]]\n\n[[cont]][[side: A. D. 1197.]] greeting. Know ye all")]
+        items = preflight.check_doubled_words(pages)
+        self.assertEqual([i.split(":")[0] for i in items], ["p0002", "p0003", "p0004", "p0005", "p0006"])
+
+    def test_page_joins_not_listed(self):
+        pages = [("p0001", "[[page 1]]\n\nthe ways of gov-\n\n[[fn a]] A note of the"),
+                 ("p0002", "[[page 2]]\n\n[[cont]]ernment were the best he had"),
+                 ("p0003", "[[page 3]]\n\n[[cont]][[side: Had.]] had there.\n\n| the last | row |"),
+                 ("p0004", "[[page 4]]\n\n[[cont]]row on, and then"),
+                 ("p0005", "[[page 5]]\n\nThen a new paragraph.")]
+        self.assertEqual(preflight.check_doubled_words(pages), [])
+
     def test_observe(self):
         self.assertEqual(preflight.CHECKS["doubled-words"][0], "observe")
 

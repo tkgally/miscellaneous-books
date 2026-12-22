@@ -57,3 +57,4 @@ pages, what was compared, result.
 
 | Date | Check | What happened |
 |---|---|---|
+| 2026-12-22 | `doubled-words` (observe) | *History of London* vol. 1 had 23 catchwords typed as the last word of a page; the check listed one, because its join test stopped at a side-note after `[[cont]]`, at notes at the page foot, at italics, and at the beginning of a word before a hyphen. The join is now compared past all of these: 21 of the 23 on the pages as the judge left them (the others: a page without its `[[cont]]`, and “had / had”); one false alarm in the ten published books (3,930 pages: “Bar-/barossa”). Stays in observe. Changed after the book was published, in a pull request of its own. |

@@ -665,10 +665,38 @@ def check_italic_figures(pages):
     return out
 
 
+def _join_text(t):
+    """A page as its joins see it: notes, side-notes, pictures, and note marks out; a table or a verse stands as “;”."""
+    t = re.sub(r"<verse>.*?</verse>", "\n;\n", t, flags=re.S)
+    t = "\n".join(";" if l.lstrip().startswith(("|", "[[cont]]|")) else l for l in t.split("\n")
+                  if not l.startswith(("[[page", "[[fn ", "[[image:", "[[caption]]")))
+    t = re.sub(r"\[\[corr [^\]]*\]\]", ";", t)
+    t = re.sub(r"<sup>.*?</sup>|<[^>]+>", "", t)
+    return re.sub(r"\[\[(?!cont\]\])[^\]]*\]\]\s*", "", t).strip()
+
+
+def _join_repeat(before, after):
+    """The one to three words that end `before` and begin `after` as well; the last may be the beginning of a word
+    with the line-end hyphen (“peace- | peaceably”, “a mis- | a mistimed”). "" if there are none."""
+    b = [w.lower() for w in re.findall(WORD + r"-?|[^\w\s]", before[-80:].rstrip(" \n.,:;”"))]
+    a = [w.lower() for w in re.findall(WORD + r"|[^\w\s]", after[:80])]
+    for k in (1, 2, 3):
+        tail, head = b[-k:], a[:k]
+        if len(tail) < k or len(head) < k or not all(w[0].isalpha() for w in tail + head):
+            continue
+        part = tail[-1].endswith("-")
+        same = head[-1].startswith(tail[-1][:-1]) if part else head[-1] == tail[-1]
+        if same and tail[:-1] == head[:-1] and (k > 1 or (tail[0], head[0]) not in DOUBLE_OK):
+            return " ".join(tail) + " | " + " ".join(head)
+    return ""
+
+
 def check_doubled_words(pages):
     """A word repeated with nothing between (“of | of” across a line end), in prose, or across a page join made by
     [[cont]]: every stage copies it and no other check lists it (*A Journey to Marocco*: seven, found by a
-    spot-read's sweep, 2026-11-28). “had had” and “that that” are good English and not listed."""
+    spot-read's sweep, 2026-11-28). “had had” and “that that” are good English and not listed. At a page join the
+    words are compared past side-notes, notes, and italics, and with the beginning of a word before a hyphen: old books
+    print the next page's first word at the foot (the catchword), and the drafts type it as text."""
     out, last = [], ""
     for leaf, t in pages:
         plain = _doubled_plain(t)
@@ -679,18 +707,12 @@ def check_doubled_words(pages):
             out.append(f"{leaf}: “{a} {b}” in …{' '.join(text[max(0, m.start() - 25):m.end() + 15].split())}…")
         for m in DOUBLED.finditer(plain):
             found(m, plain)
-        body = t.lstrip()
-        if body.startswith("[[page"):
-            body = body.split("\n", 1)[1].lstrip() if "\n" in body else ""
+        body = _join_text(t)
         if body.startswith("[[cont]]") and last:
-            first = re.match(r"\s*(" + WORD + r")", _doubled_plain(body))
-            prev = re.search(r"(" + WORD + r")\s*$", last)
-            if first and prev:
-                joined = prev.group(1) + " " + first.group(1)
-                m = DOUBLED.match(joined)
-                if m:
-                    found(m, joined)
-        last = plain.rstrip() if plain.strip() else last
+            rep = _join_repeat(last, body[len("[[cont]]"):])
+            if rep:
+                out.append(f"{leaf}: “{rep}” across the page join: a catchword typed at the foot of the page before?")
+        last = body or last
     return out
 
 

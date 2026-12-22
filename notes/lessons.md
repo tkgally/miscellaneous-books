@@ -147,11 +147,9 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
   session made all of them `<sc>`; they are full capitals, and the re-transcription check counted 5 errors of the
   session's own making (with the headings' italic “Chapter” it had removed).
 
-- **Catchwords typed as text** (*History of London* vol. 1, 1766, 2026-12-22: 23 of 511 pages): the draft ends the page with the
-  catchword, the corrections pass and the judge keep it, and the re-transcription reader types it too, so the check never lists it.
-  Preflight `doubled-words` listed one: its join test stops at a side-note after `[[cont]]` and at notes at the page foot. After
-  `pages/` is made, compare the last one to three words of each page's text (notes left out) with the first of the next (past
-  `[[cont]]` and `[[side:]]`), and a last part word ending in a hyphen with the start of the next word; look at the foot on the scan.
+- **Catchwords typed as text** (*History of London* vol. 1, 1766, 2026-12-22: 23 of 511 pages): kept by every stage and typed again by
+  the re-transcription reader, so the check never lists them. Preflight `doubled-words` lists them at page joins since then: run it
+  straight after `pages/` is made (a page that lost its `[[cont]]` is not compared), and look at each foot on the scan.
 - Letters as note marks (ᵃ, ᶦ, ˡ, ᵒ, ˢ, ˣ): typed as `1`, `*`, or `°` on 10 of 92 pages. List the marks in order: a gap or a mark outside
   the alphabet's run is looked at on the scan (*History of London* vol. 1).
 - Side-notes beside a line that begins inside a broken word come out in the middle of the word (“invi- [[side: …]] tation”, 49): move them
