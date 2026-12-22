@@ -5,7 +5,8 @@ Request: r003 (Tom's IA bookmarks, High). Edition: the 1922 O'Connor edition as 
 edition's text, with introduction and notes).
 
 ## Status
-Stage (a): scan checked, begun. Next: Drive upload, plates, draft.
+Published as version 1 on 2026-12-22. Nothing half-finished.
+Drive cache: folder 1PkALBX4jMXD3Ve7g340pTxsFVvfQPEqG, all 11 parts uploaded.     Context used: 29% at publication.
 
 ## Page map
 p0001 cover · p0007 half-title · p0010 frontispiece · p0011–p0012 the same leaves through the tissue guard (leave out) ·
@@ -23,3 +24,22 @@ Scan check: the contact sheets looked at by the session 2026-12-22; folios run t
 ## Runs
 | Stage | Date | Model (role, backend:model) | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| Draft | 2026-12-22 | reader, claude:claude-opus-5-6 | 146 | 10.91 | no refusals; book prompts `prompt-*.md` added line numbers, turnover lines, ct |
+| Corrections | 2026-12-22 | checker, claude:claude-sonnet-5-6 | 146 | 5.28 | |
+| Judge | 2026-12-22 | reader | 3 | 0.13 | 7 spots |
+| Spot-read | 2026-12-22 | subagent, reader model | verse, front matter, footnotes, flagged words, 7 pages of notes | — | 4 small fixes |
+| Check | 2026-12-22 | reader | 31 | 3.68 and decisions | 104 differences, 0 errors (88 are line numbers the re-reading typed as text) |
+
+## Text decisions
+- The book's own errata list (reprinted from 1716, in the Advertisement) is applied, three `[[corr]]`: the 1922
+  text keeps the first readings (checked on crops).
+- The display line “Trivia” above each book's number is left out; the head-piece stands under the heading.
+- Plates are where the leaf is, so a plate facing a book's first page ends the division before it.
+
+## Versions
+| Version | Date | Preflight stamp | Audit | Notes |
+|---|---|---|---|---|
+| 1 | 2026-12-22 | PASS, tools@13e427a, 0 waived | 0 errors in 31 pages, 11,828 words | first publication |
+
+## Known issues
+- Line numbers are not shown in the editions, though the editor's notes refer to them.

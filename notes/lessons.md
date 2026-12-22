@@ -315,6 +315,7 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
   in others (*Journey through the Caucasus*, 3 of about 20): a spot-read on the scan finds them; make them all as printed.
 
 ## Trigger: verse and quotations over page breaks
+- Margin line numbers of a poem: a book prompt (the standard prompt plus a paragraph) had the draft type them `[[side: N]]`, every one on the right line (*Trivia*, 2026-12-22). The re-transcription reader, on the standard prompt, types them as text: confirm those spots `reread` by script after matching each number against the page’s side-notes.
 - A spot-reader told to look at `after-block` items may add `[[cont]]` before every flush paragraph after verse, new sentences with a capital included (*A Nile Journal*, three of five, 2026-12-09): `[[cont]]` only where the sentence runs on; the editions set a paragraph after a block flush anyway.
 
 - A stanza that ends at a page foot: drafts put `[[cont]]` on the next page's first stanza, so the editions run two stanzas together (*Twelve Years in Canterbury*): preflight `verse-joins` lists each such join with the stanza lengths; look at every item on the scan. Again in *Bohemia in London* (2026-12-21): 4 of 7 verse joins wrong, settled by the spot-read on crops.
