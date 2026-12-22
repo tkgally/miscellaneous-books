@@ -81,5 +81,9 @@
    "at": "p0011",
    "kind": "contents"
   }
+ ],
+ "keep_hyphens": [
+  "p0191",
+  "p0301"
  ]
 }

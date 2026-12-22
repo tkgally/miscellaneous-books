@@ -1,0 +1,130 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[ look (6)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0028: …my awkward bag-|gage; and under… (hyphen removed; check)
+            - hyphen join at p0191: … <i>marrow</i>-|<i>fat;</i> and… (hyphen removed; check) — the book prints “marrow-fat” elsewhere: keep_hyphens?
+            - hyphen join at p0301: …green corn</i>-|<i>dance,</i> w… (hyphen removed; check) — the book hyphenates other “corn-” words: keep_hyphens?
+            - hyphen join at p0314: … any way to ad-|just our legs a… (hyphen removed; check)
+            - hyphen join at p0355: …e, and predict-|ing bad luck, a… (hyphen removed; check)
+            - (and 16 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[ FAIL (1)] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+            - p0007: no page file
+[ look (5)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0030: closing ” with no opening “: 'J. GANTT.”'
+            - p0030: closing ” with no opening “: 'J. GANTT.”'
+            - p0030: closing ” with no opening “: 'Fort Moultrie, Jan. 26, 1838.”'
+            - p0031: closing ” with no opening “: 'WM. CLARK, Superintendent of Indian Affairs.”'
+            - p0256: closing ” with no opening “: '“Now we have it!” (exclaimed mine host, as he sprang from th'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[look (37)] contents: entries of the printed contents with no matching heading
+            - p0011: 'Frontispiece:—The Author painting a Chief in an Indian Village.'
+            - p0011: 'Map of Indian Localities embraced within the Author’s Travels.'
+            - p0011: 'Wyöming, birth-place of the Author, p. 2.—His former Profession—First '
+            - p0011: 'Certificates of Government Officers, Indian Agents and others, as to t'
+            - p0011: 'Mouth of Yellow Stone, p. 14, pl. 3.—Distance from St. Louis—Difficult'
+            - p0011: 'Character of Missouri River, p. 18, pl. 4.—Beautiful prairie shores, p'
+            - p0011: 'Upper Missouri Indians—General character, p. 23.—Buffaloes—Description'
+            - p0012: 'Author’s painting-room, and characters in it, p. 29.—Blackfoot chief, '
+            - p0012: 'Medicines or mysteries—medicine-bag—origin of the word medicine, p. 35'
+            - p0012: 'Crows and Blackfeet—General character and appearance, p. 42.—Killing a'
+            - p0012: 'Further remarks on the Crows—Extraordinary length of hair, p. 49.—Pecu'
+            - p0012: 'Contemplations of the Great Far West and its customs, p. 59.—Old acqua'
+            - p0012: 'A strange place—Voyage from Mouth of Yellow Stone down the river to Ma'
+            - p0013: 'Location—Village, p. 80, pl. 45.—Former locations, fortification of th'
+            - p0013: 'Bird’s-eye view of the village, p. 87, pl. 47.—The “big canoe”—Medicin'
+            - p0013: 'The wolf-chief—Head-chief of the tribe, p. 92, pl. 49.—Several portrai'
+            - p0013: 'Costumes of the Mandans—High value set upon them—Two horses for a head'
+            - p0013: 'Astonishment of the Mandans at the operation of the Author’s brush, p.'
+            - p0014: 'An Indian beau or dandy, p. 112.—A fruitless endeavour to paint one, p'
+            - p0014: 'Polygamy—Reasons and excuses for it, p. 118.—Marriages, how contracted'
+            - p0014: 'Indian dancing—“Buffalo dance,” p. 127, pl. 56.—Discovery of buffaloes'
+            - p0014: 'Sham fight and sham scalp dance of the Mandan boys, p. 131, pl. 57.—Ga'
+            - p0014: 'Mandan archery—“Game of the arrow,” p. 141, pl. 60.—Wild horses—Horse-'
+            - p0014: 'Mah-to-toh-pa, (the Four Bears)—His costume and his portrait, p. 145, '
+            - p0014: 'Mandan religious ceremonies—Mandan religious creed, p. 156.—Three obje'
+            - p0015: 'Location and numbers—Origin, p. 185.—Principal village, pl. 70.—Vapour'
+            - p0015: 'Crows, in the Minataree village, p. 191.—Crow chief on horseback, in f'
+            - p0015: 'An Indian offering himself for a pillow, p. 203.—Portraits of Riccaree'
+            - p0015: 'Sioux or (Dah-co-ta), p. 208.—Fort Pierre, pl. 85.—Mississippi and Mis'
+            - p0015: 'Custom of exposing the aged, p. 216.—A tedious march on foot, p. 218.—'
+            - p0015: 'Difficulty of painting Indian women, p. 226.—Indian vanity—Watching th'
+            - p0016: 'Voluntary torture, “looking at the sun,” p. 232, pl. 97.—Religious cer'
+            - p0016: 'Indian weapons and instruments of music, p. 241, pl. 101½.—Quiver and '
+            - p0016: 'Bisons (or buffaloes) description of, p. 247.—Habits of, p. 248.—Bulls'
+            - p0019: 'LETTERS AND NOTES'
+            - p0019: 'ON THE'
+            - p0019: 'NORTH AMERICAN INDIANS.'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (7)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - alone: alone (p0024, p0026, p0027, p0032, p0035, p0039…); álone (p0118)
+            - entree: entreé (p0054); entrée (p0078, p0102, p0271)
+            - exact: exact (p0030, p0177, p0202, p0212, p0247, p0264…); éxact (p0118)
+            - melee: mêleé (p0318); mêlée (p0321)
+            - pardon: pardon (p0019, p0023, p0024, p0164, p0233, p0342…); pardón (p0117, p0118)
+            - suppose: suppose (p0091, p0118, p0119, p0129, p0156, p0255…); súppose (p0118, p0119)
+            - wyoming: wyóming (p0116); wyöming (p0011, p0019)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (12)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0020: “ofter” — “offer” is common (104)
+            - p0030: “familar” — “familiar” is common (106; a letter dropped or transposed?)
+            - p0057: “buffaloe” — “buffaloes” is common (75; a letter dropped or transposed?)
+            - p0062: “arc” — “are” is common (4916)
+            - p0078: “bats” — “hats” is common (42)
+            - p0081: “materia” — “material” is common (173; a letter dropped or transposed?)
+            - p0118: “sait” — “salt” is common (45)
+            - p0119: “someting” — “something” is common (408; a letter dropped or transposed?)
+            - p0135: “bead” — “head” is common (644)
+            - p0158: “neek” — “neck” is common (72)
+            - p0315: “semed” — “seemed” is common (427; a letter dropped or transposed?)
+            - p0315: “lauded” — “landed” is common (111)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (1)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json notes_on_text: …There is no plate 23, and no plates are numbered 1 and 2.…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (5)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0086: “the the” in …either side; just behind the the horse, a b…
+            - p0120: “in in” in …age. Ammunition was laid in in abundance—a…
+            - p0179: “in in” in …and was instantly hemmed in in the throng.…
+            - p0198: “in in” in …meat are generally laid in in the fall, i…
+            - p0349: “the the” in …the tribe, as well as of the the parties an…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (7)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0053: “bloodshot” (the book also has it hyphenated, 1×)
+            - p0075: “polecat” (the book also has it hyphenated, 2×)
+            - p0166: “semicircle” (the book also has it hyphenated, 2×)
+            - p0192: “marrowfat” (the book also has it hyphenated, 5×)
+            - p0298: “midday” (the book also has it hyphenated, 1×)
+            - p0306: “lifetime” (the book also has it hyphenated, 5×)
+            - p0338: “lifetime” (the book also has it hyphenated, 5×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: north-american-indians-catlin-1 v1 — 2 to fix, 0 waived; to look at: hyphen-joins 6, quote-balance 5, contents 37, accents 7, rare-forms 12, serial-commas 1, doubled-words 5, closed-compounds 7 — tools@b8bb2ba 2026-12-22
