@@ -1,0 +1,62 @@
+{
+ "america-as-i-saw-it-tweedie": {
+  "white": 0.474,
+  "median": 249,
+  "kind": "black-white",
+  "leaf": "p0236"
+ },
+ "bohemia-in-london-ransome": {
+  "white": 0.0,
+  "median": 158,
+  "kind": "dark",
+  "leaf": "p0178"
+ },
+ "coffee-houses-robinson": {
+  "white": 0.0,
+  "median": 163,
+  "kind": "dark",
+  "leaf": "p0186"
+ },
+ "history-of-london-entick-1": {
+  "white": 0.019,
+  "median": 233,
+  "kind": "grey",
+  "leaf": "p0260"
+ },
+ "homes-of-the-london-poor-hill": {
+  "white": 0.665,
+  "median": 254,
+  "kind": "black-white",
+  "leaf": "p0041"
+ },
+ "industrial-explorings-andom": {
+  "white": 0.145,
+  "median": 243,
+  "kind": "grey",
+  "leaf": "p0164"
+ },
+ "life-and-letters-of-bayard-taylor-1": {
+  "white": 0.005,
+  "median": 231,
+  "kind": "grey",
+  "leaf": "p0224"
+ },
+ "life-and-letters-of-bayard-taylor-2": {
+  "white": 0.0,
+  "median": 209,
+  "kind": "grey",
+  "leaf": "p0203"
+ },
+ "views-afoot-taylor": {
+  "white": 0.0,
+  "median": 211,
+  "kind": "grey",
+  "leaf": "p0265"
+ },
+ "world-displayed-1": {
+  "white": 0.0,
+  "median": 182,
+  "kind": "dark",
+  "leaf": "p0263"
+ }
+}

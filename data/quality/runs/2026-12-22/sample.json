@@ -1,0 +1,533 @@
+{
+ "kind": "weekly",
+ "date": "2026-12-22",
+ "seed": "weekly 2026-12-22",
+ "seed_int": 275136344362378,
+ "readers": [
+  "reader",
+  "checker"
+ ],
+ "corpus_pages": 3504,
+ "corpus_words": 1032391,
+ "books": 10,
+ "not_cached": {},
+ "strata": {
+  "P1 (2026-12-17–) / grey": {
+   "words": 434317,
+   "pages": 1278,
+   "sampled": 10
+  },
+  "P2 (2026-12-18–) / black-white": {
+   "words": 106304,
+   "pages": 362,
+   "sampled": 10
+  },
+  "P2 (2026-12-18–) / dark": {
+   "words": 150800,
+   "pages": 500,
+   "sampled": 10
+  },
+  "P3 (2026-12-20–) / black-white": {
+   "words": 25782,
+   "pages": 73,
+   "sampled": 10
+  },
+  "P3 (2026-12-20–) / dark": {
+   "words": 135946,
+   "pages": 559,
+   "sampled": 10
+  },
+  "P3 (2026-12-20–) / grey": {
+   "words": 179242,
+   "pages": 732,
+   "sampled": 10
+  }
+ },
+ "periods": [
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-20"
+ ],
+ "pages": [
+  {
+   "book": "life-and-letters-of-bayard-taylor-1",
+   "leaf": "p0201",
+   "words": 350,
+   "date": "2026-12-17",
+   "scan": "grey",
+   "stratum": "P1 (2026-12-17–) / grey"
+  },
+  {
+   "book": "life-and-letters-of-bayard-taylor-1",
+   "leaf": "p0312",
+   "words": 355,
+   "date": "2026-12-17",
+   "scan": "grey",
+   "stratum": "P1 (2026-12-17–) / grey"
+  },
+  {
+   "book": "life-and-letters-of-bayard-taylor-1",
+   "leaf": "p0430",
+   "words": 344,
+   "date": "2026-12-17",
+   "scan": "grey",
+   "stratum": "P1 (2026-12-17–) / grey"
+  },
+  {
+   "book": "life-and-letters-of-bayard-taylor-2",
+   "leaf": "p0094",
+   "words": 363,
+   "date": "2026-12-17",
+   "scan": "grey",
+   "stratum": "P1 (2026-12-17–) / grey"
+  },
+  {
+   "book": "life-and-letters-of-bayard-taylor-2",
+   "leaf": "p0101",
+   "words": 424,
+   "date": "2026-12-17",
+   "scan": "grey",
+   "stratum": "P1 (2026-12-17–) / grey"
+  },
+  {
+   "book": "life-and-letters-of-bayard-taylor-2",
+   "leaf": "p0379",
+   "words": 690,
+   "date": "2026-12-17",
+   "scan": "grey",
+   "stratum": "P1 (2026-12-17–) / grey"
+  },
+  {
+   "book": "life-and-letters-of-bayard-taylor-2",
+   "leaf": "p0384",
+   "words": 830,
+   "date": "2026-12-17",
+   "scan": "grey",
+   "stratum": "P1 (2026-12-17–) / grey"
+  },
+  {
+   "book": "views-afoot-taylor",
+   "leaf": "p0055",
+   "words": 304,
+   "date": "2026-12-17",
+   "scan": "grey",
+   "stratum": "P1 (2026-12-17–) / grey"
+  },
+  {
+   "book": "views-afoot-taylor",
+   "leaf": "p0284",
+   "words": 302,
+   "date": "2026-12-17",
+   "scan": "grey",
+   "stratum": "P1 (2026-12-17–) / grey"
+  },
+  {
+   "book": "views-afoot-taylor",
+   "leaf": "p0455",
+   "words": 281,
+   "date": "2026-12-17",
+   "scan": "grey",
+   "stratum": "P1 (2026-12-17–) / grey"
+  },
+  {
+   "book": "america-as-i-saw-it-tweedie",
+   "leaf": "p0146",
+   "words": 312,
+   "date": "2026-12-18",
+   "scan": "black-white",
+   "stratum": "P2 (2026-12-18–) / black-white"
+  },
+  {
+   "book": "america-as-i-saw-it-tweedie",
+   "leaf": "p0148",
+   "words": 315,
+   "date": "2026-12-18",
+   "scan": "black-white",
+   "stratum": "P2 (2026-12-18–) / black-white"
+  },
+  {
+   "book": "america-as-i-saw-it-tweedie",
+   "leaf": "p0238",
+   "words": 320,
+   "date": "2026-12-18",
+   "scan": "black-white",
+   "stratum": "P2 (2026-12-18–) / black-white"
+  },
+  {
+   "book": "america-as-i-saw-it-tweedie",
+   "leaf": "p0268",
+   "words": 320,
+   "date": "2026-12-18",
+   "scan": "black-white",
+   "stratum": "P2 (2026-12-18–) / black-white"
+  },
+  {
+   "book": "america-as-i-saw-it-tweedie",
+   "leaf": "p0276",
+   "words": 338,
+   "date": "2026-12-18",
+   "scan": "black-white",
+   "stratum": "P2 (2026-12-18–) / black-white"
+  },
+  {
+   "book": "america-as-i-saw-it-tweedie",
+   "leaf": "p0303",
+   "words": 313,
+   "date": "2026-12-18",
+   "scan": "black-white",
+   "stratum": "P2 (2026-12-18–) / black-white"
+  },
+  {
+   "book": "america-as-i-saw-it-tweedie",
+   "leaf": "p0316",
+   "words": 289,
+   "date": "2026-12-18",
+   "scan": "black-white",
+   "stratum": "P2 (2026-12-18–) / black-white"
+  },
+  {
+   "book": "america-as-i-saw-it-tweedie",
+   "leaf": "p0359",
+   "words": 257,
+   "date": "2026-12-18",
+   "scan": "black-white",
+   "stratum": "P2 (2026-12-18–) / black-white"
+  },
+  {
+   "book": "america-as-i-saw-it-tweedie",
+   "leaf": "p0393",
+   "words": 298,
+   "date": "2026-12-18",
+   "scan": "black-white",
+   "stratum": "P2 (2026-12-18–) / black-white"
+  },
+  {
+   "book": "america-as-i-saw-it-tweedie",
+   "leaf": "p0394",
+   "words": 321,
+   "date": "2026-12-18",
+   "scan": "black-white",
+   "stratum": "P2 (2026-12-18–) / black-white"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0018",
+   "words": 311,
+   "date": "2026-12-19",
+   "scan": "dark",
+   "stratum": "P2 (2026-12-18–) / dark"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0148",
+   "words": 319,
+   "date": "2026-12-19",
+   "scan": "dark",
+   "stratum": "P2 (2026-12-18–) / dark"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0222",
+   "words": 321,
+   "date": "2026-12-19",
+   "scan": "dark",
+   "stratum": "P2 (2026-12-18–) / dark"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0266",
+   "words": 302,
+   "date": "2026-12-19",
+   "scan": "dark",
+   "stratum": "P2 (2026-12-18–) / dark"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0282",
+   "words": 301,
+   "date": "2026-12-19",
+   "scan": "dark",
+   "stratum": "P2 (2026-12-18–) / dark"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0292",
+   "words": 211,
+   "date": "2026-12-19",
+   "scan": "dark",
+   "stratum": "P2 (2026-12-18–) / dark"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0322",
+   "words": 307,
+   "date": "2026-12-19",
+   "scan": "dark",
+   "stratum": "P2 (2026-12-18–) / dark"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0402",
+   "words": 309,
+   "date": "2026-12-19",
+   "scan": "dark",
+   "stratum": "P2 (2026-12-18–) / dark"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0409",
+   "words": 310,
+   "date": "2026-12-19",
+   "scan": "dark",
+   "stratum": "P2 (2026-12-18–) / dark"
+  },
+  {
+   "book": "world-displayed-1",
+   "leaf": "p0518",
+   "words": 313,
+   "date": "2026-12-19",
+   "scan": "dark",
+   "stratum": "P2 (2026-12-18–) / dark"
+  },
+  {
+   "book": "homes-of-the-london-poor-hill",
+   "leaf": "p0008",
+   "words": 380,
+   "date": "2026-12-21",
+   "scan": "black-white",
+   "stratum": "P3 (2026-12-20–) / black-white"
+  },
+  {
+   "book": "homes-of-the-london-poor-hill",
+   "leaf": "p0012",
+   "words": 379,
+   "date": "2026-12-21",
+   "scan": "black-white",
+   "stratum": "P3 (2026-12-20–) / black-white"
+  },
+  {
+   "book": "homes-of-the-london-poor-hill",
+   "leaf": "p0017",
+   "words": 386,
+   "date": "2026-12-21",
+   "scan": "black-white",
+   "stratum": "P3 (2026-12-20–) / black-white"
+  },
+  {
+   "book": "homes-of-the-london-poor-hill",
+   "leaf": "p0019",
+   "words": 343,
+   "date": "2026-12-21",
+   "scan": "black-white",
+   "stratum": "P3 (2026-12-20–) / black-white"
+  },
+  {
+   "book": "homes-of-the-london-poor-hill",
+   "leaf": "p0029",
+   "words": 373,
+   "date": "2026-12-21",
+   "scan": "black-white",
+   "stratum": "P3 (2026-12-20–) / black-white"
+  },
+  {
+   "book": "homes-of-the-london-poor-hill",
+   "leaf": "p0034",
+   "words": 358,
+   "date": "2026-12-21",
+   "scan": "black-white",
+   "stratum": "P3 (2026-12-20–) / black-white"
+  },
+  {
+   "book": "homes-of-the-london-poor-hill",
+   "leaf": "p0057",
+   "words": 357,
+   "date": "2026-12-21",
+   "scan": "black-white",
+   "stratum": "P3 (2026-12-20–) / black-white"
+  },
+  {
+   "book": "homes-of-the-london-poor-hill",
+   "leaf": "p0059",
+   "words": 364,
+   "date": "2026-12-21",
+   "scan": "black-white",
+   "stratum": "P3 (2026-12-20–) / black-white"
+  },
+  {
+   "book": "homes-of-the-london-poor-hill",
+   "leaf": "p0062",
+   "words": 388,
+   "date": "2026-12-21",
+   "scan": "black-white",
+   "stratum": "P3 (2026-12-20–) / black-white"
+  },
+  {
+   "book": "homes-of-the-london-poor-hill",
+   "leaf": "p0065",
+   "words": 375,
+   "date": "2026-12-21",
+   "scan": "black-white",
+   "stratum": "P3 (2026-12-20–) / black-white"
+  },
+  {
+   "book": "bohemia-in-london-ransome",
+   "leaf": "p0238",
+   "words": 257,
+   "date": "2026-12-20",
+   "scan": "dark",
+   "stratum": "P3 (2026-12-20–) / dark"
+  },
+  {
+   "book": "bohemia-in-london-ransome",
+   "leaf": "p0328",
+   "words": 244,
+   "date": "2026-12-20",
+   "scan": "dark",
+   "stratum": "P3 (2026-12-20–) / dark"
+  },
+  {
+   "book": "coffee-houses-robinson",
+   "leaf": "p0031",
+   "words": 253,
+   "date": "2026-12-21",
+   "scan": "dark",
+   "stratum": "P3 (2026-12-20–) / dark"
+  },
+  {
+   "book": "coffee-houses-robinson",
+   "leaf": "p0037",
+   "words": 210,
+   "date": "2026-12-21",
+   "scan": "dark",
+   "stratum": "P3 (2026-12-20–) / dark"
+  },
+  {
+   "book": "coffee-houses-robinson",
+   "leaf": "p0038",
+   "words": 220,
+   "date": "2026-12-21",
+   "scan": "dark",
+   "stratum": "P3 (2026-12-20–) / dark"
+  },
+  {
+   "book": "coffee-houses-robinson",
+   "leaf": "p0116",
+   "words": 221,
+   "date": "2026-12-21",
+   "scan": "dark",
+   "stratum": "P3 (2026-12-20–) / dark"
+  },
+  {
+   "book": "coffee-houses-robinson",
+   "leaf": "p0216",
+   "words": 257,
+   "date": "2026-12-21",
+   "scan": "dark",
+   "stratum": "P3 (2026-12-20–) / dark"
+  },
+  {
+   "book": "coffee-houses-robinson",
+   "leaf": "p0294",
+   "words": 324,
+   "date": "2026-12-21",
+   "scan": "dark",
+   "stratum": "P3 (2026-12-20–) / dark"
+  },
+  {
+   "book": "coffee-houses-robinson",
+   "leaf": "p0322",
+   "words": 330,
+   "date": "2026-12-21",
+   "scan": "dark",
+   "stratum": "P3 (2026-12-20–) / dark"
+  },
+  {
+   "book": "coffee-houses-robinson",
+   "leaf": "p0355",
+   "words": 305,
+   "date": "2026-12-21",
+   "scan": "dark",
+   "stratum": "P3 (2026-12-20–) / dark"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0106",
+   "words": 276,
+   "date": "2026-12-22",
+   "scan": "grey",
+   "stratum": "P3 (2026-12-20–) / grey"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0120",
+   "words": 279,
+   "date": "2026-12-22",
+   "scan": "grey",
+   "stratum": "P3 (2026-12-20–) / grey"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0206",
+   "words": 271,
+   "date": "2026-12-22",
+   "scan": "grey",
+   "stratum": "P3 (2026-12-20–) / grey"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0325",
+   "words": 294,
+   "date": "2026-12-22",
+   "scan": "grey",
+   "stratum": "P3 (2026-12-20–) / grey"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0394",
+   "words": 265,
+   "date": "2026-12-22",
+   "scan": "grey",
+   "stratum": "P3 (2026-12-20–) / grey"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0407",
+   "words": 269,
+   "date": "2026-12-22",
+   "scan": "grey",
+   "stratum": "P3 (2026-12-20–) / grey"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0494",
+   "words": 255,
+   "date": "2026-12-22",
+   "scan": "grey",
+   "stratum": "P3 (2026-12-20–) / grey"
+  },
+  {
+   "book": "industrial-explorings-andom",
+   "leaf": "p0133",
+   "words": 205,
+   "date": "2026-12-21",
+   "scan": "grey",
+   "stratum": "P3 (2026-12-20–) / grey"
+  },
+  {
+   "book": "industrial-explorings-andom",
+   "leaf": "p0271",
+   "words": 195,
+   "date": "2026-12-21",
+   "scan": "grey",
+   "stratum": "P3 (2026-12-20–) / grey"
+  },
+  {
+   "book": "industrial-explorings-andom",
+   "leaf": "p0306",
+   "words": 201,
+   "date": "2026-12-21",
+   "scan": "grey",
+   "stratum": "P3 (2026-12-20–) / grey"
+  }
+ ]
+}
