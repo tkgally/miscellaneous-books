@@ -117,6 +117,10 @@ before it is acted on. Newest at the bottom of each section; questions waiting f
   of lines that wrap in the middle on phones and other small screens. Indentation can remain on poem excerpts,
   poetic epigraphs, etc.”
 
+- **Line numbers of poems stay left out of the editions** (Tom, 2026-12-22, answering the question about *Trivia*):
+  “The line numbers can stay as the are. A reader of the digital version can use search to find those words.” They
+  are kept in the JSON.
+
 ## Standing decisions carried over at set-up (text and site)
 
 These were settled in the earlier work this project grew from and are part of its method from the start; the
@@ -147,6 +151,4 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
 
 ## Questions for Tom
 
-- **Line numbers of poems** (*Trivia*, 2026-12-22): the margin line numbers (every fifth line) are kept in the JSON
-  and left out of the web pages, EPUB and ODT, like other marginal notes, though the editor’s notes refer to lines
-  by number. Should the editions show them (small, in the margin)? No new transcription would be needed. (assumed: left out)
+(none open)
