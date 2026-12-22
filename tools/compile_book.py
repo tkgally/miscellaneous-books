@@ -325,6 +325,21 @@ def _compile_pages(cfg, pages, images=None):
                         prev["leaf_end"] = leaf
                         continue
                     if b["t"] in ("quote", "verse") and prev is not None and prev["t"] == b["t"] and prev["leaf_end"] != leaf:
+                        rest = None
+                        if b["t"] == "verse" and any(x["t"] == "image" for x in flat[j + 1:]):
+                            # a plate between the two pages goes after the stanza in which the facing page ends, not
+                            # after the whole run of verse (Doctor Syntax through London, 2026-12-22: 12 pages late)
+                            cut = 0 if b.get("stanza_break") else next((i for i, x in enumerate(b["lines"]) if not x), None)
+                            if cut is not None:
+                                rest = b["lines"][cut:]
+                                while rest and not rest[0]:
+                                    rest = rest[1:]
+                                head = b["lines"][:cut]
+                                if rest and not head:
+                                    rest = [pbtok(leaf, number) + rest[0]] + rest[1:]
+                                    flat.append(dict(b, lines=rest, cont=False, stanza_break=False, pb=[], leaf_end=leaf))
+                                    continue
+                                b["lines"], b["stanza_break"] = head, False
                         open_para = b["t"] == "quote" and not re.search(r"[.?!][”’\")\]]*$", re.sub(r"<[^>]+>|\[\[[^\]]*\]\]", "", prev["lines"][-1]).strip())
                         if prev["lines"] and b["lines"] and (open_para or prev["lines"][-1].endswith("-")):
                             what = " in a quotation" if b["t"] == "quote" else " in verse"
@@ -335,6 +350,8 @@ def _compile_pages(cfg, pages, images=None):
                                 b["lines"][0] = pbtok(leaf, number) + b["lines"][0]
                             prev["lines"] += ([""] if b["t"] == "verse" and b.get("stanza_break") else []) + b["lines"]
                         prev["leaf_end"] = leaf
+                        if rest:
+                            flat.append(dict(b, lines=rest, cont=False, stanza_break=False, pb=[], leaf_end=leaf))
                         continue
                     if (b["t"] == "table" and prev is not None and prev["t"] == "table" and prev["leaf_end"] != leaf
                             and b["rows"] and prev["rows"] and len(b["rows"][0]) == len(prev["rows"][-1])):

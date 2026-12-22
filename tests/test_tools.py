@@ -201,6 +201,16 @@ class Compile(unittest.TestCase):
         self.assertEqual(b[1]["stanzas"], [["Line one,", "Line two;"], ["Line three,", '<pb n="2" leaf="p0002"/>Line four.']])
         self.assertEqual(b[2]["paragraphs"], [{"text": 'A letter that runs <pb n="3" leaf="p0003"/>over the page.'}, {"text": "J. D.", "align": "right"}])
 
+    def test_plate_between_verse_pages_follows_its_stanza(self):
+        pages = ["[[page 1]]\n# ONE\n\n<verse>\nA first line,\n</verse>", "[[page ?]]\n\n[[image: a plate]]",
+                 "[[page 2]]\n<verse>\n[[cont]]that ends here.\n\nA second stanza\n</verse>", "[[page 3]]\n<verse>\n[[cont]]goes on.\n</verse>"]
+        book, w = comp(pages)
+        b = [x for x in book["divisions"][0]["blocks"] if x["type"] != "heading"]
+        self.assertEqual([x["type"] for x in b], ["verse", "image", "verse"])
+        self.assertEqual(b[0]["stanzas"], [["A first line,", '<pb n="2" leaf="p0003"/>that ends here.']])
+        self.assertEqual(b[2]["stanzas"], [["A second stanza", '<pb n="3" leaf="p0004"/>goes on.']])
+        self.assertEqual(w, [])
+
     def test_corrections_listed_with_leaf(self):
         book, _ = comp(["[[page 1]]\n# ONE\n\nA long", "[[page 2]]\n[[cont]]line with [[corr teh|the]] error."])
         self.assertEqual(book["corrections"], [{"leaf": "p0002", "division": "d001", "printed": "teh", "corrected": "the"}])

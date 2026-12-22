@@ -1,0 +1,119 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[       ok] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[look (275)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0016: verse continued from p0015: stanzas before [18] | here [33] (a stanza ending at the page foot needs no [[cont]])
+            - p0017: verse continued from p0016: stanzas before [33] | here [8, 12, 11] (a stanza ending at the page foot needs no [[cont]])
+            - p0018: verse continued from p0017: stanzas before [8, 12, 11] | here [25, 8] (a stanza ending at the page foot needs no [[cont]])
+            - p0019: verse continued from p0018: stanzas before [25, 8] | here [34] (a stanza ending at the page foot needs no [[cont]])
+            - p0020: verse continued from p0019: stanzas before [34] | here [18] (a stanza ending at the page foot needs no [[cont]])
+            - p0022: verse continued from p0021: stanzas before [14] | here [6, 12, 6] (a stanza ending at the page foot needs no [[cont]])
+            - p0025: verse continued from p0024: stanzas before [] | here [10, 16, 4] (a stanza ending at the page foot needs no [[cont]])
+            - p0027: verse continued from p0026: stanzas before [26, 6] | here [34] (a stanza ending at the page foot needs no [[cont]])
+            - p0028: verse continued from p0027: stanzas before [34] | here [28] (a stanza ending at the page foot needs no [[cont]])
+            - p0030: verse continued from p0029: stanzas before [23, 2] | here [3, 10] (a stanza ending at the page foot needs no [[cont]])
+            - p0031: verse continued from p0030: stanzas before [14, 2] | here [30, 2] (a stanza ending at the page foot needs no [[cont]])
+            - p0032: verse continued from p0031: stanzas before [30, 2] | here [16, 16] (a stanza ending at the page foot needs no [[cont]])
+            - p0033: verse continued from p0032: stanzas before [16, 16] | here [20, 12] (a stanza ending at the page foot needs no [[cont]])
+            - p0034: verse continued from p0033: stanzas before [20, 12] | here [2, 10] (a stanza ending at the page foot needs no [[cont]])
+            - p0036: verse continued from p0035: stanzas before [4, 18] | here [20, 12] (a stanza ending at the page foot needs no [[cont]])
+            - p0037: verse continued from p0036: stanzas before [20, 12] | here [2, 20, 10] (a stanza ending at the page foot needs no [[cont]])
+            - p0038: verse continued from p0037: stanzas before [2, 20, 10] | here [34] (a stanza ending at the page foot needs no [[cont]])
+            - p0039: verse continued from p0038: stanzas before [34] | here [8, 20, 4] (a stanza ending at the page foot needs no [[cont]])
+            - p0040: verse continued from p0039: stanzas before [8, 20, 4] | here [16, 16] (a stanza ending at the page foot needs no [[cont]])
+            - p0041: verse continued from p0040: stanzas before [16, 16] | here [16, 14, 2] (a stanza ending at the page foot needs no [[cont]])
+            - p0042: verse continued from p0041: stanzas before [16, 14, 2] | here [16, 10, 6] (a stanza ending at the page foot needs no [[cont]])
+            - p0043: verse continued from p0042: stanzas before [16, 10, 6] | here [31, 2] (a stanza ending at the page foot needs no [[cont]])
+            - p0044: verse continued from p0043: stanzas before [31, 2] | here [20, 12] (a stanza ending at the page foot needs no [[cont]])
+            - p0045: verse continued from p0044: stanzas before [20, 12] | here [8, 8, 16] (a stanza ending at the page foot needs no [[cont]])
+            - p0046: verse continued from p0045: stanzas before [8, 8, 16] | here [2, 8, 22] (a stanza ending at the page foot needs no [[cont]])
+            - p0048: verse continued from p0047: stanzas before [16, 16] | here [10, 14, 8] (a stanza ending at the page foot needs no [[cont]])
+            - p0050: verse continued from p0049: stanzas before [14, 18] | here [6, 24] (a stanza ending at the page foot needs no [[cont]])
+            - p0051: verse continued from p0050: stanzas before [6, 24] | here [8, 24] (a stanza ending at the page foot needs no [[cont]])
+            - p0052: verse continued from p0051: stanzas before [8, 24] | here [30, 2] (a stanza ending at the page foot needs no [[cont]])
+            - p0053: verse continued from p0052: stanzas before [30, 2] | here [34] (a stanza ending at the page foot needs no [[cont]])
+            - p0054: verse continued from p0053: stanzas before [34] | here [30, 2] (a stanza ending at the page foot needs no [[cont]])
+            - p0057: verse continued from p0056: stanzas before [] | here [22, 10] (a stanza ending at the page foot needs no [[cont]])
+            - p0058: verse continued from p0057: stanzas before [22, 10] | here [6, 6, 20] (a stanza ending at the page foot needs no [[cont]])
+            - p0059: verse continued from p0058: stanzas before [6, 6, 20] | here [8, 24] (a stanza ending at the page foot needs no [[cont]])
+            - p0060: verse continued from p0059: stanzas before [8, 24] | here [6, 23, 2] (a stanza ending at the page foot needs no [[cont]])
+            - p0061: verse continued from p0060: stanzas before [6, 23, 2] | here [34] (a stanza ending at the page foot needs no [[cont]])
+            - p0062: verse continued from p0061: stanzas before [34] | here [18, 14] (a stanza ending at the page foot needs no [[cont]])
+            - p0063: verse continued from p0062: stanzas before [18, 14] | here [2, 30] (a stanza ending at the page foot needs no [[cont]])
+            - p0064: verse continued from p0063: stanzas before [2, 30] | here [4, 28] (a stanza ending at the page foot needs no [[cont]])
+            - p0065: verse continued from p0064: stanzas before [4, 28] | here [2, 4, 10] (a stanza ending at the page foot needs no [[cont]])
+            … 235 more (-v)
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (2)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0009, p0011, p0012, p0013, p0015, p0016…); à (p0257)
+            - cue: cue (p0068, p0278); cué (p0100)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (26)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0018: “exercis” — “exercise” is common (69; a letter dropped or transposed?)
+            - p0021: “lauding” — “landing” is common (52)
+            - p0021: “ail” — “all” is common (3869)
+            - p0030: “markt” — “market” is common (75; a letter dropped or transposed?)
+            - p0031: “engag” — “engage” is common (44; a letter dropped or transposed?)
+            - p0032: “wroth” — “worth” is common (118; a letter dropped or transposed?)
+            - p0039: “balanc” — “balance” is common (42; a letter dropped or transposed?)
+            - p0050: “measur” — “measure” is common (62; a letter dropped or transposed?)
+            - p0060: “preserv” — “preserve” is common (43; a letter dropped or transposed?)
+            - p0073: “yon” — “you” is common (3126)
+            - p0081: “ery” — “cry” is common (41)
+            - p0088: “entranc” — “entrance” is common (74; a letter dropped or transposed?)
+            - p0105: “purchas” — “purchase” is common (47; a letter dropped or transposed?)
+            - p0111: “moths” — “months” is common (264; a letter dropped or transposed?)
+            - p0122: “sying” — “saying” is common (72; a letter dropped or transposed?)
+            - p0138: “tit” — “fit” is common (82)
+            - p0142: “receiv” — “receive” is common (121; a letter dropped or transposed?)
+            - p0159: “privileg” — “privilege” is common (47; a letter dropped or transposed?)
+            - p0187: “fiat” — “flat” is common (41)
+            - p0188: “hoy” — “boy” is common (140)
+            - p0221: “lectur” — “lecture” is common (138; a letter dropped or transposed?)
+            - p0222: “welcom” — “welcome” is common (120; a letter dropped or transposed?)
+            - p0285: “contusion” — “confusion” is common (76)
+            - p0309: “increas” — “increase” is common (57; a letter dropped or transposed?)
+            - p0310: “winc” — “wine” is common (161)
+            - p0335: “lettre” — “letter” is common (484; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (2)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0115: “moonlight” (the book also has it hyphenated, 1×)
+            - p0151: “churchyard” (the book also has it hyphenated, 6×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: doctor-syntax-through-london v1 — 0 to fix, 1 waived; to look at: verse-joins 275, accents 2, rare-forms 26, closed-compounds 2 — tools@e80d20d 2026-12-22
