@@ -334,7 +334,8 @@
    "place": "London; Auburn",
    "publisher": "Sampson Low, Son & Co.; Derby & Miller",
    "images": 352,
-   "status": "queued",
+   "status": "in progress",
+      "started": "2026-12-23",
    "checked": "2026-12-18",
    "note": "Scan: The Johns Hopkins University Sheridan Libraries. Alternatives: twelveyearsslave00nortrich (1853, Auburn/Buffalo/London imprint, UC, 500 ppi, 374 images, good alternative); twelveyearsslavenort (1853); twelveyearsslave00nortuoft (1856), twelveyearsslave00nort (1859); ...goog (Google). none (1853 first edition; the JHU copy carries the London issue imprint). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
