@@ -20,7 +20,10 @@
   "Travel",
   "London"
  ],
- "summary": "",
+ "summary": [
+  "E. V. Lucas (1868–1938), an English essayist and journalist, wrote this account of London as a series of walks through its districts, stopping at whatever interests him in streets, churches, inns, parks, and museums, and at the people who have lived in them.",
+  "Its twenty chapters run from Piccadilly, Mayfair, and Trafalgar Square through the Strand, Fleet Street, the City, the Tower, and Whitechapel to Bloomsbury, Kensington, Chelsea, and Westminster, with long passages on the pictures in the Wallace Collection and the National Gallery and on the British Museum. It has sixteen drawings in color by Nelson Dawson, reproductions of thirty-six works of art, and a map of the City in 1560."
+ ],
  "source": {
   "ia_identifier": "wandererinlondon01luca",
   "contributor": "The Library of Congress",
@@ -35,13 +38,47 @@
    447
   ]
  },
- "omitted_from_reading": "",
- "notes_on_text": [],
+ "omitted_from_reading": "The half-title, the list of the author’s other books, the printed contents, the list of illustrations, and the index are in the JSON only. The frontispiece and the map are shown with the title page.",
+ "notes_on_text": [
+  "The plates stand where they are bound in the book, next to the page they face; a few that are printed sideways are turned upright."
+ ],
  "history": [
   {
    "version": 1,
    "date": "2026-12-22",
    "note": "First publication."
   }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front"
+  },
+  {
+   "at": "p0013",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0021",
+   "kind": "preface",
+   "title": "Note"
+  },
+  {
+   "at": "p0425",
+   "kind": "index"
+  }
+ ],
+ "frontispiece": [
+  "p0010-1",
+  "p0024-1"
  ]
 }
