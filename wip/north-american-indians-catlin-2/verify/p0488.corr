@@ -1,0 +1,3 @@
+{"find": "(Page <pref>", "replace": "(<sc>Page</sc> <pref>"}
+{"find": "<sc>tosswill and myers, printers,</sc>", "replace": "TOSSWILL AND MYERS, PRINTERS,"}
+{"find": "<sc>24, budge row, london.</sc>", "replace": "24, BUDGE ROW, LONDON."}

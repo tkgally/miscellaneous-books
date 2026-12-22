@@ -29,12 +29,19 @@
   "Native Americans",
   "United States"
  ],
- "summary": "",
+ "summary": "George Catlin (1796–1872) was an American painter who traveled in the western United States and its territories to paint Indian people and their lives. These letters, written during travels from 1832 to 1839, were published in London in two volumes with engravings after his paintings. This second volume describes the march of the United States Dragoons to the Comanche and Pawnee villages, the nations moved west of the Mississippi, the upper Mississippi, and the red pipestone quarry. Appendices tell of the destruction of the Mandans by smallpox, give vocabularies of several languages, and compare Indian character before and after contact with white people. It reflects the views and terms of its time.",
  "source": {
   "ia_identifier": "b33283795_0002",
-  "contributor": "Wellcome Library"
+  "contributor": "Wellcome Library",
+  "hidden_leaves": [
+   0,
+   493
+  ]
  },
- "notes_on_text": [],
+ "notes_on_text": [
+  "The plate numbers 137, 142, 149, 159, 246, and 247 are on no plate, here or in another copy of the edition looked at; the pages of text are complete.",
+  "A second impression of plate 296, bound beside the first, is left out."
+ ],
  "history": [
   {
    "version": 1,
@@ -42,5 +49,19 @@
    "note": "First publication."
   }
  ],
- "divisions": []
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0007",
+   "kind": "contents"
+  }
+ ],
+ "omitted_from_reading": "The printed contents is in the JSON only.",
+ "frontispiece": [
+  "p0013-1"
+ ]
 }

@@ -1,0 +1,1 @@
+{"n": 1, "is": "A", "print": "and a bird-and-feather ornament hanging at his back [no printed text here: this is a description of the engraving, which shows a bustle with a bird's head and beak and long trailing feathers at his back, not a clear quiver]", "sure": "medium"}
