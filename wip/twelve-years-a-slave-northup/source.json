@@ -509,6 +509,22 @@
     "twelveyearslave00nort_djvu.txt"
    ],
    "drive_id": "1vMvJGYknfvPlOpEqLi08scLTz7pwsxMl"
+  },
+  {
+   "name": "pages-020.zip",
+   "sha256": "005ac826fce9a8bb4c44ce817ce242dc78d84f86ac9a4dde21604b9c40a827d6",
+   "bytes": 2906798,
+   "files": [
+    "leaves.json",
+    "p0006a.jpg",
+    "p0050a.jpg",
+    "p0094a.jpg",
+    "p0120a.jpg",
+    "p0262a.jpg",
+    "p0310a.jpg",
+    "p0326a.jpg"
+   ],
+   "drive_id": "15AlKg8v7Yoo82uu3i3UwGksf2SxvS1f3"
   }
  ]
 }
