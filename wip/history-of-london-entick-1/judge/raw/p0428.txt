@@ -1,0 +1,5 @@
+{"n": 1, "is": "A", "print": "to their respective habitations. And on the fourth of <i>May</i> [[side: King's reception into London.]] the mayor", "sure": "medium"}
+{"n": 2, "is": "A", "print": "[[side: Gloucester's political conduct.]] In this cavalcade the duke of <i>Gloucester</i> behaved with so", "sure": "medium"}
+{"n": 3, "is": "A", "print": " the queen, who had", "sure": "medium"}
+{"n": 4, "is": "A", "print": "e minority, and prevaile", "sure": "medium"}
+{"n": 5, "is": "A", "print": "[[side: Lord Hastings beheaded.]] His next step was to remove out of the way of his", "sure": "medium"}

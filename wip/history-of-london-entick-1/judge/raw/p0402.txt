@@ -1,0 +1,1 @@
+{"n": 1, "is": "A", "print": "[[side: King Edward IVth's Second charter, granting tronage and measuring.]] “<i>Edward</i>, by the grace of God, king of <i>England</i> and <i>France</i>, and Lord of <i>Ireland</i>, to all to whom", "sure": "medium"}

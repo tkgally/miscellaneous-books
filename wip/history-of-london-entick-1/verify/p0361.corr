@@ -1,0 +1,5 @@
+{"find": "<i>libertatibus London</i>:", "replace": "<i>libertatibus London:</i>"}
+
+Wait — that string isn't in the draft. The draft has "<i>De Heretochiis et libertatibus London</i>:", so the `find` below uses that text.
+
+{"find": "<i>De Heretochiis et libertatibus London</i>:", "replace": "<i>De Heretochiis et libertatibus London:</i>"}

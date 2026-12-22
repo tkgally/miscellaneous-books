@@ -1,0 +1,7 @@
+{"find": "follow[[side: Parliament interceed for London]]ing;", "replace": "follow- ing;"}
+{"find": "and it was allowed.", "replace": "and it was allowed."}
+{"find": "[[side: King Richard II.]] liberties, was still depending, when <i>Richard</i> II. ascended", "replace": "liberties, was still depending, when <i>Richard</i> II. [[side: King Richard II.]] ascended"}
+
+Wait — corrections must be precise; revised list:
+
+{"find": "follow[[side: Parliament interceed for London]]ing; and it", "replace": "follow[[side: Parliament interceed for London]]ing; and it"}

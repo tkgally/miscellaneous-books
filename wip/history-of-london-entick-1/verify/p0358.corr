@@ -1,0 +1,8 @@
+{"find": "the bishop found [[side: Bad effects.]] means to", "replace": "the bishop found means to"}
+{"find": "affair between <i>Gloucester</i>", "replace": "affair [[side: Bad effects.]] between <i>Gloucester</i>"}
+{"find": "The <i>Lombard</i> merchants had carried the prac- [[side: Corrupt wines seized.]] tice", "replace": "[[side: Corrupt wines seized.]] The <i>Lombard</i> merchants had carried the practice"}
+{"find": "this same Sir <i>John</i>, gave [[side: Sir John Rainwell's donation.]] certain", "replace": "this same Sir <i>John</i>, gave certain"}
+{"find": "almost infected the air", "replace": "almost [[side: Sir John Rainwell's donation.]] infected the air"}
+{"find": "<i>Baynard-castle</i> was burnt down this same year; [[side: Baynard castle burnt]] but", "replace": "[[side: Baynard castle burnt]] <i>Baynard-castle</i> was burnt down this same year; but"}
+{"find": "As to <i>Stowe’s</i> report, of the city [[side: A mistake in Stowe.]] women", "replace": "As to <i>Stowe’s</i> report, of the city women"}
+{"find": "magnificently by the duke of <i>Gloucester</i>.", "replace": "magnificently by the duke [[side: A mistake in Stowe.]] of <i>Gloucester</i>."}

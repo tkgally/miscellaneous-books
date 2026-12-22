@@ -1,0 +1,3 @@
+{"find": "<i>St. Alban</i>'s", "replace": "<i>St. Alban</i>’s"}
+{"find": "<i>St. Martin</i>'s <i>le Grand</i>", "replace": "<i>St. Martin</i>’s <i>le Grand</i>"}
+{"find": "In St. Martin's le Grand.", "replace": "In St. Martin’s le Grand."}

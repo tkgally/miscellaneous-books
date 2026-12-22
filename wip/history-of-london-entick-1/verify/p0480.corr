@@ -1,0 +1,3 @@
+{"find": "<i>Bath</i>'s", "replace": "<i>Bath’s</i>"}
+{"find": "<i>St. Peter</i>'s", "replace": "<i>St. Peter’s</i>"}
+{"find": "<i>St. Bartholomew</i>'s", "replace": "<i>St. Bartholomew’s</i>"}

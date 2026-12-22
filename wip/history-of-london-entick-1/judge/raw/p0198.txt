@@ -1,0 +1,3 @@
+{"n": 1, "is": "B", "print": "this [[side: Act against usury.]] king’s reign, to suppress the practice of usury by the <i>Jews<", "sure": "high"}
+{"n": 2, "is": "A", "print": "recommended [[side: Earthquake.]] by the chief", "sure": "medium"}
+{"n": 3, "is": "B", "print": "this letter:", "sure": "medium"}

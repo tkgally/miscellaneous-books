@@ -1,0 +1,9 @@
+{"find": "end of <i>October</i>.", "replace": "end of <i>October</i>."}
+
+Wait—that find equals the replace, so it fixes nothing. Here is the corrected entry:
+
+{"find": "end of <i>October</i>", "replace": "end of <i>October</i>"}
+
+Ignore both lines above. In the draft, "October" in the footnote is plain text. The image shows it in italics. This is the correction:
+
+{"find": "the end of October.", "replace": "the end of <i>October</i>."}

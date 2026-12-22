@@ -1,0 +1,3 @@
+Reading A is correct: the side note "A public maſk." starts level with the line "ton, with a maſquerade on horſeback. Thus 130", so it belongs after "130". The note prints a long s ("maſk"), but both readings write "mask", so that isn't a difference between them.
+
+{"n": 1, "is": "A", "print": "at <i>Kennington</i>, with a masquerade on horseback. Thus 130 [[side: A public mask.]] citizens", "sure": "high"}

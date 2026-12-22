@@ -1,0 +1,3 @@
+{"n": 1, "is": "A", "print": "t in person as judge", "sure": "high"}
+{"n": 2, "is": "A", "print": "<i>Henry de</i> [[side: Sentence.]] <i>Batton</i>", "sure": "high"}
+{"n": 3, "is": "B", "print": "granted them certain privileges, <i>viz.</i> [[side: Citizens to plead their own cause.]] “That", "sure": "medium"}

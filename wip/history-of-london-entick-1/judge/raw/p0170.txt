@@ -1,0 +1,4 @@
+{"n": 1, "is": "A", "print": "pairing the city walls", "sure": "medium"}
+{"n": 2, "is": "A", "print": "[[side: Embezzlement of the city money overlooked]] The collecto", "sure": "medium"}
+{"n": 3, "is": "A", "print": "[[side: Great rejoicings.]] A. D. 1259, the city of <i>London</i> exhibited magnificent", "sure": "medium"}
+{"n": 4, "is": "A", "print": "[[side: King visits the city.]] There now seemed to be a good harmony between", "sure": "medium"}

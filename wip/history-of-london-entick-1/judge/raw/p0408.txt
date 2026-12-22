@@ -1,0 +1,2 @@
+{"n": 1, "is": "A", "print": "[[fnref l]]", "sure": "medium"}
+{"n": 2, "is": "B", "print": "[[fn l]]", "sure": "medium"}

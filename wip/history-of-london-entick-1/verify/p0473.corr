@@ -1,0 +1,5 @@
+{"find": "try the offenders, [[side: Arraigned]] on the 2d", "replace": "try the offend- [[side: Arraigned]] ers, on the 2d"}
+
+Wait — that edit would leave a hyphen in the text, so please use this one instead:
+
+{"find": "offenders, [[side: Arraigned]] on the 2d", "replace": "offend[[side: Arraigned]]ers, on the 2d"}
