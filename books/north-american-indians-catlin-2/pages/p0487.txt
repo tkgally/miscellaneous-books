@@ -1,0 +1,40 @@
+[[page 265]]
+
+| <sc>english.</sc> | <sc>mandan.</sc> | <sc>blackfoot.</sc> | <sc>riccaree.</sc> | <sc>sioux.</sc> | <sc>tuskarora.</sc> |
+| <i>Dog</i> | Mones waroota | A meeteh | Hahtch | Shon ka | Jir |
+| <i>A brave</i> | Numohk harica | Mahtsee | Too ne roose | O eet e ka | ...... |
+| <i>A great chief</i> | Numohk k’shese k’tich | Ahecooa nin nah | Nay shon tee rehoo | We chasha on ta pe ka | Yego wa nuh |
+| <i>Old woman</i> | Rokah kah ksee ha | Kee pe tah kee | Sooht sabat | Wa kon kana | Kaskwary |
+| <i>Fire</i> | Wareday | Steea | Te ki eeht | Pah ta | Yoneks |
+| <i>Council fire</i> | Kaherookah Waraday | Nahto steea | Ki eeht te warooht | Pah ta wah ka | ...... |
+| <i>Council house</i> | Kaherookah kahar | Nahto yeweis | Warooht ta kon | Te pe wah ka | Yunt kunis ah thah |
+| <i>Good-bye</i> | ............... | How | ............ | How ke che wa | Tyowits nah na |
+| <i>One</i> | Mah han nah | Jeh | Asco | On je | Unji |
+| <i>Two</i> | Nompah | Nah tohk | Pit co | Non pa | Nekty |
+| <i>Three</i> | Namary | No oks kum | Tow wit | Hi ami ni | Au suh |
+| <i>Four</i> | Tohpa | Ne sooyim | Tchee tish | Tau pah | Hun tak |
+| <i>Five</i> | Kakhoo | Ne see tsee | Tchee hoo | Za pe tah | Wisk |
+| <i>Six</i> | Kemah | Nah oo | Tcha pis | Shah pai | Ooyak |
+| <i>Seven</i> | Koo pah | E kitch ekum | To tcha pis | Shah co | Jarnak |
+| <i>Eight</i> | Ta tuck a | Nah ne suyim | To tcha pis won | Shah en do hen | Nakruh |
+| <i>Nine</i> | Mah pa | Paex o | Nah e ne won | Nen pe che onca | Ni ruh |
+| <i>Ten</i> | Perug | Kay pee | Nah en | Oka che min en | Wutsuh |
+| <i>Eleven</i> | Auga mahannah | Kay pee nay tchee kopochee | Ko tchee te won | Oka on je | Unjits kahar |
+| <i>Twelve</i> | Auga nompah | Kay pee nah kopochee | Pit co nah en | Oka nonpa | Nekty tskahar |
+| <i>Thirteen</i> | Auga namary | Kay pee nay ohk kopochee | Tow wit nah en | Oka hiamini | Au su tskahar |
+| <i>Fourteen</i> | Auga tohpa | Kay pee nay say kopochee | Tchee tish nah en | Oka tau pah | Untak tskahar |
+| <i>Fifteen</i> | Ag kak hoo | Kay pee ne see tchee kopochee | Tchee hoo nahen | Oka za petah | Wisk tskahar |
+| <i>Sixteen</i> | Ag kemah | Kay pee nay kopochee | Tch a pis nahen | Oka shah pai | Ooyok tskahar |
+| <i>Seventeen</i> | Ag koopah | Kay pee eh kee chie kopochee | To tcha pis nahen | Oka shahko | Jarnak tskahar |
+| <i>Eighteen</i> | Aga tah tucka | Kay pee nan esic kopochee | To tcha pis won nahen | Oka shah en do hen | Nakruh tskahar |
+| <i>Nineteen</i> | Aga mahpa | Kay pee paex sic kopochee | Nah e ne won nahen | Oka nen pe chi on ka | Niruh tskahar |
+| <i>Twenty</i> | Nompah perug | Natchip pee | Weetah | Oka chiminen non pa | Na wots huh |
+| <i>Thirty</i> | Namary amperug | Ne hippe | Sah wee | Oka chiminen hiamini | Au suh tiwotshuh |
+| <i>Forty</i> | Toh pa amperug | Ne sippe | Nahen tchee tish | Oka chiminen taupah | Huntak tiwotshuh |
+| <i>Fifty</i> | Kah hoo amperug | Ne see chippe | Nahen tchee hoo | Oka chiminen za petah | Wisk tiwotshuh |
+| <i>Sixty</i> | Keemah amperug | Nah chippe | Nahen tchee pis | Oka chiminen shah pai | Ooyak tiwotshuh |
+| <i>Seventy</i> | Koopah amperug | O kitch chippe | Nahen to tcha pis | Oka chiminen shahco | Jannak tiwotshuh |
+| <i>Eighty</i> | Ta tuck amperug | Nahne sippe | Nah en te tcha pis won | Oka chiminen sha hen do hen | Naknuh tiwotshuh |
+| <i>Ninety</i> | Mah pa amperug | Paex sippe | Nah en nah e ne won | Oka chiminen nen pe chee on ca | Ninuh tiwotshuh |
+| <i>One hundred</i> | Ee sooc mah hannah | Kay pee pee pee | Shoh tan | O pounkrai | Kau yaustry |
+| <i>One thousand</i> | Ee sooc perug | Kay pee pee pee pee | Shoh tan tera hoo | Kaut o poun krai | Wutsu-kau yaustry |
