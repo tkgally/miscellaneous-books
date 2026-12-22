@@ -19,7 +19,7 @@ Scan check: the contact sheets looked at by the session 2026-12-22; folios run t
 
 ## Decisions
 - The poem's line numbers (every fifth line, in the margin; the advertisement's too) are typed `[[side: N]]`: kept
-  in the JSON, left out of the reading editions, as marginal notes are. (assumed; asked of Tom)
+  in the JSON, left out of the reading editions, as marginal notes are. (confirmed by Tom, 2026-12-22)
 
 ## Runs
 | Stage | Date | Model (role, backend:model) | Pages | Cost $ | Notes |
@@ -42,4 +42,4 @@ Scan check: the contact sheets looked at by the session 2026-12-22; folios run t
 | 1 | 2026-12-22 | PASS, tools@13e427a, 0 waived | 0 errors in 31 pages, 11,828 words | first publication |
 
 ## Known issues
-- Line numbers are not shown in the editions, though the editor's notes refer to them.
+- None.
