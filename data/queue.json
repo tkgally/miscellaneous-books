@@ -291,10 +291,12 @@
    "place": "London",
    "publisher": "Published by the author (printed by Tosswill and Myers)",
    "images": 436,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-18",
    "note": "Scan: Wellcome Library. Alternatives: illustrationsofm01catl (bookmarked, 1857 Bohn 9th ed., Pittsburgh, 442 images, good); b33283813_0001 (1842), b33283825_0001 (1844); illustrationsofm02catlrich (1848); cihm_ (microfilm); ...goog (Google). Edition question: first edition (1841, titled Letters and notes...) vs. the bookmarked 1857 Bohn 'ninth edition' retitled Illustrations of the manners... Text appears the same (same letters and plates); chose the 1841 first in a good Wellcome scan. If Tom prefers the bookmarked 1857, use illustrationsofm01catl / illustrationsofm02catl. Tom's comment: “Add both volumes”. Scan chosen by a search subagent (2026-12-18); scan check not yet done. 2026-12-22: the OCR text of the 1857 copy matches the 1841 (131,053 of 133,872 words equal in order; the rest OCR noise): no edition question.",
-   "started": "2026-12-22"
+   "started": "2026-12-22",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "order": 15,
