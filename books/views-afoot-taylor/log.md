@@ -35,6 +35,7 @@ Scan check (subagent, 2026-12-17): all 14 contact sheets, 20 leaves at full size
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-17 | tools@07ca849 2026-12-17, PASS, 0 waivers | re-transcription check: 20 pages, 5,719 words, 1 difference, 0 errors | First version. Every judge spot, preflight look-item and tesseract item checked on crops by subagents (reader model); front matter, verse pages and the last chapter proofread |
+| 2 | 2026-12-22 | tools@cd02307 2026-12-22, PASS, 0 waivers | v1 record copied: text unchanged except listed fixes | 1 error from the quality audit (printed form in a correction mark); each checked on the scan. Rendered look: default views and changed pages, no problems (2026-12-22) |
 
 ## Known issues
 - p0269 “Lay It in his hand”: capital I or a damaged i, left as the judge read it.

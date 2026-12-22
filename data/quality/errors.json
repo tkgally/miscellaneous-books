@@ -13,7 +13,8 @@
   ],
   "note": "Printed wan- at the foot of the page; checked on the crop.",
   "run": "2026-12-22",
-  "status": "to apply"
+  "status": "applied",
+  "version": 2
  },
  {
   "spot": "life-and-letters-of-bayard-taylor-2:p0379:3",
@@ -29,7 +30,8 @@
   ],
   "note": "Index rule: the same length as on pages typed with three dashes; other index pages typed with two need the same change (p0376, p0377, p0380, p0381, p0383 too).",
   "run": "2026-12-22",
-  "status": "to apply"
+  "status": "applied",
+  "version": 2
  },
  {
   "spot": "life-and-letters-of-bayard-taylor-2:p0379:4",
@@ -45,7 +47,8 @@
   ],
   "note": "Index rule: the same length as on pages typed with three dashes; other index pages typed with two need the same change (p0376, p0377, p0380, p0381, p0383 too).",
   "run": "2026-12-22",
-  "status": "to apply"
+  "status": "applied",
+  "version": 2
  },
  {
   "spot": "views-afoot-taylor:p0455:1",
@@ -62,6 +65,7 @@
   ],
   "note": "The e is printed, the a failed to print: the page file has [[corr Orlans|Orleans]]; the printed side is Orlens.",
   "run": "2026-12-22",
-  "status": "to apply"
+  "status": "applied",
+  "version": 2
  }
 ]

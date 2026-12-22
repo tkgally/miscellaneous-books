@@ -43,16 +43,16 @@
             - wurtemburg: wurtemburg (p0300); würtemburg (p0029, p0300, p0302, p0303, p0304, p0306)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
 [look (10)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0181: “mouths” — “months” is common (193)
-            - p0199: “lowers” — “flowers” is common (46; a letter dropped or transposed?)
-            - p0349: “alley” — “valley” is common (116; a letter dropped or transposed?)
-            - p0354: “celebrate” — “celebrated” is common (43; a letter dropped or transposed?)
-            - p0357: “rites” — “writes” is common (86; a letter dropped or transposed?)
-            - p0383: “fiend” — “friend” is common (200; a letter dropped or transposed?)
-            - p0407: “hare” — “bare” is common (46)
-            - p0433: “sprig” — “spring” is common (96; a letter dropped or transposed?)
-            - p0501: “arc” — “are” is common (1418)
-            - p0515: “topped” — “stopped” is common (69; a letter dropped or transposed?)
+            - p0055: “callin” — “calling” is common (43; a letter dropped or transposed?)
+            - p0073: “brigs” — “brings” is common (43; a letter dropped or transposed?)
+            - p0168: “pained” — “painted” is common (55; a letter dropped or transposed?)
+            - p0199: “lowers” — “flowers” is common (84; a letter dropped or transposed?)
+            - p0383: “fiend” — “friend” is common (290; a letter dropped or transposed?)
+            - p0407: “hare” — “bare” is common (57)
+            - p0433: “sprig” — “spring” is common (121; a letter dropped or transposed?)
+            - p0467: “riven” — “driven” is common (58; a letter dropped or transposed?)
+            - p0501: “lasses” — “classes” is common (53; a letter dropped or transposed?)
+            - p0501: “arc” — “are” is common (3639)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …1846, from the age of nineteen, travelling mostly on foot and on very little money…
@@ -61,7 +61,8 @@
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
-[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0304: “bar- | barossa” across the page join: a catchword typed at the foot of the page before?
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
 [look (11)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
@@ -81,4 +82,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: views-afoot-taylor v1 — 0 to fix, 0 waived; to look at: hyphen-joins 5, quote-balance 2, verse-joins 1, accents 4, rare-forms 10, serial-commas 3, closed-compounds 11 — tools@07ca849 2026-12-17
+preflight PASS: views-afoot-taylor v2 — 0 to fix, 0 waived; to look at: hyphen-joins 5, quote-balance 2, verse-joins 1, accents 4, rare-forms 10, serial-commas 3, doubled-words 1, closed-compounds 11 — tools@cd02307 2026-12-22
