@@ -1,0 +1,4 @@
+{"find": "money for repairing the [[side: Embezzlement of the city money overlooked]] city walls", "replace": "money for repairing the city walls"}
+{"find": "The collectors of the money", "replace": "[[side: Embezzlement of the city money overlooked]] The collectors of the money"}
+{"find": "A. D. 1259, the city of <i>London</i> exhibited mag- [[side: Great rejoicings.]] nificent", "replace": "[[side: Great rejoicings.]] A. D. 1259, the city of <i>London</i> exhibited magnificent"}
+{"find": "There now seemed to be a good harmony be- [[side: King visits the city.]] tween", "replace": "[[side: King visits the city.]] There now seemed to be a good harmony between"}
