@@ -1,8 +1,6 @@
 [[page 246]]
 
-| [[side: A.D. 1339.]] | £. | s. | d. |
-|---|---|---|---|
-| Brought over | 4376 | 10 | 0 |
+[[cont]]| [[side: A.D. 1339.]] Brought over | 4376 | 10 | 0 |
 | <i>Lyme-street-ward,</i> assessed at | 110 | 0 | 0 |
 | <i>Cornhill-ward,</i> | 315 | 0 | 0 |
 | <i>Cheap-ward,</i> | 517 | 10 | 0 |
@@ -18,7 +16,7 @@
 | <i>Candlewick-street-ward,</i> | 133 | 6 | 8 |
 | <i>Aldgate-ward,</i> | 30 | 0 | 0 |
 | <i>Portsoken-ward,</i> | 27 | 10 | 0 |
-| <i>Castle Baynard's-ward,</i> | 63 | 6 | 8 |
+| <i>Castle Baynard’s-ward,</i> | 63 | 6 | 8 |
 | <i>Bassishaw-ward,</i> | 79 | 13 | 4 |
 | <i>Aldersgate-ward,</i> | 57 | 10 | 0 |
 | | 12,385 | 13 | 4 |

@@ -1,0 +1,180 @@
+{
+ "kind": "book",
+ "book": "history-of-london-entick-1",
+ "bookdir": "/home/user/miscellaneous-books/wip/history-of-london-entick-1",
+ "version": 1,
+ "seed": "history-of-london-entick-1 v1",
+ "readers": [
+  "reader"
+ ],
+ "corpus_words": 135673,
+ "strata": {
+  "book": {
+   "words": 135673,
+   "pages": 506,
+   "sampled": 20
+  }
+ },
+ "pages": [
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0015",
+   "words": 280,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0080",
+   "words": 270,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0108",
+   "words": 261,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0116",
+   "words": 281,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0126",
+   "words": 278,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0141",
+   "words": 273,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0143",
+   "words": 272,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0146",
+   "words": 262,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0182",
+   "words": 276,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0190",
+   "words": 285,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0200",
+   "words": 258,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0202",
+   "words": 284,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0218",
+   "words": 279,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0220",
+   "words": 270,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0268",
+   "words": 270,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0271",
+   "words": 272,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0341",
+   "words": 190,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0464",
+   "words": 299,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0473",
+   "words": 261,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-london-entick-1",
+   "leaf": "p0518",
+   "words": 220,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}

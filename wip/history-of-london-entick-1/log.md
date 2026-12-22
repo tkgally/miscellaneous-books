@@ -5,8 +5,8 @@ looked at (search subagent, 2026-12-18): Google scans only (anewandaccurate00ent
 Request: r003 (Tom's IA bookmarks, rated High; volume 1 of a multivolume work). Edition: the first (London, Dilly, 1766, four volumes).
 
 ## Status
-Stage reached: scan checked, draft running (2026-12-22). Next step: finish the draft (`workflow.md` §2; finished pages are skipped),
-then the corrections pass. Drive cache: folder 1K6zDRhtDYXw4pEsrlXefgTB_4PqbkbJd, all 48 parts uploaded.
+Stage reached: page files made and structured; four subagents proofreading (2026-12-22). Next step: apply their proposals, summary, preflight,
+confirm the check's spots (check/todo.tsv), rendered look, publish. Drive cache: folder 1K6zDRhtDYXw4pEsrlXefgTB_4PqbkbJd, all 48 parts uploaded.
 
 ## Page map
 p0000 = p0001 (the same image twice): frontispiece portrait of Entick · p0002 title page · p0003 blank verso (library stamp) · p0004 dedication ·
@@ -39,6 +39,9 @@ Draft: leaves 1–69, 72–103, 106–468, 471–509, 512–519.
 | Stage | Date | Model (role, backend:model) | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
 | sample draft | 2026-12-22 | reader, claude:claude-opus-5-5 (medium) | 6 | 0.52 | scratch only |
+| draft | 2026-12-22 | reader, claude:claude-opus-5-5 (medium) | 511 | 38.73 | no errors, no refusals, one 〓 (p0309, a blot) |
+| corrections | 2026-12-22 | checker, claude:claude-sonnet-5-5 (medium) | 511 | 19.12 | 215 changes (130 words, most of them side-note positions); no outliers |
+| judge | 2026-12-22 | reader, claude:claude-opus-5-5 | 137 spots / 85 pages | 3.98 | 67 draft, 68 verified, 2 by hand |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

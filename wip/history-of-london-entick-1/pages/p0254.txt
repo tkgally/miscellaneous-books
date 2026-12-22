@@ -4,12 +4,12 @@
 
 [[side: City pays 20,000 marks.]] In the year 1339, the parliament granted the king a great subsidy for the conquest of <i>France</i>. Upon the credit of which aid of parliament, the citizens of <i>London</i> advanced 20,000 marks to the [[side: How raised]] crown, and raised it by a general assessment upon each ward, and, according to <i>Fabian</i>, in this proportion:
 
-| | | <i>£.</i> | <i>s.</i> | <i>d.</i> |
-| <i>Tower-ward</i>, | was assessed at | 365 | 0 | 0 |
-| <i>Billingsgate-ward</i>, | — | 763 | 0 | 0 |
-| <i>Bridge-ward</i>, | — | 765 | 6 | 8 |
-| <i>Dowgate-ward</i>, | — | 660 | 10 | 0 |
-| <i>Langbourn-ward</i>, | — | 352 | 6 | 8 |
-| <i>Wallbrook-ward</i>, | — | 911 | 0 | 0 |
-| <i>Bishopsgate-ward</i>, | — | 559 | 6 | 8 |
-| | Carried over | 4376 | 10 | 0 |
+|  | <i>£.</i> | <i>s.</i> | <i>d.</i> |
+| <i>Tower-ward</i>, was assessed at | 365 | 0 | 0 |
+| <i>Billingsgate-ward</i>, — | 763 | 0 | 0 |
+| <i>Bridge-ward</i>, — | 765 | 6 | 8 |
+| <i>Dowgate-ward</i>, — | 660 | 10 | 0 |
+| <i>Langbourn-ward</i>, — | 352 | 6 | 8 |
+| <i>Wallbrook-ward</i>, — | 911 | 0 | 0 |
+| <i>Bishopsgate-ward</i>, — | 559 | 6 | 8 |
+| Carried over | 4376 | 10 | 0 |
