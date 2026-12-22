@@ -136,4 +136,7 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
 
 ## Questions for Tom
 
-(none open)
+- **2026-12-22, the accuracy figure on quality.html.** The first audit confirmed 4 errors in 19,164 words, but the
+  page reports 1 (0.10 per 1,000 words): the headline counts only what the first reader found, and the second found
+  the other 3. Should the page report the errors found by either reader instead (higher, and nearer the truth)?
+  Until he answers it stays as it is (assumed).
