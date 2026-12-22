@@ -233,7 +233,8 @@
    "place": "London",
    "publisher": "J. Johnston",
    "images": 380,
-   "status": "queued",
+   "status": "in progress",
+   "started": "2026-12-22",
    "checked": "2026-12-18",
    "note": "Scan: Duke University Libraries. Anonymous imitation of Combe's Doctor Syntax (attribution to Combe is the catalogue's); coloured plates (Robert Cruikshank?), check at scan check. Otherwise none. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },

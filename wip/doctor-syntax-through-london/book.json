@@ -1,0 +1,41 @@
+{
+ "id": "doctor-syntax-through-london",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "The Tour of Doctor Syntax through London",
+ "subtitle": "or the Pleasures and Miseries of the Metropolis. A Poem",
+ "short_title": "Doctor Syntax through London",
+ "authors": [
+  {
+   "name": "William Combe",
+   "sort": "Combe, William",
+   "born": 1742,
+   "died": 1823
+  }
+ ],
+ "place": "London",
+ "publisher": "J. Johnston",
+ "year": 1820,
+ "source": {
+  "ia_identifier": "tourofdoctorsynt00comb",
+  "contributor": "Duke University Libraries",
+  "hidden_leaves": [
+   0,
+   295,
+   296,
+   379
+  ]
+ },
+ "subjects": [
+  "London",
+  "Fiction",
+  "Poetry"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ]
+}
