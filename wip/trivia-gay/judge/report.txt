@@ -1,0 +1,5 @@
+judge reader: 7 spots on 3 pages: {'draft': 3, 'verified': 4}; cost $0.13
+p0119 #1 [draft, sure: high] draft 'III, 206 <i>seq.' | verified 'III. 206 <i>seq.' | judge reads 'III, 206 <i>seq.'
+p0127 #1 [verified, sure: medium] draft 'Satisfaction.’' | verified 'Satisfaction,’' | judge reads 'Satisfaction,’'
+p0156 #1 [draft, sure: medium] draft '<sc>london: charles whittingham and griggs (printers), ltd.</sc>' | verified 'LONDON: CHARLES WHITTINGHAM AND GRIGGS (PRINTERS), LTD.' | judge reads '<sc>london: charles whittingham and griggs (printers), ltd.</sc>'
+p0156 #2 [draft, sure: medium] draft '<sc>chiswick press, tooks court, chancery lane.</sc>' | verified 'CHISWICK PRESS, TOOKS COURT, CHANCERY LANE.' | judge reads '<sc>chiswick press, tooks court, chancery lane.</sc>'

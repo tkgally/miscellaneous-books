@@ -1,0 +1,22 @@
+[[page ix]]
+
+# List of Illustrations
+
+| PLATE |  | TO FACE PAGE |
+| I. | <sc>Portrait of Gay.</sc> <i>From the painting by W. Aikman engraved by B. Dickenson</i> | <i>Frontispiece</i> |
+| II. | <sc>Street Scene [Hogarth]</sc> | <pref>3</pref> |
+| III. | <sc>Funeral Procession of Duke of Marlborough</sc> | <pref>6</pref> |
+| IV. | <sc>Charing Cross</sc> | <pref>10</pref> |
+| V. | <sc>Drummers at a Wedding [Hogarth]</sc> | <pref>15</pref> |
+| VI. | <sc>Cheapside</sc> | <pref>19</pref> |
+| VII. | <sc>Morning, Scene at Covent Garden [Hogarth]</sc> | <pref>23</pref> |
+| VIII. | <sc>The Mackrell Seller</sc> | <pref>25</pref> |
+| IX. | <sc>Any Bakeing Peares?</sc> | <pref>26</pref> |
+| X. | <sc>Burlington House</sc> | <pref>28</pref> |
+| XI. | <sc>Under Sir John Cass’ School</sc> | <pref>30</pref> |
+| XII. | <sc>St. Clement’s Church</sc> | <pref>33</pref> |
+| XIII. | <sc>The New Exchange</sc> | <pref>37</pref> |
+| XIV. | <sc>Lincoln’s Inn</sc> | <pref>38</pref> |
+| XV. | <sc>Where Katherine Street descends into the Strand</sc> | <pref>42</pref> |
+| XVI. | <sc>Somerset House</sc> | <pref>46</pref> |
+|  | <sc>Facsimile of the title-page to the First Edition</sc> | <i>page</i> <pref>v</pref> |
