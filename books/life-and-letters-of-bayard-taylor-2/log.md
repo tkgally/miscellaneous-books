@@ -29,5 +29,6 @@ Scan check: all contact sheets and ~14 leaves at full size looked at by a subage
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-17 | tools@bac9f1a 2026-12-17 | re-transcription check: 20 pages, 7590 words, 5 differences, 0 errors | First version. Letters unwrapped from <blockquote> (printed full width in small type); scan checks of all preflight look-items and judge spots |
+| 2 | 2026-12-22 | tools@cd02307 2026-12-22, PASS, 0 waivers | v1 record copied: text unchanged except listed fixes | 3 errors from the quality audit; 9 index rules in all made three-em; each checked on the scan. Rendered look: default views and changed pages, no problems (2026-12-22) |
 
 ## Known issues

@@ -322,6 +322,7 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
   the paragraph before the block.
 
 ## Trigger: index or in-book page references
+- A long rule for a repeated name (“——— letters from”) comes out two dashes on some pages and three on others: compare the lengths on one sheet of crops and type them alike (*Life and Letters* II, audit of 2026-12-22: 9 entries).
 
 - The long rule that stands for a repeated name in an index is one length through the book, but the pages get typed with two dashes here and three there (*Life and Letters of Bayard Taylor*, vol. 2: found by the first audit, 2026-12-22). Count the dash lengths over all the index pages after the judge and settle one from the scan.
 

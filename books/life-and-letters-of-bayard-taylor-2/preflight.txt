@@ -47,14 +47,12 @@
             - scene: scene (p0033, p0052, p0063, p0156, p0193, p0200…); scène (p0067)
             - θεος: θέος (p0287); θεός (p0287)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (7)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0023: “oft” — “off” is common (147)
-            - p0047: “bas” — “has” is common (756)
-            - p0052: “umber” — “number” is common (65; a letter dropped or transposed?)
-            - p0247: “heath” — “health” is common (75; a letter dropped or transposed?)
-            - p0359: “bow” — “how” is common (263)
-            - p0371: “ether” — “either” is common (45; a letter dropped or transposed?)
-            - p0393: “holly” — “wholly” is common (45; a letter dropped or transposed?)
+[ look (5)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0052: “umber” — “number” is common (394; a letter dropped or transposed?)
+            - p0098: “sated” — “seated” is common (40; a letter dropped or transposed?)
+            - p0099: “tilled” — “filled” is common (237)
+            - p0196: “allen” — “fallen” is common (58; a letter dropped or transposed?)
+            - p0256: “embers” — “members” is common (93; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
@@ -75,4 +73,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: life-and-letters-of-bayard-taylor-2 v1 — 0 to fix, 0 waived; to look at: hyphen-joins 7, quote-balance 2, verse-joins 2, accents 6, rare-forms 7, running-heads 1, doubled-words 1, closed-compounds 4 — tools@bac9f1a 2026-12-17
+preflight PASS: life-and-letters-of-bayard-taylor-2 v2 — 0 to fix, 0 waived; to look at: hyphen-joins 7, quote-balance 2, verse-joins 2, accents 6, rare-forms 5, running-heads 1, doubled-words 1, closed-compounds 4 — tools@cd02307 2026-12-22
