@@ -4,7 +4,7 @@ IA: b33283795_0001 (Wellcome Library; 436 images). Other scans looked at: illust
 Request: r003 (“Add both volumes”). Edition: the 1841 first, in a good Wellcome scan; the 1857 text is the same.
 
 ## Status
-Published 2026-12-22 (v1). Next for this work: volume 2 (queue row north-american-indians-catlin-2): same edition; check its scan for wanting plates and map against b33283801_0002.
+Published 2026-12-22 (v1). Volume 2 published 2026-12-22.
 Drive cache: folder 1ohv3b0RQr-nTMrHRK3qsjuQDZYabnPa7, all 32 parts uploaded.      Context used: 26% at publishing.
 
 ## Page map

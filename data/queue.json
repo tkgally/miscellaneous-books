@@ -315,10 +315,12 @@
    "place": "London",
    "publisher": "Published by the author (printed by Tosswill and Myers)",
    "images": 494,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-18",
    "note": "Scan: Wellcome Library. Alternatives: illustrationsofm02catl (1857 Bohn 9th ed., Pittsburgh, 496 images, 300 ppi); b33283813_0002 (1842), b33283825_0002 (1844). See vol. 1 row (edition question 1841 vs 1857). Tom's comment: “Add both volumes”. Scan chosen by a search subagent (2026-12-18); scan check not yet done.",
-   "started": "2026-12-22"
+   "started": "2026-12-22",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "order": 16,
