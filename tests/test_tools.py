@@ -3167,6 +3167,29 @@ class QualityAudit(unittest.TestCase):
         self.assertEqual(self.qa.book_pages_needed(1.0, 250), 10)
         self.assertEqual(self.qa.book_pages_needed(0.5, 250), 16)
 
+    def test_an_error_found_by_either_reader_is_counted(self):
+        """Tom, 2026-12-22: the first audit logged 1 error where 4 were confirmed, 3 found by the second reader."""
+        run = os.path.join(self.tmp, "run")
+        os.makedirs(run)
+        pages = [{"book": "b", "leaf": f"p000{i}", "words": 100, "stratum": "s"} for i in (1, 2)]
+        json.dump({"kind": "weekly", "readers": ["reader", "checker"], "seed": "x", "pages": pages,
+                   "strata": {"s": {"words": 1000}}}, open(os.path.join(run, "sample.json"), "w"))
+        json.dump([{"book": "b", "leaf": "p0001"}, {"book": "b", "leaf": "p0002", "not_comparable": ["reader"]}],
+                  open(os.path.join(run, "pages.json"), "w"))
+        with open(os.path.join(run, "spots.jsonl"), "w") as f:
+            for leaf in ("p0001", "p0002"):
+                f.write(json.dumps({"id": f"b:{leaf}:1", "book": "b", "leaf": leaf, "text": "a", "kind": "wrong word",
+                                    "before": "", "after": "", "by": ["checker"], "readings": {"checker": "o"}}) + "\n")
+        with open(os.path.join(run, "confirm.jsonl"), "w") as f:
+            for leaf in ("p0001", "p0002"):
+                f.write(json.dumps({"spot": f"b:{leaf}:1", "verdict": "text", "printed": "o"}) + "\n")
+        r = self.qa.summarize(run)
+        self.assertEqual(r["overall"]["errors"], 2)
+        self.assertEqual(r["overall"]["words"], 200)       # the page only the checker could compare is counted
+        self.assertAlmostEqual(r["overall"]["rate"], 10.0)
+        self.assertEqual(r["first"]["errors"], 0)
+        self.assertIn("Found by reader alone", self.qa.report_md(r))
+
     def test_book_check_end_to_end(self):
         import contextlib, io
         with contextlib.redirect_stdout(io.StringIO()):

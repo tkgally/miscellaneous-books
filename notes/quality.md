@@ -77,7 +77,8 @@ python3 $R/tools/quality_audit.py report $RUN --final
   than the few words of a spot.
 - **Report.** `report.md` in the run: the rate per 1,000 words weighted by the strata's share of the words, with a 95%
   interval (the wider of a bootstrap over pages within strata, since errors cluster, and the exact Poisson interval on
-  the count); by stratum, by book, by kind; the re-readings' own errors by kind; with two readers the
+  the count); by stratum, by book, by kind (an error found by either reader is counted: Tom, 2026-12-22; the
+  first reader's figure alone is given beside it); the re-readings' own errors by kind; with two readers the
   capture–recapture estimate. `--final` refuses while any spot is unconfirmed; then it appends the run to
   `audits.jsonl`, the errors to `errors.json` (`"status": "to apply"`), and sets `config.json` `book_check_pages` from
   the last four runs (two errors expected per book check, 10 to 40 pages).
@@ -108,4 +109,4 @@ look at the book's other such pages at the same time.
 
 | Run | Pages (books) | Words | Readers | Spots | Errors of the text | Rate per 1,000 words (95%) | Kinds | Cost $ | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-22 | 60 (10 books) | 19,164 | reader, checker | 195 | 4 (1 by the reader) | 0.10 (0.00–0.55); any reader 0.40 weighted (0.21 unweighted) | misread letters 2, punctuation 2 (long index rules) | 11.01 | First run. The checker found 3 errors the reader missed and the reader none of its own that the checker missed (capture–recapture about 4 in the sample): **the checker stays** (`config.json` `readers`). 127 of the re-readings' own errors are hyphenation. `book_check_pages` set to 40 by the tool from the reader's figure. Subagents settled 66 spots in under 2 minutes; the whole run took about 20 minutes. |
+| 2026-12-22 | 60 (10 books) | 19,164 | reader, checker | 195 | 4 (1 by the reader) | 0.40 (0.00–1.01); the reader's finds alone 0.10 | misread letters 2, punctuation 2 (long index rules) | 11.01 | First run. The checker found 3 errors the reader missed and the reader none of its own that the checker missed (capture–recapture about 4 in the sample): **the checker stays** (`config.json` `readers`). 127 of the re-readings' own errors are hyphenation. Recomputed the same day to count either reader's errors (Tom): `book_check_pages` 31 (40 from the reader's figure). Subagents settled 66 spots in under 2 minutes; the whole run took about 20 minutes. |

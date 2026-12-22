@@ -8,7 +8,7 @@ The figure is the number of such errors in every 1,000 words of text. A page of 
 
 What counts as an error: a wrong letter or word; a word left out or added; a wrong capital or accent; a wrong punctuation mark or apostrophe; a hyphen added or lost; italics or small capitals that do not match the print; a paragraph break or a footnote mark in the wrong place. Spacing does not count, because the spacing of these editions is modern on purpose. Misprints in the original books are kept as printed, so they are not errors of the transcription; where we have corrected one, the comparison uses the printed form.
 
-Errors that both transcriptions make in the same way cannot be found by this comparison, so the true figure may be somewhat higher. To estimate how many errors are missed in this way, some checks have each page transcribed again by two different models.
+Errors that both transcriptions make in the same way cannot be found by this comparison, so the true figure may be somewhat higher. To estimate how many errors are missed in this way, checks may have each page transcribed again by two different models; an error found by either of them is counted.
 
 Each book is also checked in the same way before it is published, on a sample of its own pages, and every error found is corrected before publication; those errors are not counted here.
 

@@ -4,8 +4,8 @@
   "reader",
   "checker"
  ],
- "book_check_pages": 40,
- "book_check_why": "40 pages: about two errors expected at 0.05 per 1,000 words (last 1 weekly runs) and 319 words a page; kept between 10 and 40",
+ "book_check_pages": 31,
+ "book_check_why": "31 pages: about two errors expected at 0.21 per 1,000 words (last 1 weekly runs) and 319 words a page; kept between 10 and 40",
  "weekly_why": "Pages per periodic audit run (the key keeps its old name; tools/quality_audit.py). Set-up value, 2026-12-17.",
  "audit_every": 10
 }

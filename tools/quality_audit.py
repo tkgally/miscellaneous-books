@@ -847,8 +847,8 @@ def summarize(run):
     spots = load_spots(run)
     readers = s["readers"]
     main = readers[0]
-    errs = collections.defaultdict(int)
-    errs_main = collections.defaultdict(int)
+    errs = collections.defaultdict(int)       # confirmed errors per page, whichever reader found them (Tom, 2026-12-22)
+    errs_main = collections.defaultdict(int)  # those the first reader found
     found = {r: set() for r in readers}
     kinds, kinds_reread = collections.Counter(), collections.Counter()
     errors = []
@@ -869,13 +869,14 @@ def summarize(run):
     used = []
     for p in s["pages"]:
         info = pages_info.get((p["book"], p["leaf"]), {})
-        if main in info.get("not_read", []) or main in info.get("not_comparable", []):
+        out_of = set(info.get("not_read", [])) | set(info.get("not_comparable", []))
+        if all(r in out_of for r in readers):       # no reader's page could be compared
             continue
         used.append({"book": p["book"], "leaf": p["leaf"], "stratum": p.get("stratum", ""), "words": p["words"],
-                     "errors": errs_main[(p["book"], p["leaf"])], "errors_any": errs[(p["book"], p["leaf"])]})
+                     "errors": errs[(p["book"], p["leaf"])], "errors_first": errs_main[(p["book"], p["leaf"])]})
     strata = s["strata"] if s["kind"] == "weekly" else None
     overall = estimate(used, strata)
-    union = estimate([dict(p, errors=p["errors_any"]) for p in used], strata)
+    first = estimate([dict(p, errors=p["errors_first"]) for p in used], strata)
     perbook = {}
     for p in used:
         b = perbook.setdefault(p["book"], {"pages": 0, "words": 0, "errors": 0})
@@ -897,7 +898,7 @@ def summarize(run):
               "only_second": n2 - m}
     pending = sum(1 for v in st.values() if v["state"] == "to confirm")
     states = collections.Counter(v["state"] for v in st.values())
-    return {"sample": s, "pages_used": used, "overall": overall, "union": union, "perbook": perbook, "bystratum": bystratum,
+    return {"sample": s, "pages_used": used, "overall": overall, "first": first, "perbook": perbook, "bystratum": bystratum,
             "kinds": dict(kinds), "kinds_reread": dict(kinds_reread), "errors": errors, "capture": cr,
             "pending": pending, "states": dict(states), "spots": len(spots), "cost": run_cost(run)}
 
@@ -922,13 +923,13 @@ def report_md(r):
     s = r["sample"]
     L = [f"# Re-transcription check: {s.get('date') or s.get('book')}", ""]
     L.append(f"Sample: {len(s['pages'])} pages, {sum(p['words'] for p in s['pages']):,} words, seed {s['seed']!r}; "
-             f"readers {', '.join(s['readers'])} (the first gives the headline rate); pages compared: {len(r['pages_used'])}.")
+             f"readers {', '.join(s['readers'])} (an error found by any of them is counted); pages compared: {len(r['pages_used'])}.")
     L.append(f"Spots (differences): {r['spots']}; " + ", ".join(f"{k} {n}" for k, n in sorted(r["states"].items())) + ".")
     if r["pending"]:
         L.append(f"**{r['pending']} spots still to confirm on the scan: the figures below are not final.**")
     L += ["", f"**Errors of the text: {fmt_rate(r['overall'])}.**"]
     if len(s["readers"]) > 1:
-        L.append(f"Found by any reader: {fmt_rate(r['union'])}.")
+        L.append(f"Found by {s['readers'][0]} alone: {fmt_rate(r['first'])}.")
     if r["capture"]:
         c = r["capture"]
         L.append(f"Capture–recapture ({c['readers'][0]} {c['found'][0]}, {c['readers'][1]} {c['found'][1]}, both {c['both']}): "
@@ -986,7 +987,7 @@ def cmd_report(a):
              "readers": s["readers"], "pages": len(r["pages_used"]), "books": len({p["book"] for p in r["pages_used"]}),
              "words": r["overall"]["words"], "spots": r["spots"], "errors": r["overall"]["errors"],
              "rate": r["overall"]["rate"], "low": r["overall"]["low"], "high": r["overall"]["high"],
-             "kinds": r["kinds"], "errors_any_reader": r["union"]["errors"], "capture": r["capture"], "cost": r["cost"],
+             "kinds": r["kinds"], "errors_first_reader": r["first"]["errors"], "capture": r["capture"], "cost": r["cost"],
              "corpus_books": s.get("books"), "corpus_words": s.get("corpus_words")}
     with open(log, "a", encoding="utf-8") as f:
         f.write(json.dumps(entry, ensure_ascii=False) + "\n")
