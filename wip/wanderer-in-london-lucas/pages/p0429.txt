@@ -2,15 +2,15 @@
 
 Houses,—<i>continued</i>
 
-— stately, <pref>35</pref>
+—stately, <pref>35</pref>
 
-— staid, <pref>45</pref>
+—staid, <pref>45</pref>
 
-— small and quaint, <pref>266</pref>
+—small and quaint, <pref>266</pref>
 
-— smallest and quaintest, <pref>13</pref>, <pref>14</pref>, <pref>158</pref>
+—smallest and quaintest, <pref>13</pref>, <pref>14</pref>, <pref>158</pref>
 
-— old, <pref>201</pref>
+—old, <pref>201</pref>
 
 Hucks, the brewer, <pref>220</pref>
 
@@ -34,7 +34,7 @@ Institute of Painters in Water Colours, <pref>51</pref>, <pref>81</pref>
 
 Irving, Edward, <pref>219</pref>
 
-— Sir Henry, <pref>128</pref>, <pref>129</pref>
+—Sir Henry, <pref>128</pref>, <pref>129</pref>
 
 Islington, <pref>171</pref>, <pref>172</pref>
 
@@ -60,17 +60,17 @@ Jews, <pref>197</pref>, <pref>203</pref>, <pref>221</pref>, <pref>222</pref>
 
 Johnson, Dr., and Lord Chesterfield, <pref>42</pref>, <pref>43</pref>
 
-— — on wealth, <pref>49</pref>
+——on wealth, <pref>49</pref>
 
-— — his church, and tablet to, <pref>134</pref>
+——his church, and tablet to, <pref>134</pref>
 
-— — and a walk down Fleet Street, <pref>143</pref>, <pref>144</pref>
+——and a walk down Fleet Street, <pref>143</pref>, <pref>144</pref>
 
-— — memorial in St. Paul’s, <pref>153</pref>
+——memorial in St. Paul’s, <pref>153</pref>
 
-— — and Osborne, <pref>215</pref>
+——and Osborne, <pref>215</pref>
 
-— — and Dr. Campbell, <pref>219</pref>
+——and Dr. Campbell, <pref>219</pref>
 
 Jonson, Ben, and bricklaying, <pref>140</pref>
 
@@ -88,19 +88,19 @@ Kelly, Fanny, <pref>232</pref>, <pref>233</pref>
 
 Kensington, <pref>247</pref>–<pref>252</pref>
 
-— Gardens, <pref>13</pref>, <pref>238</pref>–<pref>241</pref>
+—Gardens, <pref>13</pref>, <pref>238</pref>–<pref>241</pref>
 
-— its character, <pref>248</pref>
+—its character, <pref>248</pref>
 
-— Palace, <pref>248</pref>–<pref>250</pref>
+—Palace, <pref>248</pref>–<pref>250</pref>
 
-— — Gardens, <pref>12</pref>
+——Gardens, <pref>12</pref>
 
-— South, <pref>252</pref>, <pref>253</pref>
+—South, <pref>252</pref>, <pref>253</pref>
 
-— Square, <pref>248</pref>
+—Square, <pref>248</pref>
 
-— routes to, <pref>247</pref>
+—routes to, <pref>247</pref>
 
 King’s Bench prison, <pref>207</pref>
 
@@ -112,19 +112,19 @@ Kingsway, <pref>126</pref>, <pref>140</pref>, <pref>196</pref>
 
 Lamb, Charles, and Russell Street, <pref>127</pref>
 
-— and Temple Bar, <pref>135</pref>, <pref>136</pref>
+—and Temple Bar, <pref>135</pref>, <pref>136</pref>
 
-— and the Temple, <pref>138</pref>, <pref>139</pref>
+—and the Temple, <pref>138</pref>, <pref>139</pref>
 
-— at Colebrooke Row, <pref>171</pref>
+—at Colebrooke Row, <pref>171</pref>
 
-— and the iron figures of St. Dunstan’s, <pref>175</pref>, <pref>212</pref>
+—and the iron figures of St. Dunstan’s, <pref>175</pref>, <pref>212</pref>
 
-— Meyer’s portrait of, <pref>220</pref>
+—Meyer’s portrait of, <pref>220</pref>
 
-— and Hazlitt’s death, <pref>232</pref>
+—and Hazlitt’s death, <pref>232</pref>
 
-— and Fauntleroy, <pref>233</pref>
+—and Fauntleroy, <pref>233</pref>
 
 Lambeth Palace, <pref>275</pref>, <pref>276</pref>
 
@@ -148,13 +148,13 @@ Leno, Dan, <pref>62</pref>–<pref>64</pref>, <pref>72</pref>, <pref>73</pref>
 
 Lincoln’s Inn, <pref>137</pref>, <pref>139</pref>, <pref>140</pref>
 
-— — Chapel, <pref>140</pref>
+——Chapel, <pref>140</pref>
 
-— — Fields, <pref>140</pref>–<pref>143</pref>
+——Fields, <pref>140</pref>–<pref>143</pref>
 
-— — — Theatre, <pref>140</pref>, <pref>141</pref>
+———Theatre, <pref>140</pref>, <pref>141</pref>
 
-— — Gateway, <pref>140</pref>
+——Gateway, <pref>140</pref>
 
 Lister, Jane, “dear childe,” <pref>287</pref>
 

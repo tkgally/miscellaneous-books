@@ -20,7 +20,7 @@ Quack, a feminine, <pref>200</pref>
 
 Queen Anne’s Gate, <pref>277</pref>
 
-— —Mansions, <pref>277</pref>
+——Mansions, <pref>277</pref>
 
 Queen’s Walk, <pref>44</pref>
 
@@ -34,7 +34,7 @@ Record Office lodge, <pref>13</pref>, <pref>14</pref>
 
 Regent, the, waylaid by footpads, <pref>41</pref>
 
-— —and Sheridan’s death, <pref>53</pref>
+——and Sheridan’s death, <pref>53</pref>
 
 Regent’s Canal and barges, <pref>195</pref>, <pref>196</pref>
 
@@ -76,11 +76,11 @@ St. Giles and St. James, an obsolete contrast, <pref>221</pref>
 
 St. James’s Hall, <pref>52</pref>
 
-— —Palace, <pref>46</pref>, <pref>47</pref>
+——Palace, <pref>46</pref>, <pref>47</pref>
 
-— —Place, <pref>45</pref>
+——Place, <pref>45</pref>
 
-— —Square, <pref>48</pref>
+——Square, <pref>48</pref>
 
 St. John’s Wood, <pref>245</pref>
 

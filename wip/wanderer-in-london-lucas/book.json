@@ -80,5 +80,8 @@
  "frontispiece": [
   "p0010-1",
   "p0024-1"
+ ],
+ "keep_hyphens": [
+  "p0046"
  ]
 }
