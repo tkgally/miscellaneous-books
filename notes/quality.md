@@ -50,10 +50,7 @@ python3 $R/tools/quality_audit.py report $RUN --final
   (microfilm, browned paper)), measured from one text page's histogram; proportional to words, with a floor per
   stratum. Seed `weekly <date>` unless given (the tool's name for it); sample.json holds the seed, its integer, the
   strata and the pages. A sample is drawn once: never draw again to get another result. With few books and 60
-  pages, strata are small: read the per-stratum figures as rough. **Known gap:** the floor is 15 pages a stratum
-  (`MIN_PER_STRATUM`, set for 240-page runs); with 60 pages and more than four strata the floors exceed the sample,
-  and `allocate` then fails (it looks for a stratum above its floor and finds none). Before the first audit, lower
-  the floor for small runs (or cut fewer periods), with a test.
+  pages, strata are small: read the per-stratum figures as rough. When many strata meet a small sample the floor is lowered so that the floors fit (`allocate`; tested).
 - **Pages without a cached image** cannot be sampled (`sample.json` `not_cached` counts them). A book never uploaded
   to Drive (a session without a connector) is uploaded first (`drive_cache.py todo`); otherwise it is left out and
   named in the report.
@@ -111,3 +108,4 @@ look at the book's other such pages at the same time.
 
 | Run | Pages (books) | Words | Readers | Spots | Errors of the text | Rate per 1,000 words (95%) | Kinds | Cost $ | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-22 | 60 (10 books) | 19,164 | reader, checker | 195 | 4 (1 by the reader) | 0.10 (0.00–0.55); any reader 0.40 weighted (0.21 unweighted) | misread letters 2, punctuation 2 (long index rules) | 11.01 | First run. The checker found 3 errors the reader missed and the reader none of its own that the checker missed (capture–recapture about 4 in the sample): **the checker stays** (`config.json` `readers`). 127 of the re-readings' own errors are hyphenation. `book_check_pages` set to 40 by the tool from the reader's figure. Subagents settled 66 spots in under 2 minutes; the whole run took about 20 minutes. |
