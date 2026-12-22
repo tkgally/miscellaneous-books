@@ -1,0 +1,9 @@
+judge reader: 15 spots on 14 pages: {'verified': 11, 'draft': 4}; cost $0.60
+p0057 #1 [draft, sure: low] draft 's of my room; reciting' | verified 's of my room: reciting' | judge reads 's of my room; reciting'
+p0082 #1 [verified, sure: medium] draft 'portraits, and buffalo' | verified 'portraits. and buffalo' | judge reads 'portraits. and buffalo'
+p0092 #1 [verified, sure: low] draft 'Mr. Tullock,' | verified 'Mr. Tulloek,' | judge reads 'Mr. Tulloek,'
+p0101 #1 [draft, sure: low] draft 'and son of the chie' | verified 'and sou of the chie' | judge reads 'and son of the chie'
+p0107 #1 [draft, sure: medium] draft 'strange, notions' | verified 'strange notions' | judge reads 'strange, notions'
+p0270 #1 [draft, sure: medium] draft 'chee en aht gunne' | verified 'chee en akt gunne' | judge reads 'chee en aht gunne'
+p0278 #1 [verified, sure: medium] draft 'be pulled out' | verified 'be puiled out' | judge reads 'be puiled out'
+p0338 #1 [verified, sure: medium] draft ' people and I have not' | verified ' people and 1 have not' | judge reads ' people and 1 have not'

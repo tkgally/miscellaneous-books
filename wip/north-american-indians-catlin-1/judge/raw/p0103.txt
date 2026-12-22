@@ -1,0 +1,2 @@
+{"n": 1, "is": "B", "print": "a figure in three-quarter view with long h", "sure": "high"}
+{"n": 2, "is": "B", "print": "t and a pipe-tomahawk", "sure": "high"}

@@ -1,0 +1,1 @@
+{"n": 1, "is": "A", "print": "caption]] 46\n[[caption]] <i>G. Catlin.</i>\n[[caption]] <i>Myers & Co. sc.</i> (the \"o\" of \"Co.\" is a superscript with the point beneath it)", "sure": "high"}
