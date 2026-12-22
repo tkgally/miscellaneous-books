@@ -53,6 +53,11 @@
    "at": "p0006",
    "kind": "introduction",
    "title": "The Introduction"
+  },
+  {
+   "at": "p0008",
+   "kind": "chapter",
+   "split": true
   }
  ],
  "frontispiece": "p0001-1",
@@ -433,5 +438,31 @@
   "p0282",
   "p0445",
   "p0513"
- ]
+ ],
+ "summary": [
+  "John Entick (1703?–1773) was an English clergyman, schoolmaster, and compiler of histories and dictionaries. This is the first of the four volumes of his history and description of London, published in 1766.",
+  "The volume holds the first part of the work, a chronological history of the city from its foundation to the end of the reign of Henry VIII. Its ten chapters follow the kings in order: the Roman and Saxon city, the Norman kings, the mayoralty and the barons’ wars, Wat Tyler and Jack Cade, York and Lancaster, and the first Tudors. Much of it is taken up with the city’s charters, given in English at length with explanatory notes, and with fires, plagues, prices, and quarrels with the Crown over the city’s liberties. Most reigns end with a list of mayors."
+ ],
+ "omitted_from_reading": "The marginal notes, which give the year and the topic, are in the JSON only.",
+ "notes_on_text": [
+  "The scan was made from a microfilm. A second copy of the same edition (Google’s scan, at the Internet Archive) was used to read a few blotted words.",
+  "The long s (ſ) is printed as s. Spellings of the time (chuse, shew, publick, antient) are kept as printed, as are the varying forms of names.",
+  "The book repeats the opening quotation mark at the start of every line of a quotation; only the opening and closing marks are kept.",
+  "The printed book has no table of contents and divides its text only into an introduction and ten chapters. The chapters are shown here in sections, with titles added for this edition.",
+  "The lists of mayors and sheriffs and the lists of prices are set as tables.",
+  "Three pages are misnumbered in the print: the pages after 499 are numbered 498 and 499 again (for 500 and 501), and the last page is numbered 500 (for 504).",
+  "A note that begins on page 75 and runs on under the opening of Chapter III (pages 76 and 77) is given whole on page 75."
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-22",
+  "pages": 20,
+  "words": 5341,
+  "differences": 38,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "history-of-london-entick-1 v1",
+  "note": "Most differences were the position of side-notes. One catchword typed as text was on a page of the sample and was not listed, because the new reading had typed it too; all such catchwords (23) were found by a script and taken out."
+ }
 }
