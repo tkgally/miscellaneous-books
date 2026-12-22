@@ -271,10 +271,9 @@
    "place": "New York; London",
    "publisher": "The Macmillan Company; Methuen & Co.",
    "images": 446,
-   "status": "waiting",
+   "status": "queued",
    "checked": "2026-12-18",
-   "note": "Scan: The Library of Congress. Alternatives: wandererinlondon0000unse_h5i2 (bookmarked, 1923 printing); wandererinlondon0000unse_e1q3 (1906 Macmillan, IA scan); bwb_KT-543-965, bwb_T5-BBO-536 (1906 Methuen, bwb); wandererinlondon00lucauoft (1911), wandererinlondon00lucaiala (1913). Chose the 1906 first (US issue, LoC copyright copy, 16 colour plates by Nelson Dawson). Later printings (like the bookmarked 1923) may carry Lucas's revisions to the text; check if Tom prefers the revised text. Scan chosen by a search subagent (2026-12-18); scan check not yet done. 2026-12-22: the 1923 copy is the 'Twenty-third Edition, Revised' (new preface: galleries rearranged, changes in London since the last thorough revision; long passages differ), so the editions differ substantially.",
-   "waiting_for": "Tom: the 1906 first edition, or the revised text (Twenty-third Edition, 1923, the bookmarked copy)?"
+   "note": "Scan: The Library of Congress. Alternatives: wandererinlondon0000unse_h5i2 (bookmarked, 1923 printing); wandererinlondon0000unse_e1q3 (1906 Macmillan, IA scan); bwb_KT-543-965, bwb_T5-BBO-536 (1906 Methuen, bwb); wandererinlondon00lucauoft (1911), wandererinlondon00lucaiala (1913). Chose the 1906 first (US issue, LoC copyright copy, 16 colour plates by Nelson Dawson). Later printings (like the bookmarked 1923) may carry Lucas's revisions to the text; check if Tom prefers the revised text. Scan chosen by a search subagent (2026-12-18); scan check not yet done. 2026-12-22: the 1923 copy is the 'Twenty-third Edition, Revised' (new preface: galleries rearranged, changes in London since the last thorough revision; long passages differ), so the editions differ substantially. Tom, 2026-12-22: use the 1906 scan."
   },
   {
    "order": 14,
