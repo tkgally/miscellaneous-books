@@ -1,0 +1,21 @@
+[[page ?]]
+
+# Roaring River.
+[[subtitle]] A Refrain of the Red River Plantation.
+
+[[image: musical score of the tune “Roaring River”, five staves in G major, 2/4 time]]
+
+<verse>
+“Harper’s creek and roarin’ ribber,
+Thar, my dear, we’ll live forebber;
+Den we’ll go to de Ingin nation,
+All I want in dis creation,
+Is pretty little wife and big plantation.
+</verse>
+
+[[center]] <sc>chorus.</sc>
+
+<verse>
+Up dat oak and down dat ribber,
+Two overseers and one little nigger.”
+</verse>

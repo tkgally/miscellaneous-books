@@ -1,0 +1,289 @@
+# tess_compare: 340 pages; 255 word items; 30 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0011: pitch 32 against the book's 51 (0.63): small type typed as body text?
+p0013: pitch 40 against the book's 51 (0.78): small type typed as body text?
+p0014: pitch 39 against the book's 51 (0.76): small type typed as body text?
+p0015: pitch 39 against the book's 51 (0.76): small type typed as body text?
+p0016: pitch 39 against the book's 51 (0.76): small type typed as body text?
+p0017: pitch 39 against the book's 51 (0.76): small type typed as body text?
+p0018: pitch 39 against the book's 51 (0.76): small type typed as body text?
+p0019: pitch 39 against the book's 51 (0.76): small type typed as body text?
+p0020: pitch 39 against the book's 51 (0.76): small type typed as body text?
+p0197: pitch 43 against the book's 51 (0.84): small type typed as body text?
+p0328: pitch 38 against the book's 51 (0.75): small type typed as body text?
+p0023: 6 lines set closer from y 849 (gap under 0.96 of the book's 51): small type typed as body text?
+p0111: 7 lines set closer from y 648 (gap under 0.96 of the book's 51): small type typed as body text?
+p0137: 5 lines set closer from y 653 (gap under 0.96 of the book's 51): small type typed as body text?
+p0152: 12 lines set closer from y 614 (gap under 0.96 of the book's 51): small type typed as body text?
+p0256: 5 lines set closer from y 605 (gap under 0.96 of the book's 51): small type typed as body text?
+p0285: 7 lines set closer from y 756 (gap under 0.96 of the book's 51): small type typed as body text?
+p0329: 12 lines set closer from y 1145 (gap under 0.96 of the book's 51): small type typed as body text?
+p0330: 25 lines set closer from y 184 (gap under 0.96 of the book's 51): small type typed as body text?
+p0332: 31 lines set closer from y 183 (gap under 0.96 of the book's 51): small type typed as body text?
+p0333: 8 lines set closer from y 287 (gap under 0.96 of the book's 51): small type typed as body text?
+p0334: 15 lines set closer from y 182 (gap under 0.96 of the book's 51): small type typed as body text?
+p0335: 20 lines set closer from y 179 (gap under 0.96 of the book's 51): small type typed as body text?
+p0336: 21 lines set closer from y 194 (gap under 0.96 of the book's 51): small type typed as body text?
+p0337: 31 lines set closer from y 177 (gap under 0.96 of the book's 51): small type typed as body text?
+p0338: 31 lines set closer from y 289 (gap under 0.96 of the book's 51): small type typed as body text?
+p0339: 12 lines set closer from y 169 (gap under 0.96 of the book's 51): small type typed as body text?
+p0340: 10 lines set closer from y 179 (gap under 0.96 of the book's 51): small type typed as body text?
+p0341: 23 lines set closer from y 663 (gap under 0.96 of the book's 51): small type typed as body text?
+p0342: 10 lines set closer from y 196 (gap under 0.96 of the book's 51): small type typed as body text?
+## Words
+p0007: print?   file “NORTHUP”, tesseract “NOKTHUP,”
+p0009: print?   file “NAME”, tesseract “NAMF,”
+p0009: print?   file “Key”, tesseract “Bev”
+p0009: print?   file “Uncle”, tesseract “Uincle”
+p0009: print?   file “Cabin”, tesseract “Cadin,”
+p0013: print?   file “Circus”, tesseract “Cireus—”
+p0015: print?   file “Bœuf”, tesseract “Bauf—”
+p0015: print?   file “attacks”, tesseract “tacks”
+p0016: print?   file “Bœuf”, tesseract “Bauf—”
+p0017: print?   file “Removal”, tesseract “moval”
+p0017: print?   file “Bœuf”, tesseract “Bauf—”
+p0017: print?   file “Bœuf”, tesseract “Beuf”
+p0018: print?   file “Bœuf”, tesseract “Bauf—”
+p0018: print?   file “Escape”, tesseract “Eseape”
+p0019: print?   file “Music”, tesseract “Musie”
+p0020: print?   file “Bœuf”, tesseract “Beeuf—”
+p0020: print?   file “Cotton”, tesseract “Corron”
+p0020: print?   file “Arrival”, tesseract “Arriva”
+p0021: print?   file “When”, tesseract “Wuen”
+p0022: print?   file “Bœuf”, tesseract “Boeuf”
+p0024: print?   file “Henry”, tesseract “Hfenry”
+p0025: print?   file “sufficient”, tesseract “sutticient”
+p0027: print?   file “long”, tesseract “Jong”
+p0029: print?   file “Bœuf”, tesseract “Beeuf.”
+p0029: print?   file “cut”, tesseract “ent”
+p0029: print?   file “had”, tesseract “Thad”
+p0030: print?   file “fine”, tesseract “tine”
+p0033: print?   file “whatever”, tesseract “whatevcy”
+p0035: print?   file “circus”, tesseract “cireus”
+p0036: print?   file “sufficient”, tesseract “suflicient”
+p0037: print?   file “circus”, tesseract “cireus”
+p0039: print?   file “funeral”, tesseract “fimeral”
+p0039: print?   file “Hotel”, tesseract “Tfotel,”
+p0041: print?   file “mercy”, tesseract “merey”
+p0043: print?   file “among”, tesseract “anrong”
+p0043: print?   file “street”, tesseract “strect.”
+p0043: print?   file “can”, tesseract “Ican”
+p0044: print?   file “also”, tesseract “alse”
+p0044: print?   file “but”, tesseract “Dut”
+p0047: print?   file “His”, tesseract “Ilis”
+p0050: print?   file “His”, tesseract “Ilis”
+p0051: print?   file “cruel”, tesseract “crucl”
+p0053: print?   file “become”, tesseract “beeome”
+p0053: print?   file “difficulty”, tesseract “diffienlty”
+p0053: print?   file “occupied”, tesseract “oceupied”
+p0055: print?   file “His”, tesseract “Tlis”
+p0055: print?   file “grief”, tesseract “erief”
+p0055: print?   file “York”, tesseract “ork”
+p0057: print?   file “seemed”, tesseract “scemed”
+p0057: print?   file “which”, tesseract “whieh”
+p0057: print?   file “there”, tesseract “¢heve”
+p0057: print?   file “them”, tesseract “thei”
+p0057: print?   file “Her”, tesseract “Ler”
+p0058: print?   file “occupy”, tesseract “oceupy,”
+p0059: print?   file “upon”, tesseract “wpon”
+p0059: print?   file “papers”, tesseract “pape”
+p0060: print?   file “Through”, tesseract “TUROUGH”
+p0060: print?   file “Slave”, tesseract “SLA”
+p0060: print?   file “His”, tesseract “—IIs”
+p0060: print?   file “Escape”, tesseract “ESCarE”
+p0062: print?   file “liberty”, tesseract “tipeRTY,”
+p0064: print?   file “His”, tesseract “Ilis”
+p0065: print?   file “difficult”, tesseract “diflicult”
+p0068: print?   file “cotton”, tesseract “éotton”
+p0068: print?   file “Her”, tesseract “Iler”
+p0069: print?   file “cause”, tesseract “sause,”
+p0069: print?   file “Burch”, tesseract “Barch”
+p0070: print?   file “office”, tesseract “oflice,”
+p0070: print?   file “For”, tesseract “Tor”
+p0071: print?   file “After”, tesseract “Arrer”
+p0071: print?   file “town”, tesseract “tewn,”
+p0072: print?   file “His”, tesseract “Iis”
+p0072: print?   file “struggling”, tesseract “strugeling”
+p0073: print?   file “Scarcely”, tesseract “Searcely”
+p0074: print?   file “called”, tesseract “ealled”
+p0075: print?   file “How”, tesseract “Tfow”
+p0084: print?   file “The”, tesseract “Tue”
+p0084: print?   file “crack”, tesseract “erack”
+p0086: print?   file “because”, tesseract “beeause”
+p0088: print?   file “myself”, tesseract “inyself”
+p0089: print?   file “For”, tesseract “Tor”
+p0091: print?   file “have”, tesseract “Ihave”
+p0092: print?   file “affected”, tesseract “ailected,”
+p0093: print?   file “beauty”, tesseract “beanty”
+p0094: print?   file “afforded”, tesseract “alforded”
+p0096: print?   file “Bœuf”, tesseract “Beuf,”
+p0096: print?   file “traffic”, tesseract “trafic”
+p0099: print?   file “Bœuf”, tesseract “Boeuf,”
+p0099: print?   file “Here”, tesseract “Ilere”
+p0100: print?   file “door”, tesseract “(loor,”
+p0102: print?   file “Bœuf”, tesseract “Beeuf.”
+p0103: print?   file “religion”, tesseract “relfgion.”
+p0104: print?   file “Bœuf”, tesseract “Beeuf.”
+p0104: print?   file “Bœuf”, tesseract “Beeuf”
+p0106: print?   file “men”, tesseract “mer”
+p0107: print?   file “frequent”, tesseract “freqnent”
+p0108: print?   file “granted”, tesseract “eranted”
+p0109: print?   file “His”, tesseract “Jlis”
+p0110: print?   file “clouds”, tesseract “clonds”
+p0111: print?   file “Ford”, tesseract “Forp”
+p0111: print?   file “Bœuf”, tesseract “Beeuf,”
+p0112: print?   file “Bayou”, tesseract “Bayon”
+p0112: print?   file “Bœuf”, tesseract “Buf,”
+p0113: print?   file “yet”, tesseract “yét”
+p0120: print?   file “crying”, tesseract “erying”
+p0128: print?   file “Finally”, tesseract “Tinally”
+p0128: print?   file “and”, tesseract “ard”
+p0132: print?   file “difficulty”, tesseract “dithiculty”
+p0132: print?   file “Bœuf”, tesseract “Beeuf,”
+p0133: print?   file “Bœuf”, tesseract “Boeuf.”
+p0135: print?   file “opened”, tesseract “ppened”
+p0139: print?   file “ear”, tesseract “ea”
+p0139: print?   file “catch”, tesseract “eatch”
+p0142: print?   file “Bœuf”, tesseract “Beeuf”
+p0143: print?   file “Bœuf”, tesseract “Beeuf.”
+p0149: print?   file “not”, tesseract “nof”
+p0149: print?   file “runs”, tesseract ““yuns”
+p0150: print?   file “came”, tesseract “‘ame”
+p0152: print?   file “Bœuf”, tesseract “BCZUF”
+p0153: print?   file “Bœuf”, tesseract “Beuf,”
+p0155: print?   file “Bœuf”, tesseract “Beuf.”
+p0156: print?   file “brought”, tesseract “bronght”
+p0157: print?   file “life”, tesseract “lite.”
+p0158: print?   file “even”, tesseract “eyen”
+p0158: print?   file “How”, tesseract ““TTow”
+p0159: print?   file “After”, tesseract “Atter”
+p0160: print?   file “Here”, tesseract “ILere”
+p0160: print?   file “sufficient”, tesseract “suflicient”
+p0160: print?   file “cane”, tesseract “eane,”
+p0162: print?   file “cut”, tesseract “eut”
+p0162: print?   file “Bœuf”, tesseract “Beeuf”
+p0164: print?   file “Bœuf”, tesseract “Boeuf,”
+p0164: print?   file “John”, tesseract “Joun”
+p0164: print?   file “Bœuf”, tesseract “Beeuf;”
+p0165: print?   file “cabin”, tesseract “eabin”
+p0166: print?   file “free”, tesseract “Sree”
+p0167: print?   file “was”, tesseract “Iwas”
+p0167: print?   file “Bœuf”, tesseract “Boeuf.”
+p0169: print?   file “Bœuf”, tesseract “Beuf.”
+p0172: print?   file “Bœuf”, tesseract “Beeuf.”
+p0174: print?   file “therefore”, tesseract “theretore”
+p0176: print?   file “sufficient”, tesseract “sufticient”
+p0178: print?   file “Bœuf”, tesseract “Beut.”
+p0178: print?   file “same”, tesseract “sume”
+p0179: print?   file “Bœuf”, tesseract “Beeuf,”
+p0180: print?   file “Bœuf”, tesseract “Beeuf,”
+p0182: print?   file “Bœuf”, tesseract “BCEUF—”
+p0184: print?   file “exercise”, tesseract “exereise”
+p0185: print?   file “fifty”, tesseract “fitty”
+p0186: print?   file “succeeded”, tesseract “sueceeded”
+p0188: print?   file “laugh”, tesseract “langh.”
+p0190: print?   file “Bœuf”, tesseract “Beeuf”
+p0195: print?   file “Her”, tesseract “Mer”
+p0197: print?   file “Bœuf”, tesseract “BQUF”
+p0197: print?   file “The”, tesseract “Tue”
+p0199: print?   file “cattle”, tesseract “cattie.”
+p0200: print?   file “Bœuf”, tesseract “Beeuf,”
+p0201: print?   file “sufficient”, tesseract “sufticient”
+p0203: print?   file “Bœuf”, tesseract “Boeuf.”
+p0205: print?   file “Bœuf”, tesseract “Beeuf,”
+p0207: print?   file “generally”, tesseract “gencrally”
+p0209: print?   file “Bœuf”, tesseract “Beuf”
+p0209: print?   file “event”, tesseract “eyent”
+p0212: print?   file “heart”, tesseract “Aeart”
+p0219: print?   file “Bœuf”, tesseract “Beut.”
+p0220: print?   file “mules”, tesseract “mutes,”
+p0223: print?   file “welcome”, tesseract “weleome”
+p0226: print?   file “called”, tesseract “ealled”
+p0232: print?   file “Bœuf”, tesseract “Beeuf,”
+p0232: print?   file “sufficiently”, tesseract “sufliciently”
+p0232: print?   file “office”, tesseract “oftice.”
+p0234: print?   file “difficulty”, tesseract “difliculty”
+p0235: print?   file “carefully”, tesseract “earefully”
+p0237: print?   file “Bœuf”, tesseract “Beeuf.”
+p0239: print?   file “under”, tesseract “wnder”
+p0240: print?   file “How”, tesseract “ILow”
+p0240: print?   file “can”, tesseract “ean”
+p0241: print?   file “Hopes”, tesseract “Tlopes”
+p0242: print?   file “The”, tesseract “Tue”
+p0243: print?   file “Bœuf”, tesseract “Beuf”
+p0244: print?   file “the”, tesseract “fhe”
+p0246: print?   file “Bœuf”, tesseract “Beeuf.”
+p0249: print?   file “his”, tesseract “lis”
+p0252: print?   file “movement”, tesseract “moyement”
+p0253: print?   file “Bœuf”, tesseract “Beeuf,”
+p0253: print?   file “consequences”, tesseract “consequenees”
+p0254: print?   file “Bœuf”, tesseract “Beeuf”
+p0254: print?   file “Bœuf”, tesseract “Beeuf.”
+p0255: print?   file “with”, tesseract “witb”
+p0256: print?   file “sufficient”, tesseract “suflicient”
+p0258: print?   file “fine”, tesseract “tine”
+p0258: print?   file “sufficiently”, tesseract “sutfticiently”
+p0261: print?   file “finally”, tesseract “tinally,”
+p0266: print?   file “Bœuf”, tesseract “Bouf,”
+p0266: print?   file “enjoyment”, tesseract “@joyment”
+p0269: print?   file “Bœuf”, tesseract “Beeuf;”
+p0271: print?   file “His”, tesseract “Iis”
+p0271: print?   file “became”, tesseract “beeame”
+p0273: print?   file “one”, tesseract “ene”
+p0273: print?   file “much”, tesseract “nuch”
+p0273: print?   file “men”, tesseract “meii”
+p0274: print?   file “expect”, tesseract “Texpect”
+p0274: print?   file “cruel”, tesseract “eruel.”
+p0276: print?   file “How”, tesseract ““TIow”
+p0277: print?   file “Having”, tesseract “JHaving”
+p0279: print?   file “And”, tesseract “Aud”
+p0280: print?   file “Bœuf”, tesseract “Beeuf.”
+p0281: print?   file “running”, tesseract “ruuning”
+p0281: print?   file “Bœuf”, tesseract “Boouf,”
+p0283: print?   file “scarcely”, tesseract “searcely”
+p0284: print?   file “sufficient”, tesseract “suflicient”
+p0285: print?   file “Approaching”, tesseract “PROACHING”
+p0285: print?   file “Bœuf”, tesseract “BUF,”
+p0285: print?   file “How”, tesseract ““TTow”
+p0287: print?   file “can”, tesseract “ean”
+p0288: print?   file “call”, tesseract “eall”
+p0288: print?   file “liberty”, tesseract “éberty”
+p0290: print?   file “Bœuf”, tesseract “Beeuf.”
+p0292: print?   file “Bœuf”, tesseract “Beeuf”
+p0292: print?   file “for”, tesseract “fér”
+p0294: print?   file “Bœuf”, tesseract “Beuf—”
+p0297: print?   file “upon”, tesseract “wpon”
+p0297: print?   file “difficulty”, tesseract “difliculty,”
+p0300: print?   file “Bœuf”, tesseract “Beeuf,”
+p0301: print?   file “concluded”, tesseract “coneluded”
+p0302: print?   file “Marksville”, tesseract “Marksyille,”
+p0302: print?   file “Let”, tesseract ““Tet”
+p0302: print?   file “Bœuf”, tesseract “Beeuf,”
+p0302: print?   file “Bœuf”, tesseract “Beeuf.””
+p0304: print?   file “Marksville”, tesseract “Marksyille,”
+p0307: print?   file “Bob”, tesseract “Dob,”
+p0309: print?   file “proceeded”, tesseract “proeceded”
+p0310: print?   file “cutting”, tesseract “eutting”
+p0313: print?   file “suddenly”, tesseract “suddenty”
+p0313: print?   file “off”, tesseract “olf”
+p0317: print?   file “years”, tesseract “ars,”
+p0319: print?   file “used”, tesseract “nsed”
+p0324: print?   file “voice”, tesseract “yoice”
+p0324: print?   file “knowing”, tesseract “Anowing”
+p0325: print?   file “out”, tesseract “ont,”
+p0326: print?   file “the”, tesseract “thte”
+p0326: print?   file “found”, tesseract “fonnd”
+p0326a: print?   file “Children”, tesseract “CHILDRESS”
+p0328: print?   file “little”, tesseract “ttle”
+p0330: print?   file “effect”, tesseract “eflect”
+p0332: print?   file “Signed”, tesseract “(Sigued,)”
+p0333: print?   file “before”, tesseract “betore”
+p0334: print?   file “informed”, tesseract “inforrned,”
+p0335: print?   file “slavery”, tesseract “slayéry”
+p0336: print?   file “deponent”, tesseract “depenent”
+p0337: print?   file “fifty”, tesseract “fiity”
+p0339: print?   file “fifty”, tesseract “fifiy-”
+p0341: print?   file “State”, tesseract “Srare”
+p0342: print?   file “Marksville”, tesseract “Marksyille,”
+p0342: print?   file “State”, tesseract “Srate”

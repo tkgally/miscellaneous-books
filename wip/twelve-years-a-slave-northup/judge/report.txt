@@ -1,0 +1,7 @@
+judge reader: 8 spots on 5 pages: {'draft': 2, 'neither': 3, 'verified': 3}; cost $0.23
+p0067 #1 [draft, sure: high] draft '〓inutes' | verified 'minutes' | judge reads '〓inutes'
+p0168 #1 [neither, sure: high] draft 'The difference in' | verified 'The Difference in' | judge reads 'THE DIFFERENCE IN'
+p0168 #2 [neither, sure: high] draft 'a remarkable one—Tasked according' | verified 'a Remarkable One—Tasked According' | judge reads 'A REMARKABLE ONE—TASKED ACCORDING'
+p0168 #3 [neither, sure: high] draft 'Fear continually' | verified 'Fear Continually' | judge reads 'FEAR CONTINUALLY'
+p0199 #1 [draft, sure: low] draft 'raising cattle.' | verified 'raising cattie.' | judge reads 'raising cattle.'
+p0326 #1 [verified, sure: low] draft 'the household gathe' | verified 'the honsehold gathe' | judge reads 'the honsehold gathe'

@@ -1,0 +1,8 @@
+{"page": "p0067", "n": 1, "who": "draft", "draft": "〓inutes", "verified": "minutes", "judge": {"n": 1, "is": "A", "print": "〓inutes", "sure": "high"}}
+{"page": "p0168", "n": 1, "who": "neither", "draft": "The difference in", "verified": "The Difference in", "judge": {"n": 1, "is": "neither", "print": "THE DIFFERENCE IN", "sure": "high"}}
+{"page": "p0168", "n": 2, "who": "neither", "draft": "a remarkable one—Tasked according", "verified": "a Remarkable One—Tasked According", "judge": {"n": 2, "is": "neither", "print": "A REMARKABLE ONE—TASKED ACCORDING", "sure": "high"}}
+{"page": "p0168", "n": 3, "who": "neither", "draft": "Fear continually", "verified": "Fear Continually", "judge": {"n": 3, "is": "neither", "print": "FEAR CONTINUALLY", "sure": "high"}}
+{"page": "p0199", "n": 1, "who": "draft", "draft": "raising cattle.", "verified": "raising cattie.", "judge": {"n": 1, "is": "A", "print": "raising cattle.", "sure": "low"}}
+{"page": "p0302", "n": 1, "who": "verified", "draft": "man,” bringing", "verified": "man,”‘bringing", "judge": {"n": 1, "is": "A", "print": "man,”‘bringing", "sure": "high"}}
+{"page": "p0302", "n": 2, "who": "verified", "draft": "table, “who", "verified": "table,’“who", "judge": {"n": 2, "is": "B", "print": "table,’“who", "sure": "high"}}
+{"page": "p0326", "n": 1, "who": "verified", "draft": "the household gathe", "verified": "the honsehold gathe", "judge": {"n": 1, "is": "B", "print": "the honsehold gathe", "sure": "low"}}
