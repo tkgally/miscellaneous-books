@@ -5,10 +5,10 @@
 | 46 | <i>William Fitz-Richard.</i> |
 | 47 | <i>William Fitz-Richard.</i> |
 | 48 | <i>William Fitz-Richard.</i> |
-| 49 | <i>Thomas Fitz-Thomas Fitz-Richard,</i> |
+| 49 | <i>Thomas Fitz-Thomas Fitz-Richand,</i> |
 | 50 | <i>Thomas Fitz-Thomas Fitz-Richard,</i> |
-| 51 | <i>William Richards,</i> |
-| 52 | <i>Allen de la Jouch.</i> |
+| 51 | <i>William Richards.</i> |
+| 52 | <i>Allen de la souch.</i> |
 | 53 | <i>T. Wimbourn,</i> Custos. |
 | 54 | <i>Hugh Fitz-Ottonis,</i> Custos. |
 | 55 | <i>John Adrian.</i> |
@@ -17,4 +17,4 @@
 
 # Chap. V.
 
-[[subtitle]] <i>King</i> Edward I<i>’s letter from</i> Caples, <i>and his entry into</i> London. <i>Civil dissentions among the citizens. Punishment of bakers and millers, and ordinances concerning engrossers and forestallers. Act against usury. Earthquake.</i> Black-friars <i>founded. City wall extended to</i> Fleetditch. Jews <i>persecuted and banished.</i> London-bridge <i>repaired. Directions to parochial clergy. Great frost.</i> Ducket<i>’s murder detected. Common-council instituted. Mayor imprisoned. Regulations for preserving the peace, King</i> Edward<i>’s charter, granting the choice of a mayor; and confirming ancient privileges. Prices of provisions regulated by act of common-council. Sea-coal prohibited. Citizens oppose the king’s writ to apprehend felons. Punished. Manner of assess-</i>
+[[subtitle]] <i>King</i> Edward I<i>’s letter from</i> Caples, <i>and his entry into</i> London. <i>Civil dissentions among the citizens. Punishment of bakers and millers, and ordinances concerning engrossers and forestallers. Act against usury. Earthquake.</i> Black-friars <i>founded. City wall extended to</i> Fleetditch. Jews <i>persecuted and banished.</i> London-bridge <i>repaired. Directions to parochial clergy. Great frost.</i> Ducket<i>’s murder detected. Common-council instituted. Mayor imprisoned. Regulations for preserving the peace. King</i> Edward<i>’s charter, granting the choice of a mayor; and confirming ancient privileges. Prices of provisions regulated by act of common-council. Sea-coal prohibited. Citizens oppose the king’s writ to apprehend felons. Punished. Manner of assess-</i>

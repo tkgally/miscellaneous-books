@@ -8,7 +8,7 @@
 | 17 | Sir <i>Stephen Brown</i>. |
 | 18 | <i>Robert Large</i>. |
 | 19 | Sir <i>John Paddesley</i>. |
-| 20 | Robert Clapton. |
+| 20 | <i>Robert Clapton</i>. |
 | 21 | <i>John Aderley</i>. |
 | 22 | <i>Thomas Catworth</i>. |
 | 23 | Sir <i>John Frowick</i>. |

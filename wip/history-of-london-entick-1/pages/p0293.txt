@@ -27,9 +27,9 @@
 | 23 | <i>Walter Turk.</i> |
 | 24 | <i>Richard Killingbury.</i> |
 | 25 | <i>Andrew Aubery.</i> |
-| 26 | <i>Adam Francis,</i> |
+| 26 | <i>Adam Francis.</i> |
 | 27 | <i>Adam Francis.</i> |
 | 28 | <i>Thomas Leggy.</i> |
-| 29 | <i>Simon Francis,</i> |
+| 29 | <i>Simon Francis.</i> |
 | 30 | <i>Henry Picard.</i> |
 | 31 | Sir <i>John Stody,</i> |
