@@ -687,6 +687,17 @@
     "b33283795_0001_djvu.txt"
    ],
    "drive_id": "1Wh4Ob3VUHZIjwTbPi_G--tzDmzRynJPR"
+  },
+  {
+   "name": "pages-032.zip",
+   "sha256": "eef2f6a27a2edaeeda5a572e93307f0ed7b26ffd2707eef52a76413521b0ec31",
+   "bytes": 1063040,
+   "files": [
+    "leaves.json",
+    "p0017a.jpg",
+    "p0235a.jpg"
+   ],
+   "drive_id": "12XrAMyZh1-oaUiyVhwbukUX-5s4PFXc9"
   }
  ]
 }
