@@ -141,4 +141,4 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
 
 ## Questions for Tom
 
-(none open)
+- **2026-12-22, *Doctor Syntax through London* (published):** the catalogue and your list give it to William Combe, but the book is signed only “Doctor Syntax” and its preface speaks of Combe’s earlier Tour as another author’s. The site shows the author as “Doctor Syntax” (pseudonym), with the catalogue attribution said in the summary (assumed). Would you rather have it listed under Combe?
