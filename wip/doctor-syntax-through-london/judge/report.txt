@@ -1,0 +1,8 @@
+judge reader: 8 spots on 8 pages: {'draft': 4, 'verified': 4}; cost $0.31
+p0015 #1 [draft, sure: medium] draft 'IS there a min' | verified 'I<sc>s</sc> there a min' | judge reads 'IS there a min'
+p0063 #1 [verified, sure: medium] draft 'and welcome hearty' | verified 'and weleome hearty' | judge reads 'and weleome hearty'
+p0101 #1 [verified, sure: medium] draft '[[page 79]]' | verified '[[page 81]]' | judge reads '[[page 81]]'
+p0105 #1 [draft, sure: high] draft 'Corneille,' | verified 'Corneillé,' | judge reads 'Corneille,'
+p0148 #1 [draft, sure: medium] draft '<i>presio!</i>' | verified '<i>presto!</i>' | judge reads '<i>presio!</i>'
+p0267 #1 [verified, sure: medium] draft 'for C——h.' | verified 'for C———h.' | judge reads 'for C———h.'
+p0336 #1 [draft, sure: low] draft ' with honour.' | verified ' with honour:' | judge reads ' with honour.'

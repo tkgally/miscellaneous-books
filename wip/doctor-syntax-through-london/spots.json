@@ -1,0 +1,90 @@
+{
+ "p0015": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "IS there a mind",
+   "replace": "I<sc>s</sc> there a mind",
+   "draft": "IS there a min",
+   "verified": "I<sc>s</sc> there a min",
+   "context": "[[page ?]] ⏎  ⏎ # Doctor Syntax in London. ⏎  ⏎ # Canto I. ⏎  ⏎ <verse> ⏎ IS there a mind to mirth so dead, ⏎ That ne’er delighted heard or read, ⏎ Of Do"
+  }
+ ],
+ "p0063": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "and welcome hearty",
+   "replace": "and weleome hearty",
+   "draft": "and welcome hearty",
+   "verified": "and weleome hearty",
+   "context": "lection, ⏎ With every apposite reflection, ⏎ Of mirth and glee, and welcome hearty, ⏎ Becoming both his place and party; ⏎ No stale excuse, no lon"
+  }
+ ],
+ "p0101": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page 79]]",
+   "replace": "[[page 81]]",
+   "draft": "[[page 79]]",
+   "verified": "[[page 81]]",
+   "context": "[[page 79]] ⏎  ⏎ # Canto IV. ⏎  ⏎ <verse> ⏎ W<sc>hat</sc> obstacles beset his way"
+  }
+ ],
+ "p0105": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Corneille,",
+   "replace": "Corneillé,",
+   "draft": "Corneille,",
+   "verified": "Corneillé,",
+   "context": "’d boast ⏎ Was humble two-pence, at the most? ⏎ How had Racine, Corneille, Voltaire, ⏎ Lash’d into verse the coxcomb player, ⏎ Who should "
+  }
+ ],
+ "p0148": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>presio!</i>",
+   "replace": "<i>presto!</i>",
+   "draft": "<i>presio!</i>",
+   "verified": "<i>presto!</i>",
+   "context": "s enough resound, ⏎ And drown each other jarring sound. ⏎ Here, <i>presio!</i> shall the scene display, ⏎ In martial pomp a prime array, ⏎ Of "
+  }
+ ],
+ "p0267": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "for C——h.",
+   "replace": "for C———h.",
+   "draft": "for C——h.",
+   "verified": "for C———h.",
+   "context": "ack endures, ⏎ Yet there is one won’t care a flea ⏎ For C——g or for C——h. ⏎  ⏎ With such reflections in his mind ⏎ On fleeting honours of m"
+  }
+ ],
+ "p0329": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "With company not over nice",
+   "replace": "With company not over nice,",
+   "draft": "ot over nice",
+   "verified": "ot over nice,",
+   "context": "d the Doctor inward went, ⏎ And there were mingled in a trice ⏎ With company not over nice, ⏎ Which made our fair turn up her nose ⏎ And wonder that at tw"
+  }
+ ],
+ "p0336": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "head with honour.",
+   "replace": "head with honour:",
+   "draft": " with honour.",
+   "verified": " with honour:",
+   "context": "nt line, ⏎ Were just about to fall upon her ⏎ And cover Syntax’ head with honour. ⏎  ⏎ How inky dark’s futurity! ⏎ No wonder Madam could not see ⏎ In"
+  }
+ ]
+}
