@@ -106,6 +106,11 @@ before it is acted on. Newest at the bottom of each section; questions waiting f
 - ***Homes of the London Poor* (Octavia Hill): the New York State Charities Aid Association pamphlet (No. 8, 1875)**
   will do (the Cornell scan `cu31924024861209`), not the London Macmillan book.
 
+- **The accuracy figure counts the errors found by either reader** (Tom, 2026-12-22, answering the question of
+  the same day about quality.html), not only those of the first.
+- **Models: claude-opus-5-6 and claude-sonnet-5-6** have been released; wherever the model names are written into
+  scripts or documentation, update them to the new ones (Tom, 2026-12-22).
+
 ## Standing decisions carried over at set-up (text and site)
 
 These were settled in the earlier work this project grew from and are part of its method from the start; the
@@ -136,7 +141,4 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
 
 ## Questions for Tom
 
-- **2026-12-22, the accuracy figure on quality.html.** The first audit confirmed 4 errors in 19,164 words, but the
-  page reports 1 (0.10 per 1,000 words): the headline counts only what the first reader found, and the second found
-  the other 3. Should the page report the errors found by either reader instead (higher, and nearer the truth)?
-  Until he answers it stays as it is (assumed).
+(none open)

@@ -105,7 +105,7 @@ read the replies, fix the names in `data/models.json` if needed, set `tested`, a
 selftests". A role may name another vendor's model (`backend:model`) if that vendor's command line is installed.
 
 **Exact model IDs, not aliases** (Tom, 2026-12-18): `data/models.json` names each claude role by its full ID
-(`claude-opus-5-5`, not `opus`), because an alias can move to a new model that no selftest has seen. Every call's
+(`claude-opus-5-6`, not `opus`), because an alias can move to a new model that no selftest has seen. Every call's
 record in `log.jsonl` has `model` (asked for), `effort` and `served` (the model that answered, from the command
 line's own report). **`MODEL DIFFERS` on stderr, or `served_differs` in a log**, means a fallback or a moved name
 answered instead: stop the run, selftest the model that served, and record it before going on. Each role's
