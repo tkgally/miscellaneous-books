@@ -1,0 +1,10 @@
+{"n": 1, "is": "B", "print": "Collection) „ <pref>10</p", "sure": "high"}
+{"n": 2, "is": "A", "print": "Collection) „ <pref>20</p", "sure": "high"}
+{"n": 3, "is": "A", "print": "Collection) „ <pref>24</p", "sure": "high"}
+{"n": 4, "is": "A", "print": "Collection) „ <pref>32</p", "sure": "high"}
+{"n": 5, "is": "A", "print": "Collection) „ <pref>36</p", "sure": "high"}
+{"n": 6, "is": "B", "print": "Collection) „ <pref>40</p", "sure": "high"}
+{"n": 7, "is": "A", "print": "Collection) „ <pref>52</p", "sure": "high"}
+{"n": 8, "is": "B", "print": "Gallery) „ <pref>60</p", "sure": "high"}
+{"n": 9, "is": "A", "print": "Gallery) „ <pref>66</p", "sure": "high"}
+{"n": 10, "is": "A", "print": "Gallery) „ <pref>72</p", "sure": "high"}

@@ -1,0 +1,14 @@
+{"n": 1, "is": "A", "print": "„ <pref>46</p", "sure": "high"}
+{"n": 2, "is": "A", "print": "„ <pref>76</p", "sure": "high"}
+{"n": 3, "is": "A", "print": "„ <pref>120</", "sure": "high"}
+{"n": 4, "is": "A", "print": "„ <pref>134</", "sure": "high"}
+{"n": 5, "is": "B", "print": "„ <pref>138</", "sure": "high"}
+{"n": 6, "is": "A", "print": "„ <pref>150</", "sure": "high"}
+{"n": 7, "is": "B", "print": "„ <pref>160</", "sure": "high"}
+{"n": 8, "is": "A", "print": "„ <pref>170</", "sure": "high"}
+{"n": 9, "is": "A", "print": "„ <pref>186</", "sure": "high"}
+{"n": 10, "is": "A", "print": "„ <pref>212</", "sure": "high"}
+{"n": 11, "is": "B", "print": "„ <pref>248</", "sure": "high"}
+{"n": 12, "is": "A", "print": "„ <pref>270</", "sure": "high"}
+{"n": 13, "is": "B", "print": "„ <pref>282</", "sure": "high"}
+{"n": 14, "is": "A", "print": "„ <pref>288</", "sure": "high"}

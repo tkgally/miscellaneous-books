@@ -1,0 +1,2 @@
+judge reader: 25 spots on 3 pages: {'verified': 25}; cost $0.16
+p0027 #1 [verified, sure: high] draft '# Chapter I\n' | verified '# A Wanderer in London\n\n# Chapter I\n' | judge reads '# A Wanderer in London\n\n# Chapter I\n'

@@ -1,0 +1,233 @@
+{
+ "p0017": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "” <pref>46</pref>",
+   "replace": "„ <pref>46</pref>",
+   "draft": "” <pref>46</p",
+   "verified": "„ <pref>46</p",
+   "context": "f> | ⏎ | <sc>St. James’s Street and St. James’s Palace</sc> | ” <pref>46</pref> | ⏎ | <sc>Trafalgar Square</sc> | ” <pref>76</pref> | ⏎ | <sc>T"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "” <pref>76</pref>",
+   "replace": "„ <pref>76</pref>",
+   "draft": "” <pref>76</p",
+   "verified": "„ <pref>76</p",
+   "context": "ce</sc> | „ <pref>46</pref> | ⏎ | <sc>Trafalgar Square</sc> | ” <pref>76</pref> | ⏎ | <sc>The City from Waterloo Bridge</sc> | ” <pref>120</p"
+  },
+  {
+   "n": 3,
+   "kind": "punctuation",
+   "find": "” <pref>120</pref>",
+   "replace": "„ <pref>120</pref>",
+   "draft": "” <pref>120</",
+   "verified": "„ <pref>120</",
+   "context": "pref>76</pref> | ⏎ | <sc>The City from Waterloo Bridge</sc> | ” <pref>120</pref> | ⏎ | <sc>St. Mary-le-Strand</sc> | ” <pref>134</pref> | ⏎ | <s"
+  },
+  {
+   "n": 4,
+   "kind": "punctuation",
+   "find": "” <pref>134</pref>",
+   "replace": "„ <pref>134</pref>",
+   "draft": "” <pref>134</",
+   "verified": "„ <pref>134</",
+   "context": "/sc> | „ <pref>120</pref> | ⏎ | <sc>St. Mary-le-Strand</sc> | ” <pref>134</pref> | ⏎ | <sc>In the Temple Gardens, Fountain Court</sc> | ” <pre"
+  },
+  {
+   "n": 5,
+   "kind": "punctuation",
+   "find": "” <pref>138</pref>",
+   "replace": "„ <pref>138</pref>",
+   "draft": "” <pref>138</",
+   "verified": "„ <pref>138</",
+   "context": "/pref> | ⏎ | <sc>In the Temple Gardens, Fountain Court</sc> | ” <pref>138</pref> | ⏎ | <sc>St. Paul’s from the River</sc> | ” <pref>150</pref>"
+  },
+  {
+   "n": 6,
+   "kind": "punctuation",
+   "find": "” <pref>150</pref>",
+   "replace": "„ <pref>150</pref>",
+   "draft": "” <pref>150</",
+   "verified": "„ <pref>150</",
+   "context": "„ <pref>138</pref> | ⏎ | <sc>St. Paul’s from the River</sc> | ” <pref>150</pref> | ⏎ | <sc>The Charterhouse</sc> | ” <pref>160</pref> | ⏎ | <sc>"
+  },
+  {
+   "n": 7,
+   "kind": "punctuation",
+   "find": "” <pref>160</pref>",
+   "replace": "„ <pref>160</pref>",
+   "draft": "” <pref>160</",
+   "verified": "„ <pref>160</",
+   "context": "r</sc> | „ <pref>150</pref> | ⏎ | <sc>The Charterhouse</sc> | ” <pref>160</pref> | ⏎ | <sc>St. Dunstan’s-in-the-East</sc> | ” <pref>170</pref>"
+  },
+  {
+   "n": 8,
+   "kind": "punctuation",
+   "find": "” <pref>170</pref>",
+   "replace": "„ <pref>170</pref>",
+   "draft": "” <pref>170</",
+   "verified": "„ <pref>170</",
+   "context": "„ <pref>160</pref> | ⏎ | <sc>St. Dunstan’s-in-the-East</sc> | ” <pref>170</pref> | ⏎ | <sc>The Monument</sc> | ” <pref>186</pref> | ⏎ | <sc>Stap"
+  },
+  {
+   "n": 9,
+   "kind": "punctuation",
+   "find": "” <pref>186</pref>",
+   "replace": "„ <pref>186</pref>",
+   "draft": "” <pref>186</",
+   "verified": "„ <pref>186</",
+   "context": "-East</sc> | „ <pref>170</pref> | ⏎ | <sc>The Monument</sc> | ” <pref>186</pref> | ⏎ | <sc>Staple Inn</sc> | ” <pref>212</pref> | ⏎ | <sc>Kensin"
+  },
+  {
+   "n": 10,
+   "kind": "punctuation",
+   "find": "” <pref>212</pref>",
+   "replace": "„ <pref>212</pref>",
+   "draft": "” <pref>212</",
+   "verified": "„ <pref>212</",
+   "context": "onument</sc> | „ <pref>186</pref> | ⏎ | <sc>Staple Inn</sc> | ” <pref>212</pref> | ⏎ | <sc>Kensington Palace from the Gardens</sc> | ” <pref>2"
+  },
+  {
+   "n": 11,
+   "kind": "punctuation",
+   "find": "” <pref>248</pref>",
+   "replace": "„ <pref>248</pref>",
+   "draft": "” <pref>248</",
+   "verified": "„ <pref>248</",
+   "context": "12</pref> | ⏎ | <sc>Kensington Palace from the Gardens</sc> | ” <pref>248</pref> | ⏎ | <sc>Cannon Street Station from the River</sc> | ” <pref"
+  },
+  {
+   "n": 12,
+   "kind": "punctuation",
+   "find": "” <pref>270</pref>",
+   "replace": "„ <pref>270</pref>",
+   "draft": "” <pref>270</",
+   "verified": "„ <pref>270</",
+   "context": "</pref> | ⏎ | <sc>Cannon Street Station from the River</sc> | ” <pref>270</pref> | ⏎ | <sc>Westminster Abbey</sc> | ” <pref>282</pref> | ⏎ | <sc"
+  },
+  {
+   "n": 13,
+   "kind": "punctuation",
+   "find": "” <pref>282</pref>",
+   "replace": "„ <pref>282</pref>",
+   "draft": "” <pref>282</",
+   "verified": "„ <pref>282</",
+   "context": "</sc> | „ <pref>270</pref> | ⏎ | <sc>Westminster Abbey</sc> | ” <pref>282</pref> | ⏎ | <sc>The Victoria Tower, House of Lords</sc> | ” <pref>2"
+  },
+  {
+   "n": 14,
+   "kind": "punctuation",
+   "find": "” <pref>288</pref>",
+   "replace": "„ <pref>288</pref>",
+   "draft": "” <pref>288</",
+   "verified": "„ <pref>288</",
+   "context": "82</pref> | ⏎ | <sc>The Victoria Tower, House of Lords</sc> | ” <pref>288</pref> | ⏎ "
+  }
+ ],
+ "p0018": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Collection)” <pref>10</pref>",
+   "replace": "Collection) „ <pref>10</pref>",
+   "draft": "Collection)” <pref>10</p",
+   "verified": "Collection) „ <pref>10</p",
+   "context": " Parable of the Unmerciful Servant.</sc> Rembrandt (Wallace Collection)” <pref>10</pref> ⏎  ⏎ <sc>The Lady with a Fan.</sc> Velasquez (Wallace Collectio"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "Collection)” <pref>20</pref>",
+   "replace": "Collection) „ <pref>20</pref>",
+   "draft": "Collection)” <pref>20</p",
+   "verified": "Collection) „ <pref>20</p",
+   "context": "10</pref> ⏎  ⏎ <sc>The Lady with a Fan.</sc> Velasquez (Wallace Collection)” <pref>20</pref> ⏎  ⏎ <sc>San Giorgio Maggiore, Venice.</sc> Francesca Guardi (W"
+  },
+  {
+   "n": 3,
+   "kind": "punctuation",
+   "find": "Collection)” <pref>24</pref>",
+   "replace": "Collection) „ <pref>24</pref>",
+   "draft": "Collection)” <pref>24</p",
+   "verified": "Collection) „ <pref>24</p",
+   "context": "an Giorgio Maggiore, Venice.</sc> Francesca Guardi (Wallace Collection)” <pref>24</pref> ⏎  ⏎ <sc>Suzanne van Collen and her Daughter.</sc> Rembrandt (W"
+  },
+  {
+   "n": 4,
+   "kind": "punctuation",
+   "find": "Collection)” <pref>32</pref>",
+   "replace": "Collection) „ <pref>32</pref>",
+   "draft": "Collection)” <pref>32</p",
+   "verified": "Collection) „ <pref>32</p",
+   "context": "uzanne van Collen and her Daughter.</sc> Rembrandt (Wallace Collection)” <pref>32</pref> ⏎  ⏎ <sc>Lady Reading a Letter.</sc> Gerard Terburg (Wallace Co"
+  },
+  {
+   "n": 5,
+   "kind": "punctuation",
+   "find": "Collection)” <pref>36</pref>",
+   "replace": "Collection) „ <pref>36</pref>",
+   "draft": "Collection)” <pref>36</p",
+   "verified": "Collection) „ <pref>36</p",
+   "context": "f> ⏎  ⏎ <sc>Lady Reading a Letter.</sc> Gerard Terburg (Wallace Collection)” <pref>36</pref> ⏎  ⏎ <sc>The Laughing Cavalier.</sc> Frans Hals (Wallace Collec"
+  },
+  {
+   "n": 6,
+   "kind": "punctuation",
+   "find": "Collection)” <pref>40</pref>",
+   "replace": "Collection) „ <pref>40</pref>",
+   "draft": "Collection)” <pref>40</p",
+   "verified": "Collection) „ <pref>40</p",
+   "context": "/pref> ⏎  ⏎ <sc>The Laughing Cavalier.</sc> Frans Hals (Wallace Collection)” <pref>40</pref> ⏎  ⏎ <sc>Virgin and Child.</sc> Andrea del Sarto (Wallace Colle"
+  },
+  {
+   "n": 7,
+   "kind": "punctuation",
+   "find": "Collection)” <pref>52</pref>",
+   "replace": "Collection) „ <pref>52</pref>",
+   "draft": "Collection)” <pref>52</p",
+   "verified": "Collection) „ <pref>52</p",
+   "context": "pref> ⏎  ⏎ <sc>Virgin and Child.</sc> Andrea del Sarto (Wallace Collection)” <pref>52</pref> ⏎  ⏎ <sc>The Shrimp Girl.</sc> William Hogarth (National Galler"
+  },
+  {
+   "n": 8,
+   "kind": "punctuation",
+   "find": "Gallery)” <pref>60</pref>",
+   "replace": "Gallery) „ <pref>60</pref>",
+   "draft": "Gallery)” <pref>60</p",
+   "verified": "Gallery) „ <pref>60</p",
+   "context": "/pref> ⏎  ⏎ <sc>The Shrimp Girl.</sc> William Hogarth (National Gallery)” <pref>60</pref> ⏎  ⏎ <sc>Interior of a Dutch House.</sc> Peter de Hooch (Nation"
+  },
+  {
+   "n": 9,
+   "kind": "punctuation",
+   "find": "Gallery)” <pref>66</pref>",
+   "replace": "Gallery) „ <pref>66</pref>",
+   "draft": "Gallery)” <pref>66</p",
+   "verified": "Gallery) „ <pref>66</p",
+   "context": "sc>Interior of a Dutch House.</sc> Peter de Hooch (National Gallery)” <pref>66</pref> ⏎  ⏎ <sc>A Tailor.</sc> Gianbattista Moroni (National Gallery)”"
+  },
+  {
+   "n": 10,
+   "kind": "punctuation",
+   "find": "Gallery)” <pref>72</pref>",
+   "replace": "Gallery) „ <pref>72</pref>",
+   "draft": "Gallery)” <pref>72</p",
+   "verified": "Gallery) „ <pref>72</p",
+   "context": "66</pref> ⏎  ⏎ <sc>A Tailor.</sc> Gianbattista Moroni (National Gallery)” <pref>72</pref> ⏎ "
+  }
+ ],
+ "p0027": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# Chapter I\n",
+   "replace": "# A Wanderer in London\n\n# Chapter I\n",
+   "draft": "# Chapter I\n",
+   "verified": "# A Wanderer in London\n\n# Chapter I\n",
+   "context": "[[page 1]] ⏎  ⏎ # Chapter I ⏎  ⏎ [[subtitle]] No. 1 London and Piccadilly ⏎  ⏎ [[subtitle]] A Be"
+  }
+ ]
+}
