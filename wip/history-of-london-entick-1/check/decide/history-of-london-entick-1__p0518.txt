@@ -1,4 +1,0 @@
-{"spot": 1, "printed": "B", "sure": "medium"}
-{"spot": 2, "printed": "B", "sure": "medium"}
-{"spot": 3, "printed": "B", "sure": "high"}
-{"spot": 4, "printed": "B", "sure": "high"}

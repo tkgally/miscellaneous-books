@@ -1,8 +1,0 @@
-{"n": 1, "is": "B", "print": "ishop found [[side: Bad effects.]] means to", "sure": "high"}
-{"n": 2, "is": "A", "print": "affair between <i>", "sure": "high"}
-{"n": 3, "is": "A", "print": "The <i>Lombard</i> merchants had carried the prac- [[side: Corrupt wines seized.]] tice", "sure": "high"}
-{"n": 4, "is": "B", "print": "n</i>, gave [[side: Sir John Rainwell's donation.]] certain", "sure": "high"}
-{"n": 5, "is": "B", "print": "almost infected th", "sure": "high"}
-{"n": 6, "is": "B", "print": "<i>Baynard-castle</i> was burnt down this same year; [[side: Baynard castle burnt]] but", "sure": "high"}
-{"n": 7, "is": "B", "print": "of the city [[side: A mistake in Stowe.]] women", "sure": "high"}
-{"n": 8, "is": "B", "print": "by the duke of <i>Glouce", "sure": "high"}

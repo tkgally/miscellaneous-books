@@ -1,5 +1,0 @@
-{"find": "<i>Scotland</i>, [[side: A. D. 938.]] who had invaded <i>Northumberland</i>", "replace": "<i>Scotland</i>, who had invaded <i>Northumberland</i>"}
-{"find": "king of <i>Scotland</i>", "replace": "[[side: A. D. 938.]] king of <i>Scotland</i>"}
-{"find": "<i>Constantine</i> [[side", "replace": "<i>Constantine</i> [[side"}
-
-Wait — the last find is a no-op and should be ignored.

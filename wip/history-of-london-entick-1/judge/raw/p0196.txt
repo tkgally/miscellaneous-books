@@ -1,5 +1,0 @@
-{"n": 1, "is": "B", "print": "and fish. By which laws, the baker, for his first [[side: Punishment of bakers.]] offence", "sure": "medium"}
-{"n": 2, "is": "A", "print": "for the third. The miller was to be carried in a tum-[[side: Punishment of millers.]]brel", "sure": "medium"}
-{"n": 3, "is": "A", "print": "and other magistrates of the city, in this form: “By [[side: Ordinance concerning the sale of poultry.]] the command", "sure": "medium"}
-{"n": 4, "is": "B", "print": "And it was likewise ordained, “That no huckster [[side: Of fish.]] of fish,", "sure": "medium"}
-{"n": 5, "is": "A", "print": "bring or carry fish to the city, to make a forestall [[side: Against forestalling]] thence", "sure": "medium"}

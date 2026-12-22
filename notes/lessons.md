@@ -147,6 +147,20 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
   session made all of them `<sc>`; they are full capitals, and the re-transcription check counted 5 errors of the
   session's own making (with the headings' italic “Chapter” it had removed).
 
+- **Catchwords typed as text** (*History of London* vol. 1, 1766, 2026-12-22: 23 of 511 pages): the draft ends the page with the
+  catchword, the corrections pass and the judge keep it, and the re-transcription reader types it too, so the check never lists it.
+  Preflight `doubled-words` listed one: its join test stops at a side-note after `[[cont]]` and at notes at the page foot. After
+  `pages/` is made, compare the last one to three words of each page's text (notes left out) with the first of the next (past
+  `[[cont]]` and `[[side:]]`), and a last part word ending in a hyphen with the start of the next word; look at the foot on the scan.
+- Letters as note marks (ᵃ, ᶦ, ˡ, ᵒ, ˢ, ˣ): typed as `1`, `*`, or `°` on 10 of 92 pages. List the marks in order: a gap or a mark outside
+  the alphabet's run is looked at on the scan (*History of London* vol. 1).
+- Side-notes beside a line that begins inside a broken word come out in the middle of the word (“invi- [[side: …]] tation”, 49): move them
+  before the whole word by script. The checker proposes other side-note positions by the dozen; they differ by less than a line.
+- A second copy of the edition, even a bilevel Google PDF (24 MB, one request), settles blots, specks read as accents or stops, and
+  whether a film's black frames hide a plate. Its OCR text and our copy's, both differing from the page file in the same
+  way (s/f/l/i folded), make a list of about 90 places for 157,000 words in a second (4 were real).
+- Microfilm scans: `text_widths.py` counts the black borders as ink and is no use; look at the edges on strips of whole pages.
+
 ## Trigger: a carelessly printed book
 - Models silently correct printed misprints: in *The World Displayed* vol. 1 (2026-12-20; about 35 misprints marked) the re-transcription check found “Charlcs” and “promissing” typed correctly by every stage, after the spot-read had settled every preflight and tesseract item. No list catches these; the check is the only net. Expect about one in 6,000 words in such a book.
 - A figure “1” printed for the pronoun “I” (wrong sort) is typed faithfully by every stage and listed by no check (*A Nile Journal*, three times, 2026-12-14: found by the rendered look). In the spot-read, look at every “ 1 ” between words.

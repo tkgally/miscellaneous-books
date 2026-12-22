@@ -1,4 +1,0 @@
-The side note "Lord-mayor, &c. attend with a petition for Gloucester to accept the crown." starts level with the printed line "the right heir to the crown. But the lord-mayor". So it belongs before "the right heir" (Spot 2, B), not after "lord-mayor" (Spot 1, A).
-
-{"n": 1, "is": "B", "print": " lord-mayor <i>Shaw</i>", "sure": "medium"}
-{"n": 2, "is": "B", "print": "dethroning [[side: Lord-mayor, &c. attend with a petition for Gloucester to accept the crown.]] the right h", "sure": "medium"}

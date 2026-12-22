@@ -1,2 +1,0 @@
-{"n": 1, "is": "A", "print": "wars [[side: Conduct of the Londoners.]] and encroachments, from which the <i>Londoners</i> had", "sure": "medium"}
-{"n": 2, "is": "A", "print": "in a [[side: Grants Charters.]] corporated capacity, he granted", "sure": "medium"}

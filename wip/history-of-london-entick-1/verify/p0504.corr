@@ -1,7 +1,0 @@
-{"find": "just without <i>Aldgate</i>[[fnref a]]", "replace": "just without <i>Aldgate</i>[[fnref a]]"}
-
-Correction: the first entry changes nothing. The only thing I checked and found wrong is the italics on "Aldgate" in the main text. Here it is properly:
-
-{"find": "street just without <i>Aldgate</i>", "replace": "street just without <i>Aldgate</i>"}
-
-NONE

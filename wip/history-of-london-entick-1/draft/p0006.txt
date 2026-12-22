@@ -1,9 +1,0 @@
-[[page ?]]
-
-# A N<sc>ew</sc> and A<sc>ccurate</sc> History and Survey of <i>London</i>, <i>Westminster</i>, <i>Southwark</i>, and Places Adjacent.
-
-## The Introduction.
-
-[[side: Duty of an author.]] AS readers are expected to employ their time, either for amusement, or for information in matters, of which they are doubtful, or ignorant; it is the writer’s duty to conduct his pen in such manner, as to please and to instruct; to deliver his sentiments, and to describe his subject so clearly, plainly and justly, that he may be understood, relished and trusted.
-
-[[side: Nature of this work.]] The subject before us is of that kind, as to afford only amusement to some, who may be contented to read of the antiquities and curiosities of

@@ -1,3 +1,0 @@
-{"find": "where the king did sit in person as judge", "replace": "where the king did sit in person [[side: Sentence.]] as judge"}
-{"find": "<i>Henry de</i> [[side: Sentence.]] <i>Batton</i>", "replace": "<i>Henry de Batton</i>"}
-{"find": "granted them certain privileges, <i>viz.</i> [[side: Citizens to plead their own cause.]] “That", "replace": "granted them [[side: Citizens to plead their own cause.]] certain privileges, <i>viz.</i> “That"}
