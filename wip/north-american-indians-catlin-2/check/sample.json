@@ -1,0 +1,268 @@
+{
+ "kind": "book",
+ "book": "north-american-indians-catlin-2",
+ "bookdir": "wip/north-american-indians-catlin-2",
+ "version": 1,
+ "seed": "north-american-indians-catlin-2 v1",
+ "readers": [
+  "reader"
+ ],
+ "corpus_words": 139762,
+ "strata": {
+  "book": {
+   "words": 139762,
+   "pages": 268,
+   "sampled": 31
+  }
+ },
+ "pages": [
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0007",
+   "words": 208,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0024",
+   "words": 596,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0029",
+   "words": 573,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0030",
+   "words": 556,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0044",
+   "words": 575,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0048",
+   "words": 576,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0063",
+   "words": 483,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0070",
+   "words": 538,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0091",
+   "words": 509,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0123",
+   "words": 227,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0158",
+   "words": 603,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0177",
+   "words": 585,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0193",
+   "words": 448,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0207",
+   "words": 547,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0234",
+   "words": 569,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0246",
+   "words": 573,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0252",
+   "words": 566,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0280",
+   "words": 560,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0289",
+   "words": 534,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0309",
+   "words": 567,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0324",
+   "words": 532,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0327",
+   "words": 601,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0329",
+   "words": 604,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0370",
+   "words": 551,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0450",
+   "words": 523,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0452",
+   "words": 547,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0460",
+   "words": 544,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0469",
+   "words": 555,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0477",
+   "words": 802,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0481",
+   "words": 863,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0482",
+   "words": 957,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}

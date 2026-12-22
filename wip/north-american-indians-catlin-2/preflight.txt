@@ -1,0 +1,146 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[ FAIL (1)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - [[cont]] not at the top of a page, dropped: p0358
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[ look (5)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0037: …one, who thank-|fully received … (hyphen removed; check)
+            - hyphen join at p0283: …—every cave ex-|plored—and almo… (hyphen removed; check)
+            - hyphen join at p0327: …ins, my fellow-|traveller, Mr. … (hyphen removed; check) — the book prints “fellow-traveller” elsewhere: keep_hyphens?
+            - hyphen join at p0364: …, and the camp-|fire circle and… (hyphen removed; check) — the book prints “camp-fire” elsewhere: keep_hyphens?
+            - (and 8 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (4)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0280: closing ” with no opening “: 'When the morning’s dew was shaken off, our coffee enjoyed—ou'
+            - p0328: closing ” with no opening “: 'There was some allowance to be made, and some excuse, surely'
+            - p0339: closing ” with no opening “: '‘That’s a fine fellow I’ll engage you,” said my companion.'
+            - p0352: 2 quotations left open: '“‘Mah-to-tchee-ga is but half a man.’ * * * * * * * “Dead si'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[look (32)] contents: entries of the printed contents with no matching heading
+            - p0007: 'Cantonment Leavenworth, p. 1, 15.—Shiennes, p. 2.—Portraits of, pls. 1'
+            - p0007: 'Grouse shooting before the burning prairies, p. 16.—Prairie bluffs bur'
+            - p0007: 'Ioways, p. 22, pls. 129, 130, 132—Konzas, p. 22, pls. 133, 134, 135, 1'
+            - p0007: 'St. Louis, p. 29.—Loss of Indian curiosities, &c.—Governor Clarke, p. '
+            - p0007: 'Pensacola, Florida—Perdido, p. 32.—Pine woods of Florida, p. 33, pl. 1'
+            - p0008: 'Transit up the Arkansas river, p. 36.—Fort Gibson, 1st regiment United'
+            - p0008: 'Fort Gibson, p. 40.—Osages, p. 41.—Portraits of Osages, p. 41, pls. 15'
+            - p0008: 'Mouth of the False Washita and Red River, p. 45.—Beautiful prairie cou'
+            - p0008: 'Sickness at the Mouth of False Washita—one-half of the regiment start '
+            - p0008: 'Great Camanchee village, Texas, p. 53.—A stampedo, p. 53.—Meeting a Ca'
+            - p0008: 'Description of the Camanchee village, and view of, p. 64, pl. 164.—Pai'
+            - p0008: 'The regiment advance towards the Pawnee village—Description and view o'
+            - p0009: 'Camp Canadian—Immense herds of buffaloes—Great slaughter of them—Extra'
+            - p0009: 'Return to Fort Gibson—Severe and fatal sickness at that place—Death of'
+            - p0009: 'Alton, on the Mississippi—Captain Wharton—His sickness at Fort Gibson,'
+            - p0009: 'Trip to Florida and Texas, and back to St. Louis, p. 97.—Kickapoos, po'
+            - p0009: 'Flatheads, Nez Percés, p. 108, pls. 207, 208.—Flathead mission across '
+            - p0010: 'Shawanos, p. 115, pls. 211, 212, 213, 214.—Shawnee prophet and his tra'
+            - p0010: 'Fort Snelling, near the Fall of St. Anthony—Description of the Upper M'
+            - p0010: 'Fourth of July at the Fall of St. Anthony, and amusements, p. 135-6.—D'
+            - p0010: 'The Author descending the Mississippi in a bark canoe—Shot at by Sioux'
+            - p0010: 'The Author and his bark canoe sunk in the Des Moine’s Rapids, p. 151.—'
+            - p0010: 'Côteau des Prairies, p. 160.—Mackinaw and Sault de St. Mary’s, p. 161,'
+            - p0011: '“Story of the Dog” told, p. 188 to 194.—Story of Wi-jun-jon, (the pige'
+            - p0011: 'Author’s return from the Côteau des Prairies—“Laque du Cygn,” p. 207, '
+            - p0011: 'Fort Moultrie.—Seminolees, p. 218.—Florida war.—Prisoners of war.—Osce'
+            - p0011: 'North Western Frontier—General remarks on, p. 223.—General appearance '
+            - p0012: 'Account of the destruction of the Mandans, p. 257.—Author’s reasons fo'
+            - p0012: 'Vocabularies of several different Indian languages, shewing their diss'
+            - p0012: 'Comparison of the Indians’ original and secondary character, p. 266.'
+            - p0015: 'LETTERS AND NOTES'
+            - p0015: 'NORTH AMERICAN INDIANS.'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[ look (1)] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+            - p0372: after the notes: '| Water | 8.4 |'
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (11)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0008, p0009, p0010, p0011, p0012, p0015…); à (p0350)
+            - around: around (p0010, p0015, p0024, p0030, p0044, p0050…); áround (p0341)
+            - depot: depot (p0351); depôt (p0069, p0074)
+            - descend: descend (p0044, p0372); déscend (p0341)
+            - exact: exact (p0033, p0213); éxact (p0341)
+            - o: o (p0011, p0016, p0023, p0030, p0043, p0047…); ô (p0216)
+            - pardon: pardon (p0020, p0047, p0204, p0222, p0338, p0339…); pardón (p0340, p0341, p0347, p0348, p0359, p0363)
+            - perform: perform (p0080, p0100, p0131, p0170, p0255, p0332…); pérform (p0341)
+            - perhaps: perhaps (p0025, p0037, p0041, p0071, p0072, p0080…); pérhaps (p0348)
+            - suppose: suppose (p0212, p0341, p0432, p0440, p0443, p0448…); sùppose (p0347); súppose (p0340, p0341, p0342, p0363, p0366)
+            - to: to (p0008, p0009, p0010, p0011, p0012, p0015…); tó (p0340, p0341, p0347)
+[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0441: “conld” in …onceivable circumstances conld restore them again; re-p…
+[look (22)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0010: “ail” — “all” is common (5424)
+            - p0047: “dancin” — “dancing” is common (48; a letter dropped or transposed?)
+            - p0048: “beginnin” — “beginning” is common (201; a letter dropped or transposed?)
+            - p0048: “gettin” — “getting” is common (156; a letter dropped or transposed?)
+            - p0048: “sason” — “season” is common (166; a letter dropped or transposed?)
+            - p0048: “hollo” — “hollow” is common (53; a letter dropped or transposed?)
+            - p0078: “whist” — “whilst” is common (203; a letter dropped or transposed?)
+            - p0157: “laded” — “landed” is common (135; a letter dropped or transposed?)
+            - p0312: “pates” — “plates” is common (77; a letter dropped or transposed?)
+            - p0340: “chefs” — “chiefs” is common (200; a letter dropped or transposed?)
+            - p0340: “wite” — “wife” is common (362)
+            - p0341: “tousand” — “thousand” is common (364; a letter dropped or transposed?)
+            - p0341: “fraid” — “afraid” is common (74; a letter dropped or transposed?)
+            - p0343: “neek” — “neck” is common (99)
+            - p0363: “genteman” — “gentleman” is common (161; a letter dropped or transposed?)
+            - p0364: “bung” — “hung” is common (144)
+            - p0411: “choos” — “choose” is common (44; a letter dropped or transposed?)
+            - p0431: “meting” — “meeting” is common (119; a letter dropped or transposed?)
+            - p0441: “conld” — “could” is common (1808)
+            - p0484: “sou” — “son” is common (215)
+            - p0485: “wou” — “won” is common (85)
+            - p0486: “nough” — “enough” is common (518; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …abularies of several languages, and compare Indian character before and after contact with w…
+            - book.json notes_on_text: …, 246, and 247 are on no plate, here or in another copy of t…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (6)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0019: “thousand thousand” in …, like an essence; whose thousand thousand velve…
+            - p0057: “last | last” across the page join: a catchword typed at the foot of the page before?
+            - p0102: “with with” in …ocket, and bring them in with with me on my…
+            - p0169: “in in” in …— ; flourished and came in in good flesh…
+            - p0346: “the the” in …float, and shall go into the the river by a…
+            - p0411: “to | to” across the page join: a catchword typed at the foot of the page before?
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (12)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0044: “sunset” (the book also has it hyphenated, 1×)
+            - p0096: “rattlesnake” (the book also has it hyphenated, 1×)
+            - p0124: “foreground” (the book also has it hyphenated, 1×)
+            - p0164: “bedside” (the book also has it hyphenated, 1×)
+            - p0167: “eyeballs” (the book also has it hyphenated, 2×)
+            - p0170: “sunrise” (the book also has it hyphenated, 1×)
+            - p0324: “reproducing” (the book also has it hyphenated, 1×)
+            - p0324: “thunderbolts” (the book also has it hyphenated, 1×)
+            - p0327: “thunderstorm” (the book also has it hyphenated, 1×)
+            - p0360: “steamboat” (the book also has it hyphenated, 4×)
+            - p0364: “fireside” (the book also has it hyphenated, 1×)
+            - p0470: “gewgaws” (the book also has it hyphenated, 1×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: north-american-indians-catlin-2 v1 — 2 to fix, 0 waived; to look at: hyphen-joins 5, quote-balance 4, contents 32, note-tail 1, accents 11, misprints 1, rare-forms 22, serial-commas 2, doubled-words 6, closed-compounds 12 — tools@7a46fba 2026-12-22
