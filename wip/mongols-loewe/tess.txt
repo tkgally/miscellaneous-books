@@ -1,0 +1,50 @@
+# tess_compare: 43 pages; 30 word items; 16 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0001: pitch 22 against the book's 27 (0.81): small type typed as body text?
+p0028: pitch 20 against the book's 27 (0.74): small type typed as body text?
+p0029: pitch 20 against the book's 27 (0.74): small type typed as body text?
+p0030: pitch 20 against the book's 27 (0.74): small type typed as body text?
+p0031: pitch 20 against the book's 27 (0.74): small type typed as body text?
+p0032: pitch 20 against the book's 27 (0.74): small type typed as body text?
+p0033: pitch 20 against the book's 27 (0.74): small type typed as body text?
+p0034: pitch 20 against the book's 27 (0.74): small type typed as body text?
+p0035: pitch 20 against the book's 27 (0.74): small type typed as body text?
+p0036: pitch 20 against the book's 27 (0.74): small type typed as body text?
+p0037: pitch 20 against the book's 27 (0.74): small type typed as body text?
+p0038: pitch 20 against the book's 27 (0.74): small type typed as body text?
+p0039: pitch 20 against the book's 27 (0.74): small type typed as body text?
+p0040: pitch 20 against the book's 27 (0.74): small type typed as body text?
+p0041: pitch 20 against the book's 27 (0.74): small type typed as body text?
+p0042: pitch 20 against the book's 27 (0.74): small type typed as body text?
+## Words
+p0002: print?   file “early”, tesseract “carly”
+p0005: print?   file “connexion”, tesseract “comexion”
+p0010: print?   file “proceeded”, tesseract “procceded”
+p0025: print?   file “Tīmūr”, tesseract “Timir”
+p0025: print?   file “Tīmūr”, tesseract “Timir”
+p0025: print?   file “Tīmūr”, tesseract “Timir”
+p0025: print?   file “Tīmūr”, tesseract “Timir”
+p0025: print?   file “Tīmūr”, tesseract “Timir”
+p0026: print?   file “Tīmūr”, tesseract “Timir”
+p0026: print?   file “Tīmūr”, tesseract “'Timir”
+p0026: print?   file “Tīmūr”, tesseract “Timir”
+p0026: print?   file “Tīmūr”, tesseract “Timir,”
+p0027: print?   file “Tīmūr”, tesseract “Timir”
+p0027: print?   file “Tīmūr”, tesseract “Timir”
+p0028: misread? file “âge”, tesseract “age.”
+p0029: print?   file “Bibl”, tesseract “Bibi.”
+p0029: print?   file “Bibl”, tesseract “bl.”
+p0029: print?   file “Bibl”, tesseract “Bibi.”
+p0031: print?   file “Tīmūr”, tesseract “Timar.”
+p0031: print?   file “Tīmūr”, tesseract “Timar.”
+p0032: print?   file “General”, tesseract “Generar”
+p0033: print?   file “Bibl”, tesseract “Bibi.”
+p0033: print?   file “etc”, tesseract “ete.”
+p0033: print?   file “Tīmūr”, tesseract “Timir”
+p0033: print?   file “History”, tesseract “istory”
+p0038: print?   file “fleet”, tesseract “fleot”
+p0040: print?   file “Union”, tesseract “inion.”
+p0041: print?   file “Tīmūr”, tesseract “Timir”
+p0041: print?   file “Tīmūr”, tesseract “Timdr”
+p0042: print?   file “Completion”, tesseract “‘ompletion”

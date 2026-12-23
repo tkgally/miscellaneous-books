@@ -66,5 +66,40 @@
    "at": "p0034",
    "kind": "back"
   }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "toc_entries": [
+  {
+   "at": "p0002",
+   "starts": "In attempting",
+   "title": "Mongol history and the Mongol tribes"
+  },
+  {
+   "at": "p0007",
+   "starts": "Rashīd traces",
+   "title": "Jenghiz Khan and his empire"
+  },
+  {
+   "at": "p0011",
+   "starts": "The overthrow of the Kin",
+   "title": "The advance westward and the invasion of Europe"
+  },
+  {
+   "at": "p0015",
+   "starts": "Ogdai’s death",
+   "title": "Ogdai, Kuyuk, and the fall of the Caliphate"
+  },
+  {
+   "at": "p0019",
+   "starts": "The land which",
+   "title": "Hūlāgū, Mangu, and Kublai Khan"
+  },
+  {
+   "at": "p0024",
+   "starts": "Kublai died",
+   "title": "The fall of the Mongols in China, Tīmūr, and the Golden Horde"
+  }
  ]
 }

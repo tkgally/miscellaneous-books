@@ -1,0 +1,340 @@
+{
+ "kind": "book",
+ "book": "mongols-loewe",
+ "bookdir": "wip/mongols-loewe",
+ "version": 1,
+ "seed": "mongols-loewe v1",
+ "readers": [
+  "reader"
+ ],
+ "corpus_words": 19043,
+ "strata": {
+  "book": {
+   "words": 19043,
+   "pages": 42,
+   "sampled": 40
+  }
+ },
+ "pages": [
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0001",
+   "words": 253,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0002",
+   "words": 410,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0003",
+   "words": 523,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0004",
+   "words": 514,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0005",
+   "words": 525,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0006",
+   "words": 522,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0007",
+   "words": 543,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0008",
+   "words": 532,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0009",
+   "words": 523,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0010",
+   "words": 516,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0011",
+   "words": 526,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0012",
+   "words": 506,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0013",
+   "words": 522,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0014",
+   "words": 515,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0015",
+   "words": 515,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0016",
+   "words": 498,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0017",
+   "words": 517,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0018",
+   "words": 523,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0019",
+   "words": 510,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0021",
+   "words": 499,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0022",
+   "words": 505,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0023",
+   "words": 531,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0024",
+   "words": 528,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0025",
+   "words": 519,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0026",
+   "words": 511,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0027",
+   "words": 250,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0028",
+   "words": 358,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0030",
+   "words": 156,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0031",
+   "words": 330,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0032",
+   "words": 553,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0033",
+   "words": 289,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0034",
+   "words": 326,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0035",
+   "words": 452,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0036",
+   "words": 419,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0037",
+   "words": 425,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0038",
+   "words": 418,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0039",
+   "words": 423,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0040",
+   "words": 457,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0041",
+   "words": 421,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "mongols-loewe",
+   "leaf": "p0042",
+   "words": 259,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
