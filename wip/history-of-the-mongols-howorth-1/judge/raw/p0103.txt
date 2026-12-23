@@ -1,0 +1,2 @@
+{"n": 1, "is": "B", "print": "Ŏirat, called", "sure": "medium"}
+{"n": 2, "is": "A", "print": "Op. cit., 75.", "sure": "medium"}
