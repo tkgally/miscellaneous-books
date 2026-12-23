@@ -498,10 +498,12 @@
    "place": "Cambridge",
    "publisher": "At the University Press",
    "images": 43,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-18",
    "note": "Scan: (patron upload, robert-bedrosian-library). Alternatives: CambridgeMedievalHistoryV4, cambridgemedieva0000jbbu_y6m4, in.gov.ignca.20412, in.ernet.dli.2015.70261 (whole vol. 4). A chapter (ch. 20) of the Cambridge Medieval History, vol. 4 (Cambridge, 1923), extracted as a 43-page item; Tom asked for the chapter alone as a short book (2026-12-18). Scan chosen by a search subagent (2026-12-18); scan check not yet done.",
-   "started": "2026-12-23"
+   "started": "2026-12-23",
+   "version": 1,
+   "published": "2026-12-23"
   },
   {
    "order": 25,

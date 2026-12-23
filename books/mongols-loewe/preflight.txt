@@ -12,8 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [       ok] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
 [       ok] joins: page joins: missing [[cont]]
 [ look (3)] folios: printed page numbers that break the sequence
@@ -92,8 +91,7 @@
             - rikh: rikh (p0031); rīkh (p0031)
             - timur: timur (p0032); timūr (p0033); tīmūr (p0001, p0019, p0025, p0026, p0027, p0031…)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0016: “thoughout” — “throughout” is common (138; a letter dropped or transposed?)
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0028: “historia” — “historian” is common (117; a letter dropped or transposed?)
             - p0030: “soc” — “soe” is common (90)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
@@ -112,4 +110,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: mongols-loewe v1 — 1 to fix, 0 waived; to look at: folios 3, contents 45, accents 17, rare-forms 3, serial-commas 2 — tools@4c5bebed 2026-12-23
+preflight PASS: mongols-loewe v1 — 0 to fix, 0 waived; to look at: folios 3, contents 45, accents 17, rare-forms 2, serial-commas 2 — tools@47243c6f 2026-12-23
