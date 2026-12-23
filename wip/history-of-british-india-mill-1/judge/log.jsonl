@@ -1,0 +1,10 @@
+{"cost": 0.037554199999999996, "completion_tokens": 157, "turns": 2, "seconds": 3.0, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0092"}
+{"cost": 0.03768339999999999, "completion_tokens": 161, "turns": 2, "seconds": 2.8, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0167"}
+{"cost": 0.037602399999999994, "completion_tokens": 159, "turns": 2, "seconds": 3.0, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0175"}
+{"cost": 0.037789, "completion_tokens": 163, "turns": 2, "seconds": 2.8, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0207"}
+{"cost": 0.0376132, "completion_tokens": 162, "turns": 2, "seconds": 2.6, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0344"}
+{"cost": 0.0376716, "completion_tokens": 160, "turns": 2, "seconds": 2.8, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0414"}
+{"cost": 0.0377444, "completion_tokens": 162, "turns": 2, "seconds": 2.5, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0442"}
+{"cost": 0.039226, "completion_tokens": 241, "turns": 2, "seconds": 3.6, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0474"}
+{"cost": 0.0379776, "completion_tokens": 163, "turns": 2, "seconds": 2.5, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0513"}
+{"cost": 0.0378074, "completion_tokens": 159, "turns": 2, "seconds": 2.8, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0559"}

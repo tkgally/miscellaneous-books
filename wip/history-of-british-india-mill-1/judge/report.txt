@@ -1,0 +1,11 @@
+judge reader: 10 spots on 10 pages: {'verified': 9, 'draft': 1}; cost $0.38
+p0092 #1 [verified, sure: medium] draft 'general subscription' | verified 'general subseription' | judge reads 'general subseription'
+p0167 #1 [verified, sure: medium] draft 'James I. in 1603' | verified 'James 1. in 1603' | judge reads 'James 1. in 1603'
+p0175 #1 [verified, sure: medium] draft ' the garrison at' | verified ' the garrisou at' | judge reads ' the garrisou at'
+p0207 #1 [verified, sure: medium] draft '<i>l.</i> without int' | verified '<i>l</i>, without int' | judge reads '<i>l</i>, without int'
+p0344 #1 [verified, sure: medium] draft 'ed in each district' | verified 'ed in each dlstrict' | judge reads 'ed in each dlstrict'
+p0414 #1 [verified, sure: medium] draft 'are nectar.”' | verified 'are ncctar.”' | judge reads 'are ncctar.”'
+p0442 #1 [verified, sure: medium] draft 'teeth, and gazed' | verified 'teeth, aud gazed' | judge reads 'teeth, aud gazed'
+p0474 #1 [verified, sure: low] draft ' the domestics who' | verified ' the domesties who' | judge reads ' the domesties who'
+p0513 #1 [draft, sure: medium] draft '<i>Nou.</i>' | verified '<i>Nov.</i>' | judge reads '<i>Nou.</i>'
+p0559 #1 [verified, sure: medium] draft 'Colebrooke' | verified 'Colebreoke' | judge reads 'Colebreoke'
