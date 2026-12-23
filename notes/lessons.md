@@ -164,6 +164,10 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
 - Microfilm scans: `text_widths.py` counts the black borders as ink and is no use; look at the edges on strips of whole pages.
 
 ## Trigger: a carelessly printed book
+- List the lower-case words of the book that no published book has and that occur once or twice (a short script over
+  `books/*/pages`), and give the list to the spot-read with its crops: *The History of India* vol. 1 (Marshman,
+  2026-12-23) had over 50 misprints that both readings typed as printed (“seige” ten times, missing full stops),
+  most of them not on preflight's lists.
 - Models silently correct printed misprints: in *The World Displayed* vol. 1 (2026-12-20; about 35 misprints marked) the re-transcription check found “Charlcs” and “promissing” typed correctly by every stage, after the spot-read had settled every preflight and tesseract item. No list catches these; the check is the only net. Expect about one in 6,000 words in such a book.
 - A figure “1” printed for the pronoun “I” (wrong sort) is typed faithfully by every stage and listed by no check (*A Nile Journal*, three times, 2026-12-14: found by the rendered look). In the spot-read, look at every “ 1 ” between words.
 - A syllable printed twice across a line-end hyphen (“abso-|solutely”, *Voyage to Japan* p0082, 2026-12-14) is joined by every stage into a non-word that no list caught; the rendered look's reader saw it. A candidate for preflight (a word of the form X+Y where Y is a common word starting with the end of X).

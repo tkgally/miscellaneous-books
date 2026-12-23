@@ -1,9 +1,0 @@
-judge reader: 9 spots on 9 pages: {'draft': 4, 'verified': 5}; cost $0.35
-p0022 #1 [draft, sure: high] draft 's to England; is subject' | verified 's to England: is subject' | judge reads 's to England; is subject'
-p0096 #1 [verified, sure: medium] draft 'Khizir marched a second' | verified 'Khizir marehed a second' | judge reads 'Khizir marehed a second'
-p0226 #1 [verified, sure: medium] draft 'his appearance on' | verified 'his appearanee on' | judge reads 'his appearanee on'
-p0364 #1 [draft, sure: medium] draft '[[side: The Mahrattas retire to their own country, 1773.]] At the close of the monsoon of 1772, the Mahrattas' | verified 'At the close of the monsoon of 1772, the [[side: The Mahrattas retire to their own country, 1773.]] Mahrattas' | judge reads '[[side: The Mahrattas retire to their own country, 1773.]] At the close of the monsoon of 1772, the Mahrattas'
-p0405 #1 [verified, sure: medium] draft 'in Guzerat.' | verified 'in Gnzerat.' | judge reads 'in Gnzerat.'
-p0412 #1 [draft, sure: low] draft 'rnor-General, in' | verified 'rnor-General. in' | judge reads 'rnor-General, in'
-p0426 #1 [verified, sure: medium] draft 'ations for the despatch' | verified 'ations for tbe despatch' | judge reads 'ations for tbe despatch'
-p0474 #1 [draft, sure: medium] draft '<sc>printed by harrison and sons, st. martin’s lane.</sc>' | verified 'PRINTED BY HARRISON AND SONS, ST. MARTIN’S LANE.' | judge reads '<sc>printed by harrison and sons, st. martin’s lane.</sc>'
