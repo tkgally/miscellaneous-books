@@ -438,9 +438,10 @@
    "place": "London",
    "publisher": "Longmans, Green, Reader & Dyer",
    "images": 484,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-18",
-   "note": "Scan: University of California Libraries. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
+   "note": "Scan: University of California Libraries. Scan chosen by a search subagent (2026-12-18); scan check not yet done.",
+   "started": "2026-12-23"
   },
   {
    "order": 22,
