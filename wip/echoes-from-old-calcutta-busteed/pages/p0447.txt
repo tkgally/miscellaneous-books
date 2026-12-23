@@ -3,7 +3,7 @@
 [[cont]]of the little elegy, ‘carved as it were in ivory or in gems,’ which in its later form became famous.”
 
 <verse>
-‘Ah, what avails the sceptred race?
+[[corr ‘Ah|“Ah]], what avails the sceptred race?
 Ah, what the form divine?
 What every virtue, every grace?
 Rose Aylmer, all were thine.

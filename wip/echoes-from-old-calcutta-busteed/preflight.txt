@@ -1,37 +1,8 @@
-[ FAIL (1)] meta: book.json: required fields present and sane
-            - book.json: missing 'summary'
+[       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-[FAIL (10)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
-            - [[cont]] with nothing to continue, treated as a new block: p0107
-            - [[cont]] with nothing to continue, treated as a new block: p0179
-            - [[cont]] with nothing to continue, treated as a new block: p0418
-            - [[cont]] with nothing to continue, treated as a new block: p0422
-            - [[cont]] with nothing to continue, treated as a new block: p0426
-            - [[cont]] with nothing to continue, treated as a new block: p0455
-            - note '1' on p0111 has no reference in division d012
-            - note '2' on p0111 has no reference in division d012
-            - note '3' on p0111 has no reference in division d012
-            - note '4' on p0111 has no reference in division d012
-[ FAIL (6)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
-            - pages→JSON text: texts differ from character 84208: …esouthernmostwalloftheprison.""Whenthedaybrokeandthegentleme… / …esouthernmostwalloftheprison."[[break]]"Whenthedaybrokeandth…
-            - pages→JSON notes: insert …ancelastsforonemonth[]→[1]andasthemenofthisage…
-            - pages→JSON notes: insert …dsevenpunsofcowries;[]→[2]havingpaidtheBrahmin…
-            - pages→JSON notes: insert …illhaveinthisaffair,[]→[3]andhavingpaidforthes…
-            - pages→JSON notes: insert …aud,orcleansingcake,[]→[4]…
-            - JSON→ODT notes: the footnotes of the ODT are not the notes of the JSON
-[FAIL (12)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
-            - text: …'hernmost wall of the prison.” [[break]] “When the day broke an'…
-            - text: …'t wall of the prison.” [[break]] “When the day broke and the g'…
-            - text: …' to conclude with the song of <verse> “From mortal sighs we draw t'…
-            - text: …' their sorrows like our own.” </verse> Which Sir Barnaby promises t'…
-            - text: …'Honble. the Governor-General. [[break]] “The above parties wer'…
-            - text: …' the Governor-General. [[break]] “The above parties were legal'…
-            - text: …'ed in the shop of Lord M———y. [[break]] “I should give one-hal'…
-            - text: …'he shop of Lord M———y. [[break]] “I should give one-half of my'…
-            - text: …'s, and General Richard Smith. [[break]] “Your god-daughter is '…
-            - text: …'General Richard Smith. [[break]] “Your god-daughter is a very '…
-            - text: …'y inadequate to his station.” [[break]] “How often have you he'…
-            - text: …'quate to his station.” [[break]] “How often have you heard me '…
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
 [       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
@@ -45,7 +16,7 @@
             - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
 [ look (2)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0482: …ed. He had pre-|eminent talents… (hyphen removed; check) — the book prints “pre-eminent” elsewhere: keep_hyphens?
-            - (and 1 joins giving a word the book prints whole elsewhere: not listed)
+            - (and 2 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
 [       ok] folios: printed page numbers that break the sequence
 [ FAIL (5)] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
@@ -54,15 +25,10 @@
             - p0010: no page file
             - p0059: no page file
             - p0060: no page file
-[ look (9)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
-            - p0204: closing ” with no opening “: 'ladies and pressed them to remove to my house, but they decl'
-            - p0252: closing ” with no opening “: 'They are generally designated by their initials, or occasion'
+[ look (4)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
             - p0284: closing ” with no opening “: '1814.”'
             - p0380: closing ” with no opening “: 'Thos. Raikes, who was in Paris at the time, gives in his Jou'
-            - p0438: closing ” with no opening “: 'As bearing on the manifestation of Calcutta’s affection for '
             - p0439: closing ” with no opening “: 'In allusion to Mrs. Hastings having wealth unknown to her hu'
-            - p0447: closing ” with no opening “: 'of the little elegy, ‘carved as it were in ivory or in gems,'
-            - p0469: closing ” with no opening “: 'See p. 390. Wells at about eight feet from the south face of'
             - p0492: closing ” with no opening “: 'Thompson had not long taken up his appointment when certain '
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
 [look (19)] contents: entries of the printed contents with no matching heading
@@ -87,20 +53,8 @@
             - p0017: 'VIII. The Move to Chunar 420'
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
 [       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
-[look (10)] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
-            - p0038: after the notes: '<verse>'
-            - p0077: after the notes: '<verse>'
-            - p0116: after the notes: '<verse>'
-            - p0126: after the notes: '<verse>'
-            - p0225: after the notes: '<verse>'
-            - p0244: after the notes: '<verse>'
-            - p0272: after the notes: '<verse>'
-            - p0388: after the notes: '<verse>'
-            - p0421: after the notes: '<verse>'
-            - p0446: after the notes: '<verse>'
-[ look (2)] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
-            - p0336: after the caption: '[[right]] <i>See p.</i> <pref>275</pref>.'
-            - p0469: after the caption: '[[right]] <i>See p.</i> <pref>390</pref>.'
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
 [ look (4)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
             - p0015: opening in full capitals ('THE fact of a fourth edition of this boo'); most chapters open in small capitals
@@ -109,10 +63,9 @@
             - p0457: opening in full capitals ('A STORY in connection with this embassy '); most chapters open in small capitals
 [ look (3)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
             - p0228: verse continued from p0227: stanzas before [4, 4, 4] | here [4, 4, 4] (a stanza ending at the page foot needs no [[cont]])
-            - p0245: verse continued from p0244: stanzas before [4, 4] | here [4, 4] (a stanza ending at the page foot needs no [[cont]])
+            - p0245: verse continued from p0244: stanzas before [4] | here [4, 4] (a stanza ending at the page foot needs no [[cont]])
             - p0256: verse continued from p0255: stanzas before [2] | here [4] (a stanza ending at the page foot needs no [[cont]])
-[ FAIL (1)] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
-            - images/cover.jpg is missing (the front cover if the title is clearly readable on it, otherwise the title page)
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [look (49)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - a: a (p0013, p0014, p0015, p0016, p0017, p0019…); à (p0021, p0051, p0084, p0145, p0147, p0170…); á (p0379); â (p0364)
             - amedee: amedée (p0282); amédée (p0363)
@@ -157,19 +110,16 @@
             … 9 more (-v)
 [ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
             - p0364: “Th” in …ssible (chez M. M. R. et Th. de Smeth, à Amsterdam)…
-[look (29)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[look (25)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0050: “amiral” — “admiral” is common (239; a letter dropped or transposed?)
             - p0051: “ont” — “out” is common (2836)
             - p0070: “varie” — “varied” is common (55; a letter dropped or transposed?)
             - p0084: “memoires” — “memories” is common (40; a letter dropped or transposed?)
-            - p0140: “simliar” — “similar” is common (200; a letter dropped or transposed?)
             - p0180: “clement” — “element” is common (48)
             - p0196: “fille” — “filled” is common (346; a letter dropped or transposed?)
             - p0196: “portait” — “portrait” is common (219; a letter dropped or transposed?)
             - p0221: “mange” — “manage” is common (44; a letter dropped or transposed?)
-            - p0254: “relaton” — “relation” is common (77; a letter dropped or transposed?)
             - p0297: “hoard” — “board” is common (324)
-            - p0337: “represened” — “represented” is common (147; a letter dropped or transposed?)
             - p0350: “aie” — “ale” is common (51)
             - p0352: “climat” — “climate” is common (87; a letter dropped or transposed?)
             - p0357: “appela” — “appeal” is common (54; a letter dropped or transposed?)
@@ -185,35 +135,35 @@
             - p0377: “peu” — “pen” is common (128)
             - p0433: “folowing” — “following” is common (516; a letter dropped or transposed?)
             - p0452: “taint” — “faint” is common (59)
-            - p0497: “acustomed” — “accustomed” is common (105; a letter dropped or transposed?)
             - p0504: “wining” — “winding” is common (51; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (4)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …ole in 1756; of Philip Francis, his quarrel and duel with Warren Has…
+            - book.json summary: …s. The fourth edition, of 1908, is much enlarged and has an introductory …
+            - book.json notes_on_text: …d the view of Old Fort William, are not in the scanned copy and are taken from anoth…
+            - book.json notes_on_text: …The book’s own leaf of errata, corrections and additions by the aut…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
-[ look (7)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[ look (6)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
             - p0044: “Dum Dum” in …turned eastwards towards Dum Dum, and from…
             - p0371: “vous vous” in …hem with, “Eh! Mon Dieu, vous vous trompez;…
-            - p0386: “before before” in …ed to her appearing once before before Madame…
             - p0386: “vous vous” in …mon Dieu, Madame, comme vous vous trompez s…
             - p0396: “ever ever” in …envy her. Adieu. “Yours ever ever, more tha…
             - p0435: “Madame Madame” in …f this letter, viz., A Madame Madame, Baro…
             - p0493: “you you” in …glass, it will convince you you have charm…
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
-[look (13)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+[look (11)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
             - p0013: “heyday” (the book also has it hyphenated, 1×)
             - p0027: “retell” (the book also has it hyphenated, 1×)
             - p0069: “flyleaf” (the book also has it hyphenated, 2×)
             - p0155: “outvoted” (the book also has it hyphenated, 1×)
             - p0173: “playhouse” (the book also has it hyphenated, 1×)
             - p0187: “housekeeper” (the book also has it hyphenated, 1×)
-            - p0189: “hairdresser” (the book also has it hyphenated, 4×)
             - p0228: “notebooks” (the book also has it hyphenated, 1×)
             - p0232: “toothache” (the book also has it hyphenated, 2×)
             - p0286: “cadetship” (the book also has it hyphenated, 2×)
-            - p0294: “gentlemanlike” (the book also has it hyphenated, 1×)
             - p0440: “uphill” (the book also has it hyphenated, 1×)
             - p0490: “remarried” (the book also has it hyphenated, 1×)
 [       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
@@ -221,4 +171,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: echoes-from-old-calcutta-busteed v1 — 36 to fix, 0 waived; to look at: hyphen-joins 2, quote-balance 9, contents 19, note-tail 10, caption-tail 2, openings 4, verse-joins 3, accents 49, misprints 1, rare-forms 29, doubled-words 7, closed-compounds 13 — tools@dff21ef 2026-12-23
+preflight FAIL: echoes-from-old-calcutta-busteed v1 — 6 to fix, 0 waived; to look at: hyphen-joins 2, quote-balance 4, contents 19, openings 4, verse-joins 3, accents 49, misprints 1, rare-forms 25, serial-commas 4, doubled-words 6, closed-compounds 11 — tools@49939c2 2026-12-23

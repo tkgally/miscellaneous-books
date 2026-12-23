@@ -2,7 +2,7 @@
 
 # Chapter VI
 
-[[subtitle]] Philip Francis and his Times
+[[subtitle]] Philip Francis and His Times
 
 ## 4.—Duel between Francis and Hastings, 1780
 
@@ -15,7 +15,7 @@ THOUGH it is stepping aside from the order of events, this historical occurrence
 And M. Charles de Rémusat, discoursing on Junius and the Memoirs of Francis in the <i>Revue des Deux Mondes</i> in 1869, writes—
 
 <blockquote>
-2. “Ce récit prouve que, <i>contairement à des suppositions souvent répetées</i>, la beauté de Madame Grande fut complètement étrangere aux démêlés de Hastings et de Francis, et que ce n’est pas elle qui leur mit les armes à la main.” (The italics are mine.)
+2. “Ce récit prouve que, <i>[[corr contairement|contrairement]] à des suppositions souvent répetées</i>, la beauté de Madame Grande fut complètement étrangere aux démêlés de Hastings et de Francis, et que ce n’est pas elle qui leur mit les armes à la main.” (The italics are mine.)
 </blockquote>
 
 Substantially the cause of the quarrel was this (says Francis’s biographer): “Francis had promised Hastings not to interfere with his conduct of the war against the Mahrattas, then carried on near the Malabar coast. Hastings wanted to carry on operations against the same enemy on the Jumna. Francis deemed himself not precluded by his promise from opposing this. Hastings maintained that he was.” Some sort of informal compact had been negotiated between the two, with a view to the public service being carried on
