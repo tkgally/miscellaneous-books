@@ -281,6 +281,10 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
 - Pictures set into the text column (halftones, wood engravings, sketches): the checker pass moves them to the exact line with `[[cont]]` after the caption, mid-sentence, and the judge agrees (*Vacation Days* 34, *Sunny Lands and Seas* 13, *Norway Nights* 4, *The Land of the Muskeg* 24); drafts sometimes leave them mid-paragraph too (*Muskeg* 7). Run `tools/move_pictures.py $W/pages` after `pages/` is made: it joins the halves and puts each picture after its paragraph (on *Muskeg* it gave the draft's pages exactly). Preflight `image-splits` misses a continuation that opens with a quotation mark (‘string,’ — *Muskeg* p0102, found by the rendered look; the tool handles it): a candidate for the check at the next review.
 
 ## Trigger: footnotes
+- A book with a margin heading beside every page (“Book I. Chap. 1.”: *History of British India*) and book-specific
+  prompts: the re-transcription reader, which does not get them, types the heading on most pages (30 of 33
+  differences, 2026-12-23): confirm each `reread`. Wilson’s edition also misnumbers a few note marks; preflight
+  `compile` names the division, and a per-page count of `[[fnref]]` against `[[fn]]` finds the page.
 - Verse inside a footnote is typed as a `<verse>` block after the `[[fn]]` line and shows as body text; `<verse>` and `[[break]]` inside `<blockquote>` show as markup. Join verse into the note as `[[fn para]]` lines; close the blockquote round the others. Numbered notes to a note: `<sup>`, not `[[fnref]]` (*Echoes from Old Calcutta*, 2026-12-23: preflight `note-tail`, `stray-markup`, `compile`).
 - Endnote numbers in the text (`<sup>N</sup>`): list them by script for a gap or a repeat. In *From Saranac to the Marquesas* (2026-11-30) the gap was a misread (37 typed 87), and one repeat was printed (88 twice): settle each on the scan.
 
