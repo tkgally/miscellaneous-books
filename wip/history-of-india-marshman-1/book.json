@@ -1,0 +1,41 @@
+{
+ "id": "history-of-india-marshman-1",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "The History of India",
+ "subtitle": "From the earliest period to the close of Lord Dalhousie’s administration. Volume I",
+ "short_title": "The History of India",
+ "authors": [
+  {
+   "name": "John Clark Marshman",
+   "sort": "Marshman, John Clark",
+   "born": 1794,
+   "died": 1877
+  }
+ ],
+ "place": "London",
+ "publisher": "Longmans, Green, Reader & Dyer",
+ "year": 1867,
+ "edition_statement": "Volume I",
+ "series": {
+  "id": "history-of-india-marshman",
+  "volume": 1,
+  "volumes": 3
+ },
+ "source": {
+  "ia_identifier": "historyofindiafr01marsiala",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "subjects": [
+  "History",
+  "India"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ]
+}
