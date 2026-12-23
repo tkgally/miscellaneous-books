@@ -55,7 +55,8 @@
   },
   {
    "at": "p0046",
-   "kind": "introduction"
+   "kind": "introduction",
+   "toc_title": "Introduction"
   }
  ],
  "omitted_from_reading": "The half-titles and the printed contents are in the JSON only.",
@@ -117,5 +118,16 @@
    "match": "p0250",
    "why": "ditto marks in the sideways tables, printed as “ and followed by a space"
   }
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-23",
+  "pages": 31,
+  "words": 6287,
+  "differences": 3,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "claims-of-japan-king-1 v1"
+ }
 }
