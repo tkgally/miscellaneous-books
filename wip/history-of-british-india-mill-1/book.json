@@ -51,5 +51,10 @@
    "date": "2026-12-23",
    "note": "First publication."
   }
- ]
+ ],
+ "summary": [
+  "James Mill (1773–1836), a Scottish writer on political economy and philosophy, published this history in 1817 without having been to India; in 1819 he took a post with the East India Company. This is the fourth edition, with notes by Horace Hayman Wilson (1786–1860), who had served in Bengal and was professor of Sanskrit at Oxford.",
+  "Volume I has two parts of the work. Book I follows the English East India Company’s trade from 1527 to the union of the two rival companies early in the eighteenth century. Book II, “Of the Hindus,” treats chronology, classes, government, laws, taxes, religion, and manners. Mill judges Indian civilization harshly; Wilson’s footnotes often dispute what he says."
+ ],
+ "omitted_from_reading": "The half title, the printer’s imprint, and the printed contents are in the JSON only."
 }
