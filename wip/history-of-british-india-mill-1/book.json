@@ -126,5 +126,24 @@
    "title": "Note D",
    "editor": false
   }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-23",
+  "pages": 40,
+  "words": 13433,
+  "differences": 33,
+  "errors": 2,
+  "fixed": 2,
+  "seed": "history-of-british-india-mill-1 v1"
+ },
+ "notes_on_text": [
+  "Footnotes are Mill’s and Wilson’s in one sequence; Wilson’s end with “—W.” and, where he adds to a note of Mill’s, Mill’s part sometimes ends with “—M.”",
+  "The dates printed in the margin of Book I are kept in the JSON only. The repeated margin heading (“Book I. Chap. 1.”) is left out, as is the second printing of the book’s title above the opening of Book I.",
+  "Four notes are misnumbered or unmarked in print. On pages 150, 220, and 339 the note carries a number that differs from the mark in the text; it is given the number of the mark. On page 145 the second note has no mark in the text; one has been placed beside the first.",
+  "Greek is given as printed, often without accents, and with the printed breathings even where they are wrong.",
+  "The folding map is reduced, and most of its names cannot be read at this size; the page number beside it links to the scan. The copy scanned has a tear through the map’s title.",
+  "An earlier owner of the copy underlined lines and wrote in the margins in pencil; these marks are not part of the text."
  ]
 }
