@@ -2,7 +2,7 @@
 
 [[center]] Chapter V.
 
-[[center]] From the Project of forming a new and rival Company, till the Union of the two Companies by the Award of Godolphin, in the year 1711 <pref>116</pref>
+From the Project of forming a new and rival Company, till the Union of the two Companies by the Award of Godolphin, in the year 1711 <pref>116</pref>
 
 [[center]] Book II.
 
@@ -10,28 +10,28 @@
 
 [[center]] Chapter I.
 
-[[center]] Chronology and Ancient History of the Hindus <pref>154</pref>
+Chronology and Ancient History of the Hindus <pref>154</pref>
 
 [[center]] Chapter II.
 
-[[center]] Classification and Distribution of the People <pref>177</pref>
+Classification and Distribution of the People <pref>177</pref>
 
 [[center]] Chapter III.
 
-[[center]] The Form of Government <pref>202</pref>
+The Form of Government <pref>202</pref>
 
 [[center]] Chapter IV.
 
-[[center]] The Laws <pref>222</pref>
+The Laws <pref>222</pref>
 
 [[center]] Chapter V.
 
-[[center]] The Taxes <pref>289</pref>
+The Taxes <pref>289</pref>
 
 [[center]] Chapter VI.
 
-[[center]] Religion <pref>329</pref>
+Religion <pref>329</pref>
 
 [[center]] Chapter VII.
 
-[[center]] Manners <pref>437</pref>
+Manners <pref>437</pref>

@@ -66,13 +66,13 @@
 
 <sc>Sudder.</sc> The breast; the fore-court of a house; the chief seat of government, contradistinguished from Mofussil, or interior of the country; the presidency.
 
-<sc>Sudder Dewanny Adawlut.</sc> The chief civil court of justice under the Company’s governmeut, held at the presidency.
+<sc>Sudder Dewanny Adawlut.</sc> The chief civil court of justice under the Company’s [[corr governmeut|government]], held at the presidency.
 
 <sc>Sudder Niaamut Adawlut.</sc> The chief criminal court of justice, under the Company’s government.
 
-<sc>Sudra, Shudra. Sooder.</sc> A Hindu of the fourth, or lowest tribe.
+<sc>Sudra, [[corr Shudra.|Shudra,]] Sooder.</sc> A Hindu of the fourth, or lowest tribe.
 
-<sc>Sunnud.</sc> A prop, or support; a patent charter, or written authority for hold-either land or office.
+<sc>Sunnud.</sc> A prop, or support; a patent charter, or written authority for [[corr hold-either|holding either]] land or office.
 
 [[break]]
 

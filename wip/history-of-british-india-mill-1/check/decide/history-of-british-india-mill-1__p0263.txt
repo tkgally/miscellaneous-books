@@ -1,0 +1,1 @@
+{"spot": 1, "printed": "A", "reading": "BOOK II. CHAP. 3. (printed as a side-note in the right margin beside the first lines, not in the running text)", "sure": "high"}

@@ -2,11 +2,15 @@
 
 <sc>Tumbril.</sc> A carriage for the gun ammunition.
 
-<sc>Vackeel, Vaqueel.</sc> One endowed with authority to act for another. Ambassador, agent sent on a special commission, or residing at a court. Native law pleader, under the judidicial system of the Company.
+[[break]]
+
+<sc>Vackeel, Vaqueel.</sc> One endowed with authority to act for another. Ambassador, agent sent on a special commission, or residing at a court. Native law pleader, under the [[corr judidicial|judicial]] system of the Company.
 
 <sc>Vizir, Vizier.</sc> Under the Mogul government, the prime minister of the sovereign.
 
 <sc>Vedas, Veds, Beeds.</sc> Science, knowledge. The sacred scriptures of the Hindus.
+
+[[break]]
 
 <sc>Yogies, Jogies.</sc> Hindu devotees.
 
@@ -18,6 +22,6 @@
 
 <sc>Zenana.</sc> The place where the ladies reside.
 
-<sc>Zillah.</sc> Side, part, district, division. A local division of a conntry having reference to personal jurisdiction.
+<sc>Zillah.</sc> Side, part, district, division. A local division of a [[corr conntry|country]] having reference to personal jurisdiction.
 
 N. B. The explanations of the above terms are taken, for the most part, from the Glossary attached to the fifth Report of the Committee of the House of Commons on Indian affairs, appointed in 1810.
