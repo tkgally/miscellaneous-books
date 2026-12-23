@@ -56,6 +56,8 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
 - A scan bound with another book (*Bush Life in Australia*, 2026-12-04, with *Western Barbary*): move the other book's page images out of the pages directory before `drive_cache.py pack`, and give the runs `--pages` (leaf numbers, `7-174`, not `p0007`); preflight `leaves` counts only leaves between the first and the last page file.
 
 ## Trigger: plates (tipped-in leaves) and a frontispiece
+
+- A folding plate or chart bound after the contents can have a page of its own where it is bound: a `divisions` entry `{"at": …, "kind": "front", "title": …, "reading": true}`. With `frontispiece`, two such pictures landed at the head of the Introduction in reverse order (*Claims of Japan* vol. 1, 2026-12-23).
 - A copy can bind a second copy of one plate where another belongs, and a folding map can be torn along its foot with the other three edges whole: ask the scan check to follow the plate numbers and to look for the map’s frame on all four sides (*North American Indians* I, 2026-12-22: plate 64 and the map taken from another copy).
 - Plate leaves cut out of the IA copy (*Motoring in the Balkans*, 2026-12-10: frontispiece and three leaves) can come from a Google scan of the same edition, but its page JPEGs (`/page/nN.jpg`) are bilevel and show photographs blank: take the plate from the item's PDF, which has a colour layer at 300 ppi.
 - A leaf taken from another scan (`extra_leaves`): look at that one leaf alone before using it. A strip of several leaves sorted wrongly put the title verso in place of the dedication (*From Saranac to the Marquesas*, 2026-11-30); the draft's `[[blank]]` showed it.

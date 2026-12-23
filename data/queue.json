@@ -356,10 +356,12 @@
    "place": "New York",
    "publisher": "E. French",
    "images": 278,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-23",
    "checked": "2026-12-18",
-   "note": "Scan: Princeton Theological Seminary Library (Yale Divinity copy; microfilm). Alternatives: claimsjapanandm00kinggoog (bookmarked, Google, Michigan, tif only, 230 images); india.history.resource.36494 (vol. 1, Indian digitization); pts_..._v2, claimsjapanandm01kinggoog (vol. 2). IA metadata for this item is wrong (says Hodge, England and America, 1862); the OCR shows it is King's vol. 1 (1839), with the folding map of Japan at the end. Scanned from microfilm (collection 'microfilm'): quality to check at scan check; fallback is the Google scan (tif only). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
+   "note": "Scan: Princeton Theological Seminary Library (Yale Divinity copy; microfilm). Alternatives: claimsjapanandm00kinggoog (bookmarked, Google, Michigan, tif only, 230 images); india.history.resource.36494 (vol. 1, Indian digitization); pts_..._v2, claimsjapanandm01kinggoog (vol. 2). IA metadata for this item is wrong (says Hodge, England and America, 1862); the OCR shows it is King's vol. 1 (1839), with the folding map of Japan at the end. Scanned from microfilm (collection 'microfilm'): quality to check at scan check; fallback is the Google scan (tif only). Scan chosen by a search subagent (2026-12-18); scan check not yet done.",
+   "version": 1,
+   "published": "2026-12-23"
   },
   {
    "order": 18,
