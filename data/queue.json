@@ -416,7 +416,8 @@
    "place": "London",
    "publisher": "James Madden and Co.; L. A. Lewis",
    "images": 604,
-   "status": "queued",
+   "status": "in progress",
+   "started": "2026-12-23",
    "checked": "2026-12-18",
    "note": "Scan: University of California Libraries. Alternatives: 1817 first ed. (in.ernet.dli.2015.529471 vol. 1, DLI; historybritishi07unkngoog, Google); 1820 2nd and 1826 3rd eds. (DLI, india.history.resource, Google); 1858 5th ed. (bsb, DLI). Edition question: first ed. 1817 (3 vols, 4to) is on IA only in DLI/Google scans; the Wilson edition (1840-48; title page says 'in eight volumes', later 9 with Wilson's continuation) adds Wilson's extensive corrective notes. Chose the bookmarked Wilson ed. in a good UC scan. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
