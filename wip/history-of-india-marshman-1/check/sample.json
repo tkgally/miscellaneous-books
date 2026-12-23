@@ -1,0 +1,340 @@
+{
+ "kind": "book",
+ "book": "history-of-india-marshman-1",
+ "bookdir": "wip/history-of-india-marshman-1",
+ "version": 1,
+ "seed": "history-of-india-marshman-1 v1",
+ "readers": [
+  "reader"
+ ],
+ "corpus_words": 163516,
+ "strata": {
+  "book": {
+   "words": 163516,
+   "pages": 462,
+   "sampled": 40
+  }
+ },
+ "pages": [
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0055",
+   "words": 270,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0057",
+   "words": 359,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0060",
+   "words": 364,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0071",
+   "words": 358,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0073",
+   "words": 363,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0092",
+   "words": 343,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0102",
+   "words": 370,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0108",
+   "words": 365,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0109",
+   "words": 336,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0123",
+   "words": 363,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0139",
+   "words": 352,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0140",
+   "words": 357,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0149",
+   "words": 350,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0157",
+   "words": 347,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0162",
+   "words": 346,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0167",
+   "words": 360,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0176",
+   "words": 360,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0209",
+   "words": 358,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0215",
+   "words": 372,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0233",
+   "words": 348,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0239",
+   "words": 349,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0242",
+   "words": 361,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0245",
+   "words": 370,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0250",
+   "words": 355,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0255",
+   "words": 347,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0279",
+   "words": 344,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0285",
+   "words": 362,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0320",
+   "words": 294,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0321",
+   "words": 345,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0332",
+   "words": 360,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0342",
+   "words": 358,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0359",
+   "words": 369,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0362",
+   "words": 358,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0371",
+   "words": 351,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0391",
+   "words": 356,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0399",
+   "words": 355,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0415",
+   "words": 342,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0429",
+   "words": 359,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0432",
+   "words": 362,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "history-of-india-marshman-1",
+   "leaf": "p0473",
+   "words": 531,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}

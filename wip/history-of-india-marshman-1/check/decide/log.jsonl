@@ -1,0 +1,4 @@
+{"cost": 0.0719624, "completion_tokens": 437, "turns": 4, "seconds": 5.1, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "history-of-india-marshman-1 p0055"}
+{"cost": 0.0755358, "completion_tokens": 621, "turns": 4, "seconds": 6.6, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "history-of-india-marshman-1 p0209"}
+{"cost": 0.075793, "completion_tokens": 615, "turns": 4, "seconds": 6.3, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "history-of-india-marshman-1 p0359"}
+{"cost": 0.0770528, "completion_tokens": 662, "turns": 4, "seconds": 6.8, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "history-of-india-marshman-1 p0362"}
