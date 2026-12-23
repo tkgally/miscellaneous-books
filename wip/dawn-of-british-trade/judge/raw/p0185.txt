@@ -1,2 +1,0 @@
-{"n": 1, "is": "B", "print": "## [[side: 1601 1 Apr.]] A Gen<sup>r", "sure": "medium"}
-{"n": 2, "is": "B", "print": "[[center]] Present", "sure": "medium"}

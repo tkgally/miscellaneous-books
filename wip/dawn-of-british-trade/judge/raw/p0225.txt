@@ -1,2 +1,0 @@
-{"n": 1, "is": "B", "print": "orough some pte of", "sure": "medium"}
-{"n": 2, "is": "B", "print": "Eeast ptꝭ of", "sure": "medium"}

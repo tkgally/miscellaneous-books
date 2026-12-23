@@ -1,2 +1,0 @@
-{"n": 1, "is": "A", "print": "he p̃poseth", "sure": "medium"}
-{"n": 2, "is": "A", "print": "<sup>r</sup></i> |\n| M<sup>r</sup> Olyuer Style | <i>Moore.</i> |", "sure": "medium"}
