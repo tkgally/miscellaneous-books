@@ -1,0 +1,2 @@
+{"find": "<blockquote>\n“Chambers supports", "replace": "“Chambers supports"}
+{"find": "puisne judges.[[fnref *]]\n</blockquote>", "replace": "puisne judges.[[fnref *]]"}
