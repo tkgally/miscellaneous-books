@@ -285,6 +285,7 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
 - Pictures set into the text column (halftones, wood engravings, sketches): the checker pass moves them to the exact line with `[[cont]]` after the caption, mid-sentence, and the judge agrees (*Vacation Days* 34, *Sunny Lands and Seas* 13, *Norway Nights* 4, *The Land of the Muskeg* 24); drafts sometimes leave them mid-paragraph too (*Muskeg* 7). Run `tools/move_pictures.py $W/pages` after `pages/` is made: it joins the halves and puts each picture after its paragraph (on *Muskeg* it gave the draft's pages exactly). Preflight `image-splits` misses a continuation that opens with a quotation mark (‘string,’ — *Muskeg* p0102, found by the rendered look; the tool handles it): a candidate for the check at the next review.
 
 ## Trigger: footnotes
+- A margin note with a footnote number in it (“… and fyne,(4)”): `[[side:]]` cannot hold `[[fnref]]`, nor square brackets. Type the number plainly in the side note (brackets as ［ ］), put the `[[fnref]]` in the text beside it, and say so in `notes_on_text` (*Memorials of the Empire of Japon*, 2026-12-23).
 - A book with a margin heading beside every page (“Book I. Chap. 1.”: *History of British India*) and book-specific
   prompts: the re-transcription reader, which does not get them, types the heading on most pages (30 of 33
   differences, 2026-12-23): confirm each `reread`. Wilson’s edition also misnumbers a few note marks; preflight

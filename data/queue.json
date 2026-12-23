@@ -479,10 +479,12 @@
    "place": "London",
    "publisher": "Printed for the Hakluyt Society",
    "images": 280,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-23",
    "checked": "2026-12-18",
-   "note": "Scan: University of California Libraries. Scan begins with the Hakluyt Society's report for 1849 bound in front (not part of the book). Otherwise none. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
+   "note": "Scan: University of California Libraries. Scan begins with the Hakluyt Society's report for 1849 bound in front (not part of the book). Otherwise none. Scan chosen by a search subagent (2026-12-18); scan check not yet done.",
+   "version": 1,
+   "published": "2026-12-23"
   },
   {
    "order": 24,
