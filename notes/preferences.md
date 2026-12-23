@@ -153,4 +153,6 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
 
 ## Questions for Tom
 
-(none open)
+- **Margin notes that carry text** (2026-12-23, *Memorials of the Empire of Japon*): in this book the margin notes are
+  partly glosses copied from the old manuscript, not just running topics. Under the standing rule they are in the JSON
+  only. Should they appear in the reading editions (for this book, or for all books)? A later version can add them.
