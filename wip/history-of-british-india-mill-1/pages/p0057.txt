@@ -1,14 +1,8 @@
 [[page ?]]
 
-[[center]] HISTORY
-
-[[center]] OF
-
-[[center]] BRITISH INDIA.
-
 # Book I.
 
-[[center]] 1527—1707.
+[[subtitle]] 1527—1707.
 
 [[subtitle]] <i>Commencement of the British Intercourse with India; and the Circumstances of its Progress, till the Establishment of the Company on a durable Basis by the Act of the Sixth of Queen Anne.</i>
 
