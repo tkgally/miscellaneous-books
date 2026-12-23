@@ -1,0 +1,2 @@
+{"find": "he p̃poseth", "replace": "he ꝓposeth"}
+{"find": "<i>M<sup>r</sup> Ald<sup>r</sup> Moore.</i> |\n| M<sup>r</sup> Olyuer Style | |", "replace": "<i>M<sup>r</sup> Ald<sup>r</sup></i> |\n| M<sup>r</sup> Olyuer Style | <i>Moore.</i> |"}
