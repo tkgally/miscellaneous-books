@@ -57,10 +57,17 @@
   }
  ],
  "summary": [
-  "x"
+  "Henry H. Howorth (1842–1923) was an English scholar who wrote on history, archaeology, and geology. In this history of the Mongols, he brings together what European, Persian, and Chinese accounts, as translated by earlier scholars, and the Mongol chronicler Ssanang Setzen record of them and their neighbours.",
+  "Part I concerns the Mongols proper and the Kalmuks. It begins with a survey of the Asian states at the rise of the Mongols and their origins, follows Jingis Khan and his successors in China and Mongolia through Khubilai and the later khans, and then takes up the separate tribes: the Chakhars, Khalkhas, Khoshotes, Keraits and Torguts, Choros, and Buriats. A long section of notes and corrections closes the volume."
  ],
- "omitted_from_reading": "",
- "notes_on_text": [],
+ "omitted_from_reading": "The printed contents are in the JSON only.",
+ "notes_on_text": [
+  "The book came with two folding maps by E. G. Ravenstein in a pocket at the end. The scanned copy does not include them, so they are not here.",
+  "The genealogical tables are shown as pictures cropped from the page.",
+  "Printed pages 419, 425, and 609 are partly covered by white patches in the scan used, and were read from another scan of the same edition.",
+  "Howorth’s closing “Notes, Corrections, and Additions” correct many readings in the text by page and line. The text is left as printed, and the page numbers there refer to the printed book.",
+  "Spelling of names varies, as it does in the print."
+ ],
  "divisions": [
   {
    "at": "p0007",
