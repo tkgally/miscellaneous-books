@@ -1,0 +1,365 @@
+[
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0035",
+  "words": 304,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0042",
+  "words": 400,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0047",
+  "words": 267,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0050",
+  "words": 270,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0053",
+  "words": 394,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0056",
+  "words": 258,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0062",
+  "words": 239,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0068",
+  "words": 251,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0077",
+  "words": 331,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.984
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0078",
+  "words": 374,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0080",
+  "words": 384,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.995
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0088",
+  "words": 386,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0097",
+  "words": 408,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0106",
+  "words": 383,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0114",
+  "words": 267,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0144",
+  "words": 381,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0147",
+  "words": 370,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0148",
+  "words": 206,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.994
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0150",
+  "words": 374,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0158",
+  "words": 434,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0176",
+  "words": 325,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0187",
+  "words": 287,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0192",
+  "words": 281,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0195",
+  "words": 328,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0196",
+  "words": 260,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0199",
+  "words": 348,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0201",
+  "words": 381,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0205",
+  "words": 344,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0209",
+  "words": 338,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.812
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0216",
+  "words": 352,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0217",
+  "words": 322,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0223",
+  "words": 336,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0224",
+  "words": 335,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0226",
+  "words": 334,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0232",
+  "words": 335,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0239",
+  "words": 237,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.764
+  },
+  "not_comparable": [
+   "reader"
+  ]
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0258",
+  "words": 340,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0266",
+  "words": 350,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0267",
+  "words": 386,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0269",
+  "words": 317,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ }
+]

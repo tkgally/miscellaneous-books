@@ -1,0 +1,4 @@
+{"cost": 0.0796506, "completion_tokens": 773, "turns": 4, "seconds": 8.4, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "memorials-of-japon-rundall p0077"}
+{"cost": 0.07531660000000001, "completion_tokens": 626, "turns": 4, "seconds": 6.8, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "memorials-of-japon-rundall p0080"}
+{"cost": 0.07500659999999999, "completion_tokens": 631, "turns": 4, "seconds": 7.4, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "memorials-of-japon-rundall p0148"}
+{"cost": 0.0772938, "completion_tokens": 583, "turns": 4, "seconds": 6.1, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "memorials-of-japon-rundall p0209"}
