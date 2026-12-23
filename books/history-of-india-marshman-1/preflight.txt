@@ -1,0 +1,109 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (8)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0079: … and 3,000 car-|riages of firew… (hyphen removed; check)
+            - hyphen join at p0096: …r, Ekbal, mono-|polized all the… (hyphen removed; check)
+            - hyphen join at p0152: … Christian com-|munities, of re… (hyphen removed; check)
+            - hyphen join at p0160: …st fatal conse-|quences. Malik … (hyphen removed; check)
+            - hyphen join at p0283: …orded every fa-|cility for the … (hyphen removed; check)
+            - hyphen join at p0339: …overed with em-|broidery. The e… (hyphen removed; check)
+            - hyphen join at p0452: …s one of weari-|ness and impati… (hyphen removed; check)
+            - (and 42 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (2)] folios: printed page numbers that break the sequence
+            - p0289: page 61 after page 260 (p0288)
+            - p0290: page 262 after page 61 (p0289)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[look (681)] contents: entries of the printed contents with no matching heading
+            - p0011: 'Boundaries and divisions of India 1'
+            - p0011: 'Hindostan and the Deccan 1'
+            - p0011: 'Chronology of the Hindoos 2'
+            - p0011: 'Early history of the Hindoos 2'
+            - p0011: 'Ten divisions and ten languages 4'
+            - p0011: 'The Vedus 5'
+            - p0011: 'The solar and the lunar race 6'
+            - p0011: 'The great war celebrated in the Muhabharut 7'
+            - p0011: 'The battle of Kooroo-kshetru 8'
+            - p0011: 'Influence of Ramu’s expedition and the great war 9'
+            - p0011: 'The Takshuk invasion 9'
+            - p0011: 'Expedition of Darius 10'
+            - p0011: 'Religion of Boodh, spread of Boodhism 11'
+            - p0011: 'Expedition of Alexander the Great 12'
+            - p0011: 'His progress and return 13'
+            - p0011: 'His great projects and death 14'
+            - p0011: 'Nundu, Chundra-goopta 15'
+            - p0011: 'The Mugudu kingdom 16'
+            - p0011: 'The Ugnikools 17'
+            - p0011: 'Expulsion of the Boodhists 18'
+            - p0011: 'Cave temples of India 19'
+            - p0011: 'Vikramadityu 19'
+            - p0011: 'The birth of Jesus Christ 20'
+            - p0011: 'The Andras 20'
+            - p0012: 'Early history of the Deccan 21'
+            - p0012: 'The Pandyas and the Cholas 21'
+            - p0012: 'Kerula, Telingana, Orissa, and Maharastru 22'
+            - p0012: 'Rajpoots of Chittore 23'
+            - p0012: 'Mahomed 24'
+            - p0012: 'Early Mahomedan invasions 25'
+            - p0012: 'War between the Mahomedans and Chittore 26'
+            - p0012: 'The Cunouj Brahmins in Bengal 26'
+            - p0012: 'Movements in Khorasan and Cabul 27'
+            - p0012: '976 Subuktugeen 28'
+            - p0012: 'Invasion of Jeypal repelled 28'
+            - p0012: '997 Death of Subuktugeen 29'
+            - p0012: 'Mahmood mounts the throne of Ghuzni 29'
+            - p0012: '1001 His first expedition to India 30'
+            - p0012: '1004 Second expedition 30'
+            - p0012: '1005 Third expedition 30'
+            … 641 more (-v)
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0438: opening in plain type (no small or full capitals) ('To resume the thread of events in Bengal'); most chapters open in small capitals
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (4)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - emeute: emeute (p0192); émeute (p0238, p0444)
+            - haroun: haroun (p0054); hàroun (p0055)
+            - protegee: protegée (p0267); protégée (p0385)
+            - reinforcements: reinforcements (p0147, p0177, p0191, p0226, p0240, p0264…); reïnforcements (p0322)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[       ok] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …aptist missionary at Serampore, and spent many years there as a newspaper editor and publisher. He wrote …
+            - book.json summary: …egins with early Hindu history, follows the Muslim dynasties and the Mogul emperors, …
+            - book.json summary: …nasties and the Mogul emperors, and then turns to the English and French in India, end…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (2)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0013: “reannexed” (the book also has it hyphenated, 1×)
+            - p0450: “preeminent” (the book also has it hyphenated, 1×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: history-of-india-marshman-1 v1 — 0 to fix, 1 waived; to look at: hyphen-joins 8, folios 2, contents 681, openings 1, accents 4, serial-commas 3, closed-compounds 2 — tools@06ee46b 2026-12-23

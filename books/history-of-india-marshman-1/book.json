@@ -1,0 +1,93 @@
+{
+ "id": "history-of-india-marshman-1",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "The History of India",
+ "subtitle": "From the earliest period to the close of Lord Dalhousie’s administration. Volume I",
+ "short_title": "The History of India",
+ "authors": [
+  {
+   "name": "John Clark Marshman",
+   "sort": "Marshman, John Clark",
+   "born": 1794,
+   "died": 1877
+  }
+ ],
+ "place": "London",
+ "publisher": "Longmans, Green, Reader & Dyer",
+ "year": 1867,
+ "edition_statement": "Volume I",
+ "series": {
+  "id": "history-of-india-marshman",
+  "volume": 1,
+  "volumes": 3
+ },
+ "source": {
+  "ia_identifier": "historyofindiafr01marsiala",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "subjects": [
+  "History",
+  "India"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "summary": [
+  "John Clark Marshman (1794–1877) went to Bengal as a child with his father, a Baptist missionary at Serampore, and spent many years there as a newspaper editor and publisher. He wrote this history at the request of the University of Calcutta, for students competing for its honours.",
+  "Volume I begins with early Hindu history, follows the Muslim dynasties and the Mogul emperors, and then turns to the English and French in India, ending in 1786 after the administration of Warren Hastings. An appendix concerns Sir Thomas Rumbold’s government of Madras. Indian names are spelled in the author’s own way, such as “Muhabharut” and “Vedus.”"
+ ],
+ "omitted_from_reading": "The half title, the printer’s imprint, and the printed contents are in the JSON only. The side-notes in the margins, which name the topic of the text beside them, are also in the JSON only.",
+ "notes_on_text": [
+  "The book has many misprints, such as “seige” for “siege” and turned or missing letters; they are corrected and listed here. Spellings that may be the author’s or usual at the time, such as “threshhold” and “harrassed,” are left as printed."
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  },
+  {
+   "at": "p0469",
+   "kind": "appendix"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0006",
+   "why": "Internet Archive’s own “Digitized by” notice, not a leaf of the book"
+  }
+ ],
+ "keep_hyphens": [
+  "p0121"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-23",
+  "pages": 40,
+  "words": 14269,
+  "differences": 6,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "history-of-india-marshman-1 v1"
+ }
+}
