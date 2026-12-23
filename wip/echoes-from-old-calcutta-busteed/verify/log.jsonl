@@ -499,3 +499,28 @@
 {"cost": 0.0309026, "completion_tokens": 168, "turns": 2, "seconds": 2.7, "model": "claude:claude-sonnet-5-6", "effort": "medium", "served": "claude:claude-sonnet-5-6", "attempts": 1, "page": "p0499", "corrections": 0}
 {"cost": 0.0339548, "completion_tokens": 210, "turns": 2, "seconds": 3.3, "model": "claude:claude-sonnet-5-6", "effort": "medium", "served": "claude:claude-sonnet-5-6", "attempts": 1, "page": "p0500", "corrections": 0}
 {"cost": 0.0346502, "completion_tokens": 159, "turns": 2, "seconds": 3.2, "model": "claude:claude-sonnet-5-6", "effort": "medium", "served": "claude:claude-sonnet-5-6", "attempts": 1, "page": "p0501", "corrections": 0}
+{"cost": 0.031037799999999997, "completion_tokens": 152, "turns": 2, "seconds": 2.6, "model": "claude:claude-sonnet-5-6", "effort": "medium", "served": "claude:claude-sonnet-5-6", "attempts": 1, "page": "p0502", "corrections": 0}
+{"cost": 0.0398981, "completion_tokens": 266, "turns": 2, "seconds": 3.5, "model": "claude:claude-sonnet-5-6", "effort": "medium", "served": "claude:claude-sonnet-5-6", "attempts": 1, "page": "p0503", "corrections": 0}
+{"cost": 0.0456828, "completion_tokens": 407, "turns": 2, "seconds": 4.2, "model": "claude:claude-sonnet-5-6", "effort": "medium", "served": "claude:claude-sonnet-5-6", "attempts": 1, "page": "p0504", "corrections": 0}
+{"cost": 0.0439281, "completion_tokens": 300, "turns": 2, "seconds": 3.6, "model": "claude:claude-sonnet-5-6", "effort": "medium", "served": "claude:claude-sonnet-5-6", "attempts": 1, "page": "p0505", "corrections": 0}
+{"cost": 0.0455954, "completion_tokens": 404, "turns": 2, "seconds": 4.2, "model": "claude:claude-sonnet-5-6", "effort": "medium", "served": "claude:claude-sonnet-5-6", "attempts": 1, "page": "p0506", "corrections": 0}
+{"cost": 0.0454218, "completion_tokens": 385, "turns": 2, "seconds": 4.3, "model": "claude:claude-sonnet-5-6", "effort": "medium", "served": "claude:claude-sonnet-5-6", "attempts": 1, "page": "p0507", "corrections": 0}
+{"cost": 0.0435079, "completion_tokens": 226, "turns": 2, "seconds": 3.1, "model": "claude:claude-sonnet-5-6", "effort": "medium", "served": "claude:claude-sonnet-5-6", "attempts": 1, "page": "p0508", "corrections": 0}
+{"cost": 0.042991600000000005, "completion_tokens": 274, "turns": 2, "seconds": 3.8, "model": "claude:claude-sonnet-5-6", "effort": "medium", "served": "claude:claude-sonnet-5-6", "attempts": 1, "page": "p0509", "corrections": 0}
+{"cost": 0.042609, "completion_tokens": 230, "turns": 2, "seconds": 3.1, "model": "claude:claude-sonnet-5-6", "effort": "medium", "served": "claude:claude-sonnet-5-6", "attempts": 1, "page": "p0510", "corrections": 0}
+{"cost": 0.0376023, "completion_tokens": 216, "turns": 2, "seconds": 3.3, "model": "claude:claude-sonnet-5-6", "effort": "medium", "served": "claude:claude-sonnet-5-6", "attempts": 1, "page": "p0511", "corrections": 0}
+{"cost": 0.0394543, "completion_tokens": 1090, "turns": 2, "seconds": 10.3, "model": "claude:claude-sonnet-5-6", "effort": "medium", "served": "claude:claude-sonnet-5-6", "attempts": 1, "page": "p0512", "corrections": 0}
+{"cost": 0.0335263, "completion_tokens": 202, "turns": 2, "seconds": 3.1, "model": "claude:claude-sonnet-5-6", "effort": "medium", "served": "claude:claude-sonnet-5-6", "attempts": 1, "page": "p0513", "corrections": 0}
+{"cost": 0.0342317, "completion_tokens": 193, "turns": 2, "seconds": 2.7, "model": "claude:claude-sonnet-5-6", "effort": "medium", "served": "claude:claude-sonnet-5-6", "attempts": 1, "page": "p0514", "corrections": 0}
+{"cost": 0.033895800000000004, "completion_tokens": 159, "turns": 2, "seconds": 2.5, "model": "claude:claude-sonnet-5-6", "effort": "medium", "served": "claude:claude-sonnet-5-6", "attempts": 1, "page": "p0515", "corrections": 0}
+{"cost": 0.0336878, "completion_tokens": 171, "turns": 2, "seconds": 2.6, "model": "claude:claude-sonnet-5-6", "effort": "medium", "served": "claude:claude-sonnet-5-6", "attempts": 1, "page": "p0516", "corrections": 0}
+{"cost": 0.0347359, "completion_tokens": 177, "turns": 2, "seconds": 2.8, "model": "claude:claude-sonnet-5-6", "effort": "medium", "served": "claude:claude-sonnet-5-6", "attempts": 1, "page": "p0517", "corrections": 0}
+{"cost": 0.029914299999999998, "completion_tokens": 136, "turns": 2, "seconds": 2.2, "model": "claude:claude-sonnet-5-6", "effort": "medium", "served": "claude:claude-sonnet-5-6", "attempts": 1, "page": "p0518", "corrections": 0}
+{"page": "p0519", "model": "checker", "error": "no draft to correct (skipped)"}
+{"page": "p0520", "model": "checker", "error": "no draft to correct (skipped)"}
+{"page": "p0521", "model": "checker", "error": "no draft to correct (skipped)"}
+{"page": "p0522", "model": "checker", "error": "no draft to correct (skipped)"}
+{"page": "p0524", "model": "checker", "error": "no draft to correct (skipped)"}
+{"page": "p0525", "model": "checker", "error": "no draft to correct (skipped)"}
+{"page": "p0526", "model": "checker", "error": "no draft to correct (skipped)"}
+{"page": "p0527", "model": "checker", "error": "no draft to correct (skipped)"}

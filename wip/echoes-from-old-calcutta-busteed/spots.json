@@ -1,0 +1,46 @@
+{
+ "p0240": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "[[subtitle]] The Life and Death",
+   "replace": "## The Life and Death",
+   "draft": "[[subtitle]] The Life an",
+   "verified": "## The Life an",
+   "context": " ⏎ # Chapter VIII ⏎  ⏎ [[subtitle]] Philip Francis and His Times ⏎  ⏎ [[subtitle]] The Life and Death of the First Indian Newspaper, 1780—1782 ⏎  ⏎ THE following is "
+  }
+ ],
+ "p0381": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "de T—— in",
+   "replace": "de T——— in",
+   "draft": "de T—— in",
+   "verified": "de T——— in",
+   "context": "r curious that, after all the satanic allusions to Monsieur de T—— in the public journals, his principal agent should be named De"
+  }
+ ],
+ "p0423": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "protéges",
+   "replace": "protêges",
+   "draft": "protéges",
+   "verified": "protêges",
+   "context": "were characteristic of Hastings, he mentions two well-known protéges of his, whose names occur frequently in the proceedings rel"
+  }
+ ],
+ "p0445": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "rose bushes.",
+   "replace": "rose bushes,",
+   "draft": "rose bushes.",
+   "verified": "rose bushes,",
+   "context": "to pluck up from a moss-grown bank some “tiniest thorniest” rose bushes. ⏎  ⏎ <verse> ⏎ “At last I did it—eight or ten— ⏎ We both were snugl"
+  }
+ ]
+}
