@@ -11,11 +11,35 @@
   "kind": "dark",
   "leaf": "p0178"
  },
+ "claims-of-japan-king-1": {
+  "white": 0.663,
+  "median": 253,
+  "kind": "black-white",
+  "leaf": "p0146"
+ },
  "coffee-houses-robinson": {
   "white": 0.0,
   "median": 163,
   "kind": "dark",
   "leaf": "p0186"
+ },
+ "dawn-of-british-trade": {
+  "white": 0.0,
+  "median": 205,
+  "kind": "grey",
+  "leaf": "p0181"
+ },
+ "doctor-syntax-through-london": {
+  "white": 0.011,
+  "median": 218,
+  "kind": "grey",
+  "leaf": "p0189"
+ },
+ "echoes-from-old-calcutta-busteed": {
+  "white": 0.069,
+  "median": 240,
+  "kind": "grey",
+  "leaf": "p0263"
  },
  "history-of-london-entick-1": {
   "white": 0.019,
@@ -47,11 +71,41 @@
   "kind": "grey",
   "leaf": "p0203"
  },
+ "north-american-indians-catlin-1": {
+  "white": 0.0,
+  "median": 142,
+  "kind": "dark",
+  "leaf": "p0218"
+ },
+ "north-american-indians-catlin-2": {
+  "white": 0.0,
+  "median": 146,
+  "kind": "dark",
+  "leaf": "p0251"
+ },
+ "trivia-gay": {
+  "white": 0.0,
+  "median": 227,
+  "kind": "grey",
+  "leaf": "p0082"
+ },
+ "twelve-years-a-slave-northup": {
+  "white": 0.728,
+  "median": 252,
+  "kind": "black-white",
+  "leaf": "p0174"
+ },
  "views-afoot-taylor": {
   "white": 0.0,
   "median": 211,
   "kind": "grey",
   "leaf": "p0265"
+ },
+ "wanderer-in-london-lucas": {
+  "white": 0.0,
+  "median": 193,
+  "kind": "dark",
+  "leaf": "p0223"
  },
  "world-displayed-1": {
   "white": 0.0,
