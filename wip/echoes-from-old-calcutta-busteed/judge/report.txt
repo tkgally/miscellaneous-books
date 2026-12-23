@@ -1,4 +1,0 @@
-judge reader: 4 spots on 4 pages: {'draft': 3, 'verified': 1}; cost $0.15
-p0240 #1 [draft, sure: medium] draft '[[subtitle]] The Life an' | verified '## The Life an' | judge reads '[[subtitle]] The Life an'
-p0423 #1 [draft, sure: medium] draft 'protéges' | verified 'protêges' | judge reads 'protéges'
-p0445 #1 [draft, sure: low] draft 'rose bushes.' | verified 'rose bushes,' | judge reads 'rose bushes.'
