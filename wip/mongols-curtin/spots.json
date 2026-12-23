@@ -1,0 +1,13 @@
+{
+ "p0013": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>author of “myths and folk-lore of ireland,” “hero-tales of ireland,” “myth and folk-tales of the russians, western slavs, and magyars,” “creation myths of primitive america,” etc.</sc>",
+   "replace": "AUTHOR OF “MYTHS AND FOLK-LORE OF IRELAND,” “HERO-TALES OF IRELAND,” “MYTH AND FOLK-TALES OF THE RUSSIANS, WESTERN SLAVS, AND MAGYARS,” “CREATION MYTHS OF PRIMITIVE AMERICA,” ETC.",
+   "draft": "<sc>author of “myths and folk-lore of ireland,” “hero-tales of ireland,” “myth and folk-tales of the russians, western slavs, and magyars,” “creation myths of primitive america,” etc.</sc>",
+   "verified": "AUTHOR OF “MYTHS AND FOLK-LORE OF IRELAND,” “HERO-TALES OF IRELAND,” “MYTH AND FOLK-TALES OF THE RUSSIANS, WESTERN SLAVS, AND MAGYARS,” “CREATION MYTHS OF PRIMITIVE AMERICA,” ETC.",
+   "context": "TORY ⏎  ⏎ [[center]] BY ⏎  ⏎ [[center]] JEREMIAH CURTIN ⏎  ⏎ [[center]] <sc>author of “myths and folk-lore of ireland,” “hero-tales of ireland,” “myth and folk-tales of the russians, western slavs, and magyars,” “creation myths of primitive america,” etc.</sc> ⏎  ⏎ [[center]] <i>With a Foreword by</i> ⏎  ⏎ [[center]] <i>THEODO"
+  }
+ ]
+}
