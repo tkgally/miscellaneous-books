@@ -1,0 +1,156 @@
+{
+ "id": "history-of-british-india-mill-1",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "The History of British India",
+ "subtitle": "Fourth edition, with notes and continuation by Horace Hayman Wilson. Volume I",
+ "short_title": "The History of British India",
+ "authors": [
+  {
+   "name": "James Mill",
+   "sort": "Mill, James",
+   "born": 1773,
+   "died": 1836
+  },
+  {
+   "name": "Horace Hayman Wilson",
+   "sort": "Wilson, Horace Hayman",
+   "born": 1786,
+   "died": 1860,
+   "role": "editor"
+  }
+ ],
+ "place": "London",
+ "publisher": "James Madden and Co.; L. A. Lewis",
+ "year": 1840,
+ "edition_statement": "Fourth edition, with notes and continuation by H. H. Wilson. Volume I",
+ "series": {
+  "id": "history-of-british-india-mill",
+  "volume": 1,
+  "volumes": 9
+ },
+ "source": {
+  "ia_identifier": "historyofbritish01mill",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   601,
+   602,
+   603,
+   604,
+   605
+  ]
+ },
+ "subjects": [
+  "History",
+  "India"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "summary": [
+  "James Mill (1773–1836), a Scottish writer on political economy and philosophy, published this history in 1817 without having been to India; in 1819 he took a post with the East India Company. This is the fourth edition, with notes by Horace Hayman Wilson (1786–1860), who had served in Bengal and was professor of Sanskrit at Oxford.",
+  "Volume I has two parts of the work. Book I follows the English East India Company’s trade from 1527 to the union of the two rival companies early in the eighteenth century. Book II, “Of the Hindus,” treats chronology, classes, government, laws, taxes, religion, and manners. Mill judges Indian civilization harshly; Wilson’s footnotes often dispute what he says."
+ ],
+ "omitted_from_reading": "The half title, the printer’s imprint, and the printed contents are in the JSON only.",
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0021",
+   "kind": "preface"
+  },
+  {
+   "at": "p0049",
+   "kind": "glossary"
+  },
+  {
+   "at": "p0056",
+   "kind": "front",
+   "title": "Map of Hindoostan",
+   "reading": true
+  },
+  {
+   "at": "p0057",
+   "kind": "part"
+  },
+  {
+   "at": "p0210",
+   "kind": "part"
+  },
+  {
+   "at": "p0549",
+   "kind": "notes"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "toc_entries": [
+  {
+   "at": "p0549",
+   "starts": "Note A.",
+   "title": "Note A",
+   "editor": false
+  },
+  {
+   "at": "p0556",
+   "starts": "Note B.",
+   "title": "Note B",
+   "editor": false
+  },
+  {
+   "at": "p0557",
+   "starts": "Note C.",
+   "title": "Note C",
+   "editor": false
+  },
+  {
+   "at": "p0578",
+   "starts": "Note D.",
+   "title": "Note D",
+   "editor": false
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-23",
+  "pages": 40,
+  "words": 13433,
+  "differences": 33,
+  "errors": 2,
+  "fixed": 2,
+  "seed": "history-of-british-india-mill-1 v1"
+ },
+ "notes_on_text": [
+  "Footnotes are Mill’s and Wilson’s in one sequence; Wilson’s end with “—W.” and, where he adds to a note of Mill’s, Mill’s part sometimes ends with “—M.”",
+  "The dates printed in the margin of Book I are kept in the JSON only. The repeated margin heading (“Book I. Chap. 1.”) is left out, as is the second printing of the book’s title above the opening of Book I.",
+  "Four notes are misnumbered or unmarked in print. On pages 150, 220, and 339 the note carries a number that differs from the mark in the text; it is given the number of the mark. On page 145 the second note has no mark in the text; one has been placed beside the first.",
+  "Greek is given as printed, often without accents, and with the printed breathings even where they are wrong.",
+  "The folding map is reduced, and most of its names cannot be read at this size; the page number beside it links to the scan. The copy scanned has a tear through the map’s title.",
+  "Quotation marks follow modern practice: in one quotation of several paragraphs (pages 528–530) a missing opening mark has been supplied.",
+  "Plain printer’s errors, mostly turned or dropped letters, are corrected and listed; other spellings are as printed.",
+  "An earlier owner of the copy underlined lines and wrote in the margins in pencil; these marks are not part of the text."
+ ],
+ "keep_hyphens": [
+  "p0376",
+  "p0474",
+  "p0511"
+ ]
+}

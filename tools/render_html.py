@@ -220,6 +220,7 @@ class Ctx:
         self.book, self.flavor, self.names = book, flavor, names
         self.targets = page_targets(book, names)
         self.seen_pg, self.seen_ref = set(), set()
+        self.in_notes = False
         src = book.get("source", {})
         self.items = compile_book.scan_items(src)
         self.extra = src.get("extra_leaves", {})
@@ -239,7 +240,9 @@ class Ctx:
     def pb(self, n, leaf):
         a = anchor(n)
         ident = ""
-        if a and a not in self.seen_pg:
+        # a note that runs on to a page the text also begins on leaves the anchor to the text, where `targets` points
+        # (a note carried over to the next chapter's first page: *History of British India* vol. I, 2026-12-23)
+        if a and a not in self.seen_pg and not (self.in_notes and n in self.targets):
             self.seen_pg.add(a)
             ident = f' id="pg-{a}"'
         if self.flavor == "epub":
@@ -355,6 +358,7 @@ class Ctx:
             if t != "image":
                 prev = "subtitle" if b.get("role") == "subtitle" else t
         if div["notes"]:
+            self.in_notes = True
             items = []
             for n in div["notes"]:
                 et = ' epub:type="footnote"' if self.flavor == "epub" else ""
@@ -363,6 +367,7 @@ class Ctx:
                 paras = "".join(f'<p>{back + " " if i == 0 else ""}{self.inline(t)}</p>' for i, t in enumerate(n["text"].split("\n")))
                 items.append(f'<aside class="note"{et} role="doc-footnote" id="{n["id"]}">{paras}</aside>')
             body.append('<section class="notes" aria-label="Notes"><hr/>' + "\n".join(items) + "</section>")
+            self.in_notes = False
         s = "\n".join(body)
         if tp:
             s = f'<div class="titlepage">\n{s}\n</div>'

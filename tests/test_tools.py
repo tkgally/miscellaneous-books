@@ -27,6 +27,21 @@ def texts(book):
     return [s for d in book["divisions"] for b in d["blocks"] for s in rh.strings(b)]
 
 
+class NoteOverChapterPage(unittest.TestCase):
+    """A note carried on to the next chapter's first page must not take that page's anchor: the links to the page
+    point at the chapter (*History of British India* vol. I, 2026-12-23). Invented text."""
+
+    def test_anchor_in_the_text(self):
+        book, _ = comp(["[[page 1]]\n\n# Chapter I.\n\nAlpha.[[fnref 1]] See p. <pref>2</pref>.\n\n[[fn 1]] A long note that",
+                     "[[page 2]]\n\n# Chapter II.\n\nBeta.\n\n[[fn cont]] runs on."])
+        for ext, flavor in ((".html", "web"), (".xhtml", "epub")):
+            names = rh.file_names(book, ext)
+            ctx = rh.Ctx(book, flavor, names)
+            pages = {names[d["id"]]: ctx.blocks(d) for d in rh.reading_divisions(book)}
+            holds = [f for f, s in pages.items() if 'id="pg-2"' in s]
+            self.assertEqual(holds, [ctx.targets["2"].split("#")[0]], flavor)
+
+
 class Quotes(unittest.TestCase):
     def test_curly(self):
         self.assertEqual(inline.smart_quotes('"Yes," he said, \'tis so; don\'t.'), "“Yes,” he said, ’tis so; don’t.")

@@ -1,0 +1,142 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (7)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0244: … issue conform-|ably to the Sha… (hyphen removed; check)
+            - hyphen join at p0363: …dinance of Yag-|yawalcya, one o… (hyphen removed; check)
+            - hyphen join at p0405: …himsies of mon-|keys in human s… (hyphen removed; check)
+            - hyphen join at p0441: …s clear and in-|controvertible.… (hyphen removed; check)
+            - hyphen join in a note at p0548: …rands appointe-|ments pour lire… (hyphen removed; check)
+            - hyphen join at p0561: …inning and end-|ing a lecture o… (hyphen removed; check)
+            - (and 77 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (3)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0311: closing ” with no opening “: 'Retaliation is another peculiarity which remarkably distingu'
+            - p0327: closing ” with no opening “: 'Among the rules for evidence at the lips of witnesses, some '
+            - p0497: closing ” with no opening “: 'The duration of the period of study is very indefinite. “The'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[ look (3)] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+            - p0086: after the notes: '# Chapter II.'
+            - p0145: after the notes: '# Chapter IV.'
+            - p0278: after the notes: '# Chapter IV.'
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (38)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0007, p0009, p0010, p0011, p0012, p0013…); à (p0024, p0025, p0044, p0240, p0364, p0398…)
+            - assures: assures (p0381, p0434); assurés (p0435)
+            - ceremonies: ceremonies (p0040, p0090, p0245, p0279, p0405, p0423…); cérémonies (p0464)
+            - compare: compare (p0026, p0215, p0217); comparé (p0523)
+            - consequent: consequent (p0318, p0404, p0461); conséquent (p0541)
+            - creatures: creatures (p0246, p0266, p0281, p0313, p0345, p0357…); créatures (p0452)
+            - des: des (p0024, p0025, p0037, p0112, p0160, p0212…); dès (p0532)
+            - desire: desire (p0047, p0066, p0077, p0107, p0130, p0133…); désire (p0541)
+            - deum: deum (p0426); deûm (p0426)
+            - devotion: devotion (p0276, p0393, p0395, p0415, p0419, p0420…); dévotion (p0468)
+            - education: education (p0109, p0279, p0331, p0332, p0582, p0587); éducation (p0240)
+            - erection: erection (p0199, p0201); érection (p0447)
+            - etres: etres (p0452); êtres (p0485)
+            - expose: expose (p0310, p0321, p0413, p0474, p0578); exposé (p0541)
+            - extreme: extreme (p0019, p0108, p0134, p0179, p0225, p0250…); extrême (p0532)
+            - gen: gen (p0272, p0275, p0396); gén (p0478)
+            - general: general (p0021, p0028, p0029, p0032, p0035, p0037…); général (p0239, p0360)
+            - interpretations: interpretations (p0274, p0422, p0435, p0437); interprétations (p0275)
+            - la: la (p0024, p0025, p0037, p0044, p0228, p0239…); là (p0023, p0447, p0453, p0469, p0523)
+            - madhava: madhava (p0423); mádhava (p0515)
+            - mahabharata: mahabharata (p0222); mahábhárata (p0264, p0267, p0515)
+            - medes: medes (p0239); mèdes (p0024, p0037)
+            - meme: mème (p0228); même (p0452, p0464, p0478, p0485, p0523)
+            - mudra: mudra (p0260); mudrá (p0260)
+            - oblige: oblige (p0155, p0346, p0373, p0522); obligé (p0523, p0542)
+            - ou: ou (p0025, p0240, p0398, p0451, p0453, p0469); où (p0024, p0447, p0452, p0468, p0485, p0541)
+            - porte: porte (p0212); porté (p0024, p0447, p0452)
+            - president: president (p0029, p0040, p0106, p0112, p0124, p0147…); président (p0024)
+            - purana: purana (p0052, p0213, p0216, p0217, p0222, p0231…); puráná (p0515)
+            - puranas: puranas (p0217, p0222, p0224, p0225, p0230, p0231…); puránas (p0015)
+            - ramayana: ramayana (p0222); rámáyana (p0515)
+            - rembha: rembha (p0389); rembhá (p0389)
+            - supreme: supreme (p0132, p0195, p0241, p0274, p0362, p0388…); suprème (p0398, p0435)
+            - veneration: veneration (p0240, p0241, p0247, p0250, p0446, p0469…); vénération (p0447)
+            - εις: εις (p0428); ἑις (p0396, p0428)
+            - εκαστος: ἑκαστος (p0381); ἔκαστος (p0238)
+            - η: η (p0022, p0229, p0238, p0381); ἠ (p0238); ἡ (p0238, p0428)
+            - ως: ως (p0238); ὡς (p0417)
+[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0484: “Th” in …calf, or goat.—See Hin. Th., i. 340.
+  The long not…
+[look (29)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0024: “secs” — “sees” is common (75)
+            - p0024: “objets” — “objects” is common (128; a letter dropped or transposed?)
+            - p0025: “avance” — “advance” is common (165; a letter dropped or transposed?)
+            - p0035: “siezed” — “seized” is common (169; a letter dropped or transposed?)
+            - p0039: “prope” — “proper” is common (294; a letter dropped or transposed?)
+            - p0050: “plated” — “planted” is common (65; a letter dropped or transposed?)
+            - p0126: “regula” — “regular” is common (119; a letter dropped or transposed?)
+            - p0141: “marines” — “mariners” is common (59; a letter dropped or transposed?)
+            - p0240: “mariage” — “marriage” is common (177; a letter dropped or transposed?)
+            - p0240: “classe” — “classes” is common (146; a letter dropped or transposed?)
+            - p0287: “confusio” — “confusion” is common (134; a letter dropped or transposed?)
+            - p0300: “familia” — “familiar” is common (174; a letter dropped or transposed?)
+            - p0315: “payer” — “prayer” is common (66; a letter dropped or transposed?)
+            - p0343: “relies” — “relics” is common (42)
+            - p0358: “principes” — “principles” is common (96; a letter dropped or transposed?)
+            - p0358: “annua” — “annual” is common (70; a letter dropped or transposed?)
+            - p0363: “metes” — “meets” is common (54; a letter dropped or transposed?)
+            - p0364: “propre” — “proper” is common (294; a letter dropped or transposed?)
+            - p0364: “effets” — “effects” is common (127; a letter dropped or transposed?)
+            - p0373: “tilling” — “filling” is common (45)
+            - p0447: “reste” — “rested” is common (58; a letter dropped or transposed?)
+            - p0447: “univers” — “universe” is common (64; a letter dropped or transposed?)
+            - p0447: “entier” — “entire” is common (108; a letter dropped or transposed?)
+            - p0453: “eut” — “cut” is common (320)
+            - p0464: “prononce” — “pronounce” is common (41; a letter dropped or transposed?)
+            - p0469: “assis” — “assist” is common (78; a letter dropped or transposed?)
+            - p0513: “patet” — “patent” is common (82; a letter dropped or transposed?)
+            - p0519: “agere” — “agree” is common (131; a letter dropped or transposed?)
+            - p0563: “ember” — “member” is common (108; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (4)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …James Mill (1773–1836), a Scottish writer on political economy and philosophy, publishe…
+            - book.json summary: …race Hayman Wilson (1786–1860), who had served in Bengal and was professor of San…
+            - book.json notes_on_text: …Plain printer’s errors, mostly turned or dropped letters, are…
+            - book.json notes_on_text: …stly turned or dropped letters, are corrected and listed; other spelli…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (2)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0238: “another another” in …rding one accommodation, another another, and a…
+            - p0464: “vous vous” in …liera votre homicide, si vous vous baignez d…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (6)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0016: “trustworthy” (the book also has it hyphenated, 1×)
+            - p0259: “lawgiver” (the book also has it hyphenated, 1×)
+            - p0284: “nonperformance” (the book also has it hyphenated, 1×)
+            - p0325: “lawgivers” (the book also has it hyphenated, 1×)
+            - p0393: “thunderbolts” (the book also has it hyphenated, 1×)
+            - p0562: “potherbs” (the book also has it hyphenated, 2×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: history-of-british-india-mill-1 v1 — 0 to fix, 0 waived; to look at: hyphen-joins 7, quote-balance 3, note-tail 3, accents 38, misprints 1, rare-forms 29, serial-commas 4, doubled-words 2, closed-compounds 6 — tools@f92eec9 2026-12-23
