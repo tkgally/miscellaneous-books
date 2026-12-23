@@ -1,0 +1,5 @@
+{"spot": 1, "printed": "C", "reading": "", "sure": "medium"}
+{"spot": 2, "printed": "B", "reading": "", "sure": "high"}
+{"spot": 3, "printed": "C", "reading": "", "sure": "high"}
+{"spot": 4, "printed": "C", "reading": "", "sure": "high"}
+{"spot": 5, "printed": "C", "reading": "", "sure": "high"}
