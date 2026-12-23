@@ -1,0 +1,64 @@
+{
+ "p0029": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "ELLESMERE. | <sc>Vice-Presidents.</sc> |",
+   "replace": "ELLESMERE. | |",
+   "draft": "LLESMERE. | <sc>Vice-Presidents.</sc> |",
+   "verified": "LLESMERE. | |",
+   "context": ".</sc> | <sc>Vice-Presidents.</sc> | ⏎ | <sc>The</sc> EARL OF ELLESMERE. | <sc>Vice-Presidents.</sc> | ⏎  ⏎ <sc>Rear-Admiral Sir</sc> FRANCIS BEAUFORT, K.C.B. ⏎  ⏎ CHARLE"
+  }
+ ],
+ "p0091": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "neverthe­less",
+   "replace": "nevertheless",
+   "draft": "neverthe­less",
+   "verified": "nevertheless",
+   "context": "ee lost our consort,[[fnref 2]] whereof we were very sorry: neverthe­less,[[fnref 3]] with hope that in <i>Iapon</i> we should meet t"
+  }
+ ],
+ "p0203": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>Kœmpfer. Charlevoix.",
+   "replace": "<i>Kæmpfer. Charlevoix.",
+   "draft": "<i>Kœmpfer. Charl",
+   "verified": "<i>Kæmpfer. Charl",
+   "context": "[[page 119]] ⏎  ⏎ [[cont]]correct judgment. [<i>Kœmpfer. Charlevoix. Titsingh. “Manners and Customs, etc.” Montanus. Ogilby. E. "
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "pencils.” [<i>Kœmpfer.",
+   "replace": "pencils.” [<i>Kæmpfer.",
+   "draft": "cils.” [<i>Kœmpfer.",
+   "verified": "cils.” [<i>Kæmpfer.",
+   "context": "e hair and wool being much coveted for writing and painting pencils.” [<i>Kœmpfer.</i>] There are also <i>hares</i> and <i>rabbits. Rats</i> a"
+  },
+  {
+   "n": 3,
+   "kind": "words",
+   "find": "women.” [<i>Kœmpfer.",
+   "replace": "women.” [<i>Kæmpfer.",
+   "draft": "omen.” [<i>Kœmpfer.",
+   "verified": "omen.” [<i>Kæmpfer.",
+   "context": " love mightily to be carried about and caressed, chiefly by women.” [<i>Kœmpfer.</i>] <i>Dogs</i> abound. The <i>horses</i> are small, but o"
+  }
+ ],
+ "p0223": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "</sc......signifie",
+   "replace": "</sc>......signifie",
+   "draft": "</sc......signif",
+   "verified": "</sc>......signif",
+   "context": "he Japonese Empire. The origin of this ⏎  ⏎ [[fn 1]] “<sc>Daï-ri</sc......signifie <i>le grand intérieur</i>, c’est à dire, le palais impérial"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{"page": "p0029", "n": 1, "who": "verified", "draft": "LLESMERE. | <sc>Vice-Presidents.</sc> |", "verified": "LLESMERE. | |", "judge": {"n": 1, "is": "B", "print": "LLESMERE. | |", "sure": "high"}}
+{"page": "p0091", "n": 1, "who": "verified", "draft": "neverthe­less", "verified": "nevertheless", "judge": {"n": 1, "is": "B", "print": "nevertheless", "sure": "high"}}
+{"page": "p0203", "n": 1, "who": "verified", "draft": "<i>Kœmpfer. Charl", "verified": "<i>Kæmpfer. Charl", "judge": {"n": 1, "is": "A", "print": "<i>Kæmpfer. Charl", "sure": "low"}}
+{"page": "p0203", "n": 2, "who": "verified", "draft": "cils.” [<i>Kœmpfer.", "verified": "cils.” [<i>Kæmpfer.", "judge": {"n": 2, "is": "A", "print": "cils.” [<i>Kæmpfer.", "sure": "low"}}
+{"page": "p0203", "n": 3, "who": "verified", "draft": "omen.” [<i>Kœmpfer.", "verified": "omen.” [<i>Kæmpfer.", "judge": {"n": 3, "is": "A", "print": "omen.” [<i>Kæmpfer.", "sure": "low"}}
+{"page": "p0223", "n": 1, "who": "verified", "draft": "</sc......signif", "verified": "</sc>......signif", "judge": {"n": 1, "is": "A", "print": "</sc>......signif", "sure": "high"}}

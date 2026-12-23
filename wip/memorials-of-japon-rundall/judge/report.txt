@@ -1,0 +1,4 @@
+judge reader: 6 spots on 4 pages: {'verified': 6}; cost $0.16
+p0203 #1 [verified, sure: low] draft '<i>Kœmpfer. Charl' | verified '<i>Kæmpfer. Charl' | judge reads '<i>Kæmpfer. Charl'
+p0203 #2 [verified, sure: low] draft 'cils.” [<i>Kœmpfer.' | verified 'cils.” [<i>Kæmpfer.' | judge reads 'cils.” [<i>Kæmpfer.'
+p0203 #3 [verified, sure: low] draft 'omen.” [<i>Kœmpfer.' | verified 'omen.” [<i>Kæmpfer.' | judge reads 'omen.” [<i>Kæmpfer.'

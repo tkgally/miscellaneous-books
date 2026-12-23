@@ -1,0 +1,153 @@
+{
+ "id": "memorials-of-japon-rundall",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "Memorials of the Empire of Japon in the XVI and XVII Centuries",
+ "short_title": "Memorials of the Empire of Japon",
+ "authors": [
+  {
+   "name": "Thomas Rundall",
+   "sort": "Rundall, Thomas",
+   "role": "editor"
+  }
+ ],
+ "place": "London",
+ "publisher": "Printed for the Hakluyt Society",
+ "year": 1850,
+ "edition_statement": "First edition",
+ "source": {
+  "ia_identifier": "memorialsofempir00rundrich",
+  "contributor": "University of California Libraries"
+ },
+ "subjects": [
+  "History",
+  "Japan",
+  "Letters",
+  "Trade"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0024-1",
+ "toc": {
+  "subtitles": "all"
+ },
+ "divisions": [
+  {
+   "at": "p0021",
+   "kind": "front"
+  },
+  {
+   "at": "p0027",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0029",
+   "kind": "front"
+  },
+  {
+   "at": "p0031",
+   "kind": "front"
+  },
+  {
+   "at": "p0032",
+   "kind": "dedication",
+   "title": "Mottoes",
+   "reading": true
+  },
+  {
+   "at": "p0033",
+   "kind": "preface"
+  },
+  {
+   "at": "p0069",
+   "kind": "part"
+  },
+  {
+   "at": "p0071",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0083",
+   "kind": "part"
+  },
+  {
+   "at": "p0085",
+   "kind": "chapter",
+   "toc_title": "Introduction"
+  },
+  {
+   "at": "p0173",
+   "kind": "part"
+  },
+  {
+   "at": "p0255",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0271",
+   "kind": "errata"
+  }
+ ],
+ "summary": [
+  "Documents on Japan and the first English trade there, collected by Thomas Rundall for the Hakluyt Society. It opens with a description of the country from a manuscript of the late sixteenth century, followed by the letters of William Adams, the English pilot who reached Japan in 1600 and lived there until his death, written from 1611 to 1617; with them are part of Captain John Saris’s account of his arrival in 1613 and the trading privileges granted to the English.",
+  "The editor’s notes, which make up much of the volume, gather what European writers had reported about Japan. An appendix summarizes the narrative of Rodrigo de Vivero, a Spanish governor of the Philippines who was wrecked on its coast. The old documents keep their original spelling."
+ ],
+ "ornaments": [
+  "p0172-1"
+ ],
+ "omitted_from_reading": "The series half title, the list of the Society’s Council, the half titles, and the directions to the binder and the errata are in the JSON only. The Society’s report and list of members for 1849, bound in front of the copy scanned, are not part of the book and are not transcribed.",
+ "notes_on_text": [
+  "The old documents keep their spelling, including u for v and i for j.",
+  "The notes printed in the margins, many of them taken from the manuscript of the description, are in the JSON only. Where a footnote’s number is printed in a margin note, the reference has been placed at the end of the sentence beside it.",
+  "The two corrections of the printed errata list, both on page 177, have been made.",
+  "The book’s map and its facsimiles of signatures and documents are shown at the width of the page, where the names on the map and much of the handwriting cannot be read; each links to the scan. The foot of the facsimile of the privileges of 1613 is cut off in the scan; its closing words are printed in Note Y."
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0025",
+   "why": "first shot of the title page; p0027 is used"
+  },
+  {
+   "check": "leaves",
+   "match": "p0026",
+   "why": "the map folded back over the page"
+  },
+  {
+   "check": "leaves",
+   "match": "p0141",
+   "why": "repeat shot of p0143"
+  },
+  {
+   "check": "leaves",
+   "match": "p0142",
+   "why": "the folding facsimile shown folded"
+  },
+  {
+   "check": "leaves",
+   "match": "p0160",
+   "why": "blurred repeat shot"
+  },
+  {
+   "check": "leaves",
+   "match": "p0161",
+   "why": "blurred repeat shot"
+  },
+  {
+   "check": "leaves",
+   "match": "p0165",
+   "why": "repeat shot of p0167"
+  },
+  {
+   "check": "leaves",
+   "match": "p0166",
+   "why": "the folding facsimile shown folded"
+  }
+ ]
+}

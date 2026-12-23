@@ -1,0 +1,21 @@
+[[page ?]]
+
+# Directions for the Binder.
+
+The Map, to face Title-page
+
+The Autograph of Captain John Saris <pref>46</pref>
+
+The Autograph of William Adams <pref>57</pref>
+
+The Original Privileges granted <sc>a.d.</sc> 1613 <pref>67</pref>
+
+The Autograph of Richard Cock, etc. <pref>75</pref>
+
+The Modified Privileges granted <sc>a.d.</sc> 1616 <pref>83</pref>
+
+# Errata.
+
+Page <pref>177</pref>, line 4 from top of page, between <i>after</i> and <i>arrival,</i> insert <i>the.</i>
+
+—— line 6 from top of page, between <i>invite</i> and <i>Governor,</i> insert <i>the.</i>
