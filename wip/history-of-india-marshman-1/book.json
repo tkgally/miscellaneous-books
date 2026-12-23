@@ -37,5 +37,34 @@
    "date": "2026-12-23",
    "note": "First publication."
   }
- ]
+ ],
+ "summary": [
+  "John Clark Marshman (1794–1877) went to Bengal as a child with his father, a Baptist missionary at Serampore, and spent many years there as a newspaper editor and publisher. He wrote this history at the request of the University of Calcutta, for students competing for its honours.",
+  "Volume I begins with early Hindu history, follows the Muslim dynasties and the Mogul emperors, and then turns to the English and French in India, ending in 1786 after the administration of Warren Hastings. An appendix concerns Sir Thomas Rumbold’s government of Madras. Indian names are spelled in the author’s own way, such as “Muhabharut” and “Vedus.”"
+ ],
+ "omitted_from_reading": "The half title, the printer’s imprint, and the printed contents are in the JSON only. The side-notes in the margins, which name the topic of the text beside them, are also in the JSON only.",
+ "notes_on_text": [],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  },
+  {
+   "at": "p0469",
+   "kind": "appendix"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ }
 }
