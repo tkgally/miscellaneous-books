@@ -1,0 +1,11 @@
+[[page ?]]
+
+[[image: oval portrait of Mrs. Hastings in a large cap and ruffled dress]]
+[[caption]] Mrs. Hastings.
+[[caption]] From a Painting by Ozias Humphrey.
+[[caption]] <i>See p.</i> <pref>321</pref>.
+
+[[image: oval portrait of Warren Hastings in a dark coat and white neckcloth]]
+[[caption]] Warren Hastings.
+[[caption]] From a Painting by Abbott.
+[[caption]] <i>See p.</i> <pref>321</pref>.
