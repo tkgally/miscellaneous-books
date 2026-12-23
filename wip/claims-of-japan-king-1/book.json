@@ -5,11 +5,115 @@
  "title": "The Claims of Japan and Malaysia upon Christendom",
  "subtitle": "Exhibited in Notes of Voyages Made in 1837, from Canton, in the Ship Morrison and Brig Himmaleh, under Direction of the Owners",
  "short_title": "The Claims of Japan and Malaysia, Vol. I",
- "authors": [{"name": "C. W. King", "sort": "King, C. W."}],
+ "authors": [
+  {
+   "name": "C. W. King",
+   "sort": "King, C. W."
+  }
+ ],
  "place": "New York",
  "publisher": "E. French",
  "year": 1839,
  "edition_statement": "First edition. Volume I of two: Notes of the Voyage of the Morrison from Canton to Japan",
- "series": {"id": "claims-of-japan-king", "volume": 1, "volumes": 2},
- "source": {"ia_identifier": "pts_claimsofjapanmal_3720_0703_v1", "contributor": "Princeton Theological Seminary Library"}
+ "series": {
+  "id": "claims-of-japan-king",
+  "volume": 1,
+  "volumes": 2
+ },
+ "source": {
+  "ia_identifier": "pts_claimsofjapanmal_3720_0703_v1",
+  "contributor": "Princeton Theological Seminary Library"
+ },
+ "subjects": [
+  "Travel",
+  "Japan",
+  "History"
+ ],
+ "divisions": [
+  {
+   "at": "p0012",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0014",
+   "kind": "front"
+  },
+  {
+   "at": "p0018",
+   "kind": "preface"
+  },
+  {
+   "at": "p0032",
+   "kind": "contents"
+  },
+  {
+   "at": "p0046",
+   "kind": "introduction"
+  }
+ ],
+ "frontispiece": [
+  "p0035-1",
+  "p0036-1"
+ ],
+ "omitted_from_reading": "The half-titles and the printed contents are in the JSON only.",
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "summary": [
+  "C. W. King, an American merchant at Canton, tells of the voyage he made in 1837 in the ship Morrison to return seven shipwrecked Japanese to their country and, if he could, to open intercourse with it. The ship was fired on in the Bay of Yedo and again at Kagoshima, and came back to Macao with the castaways still aboard.",
+  "This first of two volumes opens with a long introduction on the dealings of the Portuguese and Spaniards, the Dutch, the British, and the Russians with Japan. Then come the call at Napa in Loochoo, the two attempts in Japan, King’s conclusions, and nautical notes and tables. It has a chart of the voyage and a map of Japan and the neighbouring coasts."
+ ],
+ "notes_on_text": [
+  "The chart of the voyage, one folding sheet in two panels, is given as two pictures; the right panel has a black blot from the microfilm over the name Ootomi. The map of Japan, a large folding sheet, is shown at the width of the page, where its smaller names cannot be read; a strip at its left edge is outside the frame of the microfilm.",
+  "Printed pages 217 and 218 are misnumbered 215 and 216 in the book.",
+  "The contents add to the printed list the Preface and the four parts of the Introduction."
+ ],
+ "toc_entries": [
+  {
+   "at": "p0046",
+   "starts": "1. Portuguese",
+   "title": "1. Portuguese and Spanish Intercourse",
+   "editor": false
+  },
+  {
+   "at": "p0081",
+   "starts": "2. Dutch",
+   "title": "2. Dutch Intercourse",
+   "editor": false
+  },
+  {
+   "at": "p0102",
+   "starts": "3. British",
+   "title": "3. British Intercourse",
+   "editor": false
+  },
+  {
+   "at": "p0112",
+   "starts": "4. Russian",
+   "title": "4. Russian Intercourse",
+   "editor": false
+  }
+ ],
+ "waivers": [
+  {
+   "check": "spacing",
+   "match": "p0248",
+   "why": "ditto marks in the sideways tables, printed as “ and followed by a space"
+  },
+  {
+   "check": "spacing",
+   "match": "p0249",
+   "why": "ditto marks in the sideways tables, printed as “ and followed by a space"
+  },
+  {
+   "check": "spacing",
+   "match": "p0250",
+   "why": "ditto marks in the sideways tables, printed as “ and followed by a space"
+  }
+ ]
 }

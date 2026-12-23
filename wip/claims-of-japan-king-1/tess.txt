@@ -1,0 +1,75 @@
+# tess_compare: 238 pages; 43 word items; 28 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0018: pitch 42 against the book's 50 (0.84): small type typed as body text?
+p0019: pitch 43 against the book's 50 (0.86): small type typed as body text?
+p0020: pitch 43 against the book's 50 (0.86): small type typed as body text?
+p0021: pitch 43 against the book's 50 (0.86): small type typed as body text?
+p0022: pitch 42 against the book's 50 (0.84): small type typed as body text?
+p0023: pitch 42 against the book's 50 (0.84): small type typed as body text?
+p0024: pitch 42 against the book's 50 (0.84): small type typed as body text?
+p0025: pitch 43 against the book's 50 (0.86): small type typed as body text?
+p0026: pitch 43 against the book's 50 (0.86): small type typed as body text?
+p0027: pitch 43 against the book's 50 (0.86): small type typed as body text?
+p0028: pitch 43 against the book's 50 (0.86): small type typed as body text?
+p0029: pitch 43 against the book's 50 (0.86): small type typed as body text?
+p0030: pitch 43 against the book's 50 (0.86): small type typed as body text?
+p0031: pitch 42 against the book's 50 (0.84): small type typed as body text?
+p0032: pitch 43 against the book's 50 (0.86): small type typed as body text?
+p0080: pitch 35 against the book's 50 (0.70): small type typed as body text?
+p0153: pitch 34 against the book's 50 (0.68): small type typed as body text?
+p0156: pitch 34 against the book's 50 (0.68): small type typed as body text?
+p0161: pitch 34 against the book's 50 (0.68): small type typed as body text?
+p0162: pitch 33 against the book's 50 (0.66): small type typed as body text?
+p0163: pitch 33 against the book's 50 (0.66): small type typed as body text?
+p0164: pitch 35 against the book's 50 (0.70): small type typed as body text?
+p0184: pitch 34 against the book's 50 (0.68): small type typed as body text?
+p0185: pitch 34 against the book's 50 (0.68): small type typed as body text?
+p0188: pitch 34 against the book's 50 (0.68): small type typed as body text?
+p0213: pitch 34 against the book's 50 (0.68): small type typed as body text?
+p0214: pitch 34 against the book's 50 (0.68): small type typed as body text?
+p0242: pitch 34 against the book's 50 (0.68): small type typed as body text?
+## Words
+p0018: print?   file “Returning”, tesseract “Returnine”
+p0024: print?   file “Gutzlaff”, tesseract “Gutzlaif”
+p0028: print?   file “centuries”, tesseract “eenturies”
+p0046: print?   file “The”, tesseract “Tue”
+p0046: print?   file “His”, tesseract “fis”
+p0056: print?   file “Kubo”, tesseract “Kuho”
+p0059: print?   file “Islands”, tesseract “Islunds”
+p0068: print?   file “governor”, tesseract “governar”
+p0068: print?   file “sad”, tesseract “asad”
+p0074: print?   file “which”, tesseract “whieh”
+p0083: print?   file “East”, tesseract “Kast”
+p0092: print?   file “make”, tesseract “tomake”
+p0103: print?   file “Loochoo”, tesseract “Loochov,”
+p0114: print?   file “establish”, tesseract “estabiish”
+p0119: print?   file “reports”, tesseract “teports”
+p0123: print?   file “morning”, tesseract “morming”
+p0130: print?   file “who”, tesseract “whu”
+p0147: print?   file “tobacco”, tesseract “tobac-”
+p0157: print?   file “new”, tesseract “mew”
+p0161: print?   file “above”, tesseract “aboye”
+p0163: print?   file “never”, tesseract “neyer”
+p0171: print?   file “Gutzlaff”, tesseract “Guitzlaff,”
+p0173: print?   file “patiently”, tesseract “patientiy”
+p0178: print?   file “before”, tesseract “hefore,”
+p0182: print?   file “The”, tesseract “Tue”
+p0184: print?   file “carry”, tesseract “earry”
+p0185: print?   file “Prince”, tesseract “Prinze”
+p0186: print?   file “which”, tesseract “wuich”
+p0188: print?   file “them”, tesseract “thera”
+p0195: print?   file “feeling”, tesseract “fecling.”
+p0201: print?   file “land”, tesseract “Jand”
+p0210: print?   file “left”, tesseract “Jeft”
+p0212: print?   file “been”, tesseract “heen”
+p0228: print?   file “Loochoo”, tesseract “Lonchoo,”
+p0229: print?   file “ancient”, tesseract “aricient”
+p0230: print?   file “American”, tesseract “Ameriean”
+p0231: print?   file “time”, tesseract “tme”
+p0240: print?   file “heavenly”, tesseract “heayenly”
+p0244: print?   file “shall”, tesseract “shail”
+p0245: print?   file “East”, tesseract “Kast.”
+p0259: print?   file “harbor”, tesseract “harhor”
+p0261: print?   file “the”, tesseract “fhe”
+p0262: print?   file “twenty”, tesseract “twen-”

@@ -1,0 +1,46 @@
+{
+ "p0103": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Loochou",
+   "replace": "Loochoo",
+   "draft": "Loochou",
+   "verified": "Loochoo",
+   "context": "m England, and employing native junks in traffic with Siam, Loochou, &c. From 1614 to 1620, ⏎ "
+  }
+ ],
+ "p0154": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[fn cont]] This harbor",
+   "replace": "[[fn para]] This harbor",
+   "draft": "[[fn cont]] This harb",
+   "verified": "[[fn para]] This harb",
+   "context": "It is not improbable that this island has already suffered ⏎  ⏎ [[fn cont]] This harbor is said, moreover, to be quite a “Lintin” for the Chinese; "
+  }
+ ],
+ "p0249": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "} E. 26 S.",
+   "replace": "{ E. 26 S.",
+   "draft": "} E. 26 S.",
+   "verified": "{ E. 26 S.",
+   "context": "fresh fine. | ⏎ | “ 2nd | 31 46 | 135 25 | 80½ | 80 | 29 46 | } E. 26 S. S. 64° E. 39′ | Moderate W N W, North fine. | ⏎ | “ 3rd | 31 "
+  }
+ ],
+ "p0258": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "those of the chart; but",
+   "replace": "those of the chart, but",
+   "draft": "of the chart; but",
+   "verified": "of the chart, but",
+   "context": "view could be taken. Their bearings did not correspond with those of the chart; but only a sketch of these are given, for the purpose of callin"
+  }
+ ]
+}
