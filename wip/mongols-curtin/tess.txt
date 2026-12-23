@@ -1,0 +1,108 @@
+# tess_compare: 451 pages; 80 word items; 24 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0027: pitch 26 against the book's 38 (0.68): small type typed as body text?
+p0028: pitch 26 against the book's 38 (0.68): small type typed as body text?
+p0029: pitch 26 against the book's 38 (0.68): small type typed as body text?
+p0030: pitch 26 against the book's 38 (0.68): small type typed as body text?
+p0031: pitch 26 against the book's 38 (0.68): small type typed as body text?
+p0032: pitch 26 against the book's 38 (0.68): small type typed as body text?
+p0033: pitch 26 against the book's 38 (0.68): small type typed as body text?
+p0034: pitch 26 against the book's 38 (0.68): small type typed as body text?
+p0035: pitch 26 against the book's 38 (0.68): small type typed as body text?
+p0036: pitch 26 against the book's 38 (0.68): small type typed as body text?
+p0451: pitch 23 against the book's 38 (0.61): small type typed as body text?
+p0452: pitch 24 against the book's 38 (0.63): small type typed as body text?
+p0453: pitch 24 against the book's 38 (0.63): small type typed as body text?
+p0454: pitch 24 against the book's 38 (0.63): small type typed as body text?
+p0455: pitch 24 against the book's 38 (0.63): small type typed as body text?
+p0456: pitch 24 against the book's 38 (0.63): small type typed as body text?
+p0457: pitch 24 against the book's 38 (0.63): small type typed as body text?
+p0458: pitch 24 against the book's 38 (0.63): small type typed as body text?
+p0459: pitch 24 against the book's 38 (0.63): small type typed as body text?
+p0460: pitch 23 against the book's 38 (0.61): small type typed as body text?
+p0461: pitch 25 against the book's 38 (0.66): small type typed as body text?
+p0462: pitch 24 against the book's 38 (0.63): small type typed as body text?
+p0463: pitch 24 against the book's 38 (0.63): small type typed as body text?
+p0464: pitch 24 against the book's 38 (0.63): small type typed as body text?
+## Words
+p0016: print?   file “after”, tesseract “ajter”
+p0016: print?   file “farther”, tesseract “jarther”
+p0019: print?   file “The”, tesseract “Tue”
+p0025: print?   file “Hill”, tesseract “Hitz,”
+p0035: print?   file “tablet”, tesseract “tablct”
+p0039: print?   file “FROM”, tesseract “[ROM”
+p0053: print?   file “rode”, tesseract “trode”
+p0056: print?   file “Temudjin”, tesseract “Temudijin,”
+p0062: print?   file “Boörchu”, tesseract “Bodrchu,”
+p0062: print?   file “Boörchu”, tesseract “Bodrchu.”
+p0062: print?   file “Boörchu”, tesseract “Boérchu,“”
+p0062: print?   file “Boörchu”, tesseract “Boérchu”
+p0062: print?   file “Boörchu”, tesseract “Bodrchu.”
+p0062: print?   file “Boörchu”, tesseract “Boérchu”
+p0062: print?   file “Boörchu”, tesseract “Bodrchu”
+p0063: print?   file “Boörchu”, tesseract “Boérchu,”
+p0063: print?   file “Boörchu”, tesseract “Boérchu”
+p0065: print?   file “Boörchu”, tesseract “Boérchu,”
+p0069: print?   file “Boörchu”, tesseract “Bodérchu,”
+p0070: print?   file “Boörchu”, tesseract “Boérchu”
+p0105: print?   file “Boörchu”, tesseract “Boérchu,”
+p0107: print?   file “Boörchu”, tesseract “Boérchu,”
+p0107: print?   file “Boörchu”, tesseract “Bodrchu”
+p0110: print?   file “Boörchu”, tesseract “Bodrchu”
+p0110: print?   file “rule”, tesseract “tule”
+p0115: print?   file “ruled”, tesseract “tuled”
+p0130: print?   file “Boörchu”, tesseract “Bodrchu,”
+p0130: print?   file “Boörchu”, tesseract “‘Boérchu”
+p0130: print?   file “Boörchu”, tesseract “Bodrchu”
+p0135: print?   file “Irak”, tesseract “Trak”
+p0136: print?   file “Shah”, tesseract “Shak”
+p0138: print?   file “visible”, tesseract “visibles”
+p0150: print?   file “relieve”, tesseract “rélieve”
+p0151: print?   file “WHILE”, tesseract “HILE”
+p0153: print?   file “rushed”, tesseract “tushed”
+p0157: print?   file “rule”, tesseract “tule;”
+p0169: print?   file “JINGHIS”, tesseract “INGHIS”
+p0178: print?   file “Boörchu”, tesseract “Bodrchu”
+p0183: print?   file “parts”, tesseract “paris”
+p0183: print?   file “ruined”, tesseract “tuined,”’”
+p0186: print?   file “Irak”, tesseract “Trak”
+p0199: print?   file “strong”, tesseract “astrong”
+p0200: print?   file “ruin”, tesseract “tuin”
+p0201: print?   file “Rūm”, tesseract “Riim”
+p0201: print?   file “Rūm”, tesseract “Riim”
+p0201: print?   file “Irak”, tesseract “Trak”
+p0203: print?   file “public”, tesseract “publie”
+p0210: print?   file “Rūm”, tesseract “Riim”
+p0241: print?   file “the”, tesseract “tke”
+p0258: print?   file “had”, tesseract “chad”
+p0275: print?   file “ruler”, tesseract “tuler”
+p0285: print?   file “HULAGU”, tesseract “ULAGU”
+p0287: print?   file “Hulagu”, tesseract “Huiagu”
+p0298: print?   file “Kalif”, tesseract “Kaif.”
+p0302: print?   file “among”, tesseract “aimong”
+p0304: print?   file “went”, tesseract “svent”
+p0305: print?   file “HULAGU”, tesseract “ULAGU”
+p0312: print?   file “Irak”, tesseract “Trak”
+p0323: print?   file “refuge”, tesseract “tefuge”
+p0325: print?   file “Irak”, tesseract “Trak.”
+p0325: print?   file “Rūm”, tesseract “Riim”
+p0327: print?   file “Irak”, tesseract “Trak”
+p0339: print?   file “long”, tesseract “Jong”
+p0368: print?   file “Barely”, tesseract “Barel”
+p0370: print?   file “Mongols”, tesseract “Monguls.”
+p0390: print?   file “these”, tesseract “thesc”
+p0406: print?   file “Boörchu”, tesseract “Boérchu,”
+p0418: print?   file “promptly”, tesseract “prompily”
+p0425: print?   file “place”, tesseract “piace”
+p0425: print?   file “had”, tesseract “hed”
+p0426: print?   file “stroke”, tesseract “siroke,”
+p0431: print?   file “enraged”, tesseract “epraged”
+p0434: print?   file “Boörchu”, tesseract “Boérchu,”
+p0436: print?   file “day”, tesseract “tlay”
+p0447: print?   file “rule”, tesseract “tule”
+p0452: print?   file “joins”, tesseract “jos”
+p0452: print?   file “etc”, tesseract “ete.”
+p0459: print?   file “hangs”, tesseract “angs”
+p0462: print?   file “Jamuka”, tesseract “Jamuke;”
+p0464: print?   file “Boörchu”, tesseract “Boérchu;”
