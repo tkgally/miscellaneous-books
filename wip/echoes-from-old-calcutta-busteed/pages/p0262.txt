@@ -1,8 +1,6 @@
 [[page 204]]
 
-<blockquote>
-
-| Double-Fee Ferret | By C——r Avis from the Marshalsea. (Counsellor Davis.) |
+[[cont]]| Double-Fee Ferret | By C——r Avis from the Marshalsea. (Counsellor Davis.) |
 | Idle Charley, the Bankrupt Merchant | (Mr. C. Croftes.) |
 | Cato, also the True-born Englishman[[fnref *]] | By Mr. Hicky. |
 | Mammon | By a German Missionary. (Rev. J. Z. Kiernander.) |
@@ -15,8 +13,6 @@
 [[center]] <sc>A Dance of Demons of Revenge by the Calcutta Lawyers and their Banyans.</sc>
 
 [[center]] <i>The Dance to conclude with the song of</i>
-
-</blockquote>
 
 <verse>
 “From mortal sighs we draw the groan,
