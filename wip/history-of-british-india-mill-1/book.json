@@ -1,0 +1,55 @@
+{
+ "id": "history-of-british-india-mill-1",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "The History of British India",
+ "subtitle": "Fourth edition, with notes and continuation by Horace Hayman Wilson. Volume I",
+ "short_title": "The History of British India, vol. I",
+ "authors": [
+  {
+   "name": "James Mill",
+   "sort": "Mill, James",
+   "born": 1773,
+   "died": 1836
+  },
+  {
+   "name": "Horace Hayman Wilson",
+   "sort": "Wilson, Horace Hayman",
+   "born": 1786,
+   "died": 1860,
+   "role": "editor"
+  }
+ ],
+ "place": "London",
+ "publisher": "James Madden and Co.; L. A. Lewis",
+ "year": 1840,
+ "edition_statement": "Fourth edition, with notes and continuation by H. H. Wilson. Volume I",
+ "series": {
+  "id": "history-of-british-india-mill",
+  "volume": 1,
+  "volumes": 9
+ },
+ "source": {
+  "ia_identifier": "historyofbritish01mill",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   601,
+   602,
+   603,
+   604,
+   605
+  ]
+ },
+ "subjects": [
+  "History",
+  "India"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ]
+}
