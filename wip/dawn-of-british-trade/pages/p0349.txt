@@ -20,7 +20,7 @@ Taylor, John, adventurer, £200, p. <pref>77</pref>: nominated factor, <pref>77<
 
 Tayte, <i>see Tait.</i>
 
-Terrell, Fraunces, adventurer, £200, p. <pref>2</pref>
+Terrell, Fraunces, adventurer, £200, p. <pref>2</pref>.
 
 Thames, River, the return of the ships from the North West, <pref>229</pref>; the return of the “Assention,” <pref>244</pref>, <i>see also Gravesend, Woolwich, Deptford, &c.</i>
 
