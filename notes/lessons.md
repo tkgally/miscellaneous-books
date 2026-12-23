@@ -378,6 +378,7 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
 - The renderers tag Han and kana runs with `lang` (zh, or ja with kana); the site and EPUB show them with the readers' system fonts (checked in Chromium, 2026-11-22).
 
 ## Trigger: Google scan (`…goog` identifiers)
+- White patches over part of a text block (*History of the Mongols* I, 2026-12-23: three leaves; the scan check, told to look for masked corners, saw none). After the draft, look at every 〓 page whole; then search the leaves for runs of lines that stop short (a row-profile script found the two large ones). The missing text comes from another scan (`source.extra_leaves`).
 - A handwritten owner's inscription (a couplet on the half-title versos of both volumes of *East by West*, 2026-11-28) was typed by the draft as printed verse and passed the corrections pass; the scan check had called it an inscription. Look at any text on a front-matter verso at full size: handwriting is left out (`[[blank]]`) and named in the log.
 
 - Bitonal: halftones and many engravings come out blank. Good for supplying a missing leaf's text, not its picture

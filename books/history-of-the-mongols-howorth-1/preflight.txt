@@ -1,0 +1,198 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (2)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0262: …ceremonies pre-|[[corr cribed|s… (hyphen removed; check)
+            - (and 10 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (1)] folios: printed page numbers that break the sequence
+            - p0040: page 2 after page 4 (p0012)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (3)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0067: closing ” with no opening “: '“To the east of the Kiu lun lake were the I sai mu, and furt'
+            - p0389: closing ” with no opening “: 'This narrative is very interesting. Its details are probably'
+            - p0555: closing ” with no opening “: 'Some time after, Thibet was disturbed by a raid made there b'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[look (42)] contents: entries of the printed contents with no matching heading
+            - p0009: 'Preface. V—XIV'
+            - p0009: 'Introduction. XV—XXVIII'
+            - p0009: 'Hia, or Tangut. 4'
+            - p0009: 'Kara Khitai. 5'
+            - p0009: 'Khuarezm. 7'
+            - p0009: 'Azerbaidjan. 8'
+            - p0009: 'Luristan. 9'
+            - p0009: 'Baghdad. 10'
+            - p0009: 'The Crusaders. 13'
+            - p0009: 'Little Armenia. 13'
+            - p0009: 'Trebizond. 14'
+            - p0009: 'Georgia. 14'
+            - p0009: 'The Ismailites. 15'
+            - p0009: 'The Kipchaks. 16'
+            - p0009: 'The Kankalis. 18'
+            - p0009: 'The Karluks. 19'
+            - p0009: 'Almaligh. 19'
+            - p0009: 'The Uighurs. 21'
+            - p0010: 'The Merkits. 22'
+            - p0010: 'The Kirghises and Kemkemjuks. 23'
+            - p0010: 'The Urasuts, Telenkuts, and Kestimis. 23'
+            - p0010: 'The Uirads, Kuris. Tulas, Tumats, Barguts, and Kurluts. 24'
+            - p0010: 'The Wild Uriankuts. 24'
+            - p0010: 'Bulgachins and Kermuchins. 24'
+            - p0010: 'The Jelairs. 25'
+            - p0010: 'Suweit and Kabterun. 25'
+            - p0010: 'The Tartars. 25'
+            - p0010: 'The Onguts. 26'
+            - p0010: 'The Origins of the Mongols. 27—48'
+            - p0010: 'Jingis Khan. 49—115'
+            - p0010: 'Ogotai and his descendants. 116—186'
+            - p0010: 'Mangu and Khubilai. 187—283'
+            - p0010: 'The descendants of Khubilai. 284—383'
+            - p0010: 'Gegen Khan. 300'
+            - p0012: 'Chapter VIII. The Khalkhas. 455–496'
+            - p0012: 'Chapter IX. The Khoshotes. 497–533'
+            - p0012: 'Chapter X. The Keraits and Torguts. 534–589'
+            - p0012: 'Chapter XI. The Choros. 590–680'
+            - p0012: 'Chapter XII. The Buriats. 681–692'
+            - p0012: 'Notes, Corrections, and Additions. 693–743'
+            … 2 more (-v)
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (98)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - abbe: abbe (p0027, p0028, p0451, p0452, p0532, p0777); abbé (p0491, p0688)
+            - alai: alai (p0030, p0045, p0054, p0116, p0146, p0150…); alaï (p0167)
+            - amie: amié (p0564); amïe (p0564)
+            - areb: areb (p0165, p0170, p0240, p0243, p0750, p0761…); aréb (p0111)
+            - bada: bada (p0459); bädä (p0733)
+            - batu: batu (p0021, p0035, p0036, p0136, p0172, p0175…); bátu (p0230)
+            - bede: bede (p0070, p0071, p0072, p0115, p0733, p0741); bedé (p0103)
+            - beile: beile (p0466, p0479, p0511, p0522, p0524); beilé (p0511)
+            - bela: bela (p0129, p0138, p0181, p0185, p0186, p0187…); béla (p0128)
+            - bereke: bereke (p0178, p0179, p0209, p0256, p0257, p0260); bereké (p0176)
+            - budala: budala (p0571, p0608); bûdala (p0570)
+            - che: che (p0041, p0064, p0065, p0068, p0266, p0287…); ché (p0041, p0258, p0267, p0268, p0269, p0272…)
+            - chekiang: chekiang (p0105, p0135, p0347); chékiang (p0355)
+            - chepe: chepe (p0106, p0107, p0131, p0152, p0748); chepé (p0107, p0111, p0118, p0119, p0120, p0121…)
+            - chi: chi (p0042, p0043, p0058, p0065, p0066, p0067…); chí (p0768)
+            - comagene: comagene (p0051); comagéne (p0230)
+            - cortege: cortege (p0241, p0269, p0349); cortège (p0386, p0643, p0669); cortége (p0305)
+            - debris: debris (p0110, p0128, p0213, p0237, p0385, p0392…); débris (p0129)
+            - detour: detour (p0120, p0361, p0672); détour (p0156)
+            - din: din (p0030, p0031, p0045, p0046, p0047, p0048…); dín (p0751)
+            - edjell: edjell (p0295); edjèll (p0281)
+            - fete: fete (p0252, p0754); fête (p0130, p0172, p0208, p0213)
+            - feu: feu (p0772); féu (p0252)
+            - gegen: gegen (p0010, p0221, p0338, p0340, p0350, p0351…); gégen (p0338)
+            - hai: hai (p0058, p0071, p0080, p0104, p0111, p0138…); haï (p0312)
+            - haiton: haiton (p0088, p0201); haïton (p0141)
+            - he: he (p0015, p0016, p0017, p0018, p0019, p0022…); hé (p0471)
+            - hoche: hoche (p0396); hoché (p0648, p0667)
+            - imam: imam (p0053, p0054, p0111, p0131, p0231); imám (p0125)
+            - imams: imams (p0053, p0054, p0116, p0117, p0240); imáms (p0126)
+            - je: je (p0113, p0751); jé (p0276)
+            - juge: juge (p0368, p0369, p0370, p0371, p0372, p0373); jugé (p0355)
+            - kao: kao (p0071, p0072, p0104, p0223, p0283, p0365…); káo (p0647)
+            - karakorum: karakorum (p0034, p0058, p0059, p0060, p0067, p0072…); karákorum (p0381)
+            - kei: kei (p0167, p0204, p0443, p0459, p0545); keï (p0241)
+            - keluna: keluna (p0669); kéluna (p0678)
+            - kergud: kergud (p0481, p0584, p0596, p0597, p0598, p0628…); kergüd (p0389)
+            - khan: khan (p0010, p0011, p0012, p0018, p0019, p0020…); khán (p0757)
+            - khingsai: khingsai (p0313); khingsaï (p0312)
+            - khonote: khonote (p0699); khonoté (p0699)
+            … 58 more (-v)
+[ look (3)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0547: “th” in …nasal gn; the dentals t, th, d, with their nasal n,”…
+            - p0759: “iu” in …swer to Jingis Khan.
+
+“K‘iu Ch‘u‘ki from Si-hia hien…
+            - p0759: “iu” in …ime became ordained
+
+  K‘iu—“Ch‘ang-ch‘un’s family n…
+[look (11)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0016: “ravelled” — “travelled” is common (115; a letter dropped or transposed?)
+            - p0347: “deigned” — “designed” is common (58; a letter dropped or transposed?)
+            - p0376: “puting” — “putting” is common (105; a letter dropped or transposed?)
+            - p0382: “choen” — “chosen” is common (182; a letter dropped or transposed?)
+            - p0451: “ponds” — “pounds” is common (137; a letter dropped or transposed?)
+            - p0465: “pian” — “plan” is common (319)
+            - p0549: “dynast” — “dynasty” is common (240; a letter dropped or transposed?)
+            - p0616: “tilling” — “filling” is common (51)
+            - p0659: “naive” — “native” is common (426; a letter dropped or transposed?)
+            - p0736: “territoris” — “territories” is common (71; a letter dropped or transposed?)
+            - p0739: “gente” — “gentle” is common (89; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …translated by earlier scholars, and the Mongol chronicler Ssanang Setzen record of them and their neighbours.…
+            - book.json summary: … the Mongols and their origins, follows Jingis Khan and his successors in Ch…
+            - book.json summary: … Chakhars, Khalkhas, Khoshotes, Keraits and Torguts, Choros, and…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[look (22)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0069: “Ta ta” in …i. Next to whom were the Ta ta (? the Ongu…
+            - p0242: “Sing Sing” in …Dji, otherwise known as Sing Sing or learne…
+            - p0286: “Chen chen” in …bats, and their capital, Chen chen, with a v…
+            - p0298: “Chou chou” in …nd passed by the town of Chou chou, and foll…
+            - p0298: “Chou chou” in …er near the said town of Chou chou. Khubilai…
+            - p0337: “on on” in …ar which Buyantu carried on on his western…
+            - p0375: “pao pao” in …o, Chang sang chin, Wang pao pao ( ; , Kuku…
+            - p0376: “pao pao” in …Kuku Timur, called Wang pao pao by De Mail…
+            - p0379: “pao pao” in …en dynasty, namely, Hong pao pao and Ma yen…
+            - p0379: “Pao pao” in …afterwards captured, but Pao pao escaped to…
+            - p0380: “Tho tho” in …ntribution. His name was Tho tho. He was en…
+            - p0380: “Tho tho” in …Leang was intimidated by Tho tho, for we ar…
+            - p0382: “Pao pao” in …y one, it was the Prince Pao pao, ; , Kuku…
+            - p0466: “on on” in …ent revolution now going on on the norther…
+            - p0600: “names names” in …d makes the three tribal names names of chief…
+            - p0614: “on on” in …f the poor had to trudge on on foot, and c…
+            - p0624: “it it” in …ents; when Zwick visited it it consisted o…
+            - p0642: “Kia kia” in …in a sharp struggle near Kia kia and near S…
+            - p0671: “there there” in …country of Karong. Near there there was an e…
+            - p0739: “Tha tha” in …hem Tha tche, afterwards Tha tha, and commo…
+            - p0768: “Chen chen” in …nguyli. „ 248, „ 6. For Chen chen read Chen…
+            - p0773: “and and” in …e 15. Insert the between and and people. „…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (12)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0044: “ruinheaps” (the book also has it hyphenated, 1×)
+            - p0062: “headquarters” (the book also has it hyphenated, 2×)
+            - p0211: “homechild” (the book also has it hyphenated, 1×)
+            - p0330: “illtreated” (the book also has it hyphenated, 1×)
+            - p0401: “threefold” (the book also has it hyphenated, 1×)
+            - p0438: “grandnephew” (the book also has it hyphenated, 2×)
+            - p0443: “widespread” (the book also has it hyphenated, 3×)
+            - p0445: “allpowerful” (the book also has it hyphenated, 1×)
+            - p0624: “headquarters” (the book also has it hyphenated, 2×)
+            - p0685: “reoccupy” (the book also has it hyphenated, 1×)
+            - p0697: “wrongdoers” (the book also has it hyphenated, 1×)
+            - p0702: “abovenamed” (the book also has it hyphenated, 6×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[ look (7)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0039: “the She” in …the Khitans was that of the She liu or Thie l…
+            - p0068: “the He” in …fore answers somewhat to the He che tse of Vi…
+            - p0068: “name He” in …t is another form of the name He che tse, ment…
+            - p0084: “name The” in …that Visdelou writes the name The mud gin (op.…
+            - p0320: “of It” in …h name in its other form of It ki yu is  ;…
+            - p0399: “beyond He” in …e are told Torchepe fled beyond He thsuen.  As Atha…
+            - p0740: “the He” in …ei of the Hoan yu ki and the He che tse of Vi…
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: history-of-the-mongols-howorth-1 v1 — 0 to fix, 0 waived; to look at: hyphen-joins 2, folios 1, quote-balance 3, contents 42, accents 98, misprints 3, rare-forms 11, serial-commas 3, doubled-words 22, closed-compounds 12, missing-stop 7 — tools@9c39d10 2026-12-23
