@@ -1,0 +1,49 @@
+{
+ "id": "echoes-from-old-calcutta-busteed",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "Echoes from Old Calcutta",
+ "subtitle": "Being Chiefly Reminiscences of the Days of Warren Hastings, Francis, and Impey",
+ "short_title": "Echoes from Old Calcutta",
+ "authors": [
+  {
+   "name": "H. E. Busteed",
+   "sort": "Busteed, H. E.",
+   "born": 1833,
+   "died": 1912
+  }
+ ],
+ "place": "London; Calcutta and Simla",
+ "publisher": "W. Thacker & Co.; Thacker, Spink & Co.",
+ "year": 1908,
+ "edition_statement": "Fourth edition, much enlarged, with additional illustrations",
+ "subjects": [
+  "History",
+  "India"
+ ],
+ "source": {
+  "ia_identifier": "echoesfromoldcal00bustuoft",
+  "contributor": "Robarts - University of Toronto",
+  "hidden_leaves": [],
+  "extra_leaves": {
+   "p0028a": {
+    "ia_identifier": "in.gov.ignca.9380",
+    "n": 27,
+    "what": "folding map of Calcutta in 1756–57, not in the Toronto scan"
+   },
+   "p0058a": {
+    "ia_identifier": "in.gov.ignca.9380",
+    "n": 59,
+    "what": "folding view of Old Fort William, not in the Toronto scan"
+   }
+  }
+ },
+ "divisions": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ]
+}
