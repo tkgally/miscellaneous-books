@@ -100,5 +100,31 @@
  ],
  "toc": {
   "subtitles": "all"
- }
+ },
+ "toc_entries": [
+  {
+   "at": "p0549",
+   "starts": "Note A.",
+   "title": "Note A",
+   "editor": false
+  },
+  {
+   "at": "p0556",
+   "starts": "Note B.",
+   "title": "Note B",
+   "editor": false
+  },
+  {
+   "at": "p0557",
+   "starts": "Note C.",
+   "title": "Note C",
+   "editor": false
+  },
+  {
+   "at": "p0578",
+   "starts": "Note D.",
+   "title": "Note D",
+   "editor": false
+  }
+ ]
 }
