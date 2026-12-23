@@ -12,30 +12,22 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[look (10)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (7)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0244: … issue conform-|ably to the Sha… (hyphen removed; check)
             - hyphen join at p0363: …dinance of Yag-|yawalcya, one o… (hyphen removed; check)
-            - hyphen join at p0376: …tions, the non-|existence of an… (hyphen removed; check)
             - hyphen join at p0405: …himsies of mon-|keys in human s… (hyphen removed; check)
             - hyphen join at p0441: …s clear and in-|controvertible.… (hyphen removed; check)
-            - hyphen join at p0474: …] As the snake-|catcher forcibl… (hyphen removed; check)
-            - hyphen join at p0511: …ng his walking-|stick out of hi… (hyphen removed; check)
             - hyphen join in a note at p0548: …rands appointe-|ments pour lire… (hyphen removed; check)
             - hyphen join at p0561: …inning and end-|ing a lecture o… (hyphen removed; check)
             - (and 77 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
 [       ok] folios: printed page numbers that break the sequence
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
-[ look (7)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[ look (3)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
             - p0311: closing ” with no opening “: 'Retaliation is another peculiarity which remarkably distingu'
             - p0327: closing ” with no opening “: 'Among the rules for evidence at the lips of witnesses, some '
-            - p0365: closing ” with no opening “: 'Wherever the Hindus have remained under the influence of the'
-            - p0459: closing ” with no opening “: 'As the purifications, so likewise the penances, prescribed b'
             - p0497: closing ” with no opening “: 'The duration of the period of study is very indefinite. “The'
-            - p0582: closing ” with no opening “: 'A still more impressive reply was made by Warren Hastings. B'
-            - p0585: closing ” with no opening “: 'From a careful survey, and observation of the people and inh'
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
 [       ok] contents: entries of the printed contents with no matching heading
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
@@ -52,7 +44,6 @@
 [look (38)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - a: a (p0007, p0009, p0010, p0011, p0012, p0013…); à (p0024, p0025, p0044, p0240, p0364, p0398…)
             - assures: assures (p0381, p0434); assurés (p0435)
-            - aux: aux (p0024, p0025, p0037, p0240, p0275, p0364…); aüx (p0523)
             - ceremonies: ceremonies (p0040, p0090, p0245, p0279, p0405, p0423…); cérémonies (p0464)
             - compare: compare (p0026, p0215, p0217); comparé (p0523)
             - consequent: consequent (p0318, p0404, p0461); conséquent (p0541)
@@ -86,66 +77,48 @@
             - supreme: supreme (p0132, p0195, p0241, p0274, p0362, p0388…); suprème (p0398, p0435)
             - veneration: veneration (p0240, p0241, p0247, p0250, p0446, p0469…); vénération (p0447)
             - εις: εις (p0428); ἑις (p0396, p0428)
-            - η: η (p0022, p0229, p0238, p0381); ἡ (p0238, p0428)
+            - εκαστος: ἑκαστος (p0381); ἔκαστος (p0238)
+            - η: η (p0022, p0229, p0238, p0381); ἠ (p0238); ἡ (p0238, p0428)
             - ως: ως (p0238); ὡς (p0417)
-[ look (8)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-            - p0049: “aud” in …ationed to receive tolls aud customs.
-
-Choultry. A co…
-            - p0074: “aud” in …nts from Russia, Persia, aud Balkh, resorted thither,…
-            - p0074: “bnt” in …Balkh, resorted thither, bnt they brought few commodi…
-            - p0249: “aud” in …man of a superior class, aud fails in proving his acc…
-            - p0302: “tbat” in …borne in mind, however, tbat this applies only to ‘sa…
-            - p0348: “tbe” in …auses are two; 1st, When tbe government consumes beyo…
-            - p0384: “Tbey” in …ot arbitrary or unequal. Tbey were imposed according t…
+[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
             - p0484: “Th” in …calf, or goat.—See Hin. Th., i. 340.
   The long not…
-[look (65)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[look (29)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0024: “secs” — “sees” is common (75)
             - p0024: “objets” — “objects” is common (128; a letter dropped or transposed?)
             - p0025: “avance” — “advance” is common (165; a letter dropped or transposed?)
             - p0035: “siezed” — “seized” is common (169; a letter dropped or transposed?)
             - p0039: “prope” — “proper” is common (294; a letter dropped or transposed?)
             - p0050: “plated” — “planted” is common (65; a letter dropped or transposed?)
-            - p0052: “governmeut” — “government” is common (474)
-            - p0053: “conntry” — “country” is common (1647)
-            - p0072: “nnknown” — “unknown” is common (125)
-            - p0072: “acconnts” — “accounts” is common (180)
-            - p0074: “bnt” — “but” is common (7455)
-            - p0074: “conclnsion” — “conclusion” is common (84)
-            - p0119: “succeding” — “succeeding” is common (41; a letter dropped or transposed?)
-            - p0125: “betweeu” — “between” is common (1001)
             - p0126: “regula” — “regular” is common (119; a letter dropped or transposed?)
-            - p0139: “asistance” — “assistance” is common (153; a letter dropped or transposed?)
             - p0141: “marines” — “mariners” is common (59; a letter dropped or transposed?)
-            - p0177: “sytem” — “system” is common (252; a letter dropped or transposed?)
-            - p0184: “qnalities” — “qualities” is common (95)
-            - p0215: “withont” — “without” is common (1833)
-            - p0233: “ereation” — “creation” is common (58)
             - p0240: “mariage” — “marriage” is common (177; a letter dropped or transposed?)
             - p0240: “classe” — “classes” is common (146; a letter dropped or transposed?)
-            - p0248: “cireumstances” — “circumstances” is common (313)
-            - p0250: “beiug” — “being” is common (2641)
-            - p0251: “scarely” — “scarcely” is common (227; a letter dropped or transposed?)
-            - p0257: “elass” — “class” is common (210)
-            - p0259: “creatnre” — “creature” is common (56)
-            - p0267: “whieh” — “which” is common (14079)
             - p0287: “confusio” — “confusion” is common (134; a letter dropped or transposed?)
-            - p0293: “seond” — “second” is common (548; a letter dropped or transposed?)
-            - p0293: “familar” — “familiar” is common (174; a letter dropped or transposed?)
             - p0300: “familia” — “familiar” is common (174; a letter dropped or transposed?)
-            - p0302: “tbat” — “that” is common (20718)
-            - p0307: “sufficent” — “sufficient” is common (263; a letter dropped or transposed?)
-            - p0310: “spirital” — “spiritual” is common (58; a letter dropped or transposed?)
             - p0315: “payer” — “prayer” is common (66; a letter dropped or transposed?)
-            - p0324: “particnlar” — “particular” is common (315)
             - p0343: “relies” — “relics” is common (42)
-            - p0348: “tbe” — “the” is common (136981)
-            … 25 more (-v)
+            - p0358: “principes” — “principles” is common (96; a letter dropped or transposed?)
+            - p0358: “annua” — “annual” is common (70; a letter dropped or transposed?)
+            - p0363: “metes” — “meets” is common (54; a letter dropped or transposed?)
+            - p0364: “propre” — “proper” is common (294; a letter dropped or transposed?)
+            - p0364: “effets” — “effects” is common (127; a letter dropped or transposed?)
+            - p0373: “tilling” — “filling” is common (45)
+            - p0447: “reste” — “rested” is common (58; a letter dropped or transposed?)
+            - p0447: “univers” — “universe” is common (64; a letter dropped or transposed?)
+            - p0447: “entier” — “entire” is common (108; a letter dropped or transposed?)
+            - p0453: “eut” — “cut” is common (320)
+            - p0464: “prononce” — “pronounce” is common (41; a letter dropped or transposed?)
+            - p0469: “assis” — “assist” is common (78; a letter dropped or transposed?)
+            - p0513: “patet” — “patent” is common (82; a letter dropped or transposed?)
+            - p0519: “agere” — “agree” is common (131; a letter dropped or transposed?)
+            - p0563: “ember” — “member” is common (108; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (4)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …James Mill (1773–1836), a Scottish writer on political economy and philosophy, publishe…
             - book.json summary: …race Hayman Wilson (1786–1860), who had served in Bengal and was professor of San…
+            - book.json notes_on_text: …Plain printer’s errors, mostly turned or dropped letters, are…
+            - book.json notes_on_text: …stly turned or dropped letters, are corrected and listed; other spelli…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
@@ -163,8 +136,7 @@ Choultry. A co…
             - p0562: “potherbs” (the book also has it hyphenated, 2×)
 [       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
 [       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
-[ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
-            - p0232: “race It” in …od as any portion of the race  It was probably…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: history-of-british-india-mill-1 v1 — 1 to fix, 0 waived; to look at: hyphen-joins 10, quote-balance 7, note-tail 3, accents 38, misprints 8, rare-forms 65, serial-commas 2, doubled-words 2, closed-compounds 6, missing-stop 1 — tools@0a1cbdd 2026-12-23
+preflight PASS: history-of-british-india-mill-1 v1 — 0 to fix, 0 waived; to look at: hyphen-joins 7, quote-balance 3, note-tail 3, accents 38, misprints 1, rare-forms 29, serial-commas 4, doubled-words 2, closed-compounds 6 — tools@a616d1a 2026-12-23

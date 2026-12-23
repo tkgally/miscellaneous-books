@@ -144,6 +144,13 @@
   "Four notes are misnumbered or unmarked in print. On pages 150, 220, and 339 the note carries a number that differs from the mark in the text; it is given the number of the mark. On page 145 the second note has no mark in the text; one has been placed beside the first.",
   "Greek is given as printed, often without accents, and with the printed breathings even where they are wrong.",
   "The folding map is reduced, and most of its names cannot be read at this size; the page number beside it links to the scan. The copy scanned has a tear through the map’s title.",
+  "Quotation marks follow modern practice: in one quotation of several paragraphs (pages 528–530) a missing opening mark has been supplied.",
+  "Plain printer’s errors, mostly turned or dropped letters, are corrected and listed; other spellings are as printed.",
   "An earlier owner of the copy underlined lines and wrote in the margins in pencil; these marks are not part of the text."
+ ],
+ "keep_hyphens": [
+  "p0376",
+  "p0474",
+  "p0511"
  ]
 }
