@@ -66,7 +66,9 @@
   "The genealogical tables are shown as pictures cropped from the page.",
   "Printed pages 419, 425, and 609 are partly covered by white patches in the scan used, and were read from another scan of the same edition.",
   "Howorth’s closing “Notes, Corrections, and Additions” correct many readings in the text by page and line. The text is left as printed, and the page numbers there refer to the printed book.",
-  "Spelling of names varies, as it does in the print."
+  "Spelling of names varies, as it does in the print.",
+  "On a few pages the print leaves out the mark for a footnote; the mark has been placed where the sense puts it.",
+  "The footnotes are heavily inked in the copy scanned, and some figures in the references may have been misread."
  ],
  "divisions": [
   {
@@ -725,5 +727,8 @@
    "title": "Lakes",
    "editor": false
   }
+ ],
+ "keep_hyphens": [
+  "p0394"
  ]
 }
