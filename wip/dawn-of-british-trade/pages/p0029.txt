@@ -1,35 +1,35 @@
 [[page 3]]
 
-| [[side: 1599]] 59 | Richarde Browne &c<sup>o</sup> | l̃. | 500 | 0 | 0 |
-| 60 | Roger Owfield | l̃. | 300 | 0 | 0 |
-| 61 | Wil͠lm and Edward Turner | l̃. | 200 | 0 | 0 |
-| 62 | Thomas Cutteler grocer | l̃. | 200 | 0 | 0 |
-| 63 | Edwarde Jaymes | l̃. | 200 | 0 | 0 |
-| 64 | Robarte Bell John Potter | l̃. | 200 | 0 | 0 |
-| 65 | John Highlord and John Marris | l̃. | 200 | 0 | 0 |
-| 66 | Wil͠lm Gore, and John Gore | l̃. | 300 | 0 | 0 |
-| 67 | Richarde Howse and Henrye Robinson | l̃. | 200 | 0 | 0 |
-| 68 | Thom̃s Bostocke. John Ramridge | l̃. | 200 | 0 | 0 |
-| 69 | Roger Howe | l̃. | 200 | 0 | 0 |
-| 70 | Wil͠lm Harrison, and W<sup>m</sup> Bonde m̃chñtay | l̃. | 200 | 0 | 0 |
-| 71 | M<sup>r</sup> Robarte Lee alderman | l̃. | 300 | 0 | 0 |
-| 72 | John Buzbridge. James Turner | l̃. | 200 | 0 | 0 |
-| 73 | Vrye Babbington | l̃. | 200 | 0 | 0 |
-| 74 | M<sup>r</sup> Thom̃s Smithe hab̃rdasher | l̃. | 200 | 0 | 0 |
-| 75 | Nicholas Crispe and comp̃ | l̃. | 200 | 0 | 0 |
-| 76 | Richarde Burrell groc̃ &c<sup>o</sup> | l̃. | 200 | 0 | 0 |
-| 77 | John Hewett | l̃. | 333 | 6 | 8 |
-| 78 | John Cornelis goldesmithe | l̃. | 200 | 0 | 0 |
-| 79 | Wil͠lm Hallidaie merc̃. John Duckett | l̃. | 200 | 0 | 0 |
-| 80 | Humfrey Wymers. Richard Edmonds | l̃. | 200 | 0 | 0 |
-| 81 | Augustine skynner. Rob̃te Brooke. tho. Westray | l̃. | 300 | 0 | 0 |
-| 82 | Thom̃s Haies. Rob̃te Barley. Mathew Hamond | l̃. | 300 | 0 | 0 |
-| 83 | Rowland Backhouse. barth and edw<sup>r</sup>d Barnes | l̃. | 400 | 0 | 0 |
-| 84 | S<sup>r</sup> Richard Saltonstall and his children | l̃. | 200 | 0 | 0 |
-| 85 | John Coghill Henrye Parkehurste | l̃. | 200 | 0 | 0 |
-| 86 | Thomas Juxon groc̃ | l̃. | 200 | 0 | 0 |
-| 87 | Richard Barrett Wil͠lm Allen merc̃ | l̃. | 200 | 0 | 0 |
-| 88 | Barthilmew Barnes Edw. barnes. Row. backhous | l̃. | 000 | 0 | 0 |
-| 88 | Thom̃s Eaton Wil͠lm Essington | l̃. | 200 | 0 | 0 |
-| 89 | John Cowꝑ notarye | l̃. | 200 | 0 | 0 |
-| 90 | James Deane draꝑ | l̃. | 300 | 0 | 0 |
+| [[side: 1599]] 59 | Richarde Browne &c<sup>o</sup> | ł. | 500 | 0 | 0 |
+| 60 | Roger Owfield | ł. | 300 | 0 | 0 |
+| 61 | Wiłłm and Edward Turner | ł. | 200 | 0 | 0 |
+| 62 | Thomas Cutteler grocer | ł. | 200 | 0 | 0 |
+| 63 | Edwarde Jaymes | ł. | 200 | 0 | 0 |
+| 64 | Robarte Bell John Potter | ł. | 200 | 0 | 0 |
+| 65 | John Highlord and John Marris | ł. | 200 | 0 | 0 |
+| 66 | Wiłłm Gore, and John Gore | ł. | 300 | 0 | 0 |
+| 67 | Richarde Howse and Henrye Robinson | ł. | 200 | 0 | 0 |
+| 68 | Thom̃s Bostocke. John Ramridge | ł. | 200 | 0 | 0 |
+| 69 | Roger Howe | ł. | 200 | 0 | 0 |
+| 70 | Wiłłm Harrison, and W<sup>m</sup> Bonde m̃chñtay | ł. | 200 | 0 | 0 |
+| 71 | M<sup>r</sup> Robarte Lee alderman | ł. | 300 | 0 | 0 |
+| 72 | John Buzbridge. James Turner | ł. | 200 | 0 | 0 |
+| 73 | Vrye Babbington | ł. | 200 | 0 | 0 |
+| 74 | M<sup>r</sup> Thom̃s Smithe hab̃rdasher | ł. | 200 | 0 | 0 |
+| 75 | Nicholas Crispe and comp̃ | ł. | 200 | 0 | 0 |
+| 76 | Richarde Burrell groc̃ &c<sup>o</sup> | ł. | 200 | 0 | 0 |
+| 77 | John Hewett | ł. | 333 | 6 | 8 |
+| 78 | John Cornelis goldesmithe | ł. | 200 | 0 | 0 |
+| 79 | Wiłłm Hallidaie merc̃. John Duckett | ł. | 200 | 0 | 0 |
+| 80 | Humfrey Wymers. Richard Edmonds | ł. | 200 | 0 | 0 |
+| 81 | Augustine skynner. Rob̃te Brooke. tho. Westray | ł. | 300 | 0 | 0 |
+| 82 | Thom̃s Haies. Rob̃te Barley. Mathew Hamond | ł. | 300 | 0 | 0 |
+| 83 | Rowland Backhouse. barth and edw<sup>r</sup>d Barnes | ł. | 400 | 0 | 0 |
+| 84 | S<sup>r</sup> Richard Saltonstall and his children | ł. | 200 | 0 | 0 |
+| 85 | John Coghill Henrye Parkehurste | ł. | 200 | 0 | 0 |
+| 86 | Thomas Juxon groc̃ | ł. | 200 | 0 | 0 |
+| 87 | Richard Barrett Wiłłm Allen merc̃ | ł. | 200 | 0 | 0 |
+| 88 | Barthilmew Barnes Edw. barnes. Row. backhous | ł. | 000 | 0 | 0 |
+| 88 | Thom̃s Eaton Wiłłm Essington | ł. | 200 | 0 | 0 |
+| 89 | John Cowꝑ notarye | ł. | 200 | 0 | 0 |
+| 90 | James Deane draꝑ | ł. | 300 | 0 | 0 |

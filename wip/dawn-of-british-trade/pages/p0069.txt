@@ -66,6 +66,6 @@ Sacre Crosse barre 14
 
 Sacre round 12
 
-|  | c | qr | ℔ |  |
+|  | c | qr | łł |  |
 | [[side: Demy Cannons.]] 1 | 60 | 0 | 0 | } 6 toñs |
 | 2 | 60 | 0 | 0 | } |
