@@ -42,6 +42,7 @@ Draft: leaves 8, 11–130, 133–360.
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-21 | tools@6e49aa4 2026-12-21 | re-transcription check: 20 pages, 5,021 words, 58 differences, 0 errors | First version. 2 waivers (leaves p0131–p0132, the tipped-in clipping) |
+| 2 | 2026-12-23 | tools@2873ee9 2026-12-23 | copied from v1 (text unchanged except the listed fix) | One error found by the quality audit of 2026-12-23 (p0275: a comma typed as a full stop). Rendered look: 12 views, no problems (2026-12-23) |
 
 ## Known issues
 - The publisher's catalogue is not uniform in where a stop or comma after an italic word stands (inside or outside the italics), nor in the italic £; left as typed.
