@@ -48,13 +48,15 @@
    "kind": "contents"
   },
   {
+   "at": "p0035",
+   "kind": "front",
+   "title": "Chart of the Voyage",
+   "reading": true
+  },
+  {
    "at": "p0046",
    "kind": "introduction"
   }
- ],
- "frontispiece": [
-  "p0035-1",
-  "p0036-1"
  ],
  "omitted_from_reading": "The half-titles and the printed contents are in the JSON only.",
  "history": [

@@ -1,0 +1,268 @@
+{
+ "kind": "book",
+ "book": "claims-of-japan-king-1",
+ "bookdir": "wip/claims-of-japan-king-1",
+ "version": 1,
+ "seed": "claims-of-japan-king-1 v1",
+ "readers": [
+  "reader"
+ ],
+ "corpus_words": 46838,
+ "strata": {
+  "book": {
+   "words": 46838,
+   "pages": 226,
+   "sampled": 31
+  }
+ },
+ "pages": [
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0021",
+   "words": 222,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0024",
+   "words": 228,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0029",
+   "words": 234,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0046",
+   "words": 120,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0050",
+   "words": 193,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0055",
+   "words": 207,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0064",
+   "words": 198,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0067",
+   "words": 201,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0090",
+   "words": 197,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0097",
+   "words": 208,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0111",
+   "words": 211,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0123",
+   "words": 181,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0134",
+   "words": 198,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0140",
+   "words": 202,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0148",
+   "words": 191,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0149",
+   "words": 198,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0170",
+   "words": 208,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0171",
+   "words": 208,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0180",
+   "words": 213,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0187",
+   "words": 190,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0188",
+   "words": 293,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0190",
+   "words": 214,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0192",
+   "words": 202,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0197",
+   "words": 209,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0203",
+   "words": 196,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0219",
+   "words": 200,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0229",
+   "words": 183,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0241",
+   "words": 194,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0253",
+   "words": 189,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0256",
+   "words": 207,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "claims-of-japan-king-1",
+   "leaf": "p0258",
+   "words": 192,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
