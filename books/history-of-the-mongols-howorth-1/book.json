@@ -1,0 +1,745 @@
+{
+ "id": "history-of-the-mongols-howorth-1",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "History of the Mongols",
+ "subtitle": "From the 9th to the 19th century. Part I. The Mongols proper and the Kalmuks",
+ "short_title": "History of the Mongols",
+ "authors": [
+  {
+   "name": "Henry H. Howorth",
+   "sort": "Howorth, Henry H.",
+   "born": 1842,
+   "died": 1923
+  }
+ ],
+ "place": "London",
+ "publisher": "Longmans, Green, and Co.",
+ "year": 1876,
+ "edition_statement": "Part I",
+ "series": {
+  "id": "history-of-the-mongols-howorth",
+  "volume": 1,
+  "volumes": 5
+ },
+ "source": {
+  "ia_identifier": "historymongolsm01howogoog",
+  "contributor": "Harvard University",
+  "hidden_leaves": [],
+  "extra_leaves": {
+   "p0457": {
+    "ia_identifier": "india.history.resource.86744",
+    "n": 453,
+    "what": "printed page 419, where a patch covers part of the text in the main scan"
+   },
+   "p0463": {
+    "ia_identifier": "india.history.resource.86744",
+    "n": 459,
+    "what": "printed page 425, where a patch covers part of the text in the main scan"
+   },
+   "p0647": {
+    "ia_identifier": "india.history.resource.86744",
+    "n": 643,
+    "what": "printed page 609, where a patch covers part of the text in the main scan"
+   }
+  }
+ },
+ "subjects": [
+  "History",
+  "Mongolia",
+  "China"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "summary": [
+  "Henry H. Howorth (1842–1923) was an English scholar who wrote on history, archaeology, and geology. In this history of the Mongols, he brings together what European, Persian, and Chinese accounts, as translated by earlier scholars, and the Mongol chronicler Ssanang Setzen record of them and their neighbours.",
+  "Part I concerns the Mongols proper and the Kalmuks. It begins with a survey of the Asian states at the rise of the Mongols and their origins, follows Jingis Khan and his successors in China and Mongolia through Khubilai and the later khans, and then takes up the separate tribes: the Chakhars, Khalkhas, Khoshotes, Keraits and Torguts, Choros, and Buriats. A long section of notes and corrections closes the volume."
+ ],
+ "omitted_from_reading": "The printed contents are in the JSON only.",
+ "notes_on_text": [
+  "The book came with two folding maps by E. G. Ravenstein in a pocket at the end. The scanned copy does not include them, so they are not here.",
+  "The genealogical tables are shown as pictures cropped from the page.",
+  "Printed pages 419, 425, and 609 are partly covered by white patches in the scan used, and were read from another scan of the same edition.",
+  "Howorth’s closing “Notes, Corrections, and Additions” correct many readings in the text by page and line. The text is left as printed, and the page numbers there refer to the printed book.",
+  "Spelling of names varies, as it does in the print.",
+  "On a few pages the print leaves out the mark for a footnote; the mark has been placed where the sense puts it.",
+  "The footnotes are heavily inked in the copy scanned, and some figures in the references may have been misread."
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p0025",
+   "kind": "introduction",
+   "title": "Introduction"
+  },
+  {
+   "at": "p0039",
+   "kind": "chapter",
+   "split": false
+  },
+  {
+   "at": "p0731",
+   "kind": "appendix"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "toc_entries": [
+  {
+   "at": "p0039",
+   "starts": "CHINA",
+   "title": "China",
+   "editor": false
+  },
+  {
+   "at": "p0042",
+   "starts": "HIA, OR TANGUT",
+   "title": "Hia, or Tangut",
+   "editor": false
+  },
+  {
+   "at": "p0043",
+   "starts": "KARA KHITAI",
+   "title": "Kara Khitai",
+   "editor": false
+  },
+  {
+   "at": "p0045",
+   "starts": "KHUAREZM",
+   "title": "Khuarezm",
+   "editor": false
+  },
+  {
+   "at": "p0046",
+   "starts": "AZERBAIDJAN",
+   "title": "Azerbaidjan",
+   "editor": false
+  },
+  {
+   "at": "p0047",
+   "starts": "FARS was",
+   "title": "Fars",
+   "editor": false
+  },
+  {
+   "at": "p0047",
+   "starts": "LURISTAN",
+   "title": "Luristan",
+   "editor": false
+  },
+  {
+   "at": "p0047",
+   "starts": "INDIA",
+   "title": "India",
+   "editor": false
+  },
+  {
+   "at": "p0048",
+   "starts": "BAGHDAD",
+   "title": "Baghdad",
+   "editor": false
+  },
+  {
+   "at": "p0048",
+   "starts": "MOSUL",
+   "title": "Mosul",
+   "editor": false
+  },
+  {
+   "at": "p0049",
+   "starts": "EGYPT was",
+   "title": "Egypt",
+   "editor": false
+  },
+  {
+   "at": "p0050",
+   "starts": "SYRIA",
+   "title": "Syria",
+   "editor": false
+  },
+  {
+   "at": "p0051",
+   "starts": "THE CRUSADERS",
+   "title": "The Crusaders",
+   "editor": false
+  },
+  {
+   "at": "p0051",
+   "starts": "RUM.",
+   "title": "Rum",
+   "editor": false
+  },
+  {
+   "at": "p0051",
+   "starts": "LITTLE ARMENIA",
+   "title": "Little Armenia",
+   "editor": false
+  },
+  {
+   "at": "p0052",
+   "starts": "TREBIZOND",
+   "title": "Trebizond",
+   "editor": false
+  },
+  {
+   "at": "p0052",
+   "starts": "GEORGIA",
+   "title": "Georgia",
+   "editor": false
+  },
+  {
+   "at": "p0053",
+   "starts": "THE ISMAILITES",
+   "title": "The Ismailites",
+   "editor": false
+  },
+  {
+   "at": "p0054",
+   "starts": "THE KIPCHAKS",
+   "title": "The Kipchaks",
+   "editor": false
+  },
+  {
+   "at": "p0056",
+   "starts": "THE KANKALIS",
+   "title": "The Kankalis",
+   "editor": false
+  },
+  {
+   "at": "p0057",
+   "starts": "THE KARLUKS",
+   "title": "The Karluks",
+   "editor": false
+  },
+  {
+   "at": "p0057",
+   "starts": "ALMALIGH",
+   "title": "Almaligh",
+   "editor": false
+  },
+  {
+   "at": "p0058",
+   "starts": "THE NAIMANS",
+   "title": "The Naimans",
+   "editor": false
+  },
+  {
+   "at": "p0059",
+   "starts": "THE UIGHURS",
+   "title": "The Uighurs",
+   "editor": false
+  },
+  {
+   "at": "p0060",
+   "starts": "THE KERAITS",
+   "title": "The Keraits",
+   "editor": false
+  },
+  {
+   "at": "p0060",
+   "starts": "THE MERKITS",
+   "title": "The Merkits",
+   "editor": false
+  },
+  {
+   "at": "p0061",
+   "starts": "THE KIRGHISES AND KEMKEMJUKS",
+   "title": "The Kirghises and Kemkemjuks",
+   "editor": false
+  },
+  {
+   "at": "p0061",
+   "starts": "THE URASUTS, TELENKUTS, AND KESTIMIS",
+   "title": "The Urasuts, Telenkuts, and Kestimis",
+   "editor": false
+  },
+  {
+   "at": "p0062",
+   "starts": "THE WILD URIANKUTS",
+   "title": "The Wild Uriankuts",
+   "editor": false
+  },
+  {
+   "at": "p0062",
+   "starts": "BULGACHINS AND KERMUCHINS",
+   "title": "Bulgachins and Kermuchins",
+   "editor": false
+  },
+  {
+   "at": "p0063",
+   "starts": "THE JELAIRS",
+   "title": "The Jelairs",
+   "editor": false
+  },
+  {
+   "at": "p0063",
+   "starts": "SUWEIT AND KABTERUN",
+   "title": "Suweit and Kabterun",
+   "editor": false
+  },
+  {
+   "at": "p0063",
+   "starts": "THE TARTARS",
+   "title": "The Tartars",
+   "editor": false
+  },
+  {
+   "at": "p0064",
+   "starts": "THE ONGUTS",
+   "title": "The Onguts",
+   "editor": false
+  },
+  {
+   "at": "p0154",
+   "starts": "Ogotai Khan.",
+   "title": "Ogotai Khan",
+   "editor": false
+  },
+  {
+   "at": "p0198",
+   "starts": "Kuyuk Khan.",
+   "title": "Kuyuk Khan",
+   "editor": false
+  },
+  {
+   "at": "p0211",
+   "starts": "Kaidu Khan.",
+   "title": "Kaidu Khan",
+   "editor": false
+  },
+  {
+   "at": "p0219",
+   "starts": "Chapar.",
+   "title": "Chapar",
+   "editor": false
+  },
+  {
+   "at": "p0225",
+   "starts": "Mangu Khan.",
+   "title": "Mangu Khan",
+   "editor": false
+  },
+  {
+   "at": "p0254",
+   "starts": "Khubilai Khan.",
+   "title": "Khubilai Khan",
+   "editor": false
+  },
+  {
+   "at": "p0322",
+   "starts": "Uldsheitu Khan.",
+   "title": "Uldsheitu Khan",
+   "editor": false
+  },
+  {
+   "at": "p0328",
+   "starts": "Kuluk Khan.",
+   "title": "Kuluk Khan",
+   "editor": false
+  },
+  {
+   "at": "p0335",
+   "starts": "Buyantu Khan.",
+   "title": "Buyantu Khan",
+   "editor": false
+  },
+  {
+   "at": "p0338",
+   "starts": "Gégen Khan.",
+   "title": "Gégen Khan",
+   "editor": false
+  },
+  {
+   "at": "p0340",
+   "starts": "Yissun Timur Khan.",
+   "title": "Yissun Timur Khan",
+   "editor": false
+  },
+  {
+   "at": "p0344",
+   "starts": "Kushala Khan.",
+   "title": "Kushala Khan",
+   "editor": false
+  },
+  {
+   "at": "p0346",
+   "starts": "Jiyaghatu Khan.",
+   "title": "Jiyaghatu Khan",
+   "editor": false
+  },
+  {
+   "at": "p0348",
+   "starts": "Rintshenpal Khan.",
+   "title": "Rintshenpal Khan",
+   "editor": false
+  },
+  {
+   "at": "p0348",
+   "starts": "Toghon Timur Khan.",
+   "title": "Toghon Timur Khan",
+   "editor": false
+  },
+  {
+   "at": "p0378",
+   "starts": "Biliktu Khan.",
+   "title": "Biliktu Khan",
+   "editor": false
+  },
+  {
+   "at": "p0383",
+   "starts": "Ussakhal Khan.",
+   "title": "Ussakhal Khan",
+   "editor": false
+  },
+  {
+   "at": "p0386",
+   "starts": "Engke Soriktu Khan.",
+   "title": "Engke Soriktu Khan",
+   "editor": false
+  },
+  {
+   "at": "p0388",
+   "starts": "Elbek Khan.",
+   "title": "Elbek Khan",
+   "editor": false
+  },
+  {
+   "at": "p0390",
+   "starts": "Gun Timur Khan.",
+   "title": "Gun Timur Khan",
+   "editor": false
+  },
+  {
+   "at": "p0390",
+   "starts": "Uldshei Timur Khan.",
+   "title": "Uldshei Timur Khan",
+   "editor": false
+  },
+  {
+   "at": "p0392",
+   "starts": "Delbek Khan.",
+   "title": "Delbek Khan",
+   "editor": false
+  },
+  {
+   "at": "p0394",
+   "starts": "Adai Khan.",
+   "title": "Adai Khan",
+   "editor": false
+  },
+  {
+   "at": "p0398",
+   "starts": "Adsai Khan.",
+   "title": "Adsai Khan",
+   "editor": false
+  },
+  {
+   "at": "p0399",
+   "starts": "Taissong Khan.",
+   "title": "Taissong Khan",
+   "editor": false
+  },
+  {
+   "at": "p0400",
+   "starts": "Akbardshi Khan.",
+   "title": "Akbardshi Khan",
+   "editor": false
+  },
+  {
+   "at": "p0403",
+   "starts": "Ukektu Khan.",
+   "title": "Ukektu Khan",
+   "editor": false
+  },
+  {
+   "at": "p0404",
+   "starts": "Molon Khan.",
+   "title": "Molon Khan",
+   "editor": false
+  },
+  {
+   "at": "p0406",
+   "starts": "Mandaghol Khan.",
+   "title": "Mandaghol Khan",
+   "editor": false
+  },
+  {
+   "at": "p0407",
+   "starts": "Dayan Khan.",
+   "title": "Dayan Khan",
+   "editor": false
+  },
+  {
+   "at": "p0414",
+   "starts": "Bodi Khan.",
+   "title": "Bodi Khan",
+   "editor": false
+  },
+  {
+   "at": "p0415",
+   "starts": "Kudang Khan.",
+   "title": "Kudang Khan",
+   "editor": false
+  },
+  {
+   "at": "p0416",
+   "starts": "Sassaktu Khan.",
+   "title": "Sassaktu Khan",
+   "editor": false
+  },
+  {
+   "at": "p0416",
+   "starts": "Setzen Khan.",
+   "title": "Setzen Khan",
+   "editor": false
+  },
+  {
+   "at": "p0417",
+   "starts": "Lingdan Khutuktu Khan.",
+   "title": "Lingdan Khutuktu Khan",
+   "editor": false
+  },
+  {
+   "at": "p0418",
+   "starts": "Erke Khongkhor Khan.",
+   "title": "Erke Khongkhor Khan",
+   "editor": false
+  },
+  {
+   "at": "p0422",
+   "starts": "The Chakhars.",
+   "title": "The Chakhars",
+   "editor": false
+  },
+  {
+   "at": "p0426",
+   "starts": "The Forty-nine Banners.",
+   "title": "The Forty-nine Banners",
+   "editor": false
+  },
+  {
+   "at": "p0428",
+   "starts": "The Khotshids or Khagotshits.",
+   "title": "The Khotshids or Khagotshits",
+   "editor": false
+  },
+  {
+   "at": "p0429",
+   "starts": "The Sunids.",
+   "title": "The Sunids",
+   "editor": false
+  },
+  {
+   "at": "p0431",
+   "starts": "The Wesumutshins.",
+   "title": "The Wesumutshins",
+   "editor": false
+  },
+  {
+   "at": "p0432",
+   "starts": "The Aokhans.",
+   "title": "The Aokhans",
+   "editor": false
+  },
+  {
+   "at": "p0432",
+   "starts": "The Naimans.",
+   "title": "The Naimans",
+   "editor": false
+  },
+  {
+   "at": "p0434",
+   "starts": "The Dsarods or Dzaraguts.",
+   "title": "The Dsarods or Dzaraguts",
+   "editor": false
+  },
+  {
+   "at": "p0435",
+   "starts": "The Barins or Bagharins.",
+   "title": "The Barins or Bagharins",
+   "editor": false
+  },
+  {
+   "at": "p0436",
+   "starts": "The Keshiktens.",
+   "title": "The Keshiktens",
+   "editor": false
+  },
+  {
+   "at": "p0437",
+   "starts": "The Baraghon Tumens.",
+   "title": "The Baraghon Tumens",
+   "editor": false
+  },
+  {
+   "at": "p0453",
+   "starts": "II. The Tumeds.",
+   "title": "II. The Tumeds",
+   "editor": false
+  },
+  {
+   "at": "p0468",
+   "starts": "III. The Kharatshins.",
+   "title": "III. The Kharatshins",
+   "editor": false
+  },
+  {
+   "at": "p0472",
+   "starts": "The Khortshins.",
+   "title": "The Khortshins",
+   "editor": false
+  },
+  {
+   "at": "p0480",
+   "starts": "The Khorlos.",
+   "title": "The Khorlos",
+   "editor": false
+  },
+  {
+   "at": "p0481",
+   "starts": "The Durbeds.",
+   "title": "The Durbeds",
+   "editor": false
+  },
+  {
+   "at": "p0482",
+   "starts": "The Jelaids.",
+   "title": "The Jelaids",
+   "editor": false
+  },
+  {
+   "at": "p0483",
+   "starts": "Aru Khortshins.",
+   "title": "Aru Khortshins",
+   "editor": false
+  },
+  {
+   "at": "p0483",
+   "starts": "The Durben Keukeds.",
+   "title": "The Durben Keukeds",
+   "editor": false
+  },
+  {
+   "at": "p0484",
+   "starts": "The Urads.",
+   "title": "The Urads",
+   "editor": false
+  },
+  {
+   "at": "p0485",
+   "starts": "The Mao Minggans.",
+   "title": "The Mao Minggans",
+   "editor": false
+  },
+  {
+   "at": "p0486",
+   "starts": "The Ongnighods.",
+   "title": "The Ongnighods",
+   "editor": false
+  },
+  {
+   "at": "p0488",
+   "starts": "The Abaghas.",
+   "title": "The Abaghas",
+   "editor": false
+  },
+  {
+   "at": "p0489",
+   "starts": "The Abaghanars.",
+   "title": "The Abaghanars",
+   "editor": false
+  },
+  {
+   "at": "p0494",
+   "starts": "The Western Khalkhas of Jassaktu Khan.",
+   "title": "The Western Khalkhas of Jassaktu Khan",
+   "editor": false
+  },
+  {
+   "at": "p0511",
+   "starts": "The Eastern Khalkhas of the Inner Division.",
+   "title": "The Eastern Khalkhas of the Inner Division",
+   "editor": false
+  },
+  {
+   "at": "p0512",
+   "starts": "The Northern Khalkhas of Tushiyetu Khan.",
+   "title": "The Northern Khalkhas of Tushiyetu Khan",
+   "editor": false
+  },
+  {
+   "at": "p0521",
+   "starts": "The Western Khalkhas of the Inner Division.",
+   "title": "The Western Khalkhas of the Inner Division",
+   "editor": false
+  },
+  {
+   "at": "p0521",
+   "starts": "The Middle Khalkhas of the Sain Noyan.",
+   "title": "The Middle Khalkhas of the Sain Noyan",
+   "editor": false
+  },
+  {
+   "at": "p0523",
+   "starts": "The Eastern Khalkhas of the Setzen Khan.",
+   "title": "The Eastern Khalkhas of the Setzen Khan",
+   "editor": false
+  },
+  {
+   "at": "p0525",
+   "starts": "Mountains.",
+   "title": "Mountains",
+   "editor": false
+  },
+  {
+   "at": "p0528",
+   "starts": "Rivers.",
+   "title": "Rivers",
+   "editor": false
+  },
+  {
+   "at": "p0531",
+   "starts": "Lakes.",
+   "title": "Lakes",
+   "editor": false
+  }
+ ],
+ "keep_hyphens": [
+  "p0394"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-23",
+  "pages": 40,
+  "words": 19852,
+  "differences": 11,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "history-of-the-mongols-howorth-1 v1"
+ }
+}
