@@ -1,0 +1,113 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[       ok] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[       ok] joins: page joins: missing [[cont]]
+[ look (3)] folios: printed page numbers that break the sequence
+            - p0028: page 779 after page 652 (p0027)
+            - p0031: page 880 after page 781 (p0030)
+            - p0034: page 899 after page 882 (p0033)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[look (45)] contents: entries of the printed contents with no matching heading
+            - p0001: 'Fall of the Latin Empire 607'
+            - p0001: 'John Vatatzes and attempts at union 608'
+            - p0001: 'Policy of Michael Palaeologus 609'
+            - p0001: 'Schemes of Charles of Anjou 610'
+            - p0001: 'Gregory X and Michael Palaeologus 611'
+            - p0001: 'Union at the Council of Lyons 612'
+            - p0001: 'Breach of the Union 613'
+            - p0001: 'Policy of Andronicus II 614'
+            - p0001: 'Clement VI and the Union 615'
+            - p0001: 'John VI Cantacuzene 616'
+            - p0001: 'John V Palaeologus 617'
+            - p0001: 'Manuel Palaeologus in the West 618'
+            - p0001: 'The Battle of Angora, 1402 619'
+            - p0001: 'The Greeks and the Council of Basle 620'
+            - p0001: 'The Council at Ferrara, 1438 621'
+            - p0001: 'The Council at Florence, 1439 622'
+            - p0001: 'The Union of Florence 623'
+            - p0001: 'Byzantine opposition to the Union 624'
+            - p0001: 'Fall of Constantinople 625'
+            - p0001: 'Conclusion 626'
+            - p0001: 'By Herbert M. J. Loewe, M.A.'
+            - p0001: 'Character of Mongol history 627'
+            - p0001: 'Extent of the Mongol invasions 628'
+            - p0001: 'Unification of Asia 629'
+            - p0001: 'Mongol and Tartar 630'
+            - p0001: 'Other tribes in the Mongol Confederation 631'
+            - p0001: 'Jenghiz Khan 632'
+            - p0001: 'Conquest of Turkestan and Khwārazm 633'
+            - p0001: 'Empire of Jenghiz Khan 634'
+            - p0001: 'Conquest of Northern China 635'
+            - p0001: 'Advance westward 636'
+            - p0001: 'Invasion of Europe 637'
+            - p0001: 'The recall of Bātu saves Europe 638'
+            - p0001: 'The Papacy and the Mongols 639'
+            - p0001: 'Ogdai and Kuyuk 640'
+            - p0001: 'Downfall of the Assassins 641'
+            - p0001: 'The fall of the Caliphate of Baghdad 642'
+            - p0001: 'Defeat of the Mongols by the Mamlūks, 1260 643'
+            - p0001: 'Hūlāgū and the Īl-khāns 644'
+            - p0001: 'The reign of Kublai 646'
+            … 5 more (-v)
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (17)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0000, p0001, p0002, p0003, p0004, p0005…); à (p0029, p0032, p0033)
+            - age: age (p0007, p0010, p0020, p0022, p0023, p0024…); âge (p0028)
+            - allah: allah (p0032); allāh (p0017)
+            - at: at (p0000, p0001, p0002, p0003, p0004, p0006…); aṭ (p0031)
+            - batu: batu (p0032); bātu (p0001, p0012, p0013, p0018, p0027)
+            - din: din (p0032); dīn (p0008, p0011, p0016, p0018, p0021, p0026…)
+            - i: i (p0002, p0005, p0006, p0009, p0026, p0028…); ī (p0031)
+            - islam: islam (p0033); islām (p0012, p0015, p0016, p0017, p0018, p0019…)
+            - khan: khan (p0001, p0005, p0006, p0007, p0009, p0010…); khān (p0019, p0026)
+            - khans: khans (p0003, p0021, p0026); khāns (p0001, p0019, p0026, p0027)
+            - ma: ma (p0028, p0035); mā (p0008)
+            - mem: mem (p0030); mém (p0030, p0032)
+            - nasir: naṣīr (p0032); nāṣir (p0018, p0026, p0027)
+            - rahman: rahmān (p0034); raḥmān (p0015)
+            - rashid: rashid (p0032); rashīd (p0006, p0007, p0032, p0035)
+            - rikh: rikh (p0031); rīkh (p0031)
+            - timur: timur (p0032); timūr (p0033); tīmūr (p0001, p0019, p0025, p0026, p0027, p0031…)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0028: “historia” — “historian” is common (117; a letter dropped or transposed?)
+            - p0030: “soc” — “soe” is common (90)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …e, to the reign of Kublai Khan, and then of Tīmūr and the Golden Horde.…
+            - book.json summary: …hapter is given here by itself, with its bibliography and the volume’s list of…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[       ok] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: mongols-loewe v1 — 0 to fix, 0 waived; to look at: folios 3, contents 45, accents 17, rare-forms 2, serial-commas 2 — tools@47243c6f 2026-12-23

@@ -1,0 +1,120 @@
+{
+ "id": "mongols-loewe",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "The Mongols",
+ "short_title": "The Mongols",
+ "authors": [
+  {
+   "name": "Herbert M. J. Loewe",
+   "sort": "Loewe, Herbert M. J.",
+   "born": 1882,
+   "died": 1940
+  }
+ ],
+ "place": "Cambridge",
+ "publisher": "At the University Press",
+ "year": 1923,
+ "edition_statement": "Chapter XX of The Cambridge Medieval History, volume IV, The Eastern Roman Empire (717–1453), first edition",
+ "source": {
+  "ia_identifier": "TheMongols",
+  "contributor": "A library patron’s upload (the Robert Bedrosian Library collection)"
+ },
+ "subjects": [
+  "History",
+  "Mongolia",
+  "China"
+ ],
+ "summary": [
+  "Herbert M. J. Loewe’s chapter on the Mongols, from the fourth volume of the Cambridge Medieval History (1923), planned by J. B. Bury. It tells the history of the Mongol tribes from before Jenghiz Khan, through the conquests in China, Central Asia, Persia, and Europe, to the reign of Kublai Khan, and then of Tīmūr and the Golden Horde.",
+  "The chapter is given here by itself, with its bibliography and the volume’s list of abbreviations."
+ ],
+ "omitted_from_reading": "The printed contents of the chapter and the volume’s chronological table (pages 899–907), which covers the whole volume, are in the JSON only.",
+ "notes_on_text": [
+  "The text of the chapter has no section headings. The section titles in the contents and at the head of each part are the editor’s, based on the chapter’s list of sections in the volume’s printed contents.",
+  "The list of abbreviations and the bibliography are printed near the end of the volume; the list of abbreviations serves all its bibliographies."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0001",
+   "kind": "contents"
+  },
+  {
+   "at": "p0002",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0028",
+   "kind": "appendix",
+   "toc_title": "List of Abbreviations"
+  },
+  {
+   "at": "p0031",
+   "kind": "appendix",
+   "toc_title": "Bibliography",
+   "title": "Bibliography"
+  },
+  {
+   "at": "p0034",
+   "kind": "back"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "toc_entries": [
+  {
+   "at": "p0002",
+   "starts": "In attempting",
+   "title": "Mongol history and the Mongol tribes"
+  },
+  {
+   "at": "p0007",
+   "starts": "Rashīd traces",
+   "title": "Jenghiz Khan and his empire"
+  },
+  {
+   "at": "p0011",
+   "starts": "The overthrow of the Kin",
+   "title": "The advance westward and the invasion of Europe"
+  },
+  {
+   "at": "p0015",
+   "starts": "Ogdai’s death",
+   "title": "Ogdai, Kuyuk, and the fall of the Caliphate"
+  },
+  {
+   "at": "p0019",
+   "starts": "The land which",
+   "title": "Hūlāgū, Mangu, and Kublai Khan"
+  },
+  {
+   "at": "p0024",
+   "starts": "Kublai died",
+   "title": "The fall of the Mongols in China, Tīmūr, and the Golden Horde"
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-23",
+  "pages": 40,
+  "words": 18122,
+  "differences": 3,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "mongols-loewe v1"
+ }
+}
