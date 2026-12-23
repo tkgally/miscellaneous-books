@@ -67,5 +67,22 @@
   "run": "2026-12-22",
   "status": "applied",
   "version": 2
+ },
+ {
+  "spot": "coffee-houses-robinson:p0275:14",
+  "book": "coffee-houses-robinson",
+  "leaf": "p0275",
+  "text": ".",
+  "printed": ",",
+  "before": "’ <i>Clubs</i>, pp. 56",
+  "after": "345). See under <i>Russell</i>",
+  "kind": "punctuation",
+  "found_by": [
+   "checker",
+   "reader"
+  ],
+  "note": "Worn comma after 56 in a page list; seen enlarged by the session too.",
+  "run": "2026-12-23",
+  "status": "to apply"
  }
 ]
