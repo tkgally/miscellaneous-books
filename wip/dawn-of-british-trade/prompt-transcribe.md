@@ -41,6 +41,8 @@ A printing (1886) of the East India Company’s Court Minutes of 1599–1603, se
 
 - A wavy or straight mark printed over a letter is typed on that letter as a combining tilde (U+0303): ñ, p̃, r̃, b̃, m̃, and so on (“taken” with a mark over the n → `takeñ`; “lres” with a mark over the r → `lr̃es`; “Robt” with a mark over the b → `Rob̃t`). A letter with a looping flourish over or after it (often the last n of “vppon”) is typed the same way (`vppoñ`). One long mark spanning two letters is the combining double tilde U+0360 typed between them (`menc͠oning`).
 - A p with a stroke or loop through its descender (“per”, “par”) is `ꝑ` (U+A751). A p whose flourish starts at the bowl and crosses the descender (“pro”) is `ꝓ` (U+A753).
+- A looped sign standing for “es” or “is” at the end of a word is `ꝭ` (U+A76D). Any mark over a g is typed `g̃`. A ligatured ct is typed `ct`.
+- Words in square brackets (struck through in the manuscript) and words in italics (written between its lines) are kept exactly as printed, brackets and `<i>…</i>` included.
 - Raised letters are `<sup>…</sup>`: `M<sup>r</sup>`, `w<sup>ch</sup>`, `W<sup>m</sup>`, `40<sup>li</sup>`, `10<sup>th</sup>`. Side-notes have them too.
 - Pencil underlining and pencil marks are not part of the print: ignore them.
 - A woodcut or ornamental initial is typed as its plain letter at the start of its word, with no `[[image: …]]` for it. Small ornaments between sections or at the head or foot of a page: `[[break]]` between two meetings; `[[image: ornament …]]` only for a large head-piece or tail-piece.

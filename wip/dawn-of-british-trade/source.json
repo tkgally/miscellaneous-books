@@ -603,6 +603,23 @@
     "dawnofbritishtra00eastrich_djvu.txt"
    ],
    "drive_id": "1U6x1SYCU-c0IzO6b44ix6H6lyUOSzG5I"
+  },
+  {
+   "name": "pages-030.zip",
+   "sha256": "45c2be68984c083c68a5a7d112886e74a691a68c7923b020399f17d599eb64a1",
+   "bytes": 105917,
+   "files": [
+    "leaves.json",
+    "p0004a.jpg"
+   ],
+   "drive_id": "15UH48ZXxOakK21GFom5RBhH-0xvcyoZT"
   }
- ]
+ ],
+ "extra_leaves": {
+  "p0004a": {
+   "ia_identifier": "dawnofbritishtra00stevuoft",
+   "n": 8,
+   "what": "the half title, wanting in the copy scanned"
+  }
+ }
 }
