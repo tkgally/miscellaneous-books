@@ -1,5 +1,0 @@
-judge reader: 4 spots on 4 pages: {'verified': 2, 'draft': 2}; cost $0.15
-p0103 #1 [verified, sure: medium] draft 'Loochou' | verified 'Loochoo' | judge reads 'Loochoo'
-p0154 #1 [verified, sure: medium] draft '[[fn cont]] This harb' | verified '[[fn para]] This harb' | judge reads '[[fn para]] This harb'
-p0249 #1 [draft, sure: medium] draft '} E. 26 S.' | verified '{ E. 26 S.' | judge reads '} E. 26 S.'
-p0258 #1 [draft, sure: medium] draft 'of the chart; but' | verified 'of the chart, but' | judge reads 'of the chart; but'
