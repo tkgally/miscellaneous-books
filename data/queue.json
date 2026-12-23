@@ -517,7 +517,8 @@
    "place": "Boston",
    "publisher": "Little, Brown, and Company",
    "images": 468,
-   "status": "queued",
+   "status": "in progress",
+   "started": "2026-12-23",
    "checked": "2026-12-18",
    "note": "Scan: Robarts - University of Toronto. none (title page 1908; published December 1907). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
