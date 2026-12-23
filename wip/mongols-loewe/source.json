@@ -1,0 +1,83 @@
+{
+ "ia_identifier": "TheMongols",
+ "drive_folder_id": "1ie9K2lGZOXZjMw6G_GwhnF9RbVoPHCgC",
+ "parts": [
+  {
+   "name": "pages-001.zip",
+   "sha256": "0ab3847bf9cf3e2a369f62456725b619b90ee9668c08a01691606f553d30582c",
+   "bytes": 2912441,
+   "files": [
+    "leaves.json",
+    "p0000.jpg",
+    "p0001.jpg",
+    "p0002.jpg",
+    "p0003.jpg",
+    "p0004.jpg",
+    "p0005.jpg",
+    "p0006.jpg",
+    "p0007.jpg",
+    "p0008.jpg",
+    "p0009.jpg",
+    "p0010.jpg"
+   ],
+   "drive_id": "1wi-38cm_TVkBDTAH-wvBmhFTtuWxKnBl"
+  },
+  {
+   "name": "pages-002.zip",
+   "sha256": "28f5ea1b128c44bd8d50729c48c2cac90e4afdd7f6a3790037c7deb950fe1455",
+   "bytes": 2750411,
+   "files": [
+    "p0011.jpg",
+    "p0012.jpg",
+    "p0013.jpg",
+    "p0014.jpg",
+    "p0015.jpg",
+    "p0016.jpg",
+    "p0017.jpg",
+    "p0018.jpg",
+    "p0019.jpg"
+   ],
+   "drive_id": "1T_Ep_h3j6MaH9_3ceFL1x6qC2K5cuvVl"
+  },
+  {
+   "name": "pages-003.zip",
+   "sha256": "1b8c4b1102eb52fc8e41a271e08e823f68bac2f3ad87b2973c9ef6c0d018ac7a",
+   "bytes": 2886661,
+   "files": [
+    "p0020.jpg",
+    "p0021.jpg",
+    "p0022.jpg",
+    "p0023.jpg",
+    "p0024.jpg",
+    "p0025.jpg",
+    "p0026.jpg",
+    "p0027.jpg",
+    "p0028.jpg",
+    "p0029.jpg",
+    "p0030.jpg"
+   ],
+   "drive_id": "1saaaMbmdgqOxh7xVL5C_hdss-fGw0qcG"
+  },
+  {
+   "name": "pages-004.zip",
+   "sha256": "fb8ed9dfe7457366315fafb0deb7531a1233394fea40ec3f8fb28d764ec5f014",
+   "bytes": 2673371,
+   "files": [
+    "p0031.jpg",
+    "p0032.jpg",
+    "p0033.jpg",
+    "p0034.jpg",
+    "p0035.jpg",
+    "p0036.jpg",
+    "p0037.jpg",
+    "p0038.jpg",
+    "p0039.jpg",
+    "p0040.jpg",
+    "p0041.jpg",
+    "p0042.jpg",
+    "CMH4_20_djvu.txt"
+   ],
+   "drive_id": "1qUw2FnR4YOVvgRwkPN55InvDGGYVtHb2"
+  }
+ ]
+}
