@@ -1,0 +1,5 @@
+{"cost": 0.08047699999999999, "completion_tokens": 565, "turns": 4, "seconds": 5.4, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "history-of-the-mongols-howorth-1 p0010"}
+{"cost": 0.059931200000000004, "completion_tokens": 300, "turns": 3, "seconds": 3.9, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "history-of-the-mongols-howorth-1 p0090"}
+{"cost": 0.0752876, "completion_tokens": 415, "turns": 4, "seconds": 4.4, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "history-of-the-mongols-howorth-1 p0160"}
+{"cost": 0.0752748, "completion_tokens": 416, "turns": 4, "seconds": 4.9, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "history-of-the-mongols-howorth-1 p0502"}
+{"cost": 0.07553, "completion_tokens": 414, "turns": 4, "seconds": 4.7, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "history-of-the-mongols-howorth-1 p0693"}

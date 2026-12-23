@@ -730,5 +730,16 @@
  ],
  "keep_hyphens": [
   "p0394"
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-23",
+  "pages": 40,
+  "words": 19852,
+  "differences": 11,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "history-of-the-mongols-howorth-1 v1"
+ }
 }

@@ -12,17 +12,14 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (2)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0262: …ceremonies pre-|[[corr cribed|s… (hyphen removed; check)
             - (and 10 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
 [ look (1)] folios: printed page numbers that break the sequence
             - p0040: page 2 after page 4 (p0012)
-[ FAIL (2)] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
-            - p0008: no page file
-            - p0014: no page file
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
 [ look (3)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
             - p0067: closing ” with no opening “: '“To the east of the Kiu lun lake were the I sai mu, and furt'
             - p0389: closing ” with no opening “: 'This narrative is very interesting. Its details are probably'
@@ -198,4 +195,4 @@
             - p0740: “the He” in …ei of the Hoan yu ki and the He che tse of Vi…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: history-of-the-mongols-howorth-1 v1 — 3 to fix, 0 waived; to look at: hyphen-joins 2, folios 1, quote-balance 3, contents 42, accents 98, misprints 3, rare-forms 11, serial-commas 3, doubled-words 22, closed-compounds 12, missing-stop 7 — tools@3bc64f3 2026-12-23
+preflight PASS: history-of-the-mongols-howorth-1 v1 — 0 to fix, 0 waived; to look at: hyphen-joins 2, folios 1, quote-balance 3, contents 42, accents 98, misprints 3, rare-forms 11, serial-commas 3, doubled-words 22, closed-compounds 12, missing-stop 7 — tools@69c8bb8 2026-12-23
