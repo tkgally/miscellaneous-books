@@ -1,0 +1,15 @@
+{
+ "id": "claims-of-japan-king-1",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "The Claims of Japan and Malaysia upon Christendom",
+ "subtitle": "Exhibited in Notes of Voyages Made in 1837, from Canton, in the Ship Morrison and Brig Himmaleh, under Direction of the Owners",
+ "short_title": "The Claims of Japan and Malaysia, Vol. I",
+ "authors": [{"name": "C. W. King", "sort": "King, C. W."}],
+ "place": "New York",
+ "publisher": "E. French",
+ "year": 1839,
+ "edition_statement": "First edition. Volume I of two: Notes of the Voyage of the Morrison from Canton to Japan",
+ "series": {"id": "claims-of-japan-king", "volume": 1, "volumes": 2},
+ "source": {"ia_identifier": "pts_claimsofjapanmal_3720_0703_v1", "contributor": "Princeton Theological Seminary Library"}
+}
