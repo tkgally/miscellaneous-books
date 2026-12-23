@@ -1,0 +1,23 @@
+{
+ "id": "dawn-of-british-trade",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "The Dawn of British Trade to the East Indies as Recorded in the Court Minutes of the East India Company, 1599-1603",
+ "subtitle": "Containing an Account of the Formation of the Company, the First Adventure, and Waymouth’s Voyage in Search of the North-West Passage",
+ "short_title": "The Dawn of British Trade to the East Indies",
+ "authors": [
+  {"name": "Henry Stevens", "sort": "Stevens, Henry", "born": 1819, "died": 1886, "role": "editor"}
+ ],
+ "place": "London",
+ "publisher": "Henry Stevens & Son",
+ "year": 1886,
+ "edition_statement": "First edition, printed from the manuscript at the Chiswick Press",
+ "source": {
+  "ia_identifier": "dawnofbritishtra00eastrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [0, 363, 364, 365, 366, 367],
+  "extra_leaves": {"p0004a": {"ia_identifier": "dawnofbritishtra00stevuoft", "n": 8, "what": "the half title, wanting in the copy scanned"}}
+ },
+ "subjects": ["History", "Trade", "India"],
+ "history": [{"version": 1, "date": "2026-12-23", "note": "First publication."}]
+}
