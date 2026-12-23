@@ -2,7 +2,7 @@
 
 # Appendices
 
-## I
+# I
 
 [[subtitle]] The Hamilton Tradition
 
