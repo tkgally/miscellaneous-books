@@ -1,0 +1,268 @@
+{
+ "kind": "book",
+ "book": "echoes-from-old-calcutta-busteed",
+ "bookdir": "wip/echoes-from-old-calcutta-busteed",
+ "version": 1,
+ "seed": "echoes-from-old-calcutta-busteed v1",
+ "readers": [
+  "reader"
+ ],
+ "corpus_words": 205110,
+ "strata": {
+  "book": {
+   "words": 205110,
+   "pages": 445,
+   "sampled": 31
+  }
+ },
+ "pages": [
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0028",
+   "words": 427,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0057",
+   "words": 259,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0084",
+   "words": 447,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0095",
+   "words": 451,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0099",
+   "words": 464,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0110",
+   "words": 414,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0136",
+   "words": 457,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0138",
+   "words": 466,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0145",
+   "words": 294,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0156",
+   "words": 455,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0182",
+   "words": 524,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0216",
+   "words": 480,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0227",
+   "words": 457,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0239",
+   "words": 462,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0269",
+   "words": 370,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0280",
+   "words": 142,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0282",
+   "words": 452,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0295",
+   "words": 435,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0331",
+   "words": 472,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0339",
+   "words": 397,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0345",
+   "words": 453,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0371",
+   "words": 452,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0378",
+   "words": 513,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0379",
+   "words": 502,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0394",
+   "words": 446,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0400",
+   "words": 502,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0401",
+   "words": 419,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0420",
+   "words": 544,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0434",
+   "words": 485,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0437",
+   "words": 490,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0467",
+   "words": 601,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
