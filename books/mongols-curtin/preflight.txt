@@ -1,0 +1,118 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (2)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0293: …e usual invoca-|tion: “Praise t… (hyphen removed; check)
+            - (and 21 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (1)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0178: closing ” with no opening “: 'O thou my Khan.”'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[look (19)] contents: entries of the printed contents with no matching heading
+            - p0027: 'Geographical spread of the word Mongol.—Beginning of the Mongol career'
+            - p0027: 'Rivalry between descendants of Kabul and Ambagai.—Kidnapping of Hoelun'
+            - p0027: 'Attack of Temudjin and Togrul upon the Lake Buyur Tartars.—Togrul is g'
+            - p0028: 'Attack upon Temudjin by Baibuga, his father-in-law.—Council held by Te'
+            - p0028: 'China, 618 to 907, a. d.—Fall of Tang dynasty.—The Kitans.—Parin procl'
+            - p0029: 'Addition of Kara Kitai to Mongol domains.—End of Seljuk rule.—Kutb ud '
+            - p0029: 'Indecision of Shah Mohammed.—Escape of Mohammed to Nishapur.—Submissio'
+            - p0030: 'Jinghis passes the winter near the Indus, 1222-23.—Resolve of Jinghis '
+            - p0030: 'Condition of Persian Irak at the time of Jinghis Khan’s death.—Flight '
+            - p0030: 'Ravage of Amid and Mayafarkin by Mongols.—Devastation of Azerbaidjan.—'
+            - p0031: 'The Ismailian known in Europe as Assassins.—Death of Mohammed, 632.—Om'
+            - p0031: 'Murder of Aksonkor Burshi, Prince of Mosul, 1126.—Murder of Busi, Prin'
+            - p0032: 'Message of Hulagu to Kalif of Bagdad, 1257.—Kalif rebukes Hulagu.—Hula'
+            - p0032: 'News of the death of Mangu, 1259.—Desire of Kutuz to take the field ag'
+            - p0033: 'Kin Emperor sends offerings to the spirit of Jinghis Khan, 1229.—Mongo'
+            - p0033: 'Kurultai summoned by Ogotai at Talantepe, 1234.—Kurultai summoned by O'
+            - p0034: 'March of Arik Buga to Kara Kurum.—Attack of Arik Buga on Kubilai north'
+            - p0034: 'Struggle of Kubilai with Kaidu lasting from the death of Arik Buga to '
+            - p0035: 'Accession of Ananda, grandson of Kubilai.—Removal of Ananda.—Successio'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0019: opening in small capitals ('T<sc>he</sc> death of Jeremiah Curtin ro'); most chapters open in full capitals
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (22)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - aike: aike (p0086, p0087, p0090, p0091, p0110); aiké (p0451)
+            - alai: alai (p0031, p0032, p0131, p0199, p0219, p0220…); alaï (p0327)
+            - behai: behai (p0161, p0224, p0225); behaï (p0219)
+            - bokhara: bokhara (p0029, p0144, p0146, p0148, p0152, p0322…); bokhará (p0205)
+            - boorchu: boorchu (p0080, p0093); boörchu (p0027, p0062, p0063, p0065, p0069, p0070…)
+            - charaha: charaha (p0047, p0056, p0071, p0096, p0453, p0459); charáha (p0056, p0073)
+            - chepe: chepe (p0029, p0030); chepé (p0107, p0122, p0123, p0129, p0130, p0152…)
+            - darya: darya (p0131, p0133, p0151, p0374, p0403, p0408); daryá (p0139, p0143, p0144, p0145, p0179)
+            - haraun: haraun (p0094); haraün (p0106)
+            - hoai: hoai (p0335, p0387, p0437, p0447); hoaï (p0119)
+            - hwei: hwei (p0035, p0435, p0437, p0439, p0440, p0442…); hweï (p0394)
+            - juveini: juveini (p0224, p0281, p0282, p0452); juveïni (p0327, p0347)
+            - keraits: keraits (p0070, p0075, p0077, p0092, p0093, p0097…); keraïts (p0063)
+            - lai: lai (p0406); laï (p0400)
+            - nachubur: nachubur (p0106); nachúbur (p0067)
+            - sad: sad (p0072, p0088, p0093, p0167, p0202, p0210…); sád (p0136, p0185, p0186, p0456)
+            - said: said (p0016, p0040, p0042, p0043, p0044, p0045…); saïd (p0299); säid (p0288, p0307, p0312, p0316, p0327, p0328…)
+            - sain: sain (p0461); saïn (p0050)
+            - seif: seif (p0033, p0220, p0266, p0276, p0362); seïf (p0314, p0323, p0324, p0327)
+            - tache: tache (p0462); taché (p0427, p0437)
+            - wei: wei (p0341, p0446); weï (p0437)
+            - yue: yue (p0433); yué (p0437)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (7)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0013: “slavs” — “slaves” is common (207; a letter dropped or transposed?)
+            - p0044: “tailed” — “failed” is common (164)
+            - p0111: “untied” — “united” is common (123; a letter dropped or transposed?)
+            - p0139: “singed” — “signed” is common (90; a letter dropped or transposed?)
+            - p0235: “facto” — “factor” is common (121; a letter dropped or transposed?)
+            - p0354: “payers” — “prayers” is common (101; a letter dropped or transposed?)
+            - p0370: “tiu” — “tin” is common (41)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: … American linguist, translator, and collector of myths and folk tales. This his…
+            - book.json summary: …udjin, who became Jinghis Khan, and follows his conquests in China and Central Asia and the…
+            - book.json summary: …Mongols by the Sultan of Egypt, the fall of the Kin and Sung dynasties under…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (7)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0035: “Ku ku” in …—Defeat of Polo Timur by Ku ku Timur.—The…
+            - p0099: “ko- | kocha” across the page join: a catchword typed at the foot of the page before?
+            - p0393: “At At” in …e Mongols at that time. At At chu’s reque…
+            - p0436: “Sue sue” in …rking his ruin. Hama and Sue sue, two broth…
+            - p0437: “Yué yué” in …command to the generals Yué yué and Yué Ku…
+            - p0438: “Sue sue” in …eated first minister and Sue sue, his broth…
+            - p0462: “Sue sue” in …t Kien moan River, 364. Sue sue, a man who…
+[ look (1)] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+            - p0038: 'Map of Asia and eastern Europe titled “The Empires of the Mongols, XII'
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (4)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0021: “today” (the book also has it hyphenated, 12×)
+            - p0071: “battleground” (the book also has it hyphenated, 8×)
+            - p0086: “goodwill” (the book also has it hyphenated, 5×)
+            - p0182: “deathbed” (the book also has it hyphenated, 2×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[ look (3)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0250: “establishing His” in …times given the task of establishing His worship, and pres…
+            - p0341: “by She” in …thdrew, but was followed by She tian tse, a…
+            - p0383: “appointed She” in …n had been made, Kubilai appointed She tian tse and B…
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: mongols-curtin v1 — 0 to fix, 0 waived; to look at: hyphen-joins 2, quote-balance 1, contents 19, openings 1, accents 22, rare-forms 7, serial-commas 3, doubled-words 7, image-titles 1, closed-compounds 4, missing-stop 3 — tools@d27f052e 2026-12-23

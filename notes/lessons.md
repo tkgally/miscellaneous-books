@@ -10,6 +10,7 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
 ## Always
 
 - A table that runs on over pages: the drafts and the judge put no `[[cont]]` before the first row of the next page, so each page became a table of its own (*The Mongols*, 2026-12-23: 10 pages, found by the proofreading). After the judge, list the pages that begin with a pipe row where the page before ends with one.
+- A Toronto (Robarts) scan can lack a leaf and leave a folding map unopened (*The Mongols*, Curtin, 2026-12-23: foreword pp. xiii–xiv; the map shows only its back): another library’s scan of the printing (here North Carolina) had both. Follow the roman folios, and look at every fold-out leaf.
 - A scan fetched from IA is cached in Drive at once, even if the book then goes to `waiting` or is rejected: *Niphon* was fetched twice (2026-11-23 and 2026-11-25).
 - **Never publish a single-model transcription.** Drafts run away, truncate, drop first lines, duplicate
   passages. Two differently biased readings, differences judged.

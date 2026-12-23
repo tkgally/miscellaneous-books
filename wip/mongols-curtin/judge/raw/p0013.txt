@@ -1,1 +1,0 @@
-{"n": 1, "is": "A", "print": "<sc>author of “myths and folk-lore of ireland,” “hero-tales of ireland,” “myth and folk-tales of the russians, western slavs, and magyars,” “creation myths of primitive america,” etc.</sc>", "sure": "medium"}

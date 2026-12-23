@@ -1,0 +1,106 @@
+{
+ "id": "mongols-curtin",
+ "version": 1,
+ "date": "2026-12-24",
+ "title": "The Mongols",
+ "subtitle": "A History",
+ "short_title": "The Mongols",
+ "authors": [
+  {
+   "name": "Jeremiah Curtin",
+   "sort": "Curtin, Jeremiah",
+   "born": 1835,
+   "died": 1906
+  }
+ ],
+ "place": "Boston",
+ "publisher": "Little, Brown, and Company",
+ "year": 1908,
+ "edition_statement": "First edition (published December 1907; title page dated 1908)",
+ "source": {
+  "ia_identifier": "mongolshistory00curt_0",
+  "contributor": "University Library, University of North Carolina at Chapel Hill",
+  "hidden_leaves": [
+   0,
+   11,
+   12,
+   473
+  ]
+ },
+ "subjects": [
+  "History",
+  "Mongolia",
+  "China",
+  "Persia"
+ ],
+ "summary": [
+  "Jeremiah Curtin (1835–1906) was an American linguist, translator, and collector of myths and folk tales. This history of the Mongols, published after his death with a foreword by Theodore Roosevelt, begins with Temudjin, who became Jinghis Khan, and follows his conquests in China and Central Asia and the destruction of the Kwaresmian Empire.",
+  "Later chapters treat Persia, the Assassins, Hulagu’s destruction of the Kalifat, the defeat of the Mongols by the Sultan of Egypt, the fall of the Kin and Sung dynasties under Ogotai and Kubilai, and the expulsion of the Mongols from China."
+ ],
+ "omitted_from_reading": "The half-title, printed contents, and index are in the JSON only.",
+ "notes_on_text": [
+  "The folding map, “The Empires of the Mongols, XIII–XIV Centuries”, is shown at the start of Chapter I. It is reduced, and many of its names cannot be read at this size; the scan shows it larger.",
+  "A few printer’s errors are corrected; the JSON keeps the printed forms. Curtin’s spellings of names vary, as they do in the print.",
+  "Quotation marks follow modern practice: in the lament over Jinghis Khan in Chapter VIII, opening marks are supplied at the start of each inner paragraph."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-24",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front"
+  },
+  {
+   "at": "p0013",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0015",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0019",
+   "kind": "preface"
+  },
+  {
+   "at": "p0027",
+   "kind": "contents"
+  },
+  {
+   "at": "p0039",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0451",
+   "kind": "index"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "frontispiece": [
+  "p0010-1",
+  "p0038-1"
+ ],
+ "keep_hyphens": [
+  "p0172"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-23",
+  "pages": 40,
+  "words": 16292,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "mongols-curtin v1"
+ }
+}
