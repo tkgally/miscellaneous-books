@@ -339,6 +339,17 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
 - Drafts already tag some numbers: a blanket regex double-wraps them. Do not tag years.
 - Set `[[page N]]` to the true number where the folio is misprinted, and say so in the log.
 
+## Trigger: manuscript contraction signs printed in type (record editions)
+
+- Decide the codepoint of every sign from a sample of pages before the draft and say so in a book-specific copy of
+  `prompts/transcribe.md` and `verify.md` (*Dawn of British Trade*, 2026-12-23: marks over letters, marks through
+  ascenders ƀ đ ħ ł, two crossed p sorts ꝑ and ꝓ that the sense does not tell apart). The checker changed almost
+  nothing (28 spots in 355 pages): a subagent's sweep of the signs on crops did the second reading's work.
+- Square brackets inside `[[side: …]]` do not parse: full-width ［ ］ were used. A candidate for the compiler and
+  preflight (with a test): single brackets inside a side-note.
+- The re-transcription check reads with the general prompt, so raised letters and signs come back typed other ways
+  (258 of 265 differences); compare the `<sup>` runs of page and reading by script before confirming.
+
 ## Trigger: romanized words (Japanese, Chinese, Indian names and the like)
 
 - Romanized words (Kioto, Ko-ya-san, jinrikisha, *saké*) are kept as printed; crop every judge spot and check spot
