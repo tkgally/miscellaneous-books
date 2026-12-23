@@ -1,0 +1,70 @@
+{
+ "id": "mongols-loewe",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "The Mongols",
+ "short_title": "The Mongols",
+ "authors": [
+  {
+   "name": "Herbert M. J. Loewe",
+   "sort": "Loewe, Herbert M. J.",
+   "born": 1882,
+   "died": 1940
+  }
+ ],
+ "place": "Cambridge",
+ "publisher": "At the University Press",
+ "year": 1923,
+ "edition_statement": "Chapter XX of The Cambridge Medieval History, volume IV, The Eastern Roman Empire (717–1453), first edition",
+ "source": {
+  "ia_identifier": "TheMongols",
+  "contributor": "A library patron’s upload (the Robert Bedrosian Library collection)"
+ },
+ "subjects": [
+  "History",
+  "Mongolia",
+  "China"
+ ],
+ "summary": [
+  "Herbert M. J. Loewe’s chapter on the Mongols, from the fourth volume of the Cambridge Medieval History (1923), planned by J. B. Bury. It tells the history of the Mongol tribes from before Jenghiz Khan, through the conquests in China, Central Asia, Persia, and Europe, to the reign of Kublai Khan, and then of Tīmūr and the Golden Horde.",
+  "The chapter is given here by itself, with its bibliography and the volume’s list of abbreviations."
+ ],
+ "omitted_from_reading": "The printed contents of the chapter and the volume’s chronological table (pages 899–907), which covers the whole volume, are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0001",
+   "kind": "contents"
+  },
+  {
+   "at": "p0002",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0028",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0031",
+   "kind": "appendix",
+   "toc_title": "Bibliography",
+   "title": "Bibliography"
+  },
+  {
+   "at": "p0034",
+   "kind": "back"
+  }
+ ]
+}
