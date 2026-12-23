@@ -1,0 +1,281 @@
+[
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0011",
+  "words": 166,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0016",
+  "words": 303,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0018",
+  "words": 283,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0027",
+  "words": 237,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.939
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0028",
+  "words": 314,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.977
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0040",
+  "words": 275,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.977
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0041",
+  "words": 314,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.996
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0050",
+  "words": 207,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.981
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0058",
+  "words": 349,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0065",
+  "words": 357,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.926
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0066",
+  "words": 373,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.995
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0074",
+  "words": 465,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.998
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0075",
+  "words": 443,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.984
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0083",
+  "words": 278,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.981
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0111",
+  "words": 340,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.807
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0114",
+  "words": 324,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.819
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0126",
+  "words": 194,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.986
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0132",
+  "words": 343,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.899
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0135",
+  "words": 304,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.989
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0149",
+  "words": 338,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.964
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0153",
+  "words": 280,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.988
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0200",
+  "words": 361,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.99
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0207",
+  "words": 353,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.993
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0209",
+  "words": 300,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0227",
+  "words": 484,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.992
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0255",
+  "words": 286,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.899
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0295",
+  "words": 413,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0298",
+  "words": 370,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0313",
+  "words": 1011,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.999
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0322",
+  "words": 976,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.997
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0329",
+  "words": 896,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.998
+  }
+ }
+]

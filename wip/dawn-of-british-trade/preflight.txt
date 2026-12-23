@@ -12,8 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (6)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join in a note at p0020: …II., lines 370-|380): and he re… (hyphen removed; check)
             - hyphen join at p0137: …fore ther Lord-|shippes to rece… (hyphen removed; check)
@@ -77,22 +76,20 @@
             - comittyes: comittyes (p0038, p0088); cõmittyes (p0104)
             - commissions: commissions (p0314, p0319, p0322, p0324, p0327, p0328…); commissioñs (p0259)
             … 115 more (-v)
-[ look (8)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-            - p0120: “th” in …z] And it ys also agreed th̃at the Generałł and [pri…
+[ look (7)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
             - p0123: “th” in …geaveñ to Aldr [Hollyday th] Bannyng ther̃ to pay vn…
             - p0135: “th” in …e Pattent [it is ordered th] vnder the great seale w…
             - p0269: “th” in …y are best acquainted to th ende that mr Governours…
-            - p0274: “Th” in …y | [Mr Robt. Chamb̃leyn Th.] |
-| Mr Rob̃t Chamberle…
+            - p0274: “Th” in …ty | [Mr Robt. Chamƀleyn Th.] |
+| Mr Roƀt Chamberley…
             - p0294: “th” in …vnto yor L. other then [th] onlie this main and pri…
             - p0296: “th” in …e 29th of September wth [th] yor former therin recyt…
             - p0300: “th” in …rather induced to avoyde[th] bothe yor and the ambas…
-[look (78)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[look (77)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0027: “aldreman” — “alderman” is common (44; a letter dropped or transposed?)
             - p0033: “ber” — “her” is common (2595)
             - p0038: “wholy” — “wholly” is common (103; a letter dropped or transposed?)
             - p0041: “casses” — “classes” is common (61; a letter dropped or transposed?)
-            - p0054: “adveutures” — “adventures” is common (89)
             - p0060: “cleare” — “cleared” is common (48; a letter dropped or transposed?)
             - p0062: “esteme” — “esteem” is common (47; a letter dropped or transposed?)
             - p0065: “seene” — “scene” is common (350)
@@ -128,10 +125,11 @@
             - p0182: “estimat” — “estimate” is common (80; a letter dropped or transposed?)
             - p0183: “thirtene” — “thirteen” is common (47; a letter dropped or transposed?)
             - p0188: “discharg” — “discharge” is common (62; a letter dropped or transposed?)
-            … 38 more (-v)
+            - p0192: “formrly” — “formerly” is common (99; a letter dropped or transposed?)
+            … 37 more (-v)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (1)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
-            - book.json notes_on_text: …r “is” (ꝭ), and raised letters, as in Mʳ and wᶜʰ. A font without …
+            - book.json notes_on_text: …r “is” (ꝭ), and raised letters, as in Mʳ and wᶜʰ. The two crossed…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
@@ -163,8 +161,7 @@
             - p0343: “renamed” (the book also has it hyphenated, 3×)
             - p0343: “renamed” (the book also has it hyphenated, 3×)
             - p0349: “ironwork” (the book also has it hyphenated, 2×)
-[ look (1)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
-            - p0025: 'are not borne down, as they have been, for well nigh a whole'
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
 [       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
 [look (43)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
             - p0036: “proceadinge It” in …ors order for or further proceadinge It is ordered t…
@@ -210,4 +207,4 @@
             … 3 more (-v)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: dawn-of-british-trade v1 — 1 to fix, 0 waived; to look at: hyphen-joins 6, accents 155, misprints 8, rare-forms 78, serial-commas 1, doubled-words 18, closed-compounds 6, after-block 1, missing-stop 43 — tools@91592fd 2026-12-23
+preflight PASS: dawn-of-british-trade v1 — 0 to fix, 0 waived; to look at: hyphen-joins 6, accents 155, misprints 7, rare-forms 77, serial-commas 1, doubled-words 18, closed-compounds 6, missing-stop 43 — tools@25b2a90 2026-12-23

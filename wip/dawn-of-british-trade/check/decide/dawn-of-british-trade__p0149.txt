@@ -1,0 +1,10 @@
+{"spot": 1, "printed": "B", "reading": "", "sure": "high"}
+{"spot": 2, "printed": "A", "reading": "", "sure": "high"}
+{"spot": 3, "printed": "B", "reading": "", "sure": "high"}
+{"spot": 4, "printed": "B", "reading": "", "sure": "high"}
+{"spot": 5, "printed": "A", "reading": "", "sure": "high"}
+{"spot": 6, "printed": "B", "reading": "", "sure": "high"}
+{"spot": 7, "printed": "B", "reading": "", "sure": "medium"}
+{"spot": 8, "printed": "A", "reading": "", "sure": "medium"}
+{"spot": 9, "printed": "A", "reading": "", "sure": "medium"}
+{"spot": 10, "printed": "B", "reading": "", "sure": "medium"}

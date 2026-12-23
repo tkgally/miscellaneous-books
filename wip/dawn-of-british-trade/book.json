@@ -92,7 +92,7 @@
   },
   {
    "at": "p0124",
-   "starts": "The 16 of Decemb̃ 1600.",
+   "starts": "The 16 of Decemƀ 1600.",
    "title": "16 December 1600–8 January 1601"
   },
   {
@@ -226,10 +226,21 @@
  ],
  "omitted_from_reading": "The half title, the index, the printer’s device at the end, and the side-notes in the margins (which give the year, the date, and often the subject) are in the JSON only.",
  "notes_on_text": [
-  "The book prints the manuscript’s signs of contraction, and they are kept: a tilde over a letter or pair of letters, a p crossed in two ways (ꝑ for “per” or “par”, ꝓ for “pro”), a looped sign for “es” or “is” (ꝭ), and raised letters, as in Mʳ and wᶜʰ. A font without these signs may show some of them badly.",
+  "The book prints the manuscript’s signs of contraction, and they are kept: a tilde over a letter or pair of letters, a stroke through an ascender (ƀ, đ, ħ, ł), a p with a straight stroke (ꝑ) or a looped one (ꝓ), used for “per,” “par,” and “pro,” a looped sign for “es” or “is” (ꝭ), and raised letters, as in Mʳ and wᶜʰ. The two crossed forms of p are much alike in print and may sometimes be confused here. A font without these signs may show some of them badly.",
   "The editor’s preface explains that words in square brackets are struck through in the manuscript, and that words in italics are written between its lines.",
   "The years are those of the old calendar, in which a new year began on March 25: the “January 1600” of the minutes is January 1601 by present reckoning. The editor’s titles in the contents give the present reckoning.",
   "The copy scanned lacks the half title, which is taken from a copy at the University of Toronto.",
   "The book has no table of contents. The titles in this edition’s contents that divide the minutes by date have been added."
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-23",
+  "pages": 31,
+  "words": 11937,
+  "differences": 265,
+  "errors": 4,
+  "fixed": 4,
+  "seed": "dawn-of-british-trade v1"
+ }
 }
