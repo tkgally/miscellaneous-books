@@ -509,18 +509,18 @@
    "order": 25,
    "request": "r003",
    "priority": "high",
-   "ia": "mongolshistory00curtuoft",
+   "ia": "mongolshistory00curt_0",
    "slug": "mongols-curtin",
    "title": "The Mongols: a history",
    "author": "Jeremiah Curtin",
    "year": 1908,
    "place": "Boston",
    "publisher": "Little, Brown, and Company",
-   "images": 468,
+   "images": 474,
    "status": "in progress",
    "started": "2026-12-23",
    "checked": "2026-12-18",
-   "note": "Scan: Robarts - University of Toronto. none (title page 1908; published December 1907). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
+   "note": "Scan: Robarts - University of Toronto. none (title page 1908; published December 1907). Scan chosen by a search subagent (2026-12-18). Changed 2026-12-23: the Toronto scan (mongolshistory00curtuoft) lacks Foreword pp. xiii–xiv and its map was not unfolded; the University of North Carolina scan has both."
   },
   {
    "order": 26,
