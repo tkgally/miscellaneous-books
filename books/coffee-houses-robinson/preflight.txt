@@ -78,25 +78,23 @@
             - p0300: “Th” in …Military Expressions. By Th. Karcher. Fourth Edition…
             - p0334: “Th” in …Psychology. By Professor Th. Ribot. Third Edition. C…
             - p0334: “Th” in …nsequences. By Professor Th. Ribot. Second Edition.…
-[look (18)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0034: “adder” — “ladder” is common (40; a letter dropped or transposed?)
-            - p0040: “chere” — “cheer” is common (60; a letter dropped or transposed?)
-            - p0046: “raisin” — “raising” is common (54; a letter dropped or transposed?)
-            - p0060: “sec” — “see” is common (1739)
-            - p0067: “seene” — “scene” is common (376)
-            - p0093: “steem” — “esteem” is common (53; a letter dropped or transposed?)
-            - p0104: “leven” — “eleven” is common (74; a letter dropped or transposed?)
-            - p0127: “designe” — “designed” is common (51; a letter dropped or transposed?)
-            - p0143: “potion” — “portion” is common (90; a letter dropped or transposed?)
-            - p0159: “soldi” — “solid” is common (72; a letter dropped or transposed?)
-            - p0169: “beautifull” — “beautifully” is common (75; a letter dropped or transposed?)
-            - p0192: “xtraordinary” — “extraordinary” is common (223; a letter dropped or transposed?)
-            - p0206: “scare” — “scarce” is common (69; a letter dropped or transposed?)
-            - p0227: “taint” — “faint” is common (59)
-            - p0230: “imagin” — “imagine” is common (72; a letter dropped or transposed?)
-            - p0235: “lettres” — “letters” is common (688; a letter dropped or transposed?)
-            - p0259: “statu” — “statue” is common (86; a letter dropped or transposed?)
-            - p0343: “shoer” — “shore” is common (301; a letter dropped or transposed?)
+[look (16)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0034: “adder” — “ladder” is common (44; a letter dropped or transposed?)
+            - p0040: “chere” — “cheer” is common (66; a letter dropped or transposed?)
+            - p0046: “raisin” — “raising” is common (83; a letter dropped or transposed?)
+            - p0060: “sec” — “see” is common (2047)
+            - p0073: “eares” — “cares” is common (42)
+            - p0093: “steem” — “esteem” is common (71; a letter dropped or transposed?)
+            - p0104: “leven” — “eleven” is common (103; a letter dropped or transposed?)
+            - p0127: “designe” — “designed” is common (60; a letter dropped or transposed?)
+            - p0159: “soldi” — “solid” is common (83; a letter dropped or transposed?)
+            - p0185: “encourag” — “encourage” is common (44; a letter dropped or transposed?)
+            - p0192: “xtraordinary” — “extraordinary” is common (343; a letter dropped or transposed?)
+            - p0230: “imagin” — “imagine” is common (93; a letter dropped or transposed?)
+            - p0235: “lettres” — “letters” is common (829; a letter dropped or transposed?)
+            - p0255: “easie” — “easier” is common (44; a letter dropped or transposed?)
+            - p0259: “statu” — “statue” is common (103; a letter dropped or transposed?)
+            - p0343: “shoer” — “shore” is common (350; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (6)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …ccounts of European travellers, and the medical arguments for and against it.…
@@ -124,4 +122,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: coffee-houses-robinson v2 — 0 to fix, 2 waived; to look at: hyphen-joins 6, folios 2, contents 8, verse-joins 10, accents 19, misprints 3, rare-forms 18, serial-commas 6, doubled-words 3, closed-compounds 4 — tools@2873ee9 2026-12-23
+preflight PASS: coffee-houses-robinson v3 — 0 to fix, 2 waived; to look at: hyphen-joins 6, folios 2, contents 8, verse-joins 10, accents 19, misprints 3, rare-forms 16, serial-commas 6, doubled-words 3, closed-compounds 4 — tools@673641c 2026-12-24

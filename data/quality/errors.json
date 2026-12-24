@@ -101,7 +101,8 @@
   ],
   "note": "line-end break; the book prints facsimile elsewhere, twice on the same page",
   "run": "2026-12-24",
-  "status": "to apply"
+  "status": "applied",
+  "version": 2
  },
  {
   "spot": "history-of-the-mongols-howorth-1:p0670:1",
@@ -117,7 +118,8 @@
   ],
   "note": "z checked on the enlarged crop",
   "run": "2026-12-24",
-  "status": "to apply"
+  "status": "applied",
+  "version": 2
  },
  {
   "spot": "coffee-houses-robinson:p0292:1",
@@ -134,6 +136,7 @@
   ],
   "note": "final s is a small capital",
   "run": "2026-12-24",
-  "status": "to apply"
+  "status": "applied",
+  "version": 3
  }
 ]

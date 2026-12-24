@@ -125,18 +125,22 @@
             - p0759: “iu” in …ime became ordained
 
   K‘iu—“Ch‘ang-ch‘un’s family n…
-[look (11)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0016: “ravelled” — “travelled” is common (115; a letter dropped or transposed?)
-            - p0347: “deigned” — “designed” is common (58; a letter dropped or transposed?)
-            - p0376: “puting” — “putting” is common (105; a letter dropped or transposed?)
-            - p0382: “choen” — “chosen” is common (182; a letter dropped or transposed?)
-            - p0451: “ponds” — “pounds” is common (137; a letter dropped or transposed?)
-            - p0465: “pian” — “plan” is common (319)
-            - p0549: “dynast” — “dynasty” is common (240; a letter dropped or transposed?)
-            - p0616: “tilling” — “filling” is common (51)
-            - p0659: “naive” — “native” is common (426; a letter dropped or transposed?)
-            - p0736: “territoris” — “territories” is common (71; a letter dropped or transposed?)
-            - p0739: “gente” — “gentle” is common (89; a letter dropped or transposed?)
+[look (15)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0016: “ravelled” — “travelled” is common (117; a letter dropped or transposed?)
+            - p0027: “dynastie” — “dynasties” is common (40; a letter dropped or transposed?)
+            - p0104: “tsuen” — “tshuen” is common (114; a letter dropped or transposed?)
+            - p0347: “deigned” — “designed” is common (60; a letter dropped or transposed?)
+            - p0376: “puting” — “putting” is common (117; a letter dropped or transposed?)
+            - p0382: “choen” — “chosen” is common (223; a letter dropped or transposed?)
+            - p0399: “thsuen” — “tshuen” is common (114; a letter dropped or transposed?)
+            - p0465: “pian” — “plan” is common (371)
+            - p0549: “dynast” — “dynasty” is common (415; a letter dropped or transposed?)
+            - p0616: “tilling” — “filling” is common (60)
+            - p0659: “naive” — “native” is common (495; a letter dropped or transposed?)
+            - p0736: “territoris” — “territories” is common (81; a letter dropped or transposed?)
+            - p0739: “gente” — “gentle” is common (91; a letter dropped or transposed?)
+            - p0754: “foug” — “fong” is common (40)
+            - p0763: “shau” — “shan” is common (53)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …translated by earlier scholars, and the Mongol chronicler Ssanang Setzen record of them and their neighbours.…
@@ -195,4 +199,4 @@
             - p0740: “the He” in …ei of the Hoan yu ki and the He che tse of Vi…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: history-of-the-mongols-howorth-1 v1 — 0 to fix, 0 waived; to look at: hyphen-joins 2, folios 1, quote-balance 3, contents 42, accents 98, misprints 3, rare-forms 11, serial-commas 3, doubled-words 22, closed-compounds 12, missing-stop 7 — tools@9c39d10 2026-12-23
+preflight PASS: history-of-the-mongols-howorth-1 v2 — 0 to fix, 0 waived; to look at: hyphen-joins 2, folios 1, quote-balance 3, contents 42, accents 98, misprints 3, rare-forms 15, serial-commas 3, doubled-words 22, closed-compounds 12, missing-stop 7 — tools@673641c 2026-12-24
