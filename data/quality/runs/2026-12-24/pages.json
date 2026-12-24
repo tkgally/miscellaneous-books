@@ -1,0 +1,602 @@
+[
+ {
+  "book": "america-as-i-saw-it-tweedie",
+  "leaf": "p0096",
+  "words": 289,
+  "stratum": "P1 (2026-12-17–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "america-as-i-saw-it-tweedie",
+  "leaf": "p0176",
+  "words": 328,
+  "stratum": "P1 (2026-12-17–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "america-as-i-saw-it-tweedie",
+  "leaf": "p0246",
+  "words": 309,
+  "stratum": "P1 (2026-12-17–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "america-as-i-saw-it-tweedie",
+  "leaf": "p0306",
+  "words": 274,
+  "stratum": "P1 (2026-12-17–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "homes-of-the-london-poor-hill",
+  "leaf": "p0072",
+  "words": 357,
+  "stratum": "P1 (2026-12-17–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "twelve-years-a-slave-northup",
+  "leaf": "p0096",
+  "words": 257,
+  "stratum": "P1 (2026-12-17–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "twelve-years-a-slave-northup",
+  "leaf": "p0215",
+  "words": 282,
+  "stratum": "P1 (2026-12-17–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "twelve-years-a-slave-northup",
+  "leaf": "p0303",
+  "words": 266,
+  "stratum": "P1 (2026-12-17–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "north-american-indians-catlin-1",
+  "leaf": "p0038",
+  "words": 539,
+  "stratum": "P1 (2026-12-17–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "north-american-indians-catlin-2",
+  "leaf": "p0053",
+  "words": 513,
+  "stratum": "P1 (2026-12-17–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "north-american-indians-catlin-2",
+  "leaf": "p0370",
+  "words": 551,
+  "stratum": "P1 (2026-12-17–) / dark",
+  "similarity": {
+   "reader": 0.998,
+   "checker": 0.998
+  }
+ },
+ {
+  "book": "north-american-indians-catlin-2",
+  "leaf": "p0420",
+  "words": 493,
+  "stratum": "P1 (2026-12-17–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "wanderer-in-london-lucas",
+  "leaf": "p0080",
+  "words": 307,
+  "stratum": "P1 (2026-12-17–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "world-displayed-1",
+  "leaf": "p0294",
+  "words": 293,
+  "stratum": "P1 (2026-12-17–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "world-displayed-1",
+  "leaf": "p0388",
+  "words": 308,
+  "stratum": "P1 (2026-12-17–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "world-displayed-1",
+  "leaf": "p0452",
+  "words": 313,
+  "stratum": "P1 (2026-12-17–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "doctor-syntax-through-london",
+  "leaf": "p0036",
+  "words": 212,
+  "stratum": "P1 (2026-12-17–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "doctor-syntax-through-london",
+  "leaf": "p0233",
+  "words": 192,
+  "stratum": "P1 (2026-12-17–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "doctor-syntax-through-london",
+  "leaf": "p0263",
+  "words": 126,
+  "stratum": "P1 (2026-12-17–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "industrial-explorings-andom",
+  "leaf": "p0110",
+  "words": 197,
+  "stratum": "P1 (2026-12-17–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "industrial-explorings-andom",
+  "leaf": "p0160",
+  "words": 204,
+  "stratum": "P1 (2026-12-17–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "industrial-explorings-andom",
+  "leaf": "p0285",
+  "words": 208,
+  "stratum": "P1 (2026-12-17–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "life-and-letters-of-bayard-taylor-1",
+  "leaf": "p0330",
+  "words": 423,
+  "stratum": "P1 (2026-12-17–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "life-and-letters-of-bayard-taylor-1",
+  "leaf": "p0391",
+  "words": 289,
+  "stratum": "P1 (2026-12-17–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 0.997
+  }
+ },
+ {
+  "book": "life-and-letters-of-bayard-taylor-2",
+  "leaf": "p0322",
+  "words": 210,
+  "stratum": "P1 (2026-12-17–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 0.994
+  }
+ },
+ {
+  "book": "claims-of-japan-king-1",
+  "leaf": "p0207",
+  "words": 196,
+  "stratum": "P2 (2026-12-23–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 0.996
+  }
+ },
+ {
+  "book": "history-of-the-mongols-howorth-1",
+  "leaf": "p0037",
+  "words": 499,
+  "stratum": "P2 (2026-12-23–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-the-mongols-howorth-1",
+  "leaf": "p0367",
+  "words": 522,
+  "stratum": "P2 (2026-12-23–) / black-white",
+  "similarity": {
+   "reader": 0.998,
+   "checker": 0.998
+  }
+ },
+ {
+  "book": "history-of-the-mongols-howorth-1",
+  "leaf": "p0524",
+  "words": 520,
+  "stratum": "P2 (2026-12-23–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-the-mongols-howorth-1",
+  "leaf": "p0570",
+  "words": 488,
+  "stratum": "P2 (2026-12-23–) / black-white",
+  "similarity": {
+   "reader": 0.997,
+   "checker": 0.995
+  }
+ },
+ {
+  "book": "history-of-the-mongols-howorth-1",
+  "leaf": "p0641",
+  "words": 525,
+  "stratum": "P2 (2026-12-23–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 0.999
+  }
+ },
+ {
+  "book": "history-of-the-mongols-howorth-1",
+  "leaf": "p0670",
+  "words": 558,
+  "stratum": "P2 (2026-12-23–) / black-white",
+  "similarity": {
+   "reader": 0.998,
+   "checker": 0.998
+  }
+ },
+ {
+  "book": "history-of-the-mongols-howorth-1",
+  "leaf": "p0689",
+  "words": 546,
+  "stratum": "P2 (2026-12-23–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "coffee-houses-robinson",
+  "leaf": "p0055",
+  "words": 209,
+  "stratum": "P2 (2026-12-23–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "coffee-houses-robinson",
+  "leaf": "p0167",
+  "words": 220,
+  "stratum": "P2 (2026-12-23–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "coffee-houses-robinson",
+  "leaf": "p0187",
+  "words": 185,
+  "stratum": "P2 (2026-12-23–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "coffee-houses-robinson",
+  "leaf": "p0292",
+  "words": 347,
+  "stratum": "P2 (2026-12-23–) / dark",
+  "similarity": {
+   "reader": 0.996,
+   "checker": 0.996
+  }
+ },
+ {
+  "book": "coffee-houses-robinson",
+  "leaf": "p0359",
+  "words": 292,
+  "stratum": "P2 (2026-12-23–) / dark",
+  "similarity": {
+   "reader": 0.995,
+   "checker": 0.948
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0046",
+  "words": 274,
+  "stratum": "P2 (2026-12-23–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0210",
+  "words": 390,
+  "stratum": "P2 (2026-12-23–) / dark",
+  "similarity": {
+   "reader": 0.998,
+   "checker": 0.998
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0270",
+  "words": 189,
+  "stratum": "P2 (2026-12-23–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "dawn-of-british-trade",
+  "leaf": "p0081",
+  "words": 277,
+  "stratum": "P2 (2026-12-23–) / grey",
+  "similarity": {
+   "reader": 0.912,
+   "checker": 0.984
+  }
+ },
+ {
+  "book": "echoes-from-old-calcutta-busteed",
+  "leaf": "p0375",
+  "words": 469,
+  "stratum": "P2 (2026-12-23–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-british-india-mill-1",
+  "leaf": "p0039",
+  "words": 294,
+  "stratum": "P2 (2026-12-23–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-british-india-mill-1",
+  "leaf": "p0098",
+  "words": 272,
+  "stratum": "P2 (2026-12-23–) / grey",
+  "similarity": {
+   "reader": 0.989,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-british-india-mill-1",
+  "leaf": "p0324",
+  "words": 483,
+  "stratum": "P2 (2026-12-23–) / grey",
+  "similarity": {
+   "reader": 0.994,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-british-india-mill-1",
+  "leaf": "p0515",
+  "words": 349,
+  "stratum": "P2 (2026-12-23–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 0.991
+  }
+ },
+ {
+  "book": "history-of-india-marshman-1",
+  "leaf": "p0156",
+  "words": 367,
+  "stratum": "P2 (2026-12-23–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-india-marshman-1",
+  "leaf": "p0449",
+  "words": 345,
+  "stratum": "P2 (2026-12-23–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "mongols-curtin",
+  "leaf": "p0156",
+  "words": 426,
+  "stratum": "P2 (2026-12-23–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "mongols-curtin",
+  "leaf": "p0363",
+  "words": 430,
+  "stratum": "P2 (2026-12-23–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "mongols-curtin",
+  "leaf": "p0432",
+  "words": 420,
+  "stratum": "P2 (2026-12-23–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "ti-ping-tien-kwoh-lindley-1",
+  "leaf": "p0103",
+  "words": 310,
+  "stratum": "P3 (2026-12-24–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "ti-ping-tien-kwoh-lindley-1",
+  "leaf": "p0112",
+  "words": 341,
+  "stratum": "P3 (2026-12-24–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "ti-ping-tien-kwoh-lindley-1",
+  "leaf": "p0175",
+  "words": 372,
+  "stratum": "P3 (2026-12-24–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "ti-ping-tien-kwoh-lindley-1",
+  "leaf": "p0329",
+  "words": 327,
+  "stratum": "P3 (2026-12-24–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "ti-ping-tien-kwoh-lindley-1",
+  "leaf": "p0335",
+  "words": 346,
+  "stratum": "P3 (2026-12-24–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "ti-ping-tien-kwoh-lindley-1",
+  "leaf": "p0340",
+  "words": 381,
+  "stratum": "P3 (2026-12-24–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "ti-ping-tien-kwoh-lindley-1",
+  "leaf": "p0355",
+  "words": 507,
+  "stratum": "P3 (2026-12-24–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "ti-ping-tien-kwoh-lindley-1",
+  "leaf": "p0358",
+  "words": 412,
+  "stratum": "P3 (2026-12-24–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ }
+]

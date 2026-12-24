@@ -1,7 +1,7 @@
 {
  "id": "history-of-the-mongols-howorth-1",
- "version": 1,
- "date": "2026-12-23",
+ "version": 2,
+ "date": "2026-12-24",
  "title": "History of the Mongols",
  "subtitle": "From the 9th to the 19th century. Part I. The Mongols proper and the Kalmuks",
  "short_title": "History of the Mongols",
@@ -54,6 +54,11 @@
    "version": 1,
    "date": "2026-12-23",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-24",
+   "note": "Two errors found by the quality audit corrected."
   }
  ],
  "summary": [
@@ -733,13 +738,14 @@
  ],
  "audit": {
   "method": "retranscription",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-23",
   "pages": 40,
   "words": 19852,
   "differences": 11,
   "errors": 0,
   "fixed": 0,
-  "seed": "history-of-the-mongols-howorth-1 v1"
+  "seed": "history-of-the-mongols-howorth-1 v1",
+  "note": "text unchanged except listed fixes"
  }
 }
