@@ -46,6 +46,7 @@ footnotes. The two folding maps by Ravenstein ("in pocket at end of volume") are
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-23 | PASS, 0 waived, tools@9c39d10 | 0 errors in 19,852 words (40 pages) | |
+| 2 | 2026-12-24 | PASS, 0 waived, tools@7a00545 | copied from v1 (text unchanged except the listed fixes) | Two errors found by the quality audit of 2026-12-24 (p0570 “fac-simile” for “facsimile”, a line-end hyphen; p0670 “Sensen” for “Senzen”). Rendered look: 14 views and the two changed chapters, no problems (2026-12-24) |
 
 ## Known issues
 - The two maps are not in the scan.
