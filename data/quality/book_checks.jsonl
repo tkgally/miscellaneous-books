@@ -24,3 +24,4 @@
 {"method": "retranscription", "version": 1, "date": "2026-12-23", "pages": 40, "words": 18122, "differences": 3, "errors": 0, "fixed": 0, "seed": "mongols-loewe v1", "book": "mongols-loewe", "kinds": {}, "cost": 5.0}
 {"method": "retranscription", "version": 1, "date": "2026-12-23", "pages": 40, "words": 16292, "differences": 1, "errors": 0, "fixed": 0, "seed": "mongols-curtin v1", "book": "mongols-curtin", "kinds": {}, "cost": 4.42}
 {"method": "retranscription", "version": 1, "date": "2026-12-24", "pages": 40, "words": 13711, "differences": 0, "errors": 0, "fixed": 0, "seed": "ti-ping-tien-kwoh-lindley-1 v1", "book": "ti-ping-tien-kwoh-lindley-1", "kinds": {}, "cost": 4.37}
+{"method": "retranscription", "version": 1, "date": "2026-12-24", "pages": 40, "words": 11561, "differences": 1, "errors": 0, "fixed": 0, "seed": "travels-in-china-barrow v1", "book": "travels-in-china-barrow", "kinds": {}, "cost": 4.52}

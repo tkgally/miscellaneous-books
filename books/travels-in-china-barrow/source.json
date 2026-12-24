@@ -1,0 +1,1172 @@
+{
+ "ia_identifier": "b22012928",
+ "parts": [
+  {
+   "name": "pages-001.zip",
+   "sha256": "f269b9532c40d7b508ccdd29cc04c20c53f5318d52b27c977da5e65d6d1e117d",
+   "bytes": 2921522,
+   "files": [
+    "leaves.json",
+    "p0000.jpg",
+    "p0001.jpg",
+    "p0002.jpg",
+    "p0003.jpg",
+    "p0004.jpg",
+    "p0005.jpg",
+    "p0006.jpg",
+    "p0007.jpg",
+    "p0008.jpg",
+    "p0009.jpg",
+    "p0010.jpg",
+    "p0011.jpg"
+   ],
+   "drive_id": "165X7moEHG4SWYpSucvF-KIzDD8EkVI6W"
+  },
+  {
+   "name": "pages-002.zip",
+   "sha256": "a70d7b4e5a2187236593f622d71a1634fd5f33c7116f6d88bce5baf6511e2273",
+   "bytes": 2749457,
+   "files": [
+    "p0012.jpg",
+    "p0013.jpg",
+    "p0014.jpg",
+    "p0015.jpg",
+    "p0016.jpg",
+    "p0017.jpg",
+    "p0018.jpg",
+    "p0019.jpg",
+    "p0020.jpg",
+    "p0021.jpg",
+    "p0022.jpg",
+    "p0023.jpg"
+   ],
+   "drive_id": "1WywYwrx6rQDP9uobs23YpMPaDzkQzIVl"
+  },
+  {
+   "name": "pages-003.zip",
+   "sha256": "34b3410bfdd67e63ad79cf9b830421b7905143b7c29f409798e188da4613b4fe",
+   "bytes": 2914129,
+   "files": [
+    "p0024.jpg",
+    "p0025.jpg",
+    "p0026.jpg",
+    "p0027.jpg",
+    "p0028.jpg",
+    "p0029.jpg",
+    "p0030.jpg",
+    "p0031.jpg",
+    "p0032.jpg",
+    "p0033.jpg",
+    "p0034.jpg"
+   ],
+   "drive_id": "1M01y6FWUoXXWWiyT4yWmUeF92e9iAucm"
+  },
+  {
+   "name": "pages-004.zip",
+   "sha256": "79d718206f18cb97a2cf0c385add32a2eea507222adaa133e1a12ca90ccc0e44",
+   "bytes": 2942713,
+   "files": [
+    "p0035.jpg",
+    "p0036.jpg",
+    "p0037.jpg",
+    "p0038.jpg",
+    "p0039.jpg",
+    "p0040.jpg",
+    "p0041.jpg",
+    "p0042.jpg",
+    "p0043.jpg",
+    "p0044.jpg",
+    "p0045.jpg",
+    "p0046.jpg"
+   ],
+   "drive_id": "1UYL4avTz39gPH6lXhqwRhRMJGX7eKYik"
+  },
+  {
+   "name": "pages-005.zip",
+   "sha256": "dde5b2ab6fc776fabc8805854b1c65cf074bed66a52d15c6e0bd23e82952a8bc",
+   "bytes": 2962442,
+   "files": [
+    "p0047.jpg",
+    "p0048.jpg",
+    "p0049.jpg",
+    "p0050.jpg",
+    "p0051.jpg",
+    "p0052.jpg",
+    "p0053.jpg",
+    "p0054.jpg",
+    "p0055.jpg",
+    "p0056.jpg",
+    "p0057.jpg",
+    "p0058.jpg"
+   ],
+   "drive_id": "1KzINP4EBrNxtNMQuRH0dqxW7mblXdewW"
+  },
+  {
+   "name": "pages-006.zip",
+   "sha256": "21bab2e89d315054089b28f26de12ae8d274d27fce638173bc623c46142616c6",
+   "bytes": 2996262,
+   "files": [
+    "p0059.jpg",
+    "p0060.jpg",
+    "p0061.jpg",
+    "p0062.jpg",
+    "p0063.jpg",
+    "p0064.jpg",
+    "p0065.jpg",
+    "p0066.jpg",
+    "p0067.jpg",
+    "p0068.jpg",
+    "p0069.jpg",
+    "p0070.jpg"
+   ],
+   "drive_id": "14-Zspr-pGUvpBolCOHiVnjL4mMMTw7t7"
+  },
+  {
+   "name": "pages-007.zip",
+   "sha256": "82e22b351613b439d97a97f1c950408f099f0befac4eefefb13da86bdeea6854",
+   "bytes": 2912417,
+   "files": [
+    "p0071.jpg",
+    "p0072.jpg",
+    "p0073.jpg",
+    "p0074.jpg",
+    "p0075.jpg",
+    "p0076.jpg",
+    "p0077.jpg",
+    "p0078.jpg",
+    "p0079.jpg",
+    "p0080.jpg",
+    "p0081.jpg",
+    "p0082.jpg"
+   ],
+   "drive_id": "1QbRZJ7edpUSvCB6VJtyI5TkGt5id0DnQ"
+  },
+  {
+   "name": "pages-008.zip",
+   "sha256": "460b79c9050a27f700d3389a890e7866836fddd962aa16c6d7b2141674d9272c",
+   "bytes": 2905362,
+   "files": [
+    "p0083.jpg",
+    "p0084.jpg",
+    "p0085.jpg",
+    "p0086.jpg",
+    "p0087.jpg",
+    "p0088.jpg",
+    "p0089.jpg",
+    "p0090.jpg",
+    "p0091.jpg",
+    "p0092.jpg",
+    "p0093.jpg"
+   ],
+   "drive_id": "1krT5vJbIVfrOAnEqLmQc2V0INWBrdzYP"
+  },
+  {
+   "name": "pages-009.zip",
+   "sha256": "7f452463f3838b11e2e6fa20523ccd299b101594dd8010bfb461be3565a748e3",
+   "bytes": 2936585,
+   "files": [
+    "p0094.jpg",
+    "p0095.jpg",
+    "p0096.jpg",
+    "p0097.jpg",
+    "p0098.jpg",
+    "p0099.jpg",
+    "p0100.jpg",
+    "p0101.jpg",
+    "p0102.jpg",
+    "p0103.jpg",
+    "p0104.jpg"
+   ],
+   "drive_id": "1SAslYByGias8dbwAceETvSDg_4zPoqtM"
+  },
+  {
+   "name": "pages-010.zip",
+   "sha256": "77deeb62facc024b779e6dcba9d29d648ebf3a9c5f1cc43d1823c2b8e3ae912d",
+   "bytes": 2749257,
+   "files": [
+    "p0105.jpg",
+    "p0106.jpg",
+    "p0107.jpg",
+    "p0108.jpg",
+    "p0109.jpg",
+    "p0110.jpg",
+    "p0111.jpg",
+    "p0112.jpg",
+    "p0113.jpg",
+    "p0114.jpg",
+    "p0115.jpg"
+   ],
+   "drive_id": "1FCHgFvg9C0pXljXOq0R09AMfq-EYoRPK"
+  },
+  {
+   "name": "pages-011.zip",
+   "sha256": "8f7b1a10955d12d37d8a2a8a47827467c3972b91f2ef6b5d9303668d41fa43b0",
+   "bytes": 2962940,
+   "files": [
+    "p0116.jpg",
+    "p0117.jpg",
+    "p0118.jpg",
+    "p0119.jpg",
+    "p0120.jpg",
+    "p0121.jpg",
+    "p0122.jpg",
+    "p0123.jpg",
+    "p0124.jpg",
+    "p0125.jpg",
+    "p0126.jpg"
+   ],
+   "drive_id": "1aU5tW83_VLM6nmQoJiFmjU__dCCC67cU"
+  },
+  {
+   "name": "pages-012.zip",
+   "sha256": "8c5ed0ff8a0194013302e4ba4fcf794a59eff2a1ae64b79f5ca387e548223e09",
+   "bytes": 2926498,
+   "files": [
+    "p0127.jpg",
+    "p0128.jpg",
+    "p0129.jpg",
+    "p0130.jpg",
+    "p0131.jpg",
+    "p0132.jpg",
+    "p0133.jpg",
+    "p0134.jpg",
+    "p0135.jpg",
+    "p0136.jpg",
+    "p0137.jpg"
+   ],
+   "drive_id": "1enzs_ebXSJEhvULmGI-UArHjA5vbv5qX"
+  },
+  {
+   "name": "pages-013.zip",
+   "sha256": "d7ce9dfab84a873670406bb76caae09127352a771a3d9096589c35d065c0e879",
+   "bytes": 2851309,
+   "files": [
+    "p0138.jpg",
+    "p0139.jpg",
+    "p0140.jpg",
+    "p0141.jpg",
+    "p0142.jpg",
+    "p0143.jpg",
+    "p0144.jpg",
+    "p0145.jpg",
+    "p0146.jpg",
+    "p0147.jpg",
+    "p0148.jpg"
+   ],
+   "drive_id": "1luoclVtwEgcx8cMsu9TCJ8jbg3RzW94u"
+  },
+  {
+   "name": "pages-014.zip",
+   "sha256": "e09170823924cda68e78df63c5db5981b2bfcf54e4b823ea1bc5d9683c4cf332",
+   "bytes": 2804514,
+   "files": [
+    "p0149.jpg",
+    "p0150.jpg",
+    "p0151.jpg",
+    "p0152.jpg",
+    "p0153.jpg",
+    "p0154.jpg",
+    "p0155.jpg",
+    "p0156.jpg",
+    "p0157.jpg",
+    "p0158.jpg",
+    "p0159.jpg"
+   ],
+   "drive_id": "1orsMSQCgx9Hqot2zQ515qr3f9pu7E6pW"
+  },
+  {
+   "name": "pages-015.zip",
+   "sha256": "1125dd7376131bf7506504e1fa2e34ca8aa659bd67f92cd2cbf5e1b9b030822f",
+   "bytes": 2948162,
+   "files": [
+    "p0160.jpg",
+    "p0161.jpg",
+    "p0162.jpg",
+    "p0163.jpg",
+    "p0164.jpg",
+    "p0165.jpg",
+    "p0166.jpg",
+    "p0167.jpg",
+    "p0168.jpg",
+    "p0169.jpg",
+    "p0170.jpg",
+    "p0171.jpg"
+   ],
+   "drive_id": "1u0uA8ibtLE269Ntl8t89uTcWqoOAnjXx"
+  },
+  {
+   "name": "pages-016.zip",
+   "sha256": "680bda66802dce1e41ee1cfa5c3d76f89351e0c99ce776fcc3d7c03235410f66",
+   "bytes": 2906759,
+   "files": [
+    "p0172.jpg",
+    "p0173.jpg",
+    "p0174.jpg",
+    "p0175.jpg",
+    "p0176.jpg",
+    "p0177.jpg",
+    "p0178.jpg",
+    "p0179.jpg",
+    "p0180.jpg",
+    "p0181.jpg",
+    "p0182.jpg"
+   ],
+   "drive_id": "1Xj4o1-p5zszA7_OHxxyOB-WM55IoHUCf"
+  },
+  {
+   "name": "pages-017.zip",
+   "sha256": "7052e9da3d3f3e74af13bb9094dccac51daa0401efcd1b9269c2d6094178e967",
+   "bytes": 2867954,
+   "files": [
+    "p0183.jpg",
+    "p0184.jpg",
+    "p0185.jpg",
+    "p0186.jpg",
+    "p0187.jpg",
+    "p0188.jpg",
+    "p0189.jpg",
+    "p0190.jpg",
+    "p0191.jpg",
+    "p0192.jpg",
+    "p0193.jpg"
+   ],
+   "drive_id": "1KZ19t5W7vcHlnBcNpCJ06Uw4eJdxK2hq"
+  },
+  {
+   "name": "pages-018.zip",
+   "sha256": "f8dbf14076c4490c8b710a554570c19bbc77c515acc1bc4ca7baf955e25544af",
+   "bytes": 2907354,
+   "files": [
+    "p0194.jpg",
+    "p0195.jpg",
+    "p0196.jpg",
+    "p0197.jpg",
+    "p0198.jpg",
+    "p0199.jpg",
+    "p0200.jpg",
+    "p0201.jpg",
+    "p0202.jpg",
+    "p0203.jpg",
+    "p0204.jpg"
+   ],
+   "drive_id": "1hpsu1vXz4KZgxYKHLhvWTDETak0yAFiK"
+  },
+  {
+   "name": "pages-019.zip",
+   "sha256": "6ef42435f6ef3da027ade520b4de3259a423f87eaff758f7959d30cc6597e48b",
+   "bytes": 2924401,
+   "files": [
+    "p0205.jpg",
+    "p0206.jpg",
+    "p0207.jpg",
+    "p0208.jpg",
+    "p0209.jpg",
+    "p0210.jpg",
+    "p0211.jpg",
+    "p0212.jpg",
+    "p0213.jpg",
+    "p0214.jpg",
+    "p0215.jpg"
+   ],
+   "drive_id": "14M-eBAJsZ-HS_rHCmPS1NlXjRml-1qqw"
+  },
+  {
+   "name": "pages-020.zip",
+   "sha256": "8ff16a589ba0416bbb73aaccdc67b357723cf8608d0a94f45817f6c2afe40c3f",
+   "bytes": 2907661,
+   "files": [
+    "p0216.jpg",
+    "p0217.jpg",
+    "p0218.jpg",
+    "p0219.jpg",
+    "p0220.jpg",
+    "p0221.jpg",
+    "p0222.jpg",
+    "p0223.jpg",
+    "p0224.jpg",
+    "p0225.jpg",
+    "p0226.jpg"
+   ],
+   "drive_id": "1S4L05SKfqEcBvsv-8FlR2TfeQv-rNOlm"
+  },
+  {
+   "name": "pages-021.zip",
+   "sha256": "a0db6ff87f8da0bf2347c5c8ed55a2e5e71318c55c869ea2d3fad5a9e1f16edf",
+   "bytes": 2862537,
+   "files": [
+    "p0227.jpg",
+    "p0228.jpg",
+    "p0229.jpg",
+    "p0230.jpg",
+    "p0231.jpg",
+    "p0232.jpg",
+    "p0233.jpg",
+    "p0234.jpg",
+    "p0235.jpg",
+    "p0236.jpg",
+    "p0237.jpg"
+   ],
+   "drive_id": "1lZ5Jd_BF8nSV2TrkTeCPPRy0OQwjRJ8B"
+  },
+  {
+   "name": "pages-022.zip",
+   "sha256": "245c9b2e617cdb0abcf3ab46f93aee330d4c5d8979a351d576eaab9b4e2cccd5",
+   "bytes": 2969033,
+   "files": [
+    "p0238.jpg",
+    "p0239.jpg",
+    "p0240.jpg",
+    "p0241.jpg",
+    "p0242.jpg",
+    "p0243.jpg",
+    "p0244.jpg",
+    "p0245.jpg",
+    "p0246.jpg",
+    "p0247.jpg",
+    "p0248.jpg"
+   ],
+   "drive_id": "150SgMLmqvv2KlyWW4mnbx0E1_Vu5O8Kk"
+  },
+  {
+   "name": "pages-023.zip",
+   "sha256": "a2ec0283f78add368330df4abd13ba4d8eb48036237092235a2124f201465266",
+   "bytes": 2851438,
+   "files": [
+    "p0249.jpg",
+    "p0250.jpg",
+    "p0251.jpg",
+    "p0252.jpg",
+    "p0253.jpg",
+    "p0254.jpg",
+    "p0255.jpg",
+    "p0256.jpg",
+    "p0257.jpg",
+    "p0258.jpg",
+    "p0259.jpg"
+   ],
+   "drive_id": "1xZavl7tYwNU4v5DJ9r8ChFB7wJvLUytY"
+  },
+  {
+   "name": "pages-024.zip",
+   "sha256": "a1c40ce0545033ea1bb3b2ec9ac322c1c9a1dd5164070be012ebb1a7b2005ef9",
+   "bytes": 2918679,
+   "files": [
+    "p0260.jpg",
+    "p0261.jpg",
+    "p0262.jpg",
+    "p0263.jpg",
+    "p0264.jpg",
+    "p0265.jpg",
+    "p0266.jpg",
+    "p0267.jpg",
+    "p0268.jpg",
+    "p0269.jpg",
+    "p0270.jpg",
+    "p0271.jpg"
+   ],
+   "drive_id": "14hqsm1WCfXuFsr1ULhzejtBycUZ7K_jG"
+  },
+  {
+   "name": "pages-025.zip",
+   "sha256": "73a6346165c5b53141f6508510728bc21b48d75b006146fa0b6329530e22d476",
+   "bytes": 2815853,
+   "files": [
+    "p0272.jpg",
+    "p0273.jpg",
+    "p0274.jpg",
+    "p0275.jpg",
+    "p0276.jpg",
+    "p0277.jpg",
+    "p0278.jpg",
+    "p0279.jpg",
+    "p0280.jpg",
+    "p0281.jpg",
+    "p0282.jpg"
+   ],
+   "drive_id": "1JaI3f0Ki7kNhj6OQfKBbz72ApUAUgJAE"
+  },
+  {
+   "name": "pages-026.zip",
+   "sha256": "088be44693500a4a999296760bb6697cb926e78c63c8faab92a03f510584a132",
+   "bytes": 2892011,
+   "files": [
+    "p0283.jpg",
+    "p0284.jpg",
+    "p0285.jpg",
+    "p0286.jpg",
+    "p0287.jpg",
+    "p0288.jpg",
+    "p0289.jpg",
+    "p0290.jpg",
+    "p0291.jpg",
+    "p0292.jpg",
+    "p0293.jpg",
+    "p0294.jpg"
+   ],
+   "drive_id": "1ylWjOk517sy_aGr8TA1cpwAa6maIUbNK"
+  },
+  {
+   "name": "pages-027.zip",
+   "sha256": "0ce8e44bd1ffffd791cdb8bf04dcc33e8af6728c97770b59a627d5fd74efd53b",
+   "bytes": 2827926,
+   "files": [
+    "p0295.jpg",
+    "p0296.jpg",
+    "p0297.jpg",
+    "p0298.jpg",
+    "p0299.jpg",
+    "p0300.jpg",
+    "p0301.jpg",
+    "p0302.jpg",
+    "p0303.jpg",
+    "p0304.jpg",
+    "p0305.jpg",
+    "p0306.jpg"
+   ],
+   "drive_id": "1-pfqxPTe29NzkU4LS_jMiz7H-DuJGbxB"
+  },
+  {
+   "name": "pages-028.zip",
+   "sha256": "929369581937915c95367f5cb1c9427ba8f1a25de88d79a922bde63485bc04ee",
+   "bytes": 2768998,
+   "files": [
+    "p0307.jpg",
+    "p0308.jpg",
+    "p0309.jpg",
+    "p0310.jpg",
+    "p0311.jpg",
+    "p0312.jpg",
+    "p0313.jpg",
+    "p0314.jpg",
+    "p0315.jpg",
+    "p0316.jpg",
+    "p0317.jpg"
+   ],
+   "drive_id": "1RyAJUNqqfh0s1ZNkrQDjNB6qVk4b5JdL"
+  },
+  {
+   "name": "pages-029.zip",
+   "sha256": "056c1326068bc08599cfacb5507a5b7993bd935cc867e3fba0f4a32ab04e9178",
+   "bytes": 2996438,
+   "files": [
+    "p0318.jpg",
+    "p0319.jpg",
+    "p0320.jpg",
+    "p0321.jpg",
+    "p0322.jpg",
+    "p0323.jpg",
+    "p0324.jpg",
+    "p0325.jpg",
+    "p0326.jpg",
+    "p0327.jpg",
+    "p0328.jpg",
+    "p0329.jpg"
+   ],
+   "drive_id": "1-v-xhAlc-tnqmGnPvjIE4GWqnBDpwHqj"
+  },
+  {
+   "name": "pages-030.zip",
+   "sha256": "73609c8bd9e26c3f4fe750461d5a447d446a8e252580ee279ae49f6fd347755e",
+   "bytes": 2831111,
+   "files": [
+    "p0330.jpg",
+    "p0331.jpg",
+    "p0332.jpg",
+    "p0333.jpg",
+    "p0334.jpg",
+    "p0335.jpg",
+    "p0336.jpg",
+    "p0337.jpg",
+    "p0338.jpg",
+    "p0339.jpg",
+    "p0340.jpg"
+   ],
+   "drive_id": "16Rm5zf8FLOOubQWCl7PKNyz2WMZrY1bS"
+  },
+  {
+   "name": "pages-031.zip",
+   "sha256": "f2aa26314e9ee9b3146789e0d0f4bdaed2e9244cad6fa42cef3e684ea37e44f2",
+   "bytes": 2847930,
+   "files": [
+    "p0341.jpg",
+    "p0342.jpg",
+    "p0343.jpg",
+    "p0344.jpg",
+    "p0345.jpg",
+    "p0346.jpg",
+    "p0347.jpg",
+    "p0348.jpg",
+    "p0349.jpg",
+    "p0350.jpg",
+    "p0351.jpg",
+    "p0352.jpg",
+    "p0353.jpg"
+   ],
+   "drive_id": "1RNYHzOqNU4jjJ8473pbbQ02H0FEMOoKh"
+  },
+  {
+   "name": "pages-032.zip",
+   "sha256": "66176d91bb84a41aa1ac0554cfb5e8153683cdbd77f095d805d4a45a8f5ffc7e",
+   "bytes": 2759518,
+   "files": [
+    "p0354.jpg",
+    "p0355.jpg",
+    "p0356.jpg",
+    "p0357.jpg",
+    "p0358.jpg",
+    "p0359.jpg",
+    "p0360.jpg",
+    "p0361.jpg",
+    "p0362.jpg",
+    "p0363.jpg",
+    "p0364.jpg"
+   ],
+   "drive_id": "1Z2RFpbFbGxUOI4ria-ZORd4Fmr3R7HPe"
+  },
+  {
+   "name": "pages-033.zip",
+   "sha256": "b5e4d4d26fe3c6b337d512b7f0128698ea09d95301b53b22fc51a4c9858a8353",
+   "bytes": 2741419,
+   "files": [
+    "p0365.jpg",
+    "p0366.jpg",
+    "p0367.jpg",
+    "p0368.jpg",
+    "p0369.jpg",
+    "p0370.jpg",
+    "p0371.jpg",
+    "p0372.jpg",
+    "p0373.jpg",
+    "p0374.jpg",
+    "p0375.jpg"
+   ],
+   "drive_id": "1FdW_TUitmn36vDpnnNCqfOm6f92Jn4PX"
+  },
+  {
+   "name": "pages-034.zip",
+   "sha256": "a5644b4e5fe146e73698aea168031461a3ec7a80aa5eb83a5c78a1f3ce181b2e",
+   "bytes": 2867019,
+   "files": [
+    "p0376.jpg",
+    "p0377.jpg",
+    "p0378.jpg",
+    "p0379.jpg",
+    "p0380.jpg",
+    "p0381.jpg",
+    "p0382.jpg",
+    "p0383.jpg",
+    "p0384.jpg",
+    "p0385.jpg",
+    "p0386.jpg"
+   ],
+   "drive_id": "1-6qfK8OlktwzhmZSwn0uXLURgfJDOGnN"
+  },
+  {
+   "name": "pages-035.zip",
+   "sha256": "f59ed1b1ef9432c41de34e69706a8ec17e6e7130f22a1323bd7a29b2604c6aed",
+   "bytes": 2793058,
+   "files": [
+    "p0387.jpg",
+    "p0388.jpg",
+    "p0389.jpg",
+    "p0390.jpg",
+    "p0391.jpg",
+    "p0392.jpg",
+    "p0393.jpg",
+    "p0394.jpg",
+    "p0395.jpg",
+    "p0396.jpg",
+    "p0397.jpg"
+   ],
+   "drive_id": "1MYNKyWoE3ehW-feeZ-sTsuv_ds152sCp"
+  },
+  {
+   "name": "pages-036.zip",
+   "sha256": "5895dc82fa76cf0941904d2aed43e7e6266b32ef671b9db9f822cbf3f659dc7a",
+   "bytes": 2852505,
+   "files": [
+    "p0398.jpg",
+    "p0399.jpg",
+    "p0400.jpg",
+    "p0401.jpg",
+    "p0402.jpg",
+    "p0403.jpg",
+    "p0404.jpg",
+    "p0405.jpg",
+    "p0406.jpg",
+    "p0407.jpg",
+    "p0408.jpg"
+   ],
+   "drive_id": "12jDcqdE3tcfbCFa5xeNMJfnZDsxwG5V-"
+  },
+  {
+   "name": "pages-037.zip",
+   "sha256": "39dc8a40654c6f427006c4cb8475f5c5f7fc70a5d63933d0de82e3193ea0f9aa",
+   "bytes": 2945942,
+   "files": [
+    "p0409.jpg",
+    "p0410.jpg",
+    "p0411.jpg",
+    "p0412.jpg",
+    "p0413.jpg",
+    "p0414.jpg",
+    "p0415.jpg",
+    "p0416.jpg",
+    "p0417.jpg",
+    "p0418.jpg",
+    "p0419.jpg"
+   ],
+   "drive_id": "1lWWKE8ltU_ZS1BOAYJPWDQDqP3WqLttA"
+  },
+  {
+   "name": "pages-038.zip",
+   "sha256": "0d4d41baa3a9a7613fbd654c879b0eaa131b046d3920a896bf44c25f8da29e22",
+   "bytes": 2943972,
+   "files": [
+    "p0420.jpg",
+    "p0421.jpg",
+    "p0422.jpg",
+    "p0423.jpg",
+    "p0424.jpg",
+    "p0425.jpg",
+    "p0426.jpg",
+    "p0427.jpg",
+    "p0428.jpg",
+    "p0429.jpg",
+    "p0430.jpg"
+   ],
+   "drive_id": "1AgkXIvrLw1w6c9dIrcvg96BGYc0T1ylu"
+  },
+  {
+   "name": "pages-039.zip",
+   "sha256": "f8e214476824857c7fa02a92fdabe28e1523632a371f6cabd2332561d9b7a788",
+   "bytes": 2884461,
+   "files": [
+    "p0431.jpg",
+    "p0432.jpg",
+    "p0433.jpg",
+    "p0434.jpg",
+    "p0435.jpg",
+    "p0436.jpg",
+    "p0437.jpg",
+    "p0438.jpg",
+    "p0439.jpg",
+    "p0440.jpg",
+    "p0441.jpg"
+   ],
+   "drive_id": "1entga_bDdwjV2jbuKdSodAuRcBW9rwj_"
+  },
+  {
+   "name": "pages-040.zip",
+   "sha256": "c7a0ac08a448586d0424e4b3d40893b0bf3dd460922252a9197bd330f0445524",
+   "bytes": 2878906,
+   "files": [
+    "p0442.jpg",
+    "p0443.jpg",
+    "p0444.jpg",
+    "p0445.jpg",
+    "p0446.jpg",
+    "p0447.jpg",
+    "p0448.jpg",
+    "p0449.jpg",
+    "p0450.jpg",
+    "p0451.jpg",
+    "p0452.jpg"
+   ],
+   "drive_id": "1NvZKotulbwhKdKXrtjHX0F9TkzQBpKR6"
+  },
+  {
+   "name": "pages-041.zip",
+   "sha256": "bf88d6c9aeebed5c3eb718b70840a27c80f3b9c6567ac14c34fdf05f87593b97",
+   "bytes": 2745930,
+   "files": [
+    "p0453.jpg",
+    "p0454.jpg",
+    "p0455.jpg",
+    "p0456.jpg",
+    "p0457.jpg",
+    "p0458.jpg",
+    "p0459.jpg",
+    "p0460.jpg",
+    "p0461.jpg",
+    "p0462.jpg",
+    "p0463.jpg"
+   ],
+   "drive_id": "1Uepz8yMRoHTUOQNUCQRxz8Oge0H6FO-y"
+  },
+  {
+   "name": "pages-042.zip",
+   "sha256": "c0feea1f4a4975efd81b796ed8d9dc533c7856003ca286e14f9fabed1d893901",
+   "bytes": 2838653,
+   "files": [
+    "p0464.jpg",
+    "p0465.jpg",
+    "p0466.jpg",
+    "p0467.jpg",
+    "p0468.jpg",
+    "p0469.jpg",
+    "p0470.jpg",
+    "p0471.jpg",
+    "p0472.jpg",
+    "p0473.jpg",
+    "p0474.jpg"
+   ],
+   "drive_id": "1UAQk0UAYD1ODVFaFCA0ZxJ_LgBmSzhUo"
+  },
+  {
+   "name": "pages-043.zip",
+   "sha256": "4d67b2468c8ce4785243570813be6193641a653caf6a635f9b22e0f360f09b98",
+   "bytes": 2887524,
+   "files": [
+    "p0475.jpg",
+    "p0476.jpg",
+    "p0477.jpg",
+    "p0478.jpg",
+    "p0479.jpg",
+    "p0480.jpg",
+    "p0481.jpg",
+    "p0482.jpg",
+    "p0483.jpg",
+    "p0484.jpg",
+    "p0485.jpg"
+   ],
+   "drive_id": "1m0AAA_K8VreOi-9yKQWdRbumh0utIkSl"
+  },
+  {
+   "name": "pages-044.zip",
+   "sha256": "2c14b441628c369fed5e10346b2838ad6a0a5065cb91faa33e7c8389e3eac331",
+   "bytes": 2943915,
+   "files": [
+    "p0486.jpg",
+    "p0487.jpg",
+    "p0488.jpg",
+    "p0489.jpg",
+    "p0490.jpg",
+    "p0491.jpg",
+    "p0492.jpg",
+    "p0493.jpg",
+    "p0494.jpg",
+    "p0495.jpg",
+    "p0496.jpg"
+   ],
+   "drive_id": "13UPBJmNBF6IeVIc0Xfyo1Q-_rdgLG068"
+  },
+  {
+   "name": "pages-045.zip",
+   "sha256": "4fb9064a48fc575749a49e8d66a609fc0f75f3415d885058be2291634ff6bfeb",
+   "bytes": 2893008,
+   "files": [
+    "p0497.jpg",
+    "p0498.jpg",
+    "p0499.jpg",
+    "p0500.jpg",
+    "p0501.jpg",
+    "p0502.jpg",
+    "p0503.jpg",
+    "p0504.jpg",
+    "p0505.jpg",
+    "p0506.jpg",
+    "p0507.jpg"
+   ],
+   "drive_id": "1y3y8SmNE1sCHyxnqXhGwdskmXr7X1GNK"
+  },
+  {
+   "name": "pages-046.zip",
+   "sha256": "3d3ed1a025ca47e8ef613de3529796b9ad93660aeb237051d82a94eacc40edfb",
+   "bytes": 2860260,
+   "files": [
+    "p0508.jpg",
+    "p0509.jpg",
+    "p0510.jpg",
+    "p0511.jpg",
+    "p0512.jpg",
+    "p0513.jpg",
+    "p0514.jpg",
+    "p0515.jpg",
+    "p0516.jpg",
+    "p0517.jpg",
+    "p0518.jpg"
+   ],
+   "drive_id": "1xf6f8IoCw5BS1PAxXdkIkqodUpxNipkA"
+  },
+  {
+   "name": "pages-047.zip",
+   "sha256": "7b9b4c3b0471afa019c1ae6049e5912f709c39cf5e87f5dfd9924eee9c3e86f2",
+   "bytes": 2937807,
+   "files": [
+    "p0519.jpg",
+    "p0520.jpg",
+    "p0521.jpg",
+    "p0522.jpg",
+    "p0523.jpg",
+    "p0524.jpg",
+    "p0525.jpg",
+    "p0526.jpg",
+    "p0527.jpg",
+    "p0528.jpg",
+    "p0529.jpg",
+    "p0530.jpg"
+   ],
+   "drive_id": "10pAsKwUBqbGAt4GlGWdGtNKo5fIC76Hr"
+  },
+  {
+   "name": "pages-048.zip",
+   "sha256": "56ed24a8570a4941e74e094f4327b83a9caf6c4f5750ab9eef50ee4dae0b989e",
+   "bytes": 2771550,
+   "files": [
+    "p0531.jpg",
+    "p0532.jpg",
+    "p0533.jpg",
+    "p0534.jpg",
+    "p0535.jpg",
+    "p0536.jpg",
+    "p0537.jpg",
+    "p0538.jpg",
+    "p0539.jpg",
+    "p0540.jpg",
+    "p0541.jpg"
+   ],
+   "drive_id": "199nG5o0yavAKPh82fGPdT0of1LTgtecU"
+  },
+  {
+   "name": "pages-049.zip",
+   "sha256": "98156a2268550569a915e364ece704731c8fcaf934f76028686ee2d0ded6c807",
+   "bytes": 2950827,
+   "files": [
+    "p0542.jpg",
+    "p0543.jpg",
+    "p0544.jpg",
+    "p0545.jpg",
+    "p0546.jpg",
+    "p0547.jpg",
+    "p0548.jpg",
+    "p0549.jpg",
+    "p0550.jpg",
+    "p0551.jpg",
+    "p0552.jpg"
+   ],
+   "drive_id": "1aNxnalJEn6Szlwzciv3gsOdtZblOH_xV"
+  },
+  {
+   "name": "pages-050.zip",
+   "sha256": "104bd0276ee5e0d1b029f47708a987dac23fad2c81fa724c9b86c0bfc558350a",
+   "bytes": 2854477,
+   "files": [
+    "p0553.jpg",
+    "p0554.jpg",
+    "p0555.jpg",
+    "p0556.jpg",
+    "p0557.jpg",
+    "p0558.jpg",
+    "p0559.jpg",
+    "p0560.jpg",
+    "p0561.jpg",
+    "p0562.jpg",
+    "p0563.jpg"
+   ],
+   "drive_id": "18fDGQDzose7mVDhOqXdP6__01Q12GAeO"
+  },
+  {
+   "name": "pages-051.zip",
+   "sha256": "3fef775adeea972b045856ef39cd879aadbf678c2d096428249da86203c0a6d0",
+   "bytes": 2875163,
+   "files": [
+    "p0564.jpg",
+    "p0565.jpg",
+    "p0566.jpg",
+    "p0567.jpg",
+    "p0568.jpg",
+    "p0569.jpg",
+    "p0570.jpg",
+    "p0571.jpg",
+    "p0572.jpg",
+    "p0573.jpg",
+    "p0574.jpg"
+   ],
+   "drive_id": "1rjl6JPrD450vPlGnl5OnQF-m0sVTvPSD"
+  },
+  {
+   "name": "pages-052.zip",
+   "sha256": "de1a88869ae9b80839418eecd5ec9cd340dd949729e6838d3e9be7fbd6b6c4c3",
+   "bytes": 2738625,
+   "files": [
+    "p0575.jpg",
+    "p0576.jpg",
+    "p0577.jpg",
+    "p0578.jpg",
+    "p0579.jpg",
+    "p0580.jpg",
+    "p0581.jpg",
+    "p0582.jpg",
+    "p0583.jpg",
+    "p0584.jpg",
+    "p0585.jpg"
+   ],
+   "drive_id": "1cCkAss3sgobM78b81jeqR6GeaxeVxfq6"
+  },
+  {
+   "name": "pages-053.zip",
+   "sha256": "72402027fad14c703f75e24819f64000cbe43d785ef1d8db4071476be5f43e3d",
+   "bytes": 2754417,
+   "files": [
+    "p0586.jpg",
+    "p0587.jpg",
+    "p0588.jpg",
+    "p0589.jpg",
+    "p0590.jpg",
+    "p0591.jpg",
+    "p0592.jpg",
+    "p0593.jpg",
+    "p0594.jpg",
+    "p0595.jpg"
+   ],
+   "drive_id": "1a1D_sz3M7_W635rF8XdcCwXqgqShNM0g"
+  },
+  {
+   "name": "pages-054.zip",
+   "sha256": "64ca458086fe4ff5cb5022beff84685294539668f126e12f250f387447b613ee",
+   "bytes": 2970187,
+   "files": [
+    "p0596.jpg",
+    "p0597.jpg",
+    "p0598.jpg",
+    "p0599.jpg",
+    "p0600.jpg",
+    "p0601.jpg",
+    "p0602.jpg",
+    "p0603.jpg",
+    "p0604.jpg",
+    "p0605.jpg",
+    "p0606.jpg"
+   ],
+   "drive_id": "1jWMIqKuxBjc0UaOudwDS-TJDGhmpqngO"
+  },
+  {
+   "name": "pages-055.zip",
+   "sha256": "e2b3c568678b71ed4f1d6d8c23c8c4b682b8ae71784753c86d1e2924569448a7",
+   "bytes": 2895006,
+   "files": [
+    "p0607.jpg",
+    "p0608.jpg",
+    "p0609.jpg",
+    "p0610.jpg",
+    "p0611.jpg",
+    "p0612.jpg",
+    "p0613.jpg",
+    "p0614.jpg",
+    "p0615.jpg",
+    "p0616.jpg",
+    "p0617.jpg"
+   ],
+   "drive_id": "1ruqhysNeOlitTpqIVm6gNEu9TNOi_qEA"
+  },
+  {
+   "name": "pages-056.zip",
+   "sha256": "0ad6fe06ef192ceb7df96c7025c012ff7acac1d28060e025960431317e2e48e3",
+   "bytes": 2827626,
+   "files": [
+    "p0618.jpg",
+    "p0619.jpg",
+    "p0620.jpg",
+    "p0621.jpg",
+    "p0622.jpg",
+    "p0623.jpg",
+    "p0624.jpg",
+    "p0625.jpg",
+    "p0626.jpg",
+    "p0627.jpg",
+    "p0628.jpg",
+    "p0629.jpg"
+   ],
+   "drive_id": "12gCxxLe4m2aHBRmRplG6tE1MJ5cEIPYO"
+  },
+  {
+   "name": "pages-057.zip",
+   "sha256": "9ffe02cc371ca9078329bcd91944d9430174565f1222f1fc47cb15ac0d93d5a9",
+   "bytes": 2775040,
+   "files": [
+    "p0630.jpg",
+    "p0631.jpg",
+    "p0632.jpg",
+    "p0633.jpg",
+    "p0634.jpg",
+    "p0635.jpg",
+    "p0636.jpg",
+    "p0637.jpg",
+    "p0638.jpg",
+    "p0639.jpg",
+    "p0640.jpg"
+   ],
+   "drive_id": "1hDh25fkPUqO7xszUh-8YD6YuIOggYqDB"
+  },
+  {
+   "name": "pages-058.zip",
+   "sha256": "98db1fb34358028fd3687809b50b4a30d956be317dce583277c4cf3096fdb0ec",
+   "bytes": 2883096,
+   "files": [
+    "p0641.jpg",
+    "p0642.jpg",
+    "p0643.jpg",
+    "p0644.jpg",
+    "p0645.jpg",
+    "p0646.jpg",
+    "p0647.jpg",
+    "p0648.jpg",
+    "p0649.jpg",
+    "p0650.jpg",
+    "p0651.jpg"
+   ],
+   "drive_id": "1u6BiIEwaM-AvRlRtHAJbwRw4RUaVftoy"
+  },
+  {
+   "name": "pages-059.zip",
+   "sha256": "00824569e29b4674667428a60364a094fadf332eeefcb36e98c55af495c578d0",
+   "bytes": 2965215,
+   "files": [
+    "p0652.jpg",
+    "p0653.jpg",
+    "p0654.jpg",
+    "p0655.jpg",
+    "p0656.jpg",
+    "p0657.jpg",
+    "p0658.jpg",
+    "p0659.jpg",
+    "p0660.jpg",
+    "p0661.jpg",
+    "p0662.jpg",
+    "p0663.jpg"
+   ],
+   "drive_id": "15bM21hmiAb2gkNUYXSo_PFE1PrEIj_rB"
+  },
+  {
+   "name": "pages-060.zip",
+   "sha256": "c004cb35ddd34287233a900a32456ba6f0eb220c7100a82ee6bb757feffffd59",
+   "bytes": 2660285,
+   "files": [
+    "p0664.jpg",
+    "p0665.jpg",
+    "p0666.jpg",
+    "p0667.jpg",
+    "p0668.jpg",
+    "p0669.jpg",
+    "p0670.jpg",
+    "p0671.jpg",
+    "p0672.jpg",
+    "p0673.jpg",
+    "p0674.jpg",
+    "p0675.jpg"
+   ],
+   "drive_id": "1Fqm8gGEX_6x1qbgIPdBgpkwWF_fiXRPl"
+  },
+  {
+   "name": "pages-061.zip",
+   "sha256": "479296ba8e42cb25493c33d521906695fd9118c63d78e741279107e0c635f800",
+   "bytes": 1110224,
+   "files": [
+    "b22012928_djvu.txt"
+   ],
+   "drive_id": "1FqqAZnZb4VUwAQ-DzQlx7tL58pzdHQPr"
+  }
+ ],
+ "drive_folder_id": "11KP8q_Rk7wHH6BB1OL1VaJS-8kXpNT30"
+}

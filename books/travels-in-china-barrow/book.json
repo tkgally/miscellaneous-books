@@ -1,0 +1,152 @@
+{
+ "id": "travels-in-china-barrow",
+ "version": 1,
+ "date": "2026-12-25",
+ "title": "Travels in China",
+ "subtitle": "Containing Descriptions, Observations, and Comparisons, Made and Collected in the Course of a Short Residence at the Imperial Palace of Yuen-Min-Yuen, and on a Subsequent Journey through the Country from Pekin to Canton",
+ "short_title": "Travels in China",
+ "authors": [
+  {
+   "name": "John Barrow",
+   "sort": "Barrow, John",
+   "born": 1764,
+   "died": 1848
+  }
+ ],
+ "place": "London",
+ "publisher": "T. Cadell and W. Davies",
+ "year": 1804,
+ "edition_statement": "First edition",
+ "source": {
+  "ia_identifier": "b22012928",
+  "contributor": "Wellcome Library"
+ },
+ "subjects": [
+  "China",
+  "Travel"
+ ],
+ "summary": [
+  "John Barrow (1764–1848) was private secretary to the Earl of Macartney on the British embassy to the Emperor of China in 1792–1794, and later second secretary of the Admiralty. In this book, written some years after the embassy, he describes what he saw at Pekin and the palace of Yuen-Min-Yuen and on the journey overland to Canton, and compares China with Europe.",
+  "The chapters treat manners and society, government and law, language, literature and the arts, religion, the capital, agriculture, and population, and the return journey by the Grand Canal and the rivers."
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0019",
+   "n": 2,
+   "kind": "errata"
+  },
+  {
+   "at": "p0020",
+   "kind": "preface",
+   "title": "Advertisement"
+  },
+  {
+   "at": "p0021",
+   "kind": "chapter",
+   "toc_title": "Chap. I. Preliminary Matter."
+  },
+  {
+   "at": "p0045",
+   "kind": "chapter",
+   "toc_title": "Chap. II. Occurrences and Observations in the Navigation of the Yellow Sea, and the Passage up the Pei-ho, or White River."
+  },
+  {
+   "at": "p0111",
+   "kind": "chapter",
+   "toc_title": "Chap. III. Journey through the Capital to a Country Villa of the Emperor. Return to Pekin. The Imperial Palace and Gardens of Yuen-min-yuen, and the Parks of Gehol."
+  },
+  {
+   "at": "p0164",
+   "kind": "chapter",
+   "toc_title": "Chap. IV. Sketch of the State of Society in China.—Manners, Customs, Sentiments, and Moral Character of the People."
+  },
+  {
+   "at": "p0217",
+   "kind": "chapter",
+   "toc_title": "Chap. V. Manners and Amusements of the Court—Reception of Embassadors—Character and private Life of the Emperor—His Eunuchs and Women."
+  },
+  {
+   "at": "p0262",
+   "kind": "chapter",
+   "toc_title": "Chap. VI. Language.—Literature, and the fine Arts.—Sciences.—Mechanics, and Medicine."
+  },
+  {
+   "at": "p0393",
+   "kind": "chapter",
+   "toc_title": "Chap. VII. Government—Laws—Tenures of Land and Taxes—Revenues—Civil and Military Ranks, and Establishments."
+  },
+  {
+   "at": "p0454",
+   "kind": "chapter",
+   "toc_title": "Chap. VIII. Conjectures on the Origin of the Chinese.—Their Religious Sects,—Tenets,—and Ceremonies."
+  },
+  {
+   "at": "p0524",
+   "kind": "chapter",
+   "toc_title": "Chap. IX. Journey from Tong-choo-foo to the Province of Canton.—Face of the Country, and its Productions.—Buildings and other Public Works.—Condition of the People.—State of Agriculture.—Population."
+  },
+  {
+   "at": "p0629",
+   "kind": "chapter",
+   "toc_title": "Chap. X. Journey through the Province of Canton.—Situation of Foreigners trading to this Port.—Conclusion."
+  },
+  {
+   "at": "p0659",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0661",
+   "kind": "index"
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "omitted_from_reading": "The half-title, printed contents, list of plates, errata list, and index are in the JSON only.",
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-25",
+   "note": "First publication."
+  }
+ ],
+ "keep_hyphens": [
+  "p0378",
+  "p0611",
+  "p0624"
+ ],
+ "notes_on_text": [
+  "The long s of the print is set as s.",
+  "The printed list of errata is applied: each change is marked as a correction.",
+  "Words cut off or lost in the fold of this copy’s engraved plates (the names under the frontispiece and the view at Gehol, and parts of two publisher’s lines) are taken from other copies of the 1804 edition.",
+  "The printed music, the Manchu characters, and the engraved plates are shown as pictures.",
+  "The contents list gives each chapter’s short heading; the long summaries are printed at the head of each chapter."
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-24",
+  "pages": 40,
+  "words": 11561,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "travels-in-china-barrow v1"
+ }
+}
