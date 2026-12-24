@@ -1,0 +1,340 @@
+{
+ "kind": "book",
+ "book": "ti-ping-tien-kwoh-lindley-1",
+ "bookdir": "wip/ti-ping-tien-kwoh-lindley-1",
+ "version": 1,
+ "seed": "ti-ping-tien-kwoh-lindley-1 v1",
+ "readers": [
+  "reader"
+ ],
+ "corpus_words": 148659,
+ "strata": {
+  "book": {
+   "words": 148659,
+   "pages": 433,
+   "sampled": 40
+  }
+ },
+ "pages": [
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0048",
+   "words": 341,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0050",
+   "words": 324,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0053",
+   "words": 359,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0073",
+   "words": 549,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0092",
+   "words": 309,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0112",
+   "words": 341,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0119",
+   "words": 334,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0130",
+   "words": 482,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0138",
+   "words": 333,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0146",
+   "words": 255,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0166",
+   "words": 361,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0189",
+   "words": 430,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0192",
+   "words": 396,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0195",
+   "words": 296,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0198",
+   "words": 420,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0204",
+   "words": 312,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0217",
+   "words": 354,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0222",
+   "words": 315,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0227",
+   "words": 318,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0228",
+   "words": 355,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0237",
+   "words": 372,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0238",
+   "words": 329,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0257",
+   "words": 314,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0276",
+   "words": 555,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0282",
+   "words": 323,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0288",
+   "words": 339,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0292",
+   "words": 327,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0310",
+   "words": 342,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0360",
+   "words": 252,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0373",
+   "words": 326,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0399",
+   "words": 316,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0404",
+   "words": 332,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0414",
+   "words": 316,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0418",
+   "words": 324,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0423",
+   "words": 309,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0426",
+   "words": 303,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0463",
+   "words": 348,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0466",
+   "words": 165,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0470",
+   "words": 344,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0476",
+   "words": 291,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
