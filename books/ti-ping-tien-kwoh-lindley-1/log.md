@@ -38,5 +38,5 @@ Scan check (subagent, 2026-12-24): all sheets, folios 1–424 complete, no damag
 | 1 | 2026-12-24 | PASS, 1 waived, tools@8226961 | 0 errors / 40 pages / 13,711 words | First publication |
 
 ## Known issues
-- Left as printed: “fashon” (p. 17, pidgin), “gaîté dé cœur”, “Chang-wang” (p. 281 region).
+- Left as printed: “fashon” (leaf p0045, pidgin), “gaîté dé cœur”, “Chang-wang” (leaf p0349).
 - Appendices and errata pages 546 and 689 belong to Volume II, which is not queued.
