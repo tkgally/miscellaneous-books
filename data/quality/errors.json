@@ -85,5 +85,55 @@
   "run": "2026-12-23",
   "status": "applied",
   "version": 2
+ },
+ {
+  "spot": "history-of-the-mongols-howorth-1:p0570:1",
+  "book": "history-of-the-mongols-howorth-1",
+  "leaf": "p0570",
+  "text": "fac-simile",
+  "printed": "facsimile",
+  "before": "character. The whole appears in",
+  "after": "in Colonel Yule’s “Marco Polo",
+  "kind": "hyphenation",
+  "found_by": [
+   "checker",
+   "reader"
+  ],
+  "note": "line-end break; the book prints facsimile elsewhere, twice on the same page",
+  "run": "2026-12-24",
+  "status": "to apply"
+ },
+ {
+  "spot": "history-of-the-mongols-howorth-1:p0670:1",
+  "book": "history-of-the-mongols-howorth-1",
+  "leaf": "p0670",
+  "text": "Sensen",
+  "printed": "Senzen",
+  "before": "on the 9th and encamped at",
+  "after": ", [ref] on the 10th at",
+  "kind": "misread letters",
+  "found_by": [
+   "reader"
+  ],
+  "note": "z checked on the enlarged crop",
+  "run": "2026-12-24",
+  "status": "to apply"
+ },
+ {
+  "spot": "coffee-houses-robinson:p0292:1",
+  "book": "coffee-houses-robinson",
+  "leaf": "p0292",
+  "text": "<sc>Sale</sc>’ s",
+  "printed": "<sc>Sale’s</sc>",
+  "before": ". M. <sc>Wherry</sc>. With",
+  "after": "Preliminary Discourse, and Additional Notes",
+  "kind": "italics or small capitals",
+  "found_by": [
+   "checker",
+   "reader"
+  ],
+  "note": "final s is a small capital",
+  "run": "2026-12-24",
+  "status": "to apply"
  }
 ]
