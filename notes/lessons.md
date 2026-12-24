@@ -58,6 +58,7 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
 - A scan bound with another book (*Bush Life in Australia*, 2026-12-04, with *Western Barbary*): move the other book's page images out of the pages directory before `drive_cache.py pack`, and give the runs `--pages` (leaf numbers, `7-174`, not `p0007`); preflight `leaves` counts only leaves between the first and the last page file.
 
 ## Trigger: plates (tipped-in leaves) and a frontispiece
+- Engraved lettering cut by IA's crop or lost in a fold (*Travels in China*, 2026-12-25) is taken from another copy of the edition, a page at a time; a scan of the same edition can lack the coloured plates altogether, so look first.
 
 - A folding plate or chart bound after the contents can have a page of its own where it is bound: a `divisions` entry `{"at": …, "kind": "front", "title": …, "reading": true}`. With `frontispiece`, two such pictures landed at the head of the Introduction in reverse order (*Claims of Japan* vol. 1, 2026-12-23).
 - A copy can bind a second copy of one plate where another belongs, and a folding map can be torn along its foot with the other three edges whole: ask the scan check to follow the plate numbers and to look for the map’s frame on all four sides (*North American Indians* I, 2026-12-22: plate 64 and the map taken from another copy).
@@ -334,6 +335,7 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
   in others (*Journey through the Caucasus*, 3 of about 20): a spot-read on the scan finds them; make them all as printed.
 
 ## Trigger: verse and quotations over page breaks
+- Small numbers printed above single words (a Chinese poem matched word for word with its translation, *Travels in China*, 2026-12-25): drafts type them as number lines of their own, which read as verse. Type each as `<sup>N</sup>` before its word.
 - Margin line numbers of a poem: a book prompt (the standard prompt plus a paragraph) had the draft type them `[[side: N]]`, every one on the right line (*Trivia*, 2026-12-22). The re-transcription reader, on the standard prompt, types them as text: confirm those spots `reread` by script after matching each number against the page’s side-notes.
 - A spot-reader told to look at `after-block` items may add `[[cont]]` before every flush paragraph after verse, new sentences with a capital included (*A Nile Journal*, three of five, 2026-12-09): `[[cont]]` only where the sentence runs on; the editions set a paragraph after a block flush anyway.
 
