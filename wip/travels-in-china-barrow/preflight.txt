@@ -1,158 +1,26 @@
 [       ok] meta: book.json: required fields present and sane
-[ FAIL (2)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-            - p0008: illegible mark 〓: '[[caption]] <i>V〓</i>'
-            - p0153: illegible mark 〓: '[[caption]] 〓'
-[FAIL (52)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
-            - [[cont]] with nothing to continue, treated as a new block: p0271
-            - [[cont]] with nothing to continue, treated as a new block: p0272
-            - [[cont]] not at the top of a page, dropped: p0274
-            - [[cont]] with nothing to continue, treated as a new block: p0292
-            - [[cont]] with nothing to continue, treated as a new block: p0300
-            - [[cont]] not at the top of a page, dropped: p0305
-            - [[cont]] not at the top of a page, dropped: p0442
-            - [[cont]] not at the top of a page, dropped: p0443
-            - [[cont]] not at the top of a page, dropped: p0498
-            - [[cont]] with nothing to continue, treated as a new block: p0614
-            - [[cont]] with nothing to continue, treated as a new block: p0622
-            - [[cont]] with nothing to continue, treated as a new block: p0644
-            - missing image file for p0008-1 (oval portrait of a Chinese mandarin in a round hat, with a long bead necklace and an embroidered animal badge on his robe)
-            - missing image file for p0058-1 (a large Chinese trading junk under sail, with other junks and a hilly coast in the distance)
-            - missing image file for p0058-2 (a thatched open-sided rice mill driven by a large water-wheel, with workmen inside and a pagoda on a hill beyond)
-            - missing image file for p0073-1 (engraved plate with two head-and-shoulders portraits side by side, a Chinese man with cap, moustache and long plait, and a Hottentot with earrings and a fur cloak)
-            - missing image file for p0105-1 (musical score of a Chinese rowers' song, in two parts, solo by the master and chorus by the crew, with the words under the notes)
-            - missing image file for p0153-1 (a lake in a landscaped park, with Chinese sailing and covered boats, a wooden bridge, a pagoda on a wooded hill, and rocks and a weeping willow in the foreground)
-            - missing image file for p0284-1 (face of a round Chinese copper coin with a square hole and four Chinese characters)
-            - missing image file for p0284-2 (reverse of the same coin, with a square hole and two Manchu words)
-            - missing image file for p0298-1 (table of handwritten Mantchoo characters, first to eighth class, each character standing under its syllable)
-            - missing image file for p0299-1 (Mantchoo characters for ap, ep, ip, op, up)
-            - missing image file for p0299-2 (Mantchoo characters for au, eu, iu, ou, uu)
-            - missing image file for p0299-3 (Mantchoo characters for al, el, il, ol, ul)
-            - missing image file for p0299-4 (Mantchoo characters for am, em, im, om, um)
-            - missing image file for p0299-5 (Mantchoo characters for Pam, Tem, Lim, Som, Fum)
-            - missing image file for p0300-1 (the five syllables Pamang, Temeng, Liming, Somong and Fumung written in Mantchoo Tartar characters)
-            - missing image file for p0304-1 (diagram of the mystic tortoise: nine groups of black and white circles joined by lines, arranged in a square and numbering from one to nine)
-            - missing image file for p0320-1 (circular diagram of the sixty-year cycle, with the letters a to m in a ring and the numerals 1 to 10 radiating outwards from them)
-            - missing image file for p0322-1 (a Chinese abacus (Swan-pan) in a wooden frame, with balls on parallel wires divided by a bar, and the line of units marked X below)
-            - missing image file for p0330-1 (Left half of a folding plate of Chinese artillery: two cannon on wheeled wooden carriages, Fig. 1 with spoked wheels and Fig. 2 with solid wheels)
-            - missing image file for p0331-1 (right half of a folding plate of Chinese artillery, Figs. 3 to 6: a long gun on a wheeled carriage in side view and from above, a gun on a wooden stand, five short banded tubes stacked on a brick platform, and a three-legged stand)
-            - missing image file for p0346-1 (plate of Chinese musical instruments: a sheet and a pot of bell metal, the great bell of Canton, a barrel drum, a skull-shaped log of wood used in temples, a metal bell, a lyre with silken strings, a small flute, a muffled drum, castanets, a gong or loo, and cymbals)
-            - missing image file for p0347-1 (Engraved plate of Chinese musical instruments (right-hand part of a folding plate): a flute, two-stringed violins, three- and four-stringed guitars, a reed pipe, three trumpets, a lyre of metallic strings, metal plates in a frame, a small gong, a barrel drum and a fixed drum on a stand)
-            - missing image file for p0350-1 (musical score of the Chinese air Moo-lee-wha, four staves in the treble clef)
-            - missing image file for p0352-1 (musical notation of a Chinese popular air, seven staves in the treble clef)
-            - missing image file for p0352-2 (musical notation of a second Chinese popular air, two staves in the treble clef)
-            - missing image file for p0353-1 (Musical notation, four staves in the treble clef, the conclusion of the air begun on the previous page)
-            - missing image file for p0353-2 (Musical notation of a Chinese air, six staves in the treble clef)
-            - missing image file for p0354-1 (musical score of a Chinese air, four staves in treble clef)
-            - missing image file for p0354-2 (musical score of a Chinese air, three staves in treble clef with two sharps)
-            - missing image file for p0354-3 (musical score of a Chinese air, two staves in treble clef with one sharp)
-            - missing image file for p0355-1 (musical notation, two staves, conclusion of the air begun on the previous page)
-            - missing image file for p0355-2 (musical notation of a Chinese air, four staves)
-            - missing image file for p0355-3 (musical notation of a Chinese air, three staves)
-            - missing image file for p0356-1 (musical notation of a Chinese air, four staves in the treble clef)
-            - missing image file for p0373-1 (engraved elevation of a Chinese stone arch bridge over water, with the parts of the arch numbered)
-            - note '*' on p0391 has no reference in division d013
-            - note '*' on p0452 has no reference in division d014
-            - note '†' on p0514 has no reference in division d015
-            - missing image file for p0582-1 (a Chinese village with thatched cottages, fences, villagers, a man carrying baskets on a pole, and a dog)
-            - missing image file for p0582-2 (a walled Chinese house with tiled roofs, a gateway, two flagstaffs, and a mandarin with an attendant in the foreground)
-[ FAIL (3)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
-            - pages→JSON notes: texts differ from character 2826: …,bynoneoftheetymologicaltrickscantheybebroughttobearanykindo… / …,bynoneoftheetymologicaltricks*cantheybebroughttobearanykind…
-            - JSON→ODT text: texts differ from character 630: …LANDW.DAVIES,INTHESTRAND.1804.W.AlexanderdeltT.Medlandsculpt… / …LANDW.DAVIES,INTHESTRAND.1804.[Illustration:ovalportraitofaC…
-            - JSON→ODT notes: the footnotes of the ODT are not the notes of the JSON
-[ FAIL (4)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
-            - text: …'. Medland sculpt\nPortrait of\nV〓 TO THE EARL OF MACARTNEY, K. '…
-            - text: …'tilly.\nEngraved by T. Medland\n〓 “It would be an endless task '…
-            - notes: …'bels slain were innumerable.”\n[[right]] Pekin Gazette, 31st Ju'…
-            - notes: …'ain were innumerable.”\n[[right]] Pekin Gazette, 31st July, 180'…
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
 [       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
 [       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
-[FAIL (37)] links: every link inside the book's web pages and EPUB has a target
-            - web 12.html: missing image 'images/p0582-1.jpg'
-            - web 12.html: missing image 'images/p0582-2.jpg'
-            - web 01.html: missing image 'images/p0008-1.jpg'
-            - web 05.html: missing image 'images/p0058-1.jpg'
-            - web 05.html: missing image 'images/p0058-2.jpg'
-            - web 05.html: missing image 'images/p0073-1.jpg'
-            - web 05.html: missing image 'images/p0105-1.jpg'
-            - web 09.html: missing image 'images/p0284-1.jpg'
-            - web 09.html: missing image 'images/p0284-2.jpg'
-            - web 09.html: missing image 'images/p0298-1.jpg'
-            - web 09.html: missing image 'images/p0299-1.jpg'
-            - web 09.html: missing image 'images/p0299-2.jpg'
-            - web 09.html: missing image 'images/p0299-3.jpg'
-            - web 09.html: missing image 'images/p0299-4.jpg'
-            - web 09.html: missing image 'images/p0299-5.jpg'
-            - web 09.html: missing image 'images/p0300-1.jpg'
-            - web 09.html: missing image 'images/p0304-1.jpg'
-            - web 09.html: missing image 'images/p0320-1.jpg'
-            - web 09.html: missing image 'images/p0322-1.jpg'
-            - web 09.html: missing image 'images/p0330-1.jpg'
-            - web 09.html: missing image 'images/p0331-1.jpg'
-            - web 09.html: missing image 'images/p0346-1.jpg'
-            - web 09.html: missing image 'images/p0347-1.jpg'
-            - web 09.html: missing image 'images/p0350-1.jpg'
-            - web 09.html: missing image 'images/p0352-1.jpg'
-            - web 09.html: missing image 'images/p0352-2.jpg'
-            - web 09.html: missing image 'images/p0353-1.jpg'
-            - web 09.html: missing image 'images/p0353-2.jpg'
-            - web 09.html: missing image 'images/p0354-1.jpg'
-            - web 09.html: missing image 'images/p0354-2.jpg'
-            - web 09.html: missing image 'images/p0354-3.jpg'
-            - web 09.html: missing image 'images/p0355-1.jpg'
-            - web 09.html: missing image 'images/p0355-2.jpg'
-            - web 09.html: missing image 'images/p0355-3.jpg'
-            - web 09.html: missing image 'images/p0356-1.jpg'
-            - web 09.html: missing image 'images/p0373-1.jpg'
-            - web 06.html: missing image 'images/p0153-1.jpg'
+[       ok] links: every link inside the book's web pages and EPUB has a target
 [       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
 [       ok] nav: contents: at least one reading division; each has a title and text
-[FAIL (30)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/01.xhtml(24,171): Referenced resource "OEBPS/images/p0008-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/05.xhtml(31,141): Referenced resource "OEBPS/images/p0058-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/05.xhtml(32,162): Referenced resource "OEBPS/images/p0058-2.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/05.xhtml(51,212): Referenced resource "OEBPS/images/p0073-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/05.xhtml(121,178): Referenced resource "OEBPS/images/p0105-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/06.xhtml(78,211): Referenced resource "OEBPS/images/p0153-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/09.xhtml(41,132): Referenced resource "OEBPS/images/p0284-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/09.xhtml(43,115): Referenced resource "OEBPS/images/p0284-2.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/09.xhtml(108,242): Referenced resource "OEBPS/images/p0298-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/09.xhtml(111,92): Referenced resource "OEBPS/images/p0299-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/09.xhtml(113,92): Referenced resource "OEBPS/images/p0299-2.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/09.xhtml(115,92): Referenced resource "OEBPS/images/p0299-3.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/09.xhtml(117,92): Referenced resource "OEBPS/images/p0299-4.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/09.xhtml(120,97): Referenced resource "OEBPS/images/p0299-5.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/09.xhtml(123,148): Referenced resource "OEBPS/images/p0300-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/09.xhtml(135,189): Referenced resource "OEBPS/images/p0304-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/09.xhtml(172,179): Referenced resource "OEBPS/images/p0320-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/09.xhtml(176,180): Referenced resource "OEBPS/images/p0322-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/09.xhtml(190,195): Referenced resource "OEBPS/images/p0330-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/09.xhtml(191,280): Referenced resource "OEBPS/images/p0331-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/09.xhtml(208,316): Referenced resource "OEBPS/images/p0346-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/09.xhtml(209,336): Referenced resource "OEBPS/images/p0347-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/09.xhtml(213,126): Referenced resource "OEBPS/images/p0350-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/09.xhtml(227,124): Referenced resource "OEBPS/images/p0352-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/09.xhtml(229,129): Referenced resource "OEBPS/images/p0352-2.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/09.xhtml(230,237): Referenced resource "OEBPS/images/p0353-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/09.xhtml(232,114): Referenced resource "OEBPS/images/p0353-2.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/09.xhtml(234,108): Referenced resource "OEBPS/images/p0354-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/09.xhtml(236,125): Referenced resource "OEBPS/images/p0354-2.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-81ixjeti/books/travels-in-china-barrow/travels-in-china-barrow.epub/OEBPS/text/09.xhtml(238,122): Referenced resource "OEBPS/images/p0354-3.jpg" could not be found in the EPUB.
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[look (11)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (8)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0171: …ldren. The rea-|sonableness and… (hyphen removed; check)
             - hyphen join at p0211: …equent parturi-|tion, soon with… (hyphen removed; check)
             - hyphen join at p0245: …a kind of mono-|tonous recitati… (hyphen removed; check)
-            - hyphen join at p0306: …es, how ⁶bloom-|ing, how pleasa… (hyphen removed; check)
-            - hyphen join at p0378: …i>Yuen-min</i>-|<i>yuen</i> a r… (hyphen removed; check) — the book prints “min-yuen” elsewhere: keep_hyphens?
+            - hyphen join at p0306: …es, how ⁶bloom-|ing, how ⁷pleas… (hyphen removed; check)
             - hyphen join at p0413: …h strict impar-|tiality. And it… (hyphen removed; check)
             - hyphen join at p0487: … from all eter-|nity;—that the … (hyphen removed; check)
             - hyphen join at p0493: …gh the body re-|solves itself i… (hyphen removed; check)
-            - hyphen join at p0611: …than from four-|pence to two sh… (hyphen removed; check) — the book prints “four-pence” elsewhere: keep_hyphens?
-            - hyphen join at p0624: …aid of draught-|cattle or skilf… (hyphen removed; check)
             - (and 74 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
 [ look (4)] folios: printed page numbers that break the sequence
@@ -160,39 +28,21 @@
             - p0129: page 105 after page 204 (p0128)
             - p0514: page 487 after page 477 (p0513)
             - p0515: page 479 after page 487 (p0514)
-[ FAIL (9)] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
-            - p0057: no page file
-            - p0074: no page file
-            - p0154: no page file
-            - p0329: no page file
-            - p0332: no page file
-            - p0345: no page file
-            - p0348: no page file
-            - p0374: no page file
-            - p0581: no page file
-[ look (2)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
-            - p0389: closing ” with no opening “: 'As a due knowledge of the organization of the human body, of'
-            - p0391: closing ” with no opening “: 'Having thus given a slight sketch of the state of some of th'
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
 [ look (1)] contents: entries of the printed contents with no matching heading
             - p0015: 'General Character of the Court—Of the Buildings about the Palace—Lord '
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
 [       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
-[ look (3)] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
-            - p0269: after the notes: '| The Earth | <i>tee</i> | A Quadruped | <i>shoo</i> |'
-            - p0270: after the notes: '| A Sheep | <i>yang</i> | Wool (Sheep’s Hair) | <i>yangmau</'
-            - p0271: after the notes: '| | Pekin. | Canton. | | Pekin. | Canton. |'
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [ look (1)] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
             - p0284: after the caption: '[[center]] Reverse.'
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
-[ look (4)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
             - p0020: opening in small capitals ('T<sc>he</sc> sentiments advanced in the '); most chapters open in full capitals
-            - p0021: opening in small capitals ('I<sc>t</sc> is hardly necessary to obser'); most chapters open in full capitals
-            - p0045: opening in small capitals ('“I<sc>f</sc> any man should make a colle'); most chapters open in full capitals
-            - p0164: opening in small capitals ('I<sc>t</sc> may, perhaps, be laid down a'); most chapters open in full capitals
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
-[ FAIL (1)] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
-            - images/cover.jpg is missing (the front cover if the title is clearly readable on it, otherwise the title page)
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [look (14)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - a: a (p0009, p0013, p0014, p0015, p0017, p0018…); à (p0031, p0236, p0591)
             - commence: commence (p0300); commencé (p0236)
@@ -213,19 +63,16 @@
 
 The tenth, in au, eu, iu, ou.
 
-The elventh, in al…
+The  , in al, el,…
             - p0299: “iu” in …10th Class. | au | eu | iu | ou | uu |
 
  
 
 | 11th C…
             - p0494: “th” in …rt could pronounce the Θ th. The word tien not only…
-[ look (8)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0029: “neigbourhood” — “neighbourhood” is common (201; a letter dropped or transposed?)
-            - p0130: “breakng” — “breaking” is common (112; a letter dropped or transposed?)
+[ look (5)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0218: “cerate” — “create” is common (51; a letter dropped or transposed?)
             - p0407: “genera” — “general” is common (1411; a letter dropped or transposed?)
-            - p0563: “singe” — “single” is common (307; a letter dropped or transposed?)
             - p0590: “elemens” — “elements” is common (78; a letter dropped or transposed?)
             - p0591: “attachent” — “attachment” is common (66; a letter dropped or transposed?)
             - p0601: “marle” — “marble” is common (131; a letter dropped or transposed?)
@@ -238,14 +85,11 @@ The elventh, in al…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
-[ look (3)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
-            - p0072: “at | at” across the page join: a catchword typed at the foot of the page before?
-            - p0091: “a a” in …more than sufficient for a a week’s consu…
-            - p0514: “or or” in …s sacrificed in the ; , or or temple dedi…
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
 [ look (1)] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
             - p0105: "musical score of a Chinese rowers' song, in two parts, solo by the mas"
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
-[look (16)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+[look (15)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
             - p0023: “abovementioned” (the book also has it hyphenated, 3×)
             - p0059: “forepart” (the book also has it hyphenated, 1×)
             - p0093: “gangway” (the book also has it hyphenated, 1×)
@@ -259,14 +103,11 @@ The elventh, in al…
             - p0367: “brickwork” (the book also has it hyphenated, 4×)
             - p0368: “brickwork” (the book also has it hyphenated, 4×)
             - p0568: “freestone” (the book also has it hyphenated, 1×)
-            - p0579: “sandstone” (the book also has it hyphenated, 2×)
             - p0594: “footpaths” (the book also has it hyphenated, 1×)
             - p0611: “sunrise” (the book also has it hyphenated, 5×)
-[ look (1)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
-            - p0190: 'what must the effects of it be when vested in an illiterate '
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
 [       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
-[ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
-            - p0124: “practice They” in …g the continuance of the practice They assured the inhab…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: travels-in-china-barrow v1 — 139 to fix, 0 waived; to look at: hyphen-joins 11, folios 4, quote-balance 2, contents 1, note-tail 3, caption-tail 1, openings 4, accents 14, misprints 3, rare-forms 8, serial-commas 4, doubled-words 3, image-titles 1, closed-compounds 16, after-block 1, missing-stop 1 — tools@4e2b5c3 2026-12-24
+preflight PASS: travels-in-china-barrow v1 — 0 to fix, 0 waived; to look at: hyphen-joins 8, folios 4, contents 1, caption-tail 1, openings 1, accents 14, misprints 3, rare-forms 5, serial-commas 4, image-titles 1, closed-compounds 15 — tools@aa1e9b8 2026-12-24
