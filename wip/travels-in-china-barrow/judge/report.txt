@@ -1,0 +1,8 @@
+judge reader: 9 spots on 6 pages: {'draft': 2, 'verified': 7}; cost $0.27
+p0058 #1 [draft, sure: low] draft 'May 2, 1804, by' | verified 'May 2. 1804. by' | judge reads 'May 2, 1804, by'
+p0153 #1 [verified, sure: low] draft 'by W. Alexander' | verified 'by W<sup>m</sup>. Alexander' | judge reads 'by W<sup>m</sup>. Alexander'
+p0153 #2 [draft, sure: low] draft 'Parish Roy' | verified 'Parish, Roy' | judge reads 'Parish Roy'
+p0250 #1 [verified, sure: medium] draft 'genus.”—\n' | verified 'genus.”——\n' | judge reads 'genus.”——\n'
+p0250 #2 [verified, sure: medium] draft 'eless race.—' | verified 'eless race.——' | judge reads 'eless race.——'
+p0474 #1 [verified, sure: medium] draft 'heir old law; nor' | verified 'heir old law: nor' | judge reads 'heir old law: nor'
+p0582 #1 [verified, sure: low] draft 'May 2, 1804, by' | verified 'May 2. 1804. by' | judge reads 'May 2. 1804. by'

@@ -1,0 +1,95 @@
+{
+ "p0058": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "May 2, 1804, by",
+   "replace": "May 2. 1804. by",
+   "draft": "May 2, 1804, by",
+   "verified": "May 2. 1804. by",
+   "context": "land sculpt. ⏎ [[caption]] A Rice Mill. ⏎ [[caption]] Publish’d May 2, 1804, by Messrs. Cadell & Davies, Strand, London. ⏎ "
+  }
+ ],
+ "p0153": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "by W. Alexander",
+   "replace": "by W<sup>m</sup>. Alexander",
+   "draft": "by W. Alexander",
+   "verified": "by W<sup>m</sup>. Alexander",
+   "context": "d a weeping willow in the foreground]] ⏎ [[caption]] <i>Drawn by W. Alexander from a Sketch by Capt<sup>n</sup>. Parish Roy<sup>l</sup>. "
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "Parish Roy",
+   "replace": "Parish, Roy",
+   "draft": "Parish Roy",
+   "verified": "Parish, Roy",
+   "context": "W<sup>m</sup>. Alexander from a Sketch by Capt<sup>n</sup>. Parish Roy<sup>l</sup>. Artill<sup>y</sup>.</i> ⏎ [[caption]] <i>Engrave"
+  }
+ ],
+ "p0250": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "genus.”—\n",
+   "replace": "genus.”——\n",
+   "draft": "genus.”—\n",
+   "verified": "genus.”——\n",
+   "context": "sis ⏎ Spectavi vitulos, et equorum nomine dignum ⏎ Sed difforme genus.”— ⏎  ⏎ Where Sylvan monsters not alone appear, ⏎ But sea-cows strugg"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "a shapeless race.—",
+   "replace": "a shapeless race.——",
+   "draft": "eless race.—",
+   "verified": "eless race.——",
+   "context": "cows struggle with the shaggy bear, ⏎ And horses of the deep, a shapeless race.— ⏎ </verse> ⏎  ⏎ In short, the greater part of the amusements of t"
+  }
+ ],
+ "p0474": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "their old law; nor",
+   "replace": "their old law: nor",
+   "draft": "heir old law; nor",
+   "verified": "heir old law: nor",
+   "context": " in China. He found the priests most rigorously attached to their old law; nor had they the least knowledge of any other Jesus having appe"
+  }
+ ],
+ "p0582": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "May 2, 1804, by",
+   "replace": "May 2. 1804. by",
+   "draft": "May 2, 1804, by",
+   "verified": "May 2. 1804. by",
+   "context": "ing of a Mandarin or Officer of State. ⏎ [[caption]] Publishd May 2, 1804, by Mess<sup>rs</sup> Cadell, & Davies, Strand, London. ⏎ "
+  }
+ ],
+ "p0620": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "| In 1760 | 196,837,977 |",
+   "replace": "| | 196,837,977 |",
+   "draft": "| In 1760 | 196,837,9",
+   "verified": "| | 196,837,9",
+   "context": "e number of souls in 1760, according to this statement was ⏎  ⏎ | In 1760 | 196,837,977 | ⏎ | In 1761 | 198,214,553 | ⏎ | Annual increase | 1,376,576 | ⏎  ⏎ "
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "| Annual increase |",
+   "replace": "| Annual increase— |",
+   "draft": "ual increase |",
+   "verified": "ual increase— |",
+   "context": " statement was ⏎  ⏎ | | 196,837,977 | ⏎ | In 1761 | 198,214,553 | ⏎ | Annual increase | 1,376,576 | ⏎  ⏎ This statement must however be incorrect, from"
+  }
+ ]
+}

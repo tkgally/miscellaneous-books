@@ -1,0 +1,32 @@
+{
+ "id": "travels-in-china-barrow",
+ "version": 1,
+ "date": "2026-12-25",
+ "title": "Travels in China",
+ "subtitle": "Containing Descriptions, Observations, and Comparisons, Made and Collected in the Course of a Short Residence at the Imperial Palace of Yuen-Min-Yuen, and on a Subsequent Journey through the Country from Pekin to Canton",
+ "short_title": "Travels in China",
+ "authors": [
+  {
+   "name": "John Barrow",
+   "sort": "Barrow, John",
+   "born": 1764,
+   "died": 1848
+  }
+ ],
+ "place": "London",
+ "publisher": "T. Cadell and W. Davies",
+ "year": 1804,
+ "edition_statement": "First edition",
+ "source": {
+  "ia_identifier": "b22012928",
+  "contributor": "Wellcome Library"
+ },
+ "subjects": [
+  "China",
+  "Travel"
+ ],
+ "summary": [
+  "John Barrow (1764–1848) was private secretary to the Earl of Macartney on the British embassy to the Emperor of China in 1792–1794, and later second secretary of the Admiralty. In this book, written some years after the embassy, he describes what he saw at Pekin and the palace of Yuen-Min-Yuen and on the journey overland to Canton, and compares China with Europe.",
+  "The chapters treat manners and society, government and law, language, literature and the arts, religion, the capital, agriculture, and population, and the return journey by the Grand Canal and the rivers."
+ ]
+}
