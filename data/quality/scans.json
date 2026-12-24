@@ -41,11 +41,29 @@
   "kind": "grey",
   "leaf": "p0263"
  },
+ "history-of-british-india-mill-1": {
+  "white": 0.001,
+  "median": 222,
+  "kind": "grey",
+  "leaf": "p0298"
+ },
+ "history-of-india-marshman-1": {
+  "white": 0.089,
+  "median": 242,
+  "kind": "grey",
+  "leaf": "p0240"
+ },
  "history-of-london-entick-1": {
   "white": 0.019,
   "median": 233,
   "kind": "grey",
   "leaf": "p0260"
+ },
+ "history-of-the-mongols-howorth-1": {
+  "white": 0.704,
+  "median": 255,
+  "kind": "black-white",
+  "leaf": "p0394"
  },
  "homes-of-the-london-poor-hill": {
   "white": 0.665,
@@ -71,6 +89,24 @@
   "kind": "grey",
   "leaf": "p0203"
  },
+ "memorials-of-japon-rundall": {
+  "white": 0.0,
+  "median": 179,
+  "kind": "dark",
+  "leaf": "p0146"
+ },
+ "mongols-curtin": {
+  "white": 0.211,
+  "median": 245,
+  "kind": "grey",
+  "leaf": "p0237"
+ },
+ "mongols-loewe": {
+  "white": 0.702,
+  "median": 255,
+  "kind": "black-white",
+  "leaf": "p0021"
+ },
  "north-american-indians-catlin-1": {
   "white": 0.0,
   "median": 142,
@@ -82,6 +118,12 @@
   "median": 146,
   "kind": "dark",
   "leaf": "p0251"
+ },
+ "ti-ping-tien-kwoh-lindley-1": {
+  "white": 0.008,
+  "median": 230,
+  "kind": "grey",
+  "leaf": "p0257"
  },
  "trivia-gay": {
   "white": 0.0,
