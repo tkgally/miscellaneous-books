@@ -312,6 +312,7 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
 - Lettered notes or appendices under one `#` heading: the draft typed two of eleven as `#` (*The Southern World*, Notes F and G, 2026-12-03), which made them divisions of their own and hid the notes after them from the contents; preflight passed, the rendered look caught it. `grep '^# ' ` the back matter and compare with the printed contents; give each its `toc_entries` line.
 - A table running over several pages with its column heads printed again at each page top: drop the repeated head row and start the next page's rows with `[[cont]]`, or the editions show one table per page with different widths (*Notes on Colombia*, departments, caught by the rendered look).
 
+- A two-column table whose last cell runs on full width over the page (*Ti-ping Tien-kwoh* I, 2026-12-24): a `[[cont]]` row makes a new row in mid-sentence; move the run-over text into the cell on the first page.
 - Each appendix as `## I. Title` in one Appendix division: `[[subtitle]]` after `##` renders as a plain paragraph.
 - Drafts type running heads ("APPENDIX.") as `#` headings on every page: list all `#` lines and delete them.
 - Ditto marks in tables: type them as printed (low „ or turned “) in their own cell or place; preflight `spacing` reads a

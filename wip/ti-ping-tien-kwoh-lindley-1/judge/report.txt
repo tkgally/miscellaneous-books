@@ -1,5 +1,0 @@
-judge reader: 5 spots on 5 pages: {'draft': 2, 'verified': 3}; cost $0.20
-p0142 #1 [draft, sure: medium] draft '“<sc>the wicked and corrupt government of china.</sc>' | verified '“THE WICKED AND CORRUPT GOVERNMENT OF CHINA.' | judge reads '“<sc>the wicked and corrupt government of china.</sc>'
-p0161 #1 [verified, sure: low] draft 'London, Published' | verified 'London. Published' | judge reads 'London. Published'
-p0401 #1 [draft, sure: medium] draft 'e Ti-pings.\n' | verified 'e Ti-pings.\n[[right]] . . . .\n' | judge reads 'e Ti-pings.'
-p0457 #1 [verified, sure: medium] draft 'und throughout the' | verified 'und throughont the' | judge reads 'und throughont the'

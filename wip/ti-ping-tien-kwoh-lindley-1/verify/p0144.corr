@@ -1,2 +1,0 @@
-{"find": "<blockquote>\n[[cont]]selves", "replace": "[[cont]]selves"}
-{"find": "three courses:—\n", "replace": "three courses:—\n<blockquote>\n"}
