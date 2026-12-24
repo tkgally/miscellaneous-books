@@ -1,7 +1,7 @@
 {
  "id": "coffee-houses-robinson",
- "version": 2,
- "date": "2026-12-23",
+ "version": 3,
+ "date": "2026-12-24",
  "title": "The Early History of Coffee Houses in England",
  "short_title": "Coffee Houses in England",
  "authors": [
@@ -43,6 +43,11 @@
    "version": 2,
    "date": "2026-12-23",
    "note": "One error found by the quality audit corrected."
+  },
+  {
+   "version": 3,
+   "date": "2026-12-24",
+   "note": "One error found by the quality audit corrected, and one more of the same kind."
   }
  ],
  "frontispiece": [
@@ -121,7 +126,7 @@
  ],
  "audit": {
   "method": "retranscription",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-23",
   "pages": 20,
   "words": 5021,
