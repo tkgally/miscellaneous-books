@@ -539,9 +539,10 @@
    "place": "London",
    "publisher": "Day & Son (Limited)",
    "images": 516,
-   "status": "queued",
+   "status": "in progress",
+   "started": "2026-12-24",
    "checked": "2026-12-18",
-   "note": "Scan: University of California Libraries. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
+   "note": "Scan: University of California Libraries. Scan chosen by a search subagent (2026-12-18); scan check passed 2026-12-24."
   },
   {
    "order": 27,
