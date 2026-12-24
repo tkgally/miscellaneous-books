@@ -1,0 +1,11 @@
+[[page 267]]
+
+It was a source of daily amusement to our conductors, to hear the <i>equivoques</i> we made in attempting to speak their language. A Chinese, when the sense is doubtful, will draw the character, or the root of it, in the air with his finger or fan, by which he makes himself at once understood.
+
+But as some of these monosyllabic words, as I have observed of <i>ching</i>, have not less than fifty distinct significations, which the nicest tones and inflexions, even of a Chinese voice, are not able to discriminate, such words are generally converted into compounds, by adding a second syllable, bearing some relative sense to the first, by which the meaning is at once determined. Among the significations, for instance, of the monosyllable <i>foo</i> is that of <i>father</i>, to which, for the sake of distinction, as <i>foo</i> has many significations beside that of father, they add the syllable <i>chin</i>, implying <i>kindred;</i> thus, a Chinese in speaking of his parents invariably says <i>foo-chin</i> for father, and <i>moo-chin</i> for mother; but, in writing, the character of <i>chin</i> would be considered as an unnecessary expletive, that of <i>foo</i> being very differently made from any other called by the same name.
+
+The grammar of this language may briefly be explained. The noun, as observed, is indeclinable; the particles <i>te</i> or <i>tié</i>, mark the genitive, and always follow the noun; <i>eu</i> the dative, which it precedes, and <i>tung</i> or <i>tsung</i> the ablative, before which they are also placed. As for example,
+
+| Nom. | <i>gai</i> | love |
+| Gen. | <i>gai-te</i> | of love. |
+| Dat. | <i>eu-gai</i> | to love. |
