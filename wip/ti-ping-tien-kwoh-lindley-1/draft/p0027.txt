@@ -1,0 +1,30 @@
+[[page ?]]
+
+# List of Illustrations.
+
+## Chromolithographs.
+
+| Chinese Commission | <i>Frontispiece.</i> | |
+| Hong-kong Boat Girls | <i>to face page</i> | <pref>6</pref> |
+| Marie (<i>portrait</i>) | „ | <pref>28</pref> |
+| Ti-ping Army going into Action | „ | <pref>68</pref> |
+| Silver Island | „ | <pref>108</pref> |
+| Ke-tow | „ | <pref>114</pref> |
+| Escape from the Lorcha | „ | <pref>203</pref> |
+| The Chung-wang’s Council of War | „ | <pref>243</pref> |
+| Defeat of the Tartar Cavalry at the Battle of Hu-kau | „ | <pref>261</pref> |
+| Sale of a Chinese Girl, as witnessed by the Author, at Etching, on the river Yang-tse-kiang | „ | <pref>304</pref> |
+| Teaching the Lord’s Prayer in a middle-class Ti-ping household | „ | <pref>318</pref> |
+| Map, showing the position of the Ti-pings at the close of the year 1861 | „ | <pref>359</pref> |
+| A Ti-ping Church | „ | <pref>360</pref> |
+| A Mast-head view of Nankin from the river, as it appeared on the morning of departure | „ | <pref>372</pref> |
+
+## Wood Engravings.
+
+| Sing-song Girl | <i>page</i> | <pref>30</pref> |
+| Chung-wang’s Head-dress | „ | <pref>73</pref> |
+| Ti-ping <i>versus</i> Imperialist | „ | <pref>80</pref> |
+| Chess Board | „ | <pref>123</pref> |
+| Chung-wang’s Crown | „ | <pref>244</pref> |
+| Ti-ping Ladies of rank | „ | <pref>324</pref> |
+| A Manchoo Squeeze Station | „ | <pref>384</pref> |
