@@ -12,7 +12,7 @@
 
 <i>Tyrus,</i> commerce of, described by Ezekiel <pref>48</pref>
 
-[[center]] V
+## V
 
 <i>Van Braam,</i> application of, to Batavia <pref>8</pref>
 
@@ -50,7 +50,7 @@
 
 <i>Vossius,</i> Isaac, his opinion of the Chinese <pref>26</pref>
 
-[[center]] W
+## W
 
 <i>Wall</i> of China <pref>333</pref>
 
@@ -86,7 +86,7 @@
 
 <i>Words,</i> number of, in the Chinese language <pref>265</pref>
 
-[[center]] Y
+## Y
 
 <i>Yachts,</i> trackers of <pref>501</pref>
 

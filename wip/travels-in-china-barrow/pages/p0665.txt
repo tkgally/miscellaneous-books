@@ -6,7 +6,7 @@
 
 <i>Gunpowder</i> <pref>300</pref>
 
-[[center]] H
+## H
 
 <i>Hager,</i> Doctor, remarks on the publication of <pref>239</pref>
 
@@ -42,7 +42,7 @@
 
 <i>Humiliation</i> of the Dutch Embassadors <pref>9</pref>
 
-[[center]] I
+## I
 
 <i>Ice,</i> a luxury enjoyed by the poor near Pekin <pref>109</pref>
 
@@ -88,13 +88,13 @@
 
 <i>Ivory,</i> cutting of <pref>308</pref>
 
-[[center]] K
+## K
 
 <i>Kamskatka,</i> known to the Chinese <pref>14</pref>
 
 <i>King of Holland,</i> Emperor’s letter addressed to <pref>43</pref>
 
-[[center]] L
+## L
 
 <i>Lake</i> of <i>Hang-tchoo-foo</i> <pref>523</pref>
 
