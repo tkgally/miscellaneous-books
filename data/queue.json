@@ -558,7 +558,8 @@
    "place": "London",
    "publisher": "T. Cadell and W. Davies",
    "images": 676,
-   "status": "queued",
+   "status": "in progress",
+   "started": "2026-12-24",
    "checked": "2026-12-18",
    "note": "Scan: Wellcome Library. Alternatives: travelsinchinaco00barr (same 1804 first ed., UC, 300 ppi, 668 images, good alternative); travelsinchinaco01barr (bookmarked, Philadelphia 1805 American reprint, Duke); bub_gb_UNcMAAAAIAAJ, ...goog (Google); chinacontain00barr (1806 2nd ed.); DLI/bsb items. Chose the London 1804 first edition (quarto, with plates) over the bookmarked Philadelphia 1805 reprint; same text. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
