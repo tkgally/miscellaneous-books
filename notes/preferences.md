@@ -156,3 +156,6 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
 - **Margin notes that carry text** (2026-12-23, *Memorials of the Empire of Japon*): in this book the margin notes are
   partly glosses copied from the old manuscript, not just running topics. Under the standing rule they are in the JSON
   only. Should they appear in the reading editions (for this book, or for all books)? A later version can add them.
+- **Audit fixes** (2026-12-24): an audit rewrites a settings file that the guard counts as a check, so its fixes wait
+  for a later session (next: *History of the Mongols* I, two errors; *Coffee Houses in England*, one). That is the
+  present rule; say if the audit’s own session should be able to publish them (it would need a change to the guard).
