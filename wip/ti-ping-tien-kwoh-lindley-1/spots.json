@@ -1,0 +1,57 @@
+{
+ "p0142": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "“<sc>the wicked and corrupt government of china.</sc>",
+   "replace": "“THE WICKED AND CORRUPT GOVERNMENT OF CHINA.",
+   "draft": "“<sc>the wicked and corrupt government of china.</sc>",
+   "verified": "“THE WICKED AND CORRUPT GOVERNMENT OF CHINA.",
+   "context": "f a century, in 1861 wrote thus:— ⏎  ⏎ <blockquote> ⏎  ⏎ [[center]] “<sc>the wicked and corrupt government of china.</sc> ⏎  ⏎ “So little is known of the machinery of Chinese government"
+  }
+ ],
+ "p0161": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "London, Published",
+   "replace": "London. Published",
+   "draft": "London, Published",
+   "verified": "London. Published",
+   "context": "e water]] ⏎ [[caption]] Day & Son, Limited, Lith. ⏎ [[caption]] London, Published March 15th. 1866 by Day & Son, Limited, Lithogrs. Gate Str."
+  }
+ ],
+ "p0347": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "any time. . . . . He",
+   "replace": "any time. . . . He",
+   "draft": "time. . . . . He",
+   "verified": "time. . . . He",
+   "context": "quartered in his house, it was quite convenient to go in at any time. . . . . He then proceeded to give an outline of Christianity, which, t"
+  }
+ ],
+ "p0401": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "to the prejudice of the Ti-pings.\n",
+   "replace": "to the prejudice of the Ti-pings.\n[[right]] . . . .\n",
+   "draft": "e Ti-pings.\n",
+   "verified": "e Ti-pings.\n[[right]] . . . .\n",
+   "context": "t in 1860 and 1862;—by supplying the Imperialists with arms to the prejudice of the Ti-pings. ⏎ </blockquote> ⏎  ⏎ The following passage appears in the letter o"
+  }
+ ],
+ "p0457": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "ground throughout the",
+   "replace": "ground throughont the",
+   "draft": "und throughout the",
+   "verified": "und throughont the",
+   "context": "rong current, villages and towns are always built upon high ground throughout the whole length of its course. ⏎ "
+  }
+ ]
+}
