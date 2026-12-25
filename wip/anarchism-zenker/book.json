@@ -91,10 +91,11 @@
  "omitted_from_reading": "The printed contents and the publisher’s advertisements are in the JSON only.",
  "summary": [
   "E. V. Zenker (1865–1946) was an Austrian journalist, later a member of the Austrian parliament. In this book, first published in German in 1895, he writes about anarchism as a theory, from a standpoint critical of it.",
-  "The first part treats early anarchism, then Proudhon, then Max Stirner and his German successors. The second treats Bakunin in Russia, the school of Kropotkin, and anarchism in Germany, England, and America. The third discusses Herbert Spencer and the sociological view of anarchism, the spread of the movement in Europe, and laws against anarchists."
+  "The first part treats the early history of anarchism. Two chapters of it are on Proudhon and on Max Stirner with his German successors. The second treats Bakunin in Russia, the school of Kropotkin, and anarchism in Germany, England, and America. The third discusses Herbert Spencer and the sociological view of anarchism, the spread of the movement in Europe, and laws against anarchists."
  ],
  "notes_on_text": [
-  "The translation names no translator; footnotes marked “—Trans.” are the translator’s."
+  "The translation names no translator; footnotes marked “—Trans.” are the translator’s.",
+  "The contents entries within the long chapters are the editor’s; the book prints none."
  ],
  "toc_entries": [
   {
@@ -110,7 +111,7 @@
   {
    "at": "p0043",
    "starts": "Between the time when these words were spoken",
-   "title": "Philosophical, political and economic premises"
+   "title": "Philosophical, political, and economic premises"
   },
   {
    "at": "p0052",
@@ -135,7 +136,7 @@
   {
    "at": "p0094",
    "starts": "If we turn back to the question, What is prop",
-   "title": "Value, wages, collectivism and mutualism"
+   "title": "Value, wages, collectivism, and mutualism"
   },
   {
    "at": "p0103",
@@ -150,12 +151,12 @@
   {
    "at": "p0120",
    "starts": "IN the first half of the forties, almost abou",
-   "title": "Germany around 1840, and Stirner’s life and starting point"
+   "title": "Germany around 1840; Stirner’s life and starting point"
   },
   {
    "at": "p0133",
    "starts": "In the movement for emancipation in modern ti",
-   "title": "Stirner on liberalism, freedom and right"
+   "title": "Stirner on liberalism, freedom, and right"
   },
   {
    "at": "p0142",
@@ -165,7 +166,7 @@
   {
    "at": "p0150",
    "starts": "Stirner did not form any school of followers",
-   "title": "Faucher, Hess, Grün and Marr"
+   "title": "Faucher, Hess, Grün, and Marr"
   },
   {
    "at": "p0161",
@@ -200,22 +201,22 @@
   {
    "at": "p0224",
    "starts": "More original than Reclus and Grave, if only",
-   "title": "Saurin, Louise Michel, Malato and the Italians"
+   "title": "Saurin, Louise Michel, Malato, and the Italians"
   },
   {
    "at": "p0233",
    "starts": "THERE is a well-marked geographical division,",
-   "title": "Mülberger, Hertzka and Dühring"
+   "title": "Mülberger, Hertzka, and Dühring"
   },
   {
    "at": "p0245",
    "starts": "Perhaps the most peculiar of the circle of th",
-   "title": "Egidy, Mackay and Nietzsche"
+   "title": "Egidy, Mackay, and Nietzsche"
   },
   {
    "at": "p0253",
    "starts": "We may here cursorily notice the position of",
-   "title": "Johann Most, Auberon Herbert and Tucker"
+   "title": "Johann Most, Auberon Herbert, and Tucker"
   },
   {
    "at": "p0280",
@@ -230,22 +231,27 @@
   {
    "at": "p0298",
    "starts": "In view of the fact that the history both of",
-   "title": "The German Socialist Law, the London Congress and France"
+   "title": "The German Socialist Law, the London Congress, and France"
   },
   {
    "at": "p0311",
    "starts": "Swiss Anarchism leads us directly to Germany",
-   "title": "Germany, Austria and other countries, and the groups today"
+   "title": "Germany, Austria, and other countries; the groups of the time"
   },
   {
    "at": "p0324",
    "starts": "WHEN about a year ago (1894) the Italian Case",
-   "title": "Laws against Anarchists, and Anarchism and crime"
+   "title": "Laws against Anarchists; Anarchism and crime"
   },
   {
    "at": "p0333",
    "starts": "We therefore demand for the Anarchist doctrin",
    "title": "Toleration of the theory, suppression of crime, and conclusion"
   }
+ ],
+ "keep_hyphens": [
+  "p0170",
+  "p0188",
+  "p0191"
  ]
 }

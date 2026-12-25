@@ -1,0 +1,340 @@
+{
+ "kind": "book",
+ "book": "anarchism-zenker",
+ "bookdir": "wip/anarchism-zenker",
+ "version": 1,
+ "seed": "anarchism-zenker v1",
+ "readers": [
+  "reader"
+ ],
+ "corpus_words": 84012,
+ "strata": {
+  "book": {
+   "words": 84012,
+   "pages": 325,
+   "sampled": 40
+  }
+ },
+ "pages": [
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0015",
+   "words": 167,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0019",
+   "words": 121,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0023",
+   "words": 149,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0026",
+   "words": 253,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0037",
+   "words": 266,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0048",
+   "words": 268,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0051",
+   "words": 252,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0069",
+   "words": 239,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0073",
+   "words": 279,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0093",
+   "words": 262,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0099",
+   "words": 230,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0103",
+   "words": 266,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0126",
+   "words": 259,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0134",
+   "words": 261,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0139",
+   "words": 300,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0177",
+   "words": 263,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0194",
+   "words": 262,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0212",
+   "words": 266,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0224",
+   "words": 259,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0226",
+   "words": 254,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0234",
+   "words": 230,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0254",
+   "words": 261,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0269",
+   "words": 257,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0271",
+   "words": 253,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0275",
+   "words": 261,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0283",
+   "words": 244,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0290",
+   "words": 255,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0294",
+   "words": 254,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0296",
+   "words": 247,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0302",
+   "words": 253,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0309",
+   "words": 275,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0314",
+   "words": 256,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0316",
+   "words": 246,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0317",
+   "words": 252,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0318",
+   "words": 247,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0321",
+   "words": 249,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0331",
+   "words": 257,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0337",
+   "words": 266,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0339",
+   "words": 253,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0342",
+   "words": 256,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}

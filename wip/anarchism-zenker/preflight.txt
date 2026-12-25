@@ -14,11 +14,8 @@
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
 [ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
             - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[ look (9)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[ look (6)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0076: …rality, and ex-|tortioners, who… (hyphen removed; check)
-            - hyphen join at p0170: … the Communist-|Socialist movem… (hyphen removed; check)
-            - hyphen join at p0188: …eans of an all-|destroying popu… (hyphen removed; check)
-            - hyphen join at p0191: …d cheap eating-|houses for poor… (hyphen removed; check)
             - hyphen join at p0212: …ious as coward-|ice, subjection… (hyphen removed; check)
             - hyphen join at p0230: …ly an emphasis-|ing of the sent… (hyphen removed; check)
             - hyphen join at p0306: …ho shot his em-|ployer in the o… (hyphen removed; check)
@@ -57,20 +54,12 @@
             - zurich: zurich (p0033); zürich (p0033, p0170, p0251, p0311)
 [ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
             - p0172: “Th” in …digkeiten, edited by Dr. Th. Schiemann, vol. vi.), N…
-[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0060: “divison” — “division” is common (331; a letter dropped or transposed?)
-            - p0073: “agains” — “against” is common (6001; a letter dropped or transposed?)
-            - p0245: “pesecution” — “persecution” is common (82; a letter dropped or transposed?)
+[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0258: “isolate” — “isolated” is common (43; a letter dropped or transposed?)
-            - p0336: “completly” — “completely” is common (294; a letter dropped or transposed?)
-            - p0338: “iself” — “itself” is common (1233; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
-            - book.json summary: …eats early anarchism, Proudhon, and Max Stirner and the German followers…
-            - book.json summary: …Bakunin and Russian influences, Kropotkin and writers associated w…
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
-[ look (1)] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
-            - p0346: '# International Relations.' inside the matter left out from p0345 has no divisions entry: a reading chapter
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
 [ look (3)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
             - p0137: “you you” in …hing, and what clings to you you have accep…
@@ -86,4 +75,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: anarchism-zenker v1 — 1 to fix, 0 waived; to look at: hyphen-joins 9, accents 16, misprints 1, rare-forms 6, serial-commas 2, omitted-edges 1, doubled-words 3, closed-compounds 2 — tools@6564b21d 2026-12-25
+preflight FAIL: anarchism-zenker v1 — 1 to fix, 0 waived; to look at: hyphen-joins 6, accents 16, misprints 1, rare-forms 1, doubled-words 3, closed-compounds 2 — tools@630be6ae 2026-12-25
