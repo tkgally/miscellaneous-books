@@ -613,7 +613,7 @@
    "order": 30,
    "request": "r003",
    "priority": "high",
-   "ia": "in.ernet.dli.2015.72239",
+   "ia": "10225089bsb",
    "slug": "history-of-the-rebellion-clarendon",
    "title": "The history of the rebellion and civil wars in England; also his life written by himself, in which is included a continuation of his history of the grand rebellion. A new edition, from the original manuscript",
    "author": "Edward, Earl of Clarendon",
@@ -623,7 +623,7 @@
    "images": 1299,
    "status": "in progress", "started": "2026-12-25",
    "checked": "2026-12-18",
-   "note": "Scan: Digital Library of India (Banasthali). Alternatives: 10225089bsb (same 1843 edition, Bavarian State Library, 1379 images, metadata 72ppi); historyrebellio46clargoog (Google, Harvard, 806 images, apparently incomplete); 1826/1839/1849 multivolume editions (india.history.resource.*, bsb, Google). DLI scan (scandata 1299 pages, complete to the index; 300ppi, 1.9GB jp2) but DLI scans are often poor: check image quality. The only other usable 1843 scan is 10225089bsb (Munich), worth comparing. The 1843 one-volume edition also contains the Life and Continuation (not just the History). Edition note: the 1826 Oxford edition (first full text from the manuscript, multi-volume) and this 1843 one-volume reprint of it share the text; earlier 1702-4 editions have the editor's interpolations. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
+   "note": "2026-12-25: scan changed to 10225089bsb (the DLI scan has foreign, upside-down, truncated and faded pages). Scan: Digital Library of India (Banasthali). Alternatives: 10225089bsb (same 1843 edition, Bavarian State Library, 1379 images, metadata 72ppi); historyrebellio46clargoog (Google, Harvard, 806 images, apparently incomplete); 1826/1839/1849 multivolume editions (india.history.resource.*, bsb, Google). DLI scan (scandata 1299 pages, complete to the index; 300ppi, 1.9GB jp2) but DLI scans are often poor: check image quality. The only other usable 1843 scan is 10225089bsb (Munich), worth comparing. The 1843 one-volume edition also contains the Life and Continuation (not just the History). Edition note: the 1826 Oxford edition (first full text from the manuscript, multi-volume) and this 1843 one-volume reprint of it share the text; earlier 1702-4 editions have the editor's interpolations. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
    "order": 31,
