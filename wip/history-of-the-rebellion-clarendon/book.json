@@ -32,5 +32,39 @@
   "History",
   "England",
   "Biography"
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface"
+  },
+  {
+   "at": "p0011",
+   "kind": "part",
+   "toc_title": "The History of the Rebellion"
+  },
+  {
+   "at": "p0011",
+   "n": 2,
+   "kind": "chapter"
+  },
+  {
+   "at": "p0921",
+   "kind": "part",
+   "title": "The Life of Edward Earl of Clarendon"
+  },
+  {
+   "at": "p0923",
+   "kind": "preface"
+  },
+  {
+   "at": "p1293",
+   "kind": "index"
+  }
  ]
 }

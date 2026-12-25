@@ -1,18 +1,8 @@
 [[page ?]]
 
-[[center]] A
+# A True Historical Narration of the Rebellion and Civil Wars in England.
 
-[[center]] TRUE HISTORICAL NARRATION
-
-[[center]] OF THE
-
-[[center]] REBELLION AND CIVIL WARS IN ENGLAND,
-
-[[center]] BEGUN IN THE YEAR 1641,
-
-[[center]] WITH
-
-[[center]] THE PRECEDENT PASSAGES AND ACTIONS THAT CONTRIBUTED THEREUNTO.
+[[subtitle]] Begun in the Year 1641, with the Precedent Passages and Actions That Contributed Thereunto.
 
 # Book I.
 
