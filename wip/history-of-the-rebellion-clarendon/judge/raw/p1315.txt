@@ -1,2 +1,0 @@
-{"n": 1, "is": "A", "print": "Edgecomb, —— <pref>584<", "sure": "high"}
-{"n": 2, "is": "A", "print": "Ellison, —— aids", "sure": "high"}
