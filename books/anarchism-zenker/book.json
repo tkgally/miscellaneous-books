@@ -1,0 +1,268 @@
+{
+ "id": "anarchism-zenker",
+ "version": 1,
+ "date": "2026-12-26",
+ "title": "Anarchism",
+ "subtitle": "A Criticism and History of the Anarchist Theory",
+ "short_title": "Anarchism",
+ "authors": [
+  {
+   "name": "E. V. Zenker",
+   "sort": "Zenker, E. V.",
+   "born": 1865,
+   "died": 1946
+  }
+ ],
+ "place": "New York and London",
+ "publisher": "G. P. Putnam’s Sons",
+ "year": 1897,
+ "edition_statement": "The English translation, American issue",
+ "subjects": [
+  "Anarchism",
+  "Politics",
+  "History"
+ ],
+ "source": {
+  "ia_identifier": "anarchismcritici00zenkiala",
+  "contributor": "University of California Libraries"
+ },
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  },
+  {
+   "at": "p0021",
+   "kind": "part"
+  },
+  {
+   "at": "p0159",
+   "kind": "part"
+  },
+  {
+   "at": "p0263",
+   "kind": "part"
+  },
+  {
+   "at": "p0345",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0346",
+   "kind": "advertisements"
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-26",
+   "note": "First publication."
+  }
+ ],
+ "ornaments": [
+  "p0009-1",
+  "p0015-1",
+  "p0017-1",
+  "p0019-1",
+  "p0023-1",
+  "p0052-1",
+  "p0119-1",
+  "p0120-1",
+  "p0161-1",
+  "p0191-1",
+  "p0192-1",
+  "p0232-1",
+  "p0233-1",
+  "p0265-1",
+  "p0279-1",
+  "p0280-1",
+  "p0323-1",
+  "p0324-1"
+ ],
+ "omitted_from_reading": "The printed contents and the publisher’s advertisements are in the JSON only.",
+ "summary": [
+  "E. V. Zenker (1865–1946) was an Austrian journalist, later a member of the Austrian parliament. In this book, first published in German in 1895, he writes about anarchism as a theory, from a standpoint critical of it.",
+  "The first part treats the early history of anarchism. Two chapters of it are on Proudhon and on Max Stirner with his German successors. The second treats Bakunin in Russia, the school of Kropotkin, and anarchism in Germany, England, and America. The third discusses Herbert Spencer and the sociological view of anarchism, the spread of the movement in Europe, and laws against anarchists."
+ ],
+ "notes_on_text": [
+  "The translation names no translator; footnotes marked “—Trans.” are the translator’s.",
+  "The contents entries within the long chapters are the editor’s; the book prints none."
+ ],
+ "toc_entries": [
+  {
+   "at": "p0023",
+   "starts": "“Die Welt wird alt und wird wieder jung",
+   "title": "What Anarchism means, and how to view it"
+  },
+  {
+   "at": "p0035",
+   "starts": "If we look more closely into the doctrine of",
+   "title": "The theory of the social contract and the French Revolution"
+  },
+  {
+   "at": "p0043",
+   "starts": "Between the time when these words were spoken",
+   "title": "Philosophical, political, and economic premises"
+  },
+  {
+   "at": "p0052",
+   "starts": "THE man who had such a powerful, not to say f",
+   "title": "Proudhon’s life and early writings"
+  },
+  {
+   "at": "p0059",
+   "starts": "This was done in the book which appeared at P",
+   "title": "The System of Economic Contradictions"
+  },
+  {
+   "at": "p0070",
+   "starts": "The manner in which Proudhon proposed this co",
+   "title": "Proudhon’s plan for a federated society"
+  },
+  {
+   "at": "p0080",
+   "starts": "Proudhon sought in his first and larger work,",
+   "title": "The theory of property"
+  },
+  {
+   "at": "p0094",
+   "starts": "If we turn back to the question, What is prop",
+   "title": "Value, wages, collectivism, and mutualism"
+  },
+  {
+   "at": "p0103",
+   "starts": "On two occasions Proudhon seemed to have the",
+   "title": "The People’s Bank and the Exhibition Company"
+  },
+  {
+   "at": "p0109",
+   "starts": "In later years Proudhon not only outwardly, o",
+   "title": "Proudhon’s last writings, with criticism"
+  },
+  {
+   "at": "p0120",
+   "starts": "IN the first half of the forties, almost abou",
+   "title": "Germany around 1840; Stirner’s life and starting point"
+  },
+  {
+   "at": "p0133",
+   "starts": "In the movement for emancipation in modern ti",
+   "title": "Stirner on liberalism, freedom, and right"
+  },
+  {
+   "at": "p0142",
+   "starts": "Step by step Stirner departs from Proudhon; t",
+   "title": "The Union of Egoists and its contradiction"
+  },
+  {
+   "at": "p0150",
+   "starts": "Stirner did not form any school of followers",
+   "title": "Faucher, Hess, Grün, and Marr"
+  },
+  {
+   "at": "p0161",
+   "starts": "IN Russia traces of Anarchist views are found",
+   "title": "The setting of Anarchism in Russia"
+  },
+  {
+   "at": "p0169",
+   "starts": "Michael Bakunin was born in 1814 at Torschok",
+   "title": "Bakunin’s life and doctrine"
+  },
+  {
+   "at": "p0183",
+   "starts": "We cannot leave Bakunin without a passing men",
+   "title": "Netschajew and the Revolutionary Catechism"
+  },
+  {
+   "at": "p0192",
+   "starts": "“Seek not to found your comfort and freedom o",
+   "title": "Kropotkin’s life and main views"
+  },
+  {
+   "at": "p0200",
+   "starts": "Kropotkin has finally broken with the Communi",
+   "title": "Anarchist Communism and the “economics of the heap”"
+  },
+  {
+   "at": "p0214",
+   "starts": "Kropotkin forms the centre of a large number",
+   "title": "Elisée Reclus and Jean Grave"
+  },
+  {
+   "at": "p0224",
+   "starts": "More original than Reclus and Grave, if only",
+   "title": "Saurin, Louise Michel, Malato, and the Italians"
+  },
+  {
+   "at": "p0233",
+   "starts": "THERE is a well-marked geographical division,",
+   "title": "Mülberger, Hertzka, and Dühring"
+  },
+  {
+   "at": "p0245",
+   "starts": "Perhaps the most peculiar of the circle of th",
+   "title": "Egidy, Mackay, and Nietzsche"
+  },
+  {
+   "at": "p0253",
+   "starts": "We may here cursorily notice the position of",
+   "title": "Johann Most, Auberon Herbert, and Tucker"
+  },
+  {
+   "at": "p0280",
+   "starts": "IT is the custom to represent Bakunin as the",
+   "title": "Bakunin and the Democratic Alliance"
+  },
+  {
+   "at": "p0290",
+   "starts": "The day on which the Third Republic was procl",
+   "title": "The break with the International, and the first period in Europe"
+  },
+  {
+   "at": "p0298",
+   "starts": "In view of the fact that the history both of",
+   "title": "The German Socialist Law, the London Congress, and France"
+  },
+  {
+   "at": "p0311",
+   "starts": "Swiss Anarchism leads us directly to Germany",
+   "title": "Germany, Austria, and other countries; the groups of the time"
+  },
+  {
+   "at": "p0324",
+   "starts": "WHEN about a year ago (1894) the Italian Case",
+   "title": "Laws against Anarchists; Anarchism and crime"
+  },
+  {
+   "at": "p0333",
+   "starts": "We therefore demand for the Anarchist doctrin",
+   "title": "Toleration of the theory, suppression of crime, and conclusion"
+  }
+ ],
+ "keep_hyphens": [
+  "p0170",
+  "p0188",
+  "p0191"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-25",
+  "pages": 40,
+  "words": 9948,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "anarchism-zenker v1"
+ }
+}
