@@ -1,0 +1,12 @@
+{"cost": 0.0393506, "completion_tokens": 167, "turns": 2, "seconds": 2.7, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0015"}
+{"cost": 0.040950400000000005, "completion_tokens": 272, "turns": 2, "seconds": 3.5, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0050"}
+{"cost": 0.0510294, "completion_tokens": 696, "turns": 2, "seconds": 8.9, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0058"}
+{"cost": 0.042421600000000004, "completion_tokens": 298, "turns": 2, "seconds": 3.9, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0060"}
+{"cost": 0.0388232, "completion_tokens": 164, "turns": 2, "seconds": 2.7, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0088"}
+{"cost": 0.0397616, "completion_tokens": 206, "turns": 2, "seconds": 2.9, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0158"}
+{"cost": 0.039026200000000004, "completion_tokens": 168, "turns": 2, "seconds": 2.5, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0220"}
+{"cost": 0.0388924, "completion_tokens": 165, "turns": 2, "seconds": 2.4, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0230"}
+{"cost": 0.0388022, "completion_tokens": 165, "turns": 2, "seconds": 2.4, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0334"}
+{"cost": 0.0411334, "completion_tokens": 275, "turns": 2, "seconds": 3.6, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0347"}
+{"cost": 0.0437776, "completion_tokens": 374, "turns": 2, "seconds": 4.2, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0424"}
+{"cost": 0.042399000000000006, "completion_tokens": 294, "turns": 2, "seconds": 3.5, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0451"}

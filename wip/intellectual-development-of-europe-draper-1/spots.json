@@ -1,0 +1,152 @@
+{
+ "p0015": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Council of Nicea.",
+   "replace": "Council of Nicæa.",
+   "draft": "uncil of Nicea.",
+   "verified": "uncil of Nicæa.",
+   "context": "t.</i> ⏎  ⏎ <i>The Trinitarian Controversy.—Story of Arius.—The Council of Nicea.</i> ⏎  ⏎ <i>The Progress of the Bishop of Rome to Supremacy.—Th"
+  }
+ ],
+ "p0050": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "the invaders, used",
+   "replace": "the invaders. used",
+   "draft": "the invaders, used",
+   "verified": "the invaders. used",
+   "context": " might seem to be indicated by the state of civilization of the invaders, used as an indication of the state ⏎ "
+  }
+ ],
+ "p0058": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "made them plough; of",
+   "replace": "made them plough, of",
+   "draft": " them plough; of",
+   "verified": " them plough, of",
+   "context": "ith brazen feet and flaming breath, and how Jason yoked and made them plough; of the enchantress Medea, and the unguent she concocted from h"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "circumfluous sea; of",
+   "replace": "circumfluous sea, of",
+   "draft": "umfluous sea; of",
+   "verified": "umfluous sea, of",
+   "context": "sis, through whose windings the <i>Argo</i> sailed into the circumfluous sea; of the circumnavigation round that tranquil stream to the sour"
+  },
+  {
+   "n": 3,
+   "kind": "punctuation",
+   "find": "Libyan deserts; of",
+   "replace": "Libyan deserts, of",
+   "draft": "byan deserts; of",
+   "verified": "byan deserts, of",
+   "context": "elf-speaking ship on their shoulders through the sweltering Libyan deserts; of the island of Circe, the enchantress; of the rock, with its"
+  }
+ ],
+ "p0060": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[side: The inevitable tendency is to the Ionic philosophy.]] step in the advance. That philosophy, as we ",
+   "replace": "step in the advance. That philosophy, as we [[side: The inevitable tendency is to the Ionic philosophy.]] ",
+   "draft": "[[side: The inevitable tendency is to the Ionic philosophy.]] step in the advance. That philosophy, as we ",
+   "verified": "step in the advance. That philosophy, as we [[side: The inevitable tendency is to the Ionic philosophy.]] ",
+   "context": "iew, the origin of the Ionic philosophy becomes a necessary [[side: The inevitable tendency is to the Ionic philosophy.]] step in the advance. That philosophy, as we shall soon find, was due not only to the expansion of the Gr"
+  }
+ ],
+ "p0088": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "to another. He thinks",
+   "replace": "to another He thinks",
+   "draft": "to another. He thinks",
+   "verified": "to another He thinks",
+   "context": "ation to another; it is communicated from one animated form to another. He thinks it may carry with it in these movements the modifications w"
+  }
+ ],
+ "p0158": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "necessary result, erroneous",
+   "replace": "necessary result. erroneous",
+   "draft": "ssary result, erroneous",
+   "verified": "ssary result. erroneous",
+   "context": " The earth is the grand object of the universe, and, as the necessary result, erroneous ideas are entertained as to the relations and dimensions of"
+  }
+ ],
+ "p0220": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "sidereal year; furnishes",
+   "replace": "sidereal year: furnishes",
+   "draft": "idereal year; furnishes",
+   "verified": "idereal year: furnishes",
+   "context": "real time; gives reasons for preferring the tropical to the sidereal year; furnishes the solar theory on the principle of the sun’s orbit being "
+  }
+ ],
+ "p0230": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "impossible to speak",
+   "replace": "impossibe to speak",
+   "draft": "impossible to speak",
+   "verified": "impossibe to speak",
+   "context": "de: The trinity of Plotinus.]] first he declares that it is impossible to speak fully, and in what he says on this point there are many app"
+  }
+ ],
+ "p0334": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "On a future page",
+   "replace": "On a futnre page",
+   "draft": "On a future page",
+   "verified": "On a futnre page",
+   "context": "the imposition would be altogether unable to hold together. On a future page we shall see what were the circumstances under which it at "
+  }
+ ],
+ "p0347": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Prophet of God; even",
+   "replace": "Prophet of God: even",
+   "draft": "ophet of God; even",
+   "verified": "ophet of God: even",
+   "context": "ions.]] appearances, mysterious voices accosting him as the Prophet of God; even the stones and trees joined in the whispering. He himself s"
+  }
+ ],
+ "p0424": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[side: Transmutation and transubstantiation.]] leading, in the material direction, to alchemy, the art",
+   "replace": "leading, in the material direction, to alchemy, [[side: Transmutation and transubstantiation.]] the art",
+   "draft": "[[side: Transmutation and transubstantiation.]] leading, in the material direction, to alchemy, the art",
+   "verified": "leading, in the material direction, to alchemy, [[side: Transmutation and transubstantiation.]] the art",
+   "context": "ngs into forms essentially different steadily made its way, [[side: Transmutation and transubstantiation.]] leading, in the material direction, to alchemy, the art of making gold and silver out of baser metals, and in theol"
+  }
+ ],
+ "p0451": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "labour, it was greatly inferior to that of the West in [[side: Difference of the Eastern and Western monk.]] that particular.",
+   "replace": "labour, [[side: Difference of the Eastern and Western monk.]] it was greatly inferior to that of the West in that particular.",
+   "draft": "labour, it was greatly inferior to that of the West in [[side: Difference of the Eastern and Western monk.]] that particu",
+   "verified": "labour, [[side: Difference of the Eastern and Western monk.]] it was greatly inferior to that of the West in that particu",
+   "context": "the mitre. ⏎  ⏎ Though the monastic system of the East included labour, it was greatly inferior to that of the West in [[side: Difference of the Eastern and Western monk.]] that particular. The Oriental monk, at first making selfishness his rule of "
+  }
+ ]
+}
