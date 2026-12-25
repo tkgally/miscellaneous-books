@@ -1,0 +1,10 @@
+judge reader: 9 spots on 9 pages: {'draft': 5, 'verified': 4}; cost $0.36
+p0061 #1 [draft, sure: low] draft 'he chief editor is respon' | verified 'he chief edifor is respon' | judge reads 'he chief editor is respon'
+p0092 #1 [verified, sure: medium] draft 'this third to be' | verified 'this third tc be' | judge reads 'this third tc be'
+p0108 #1 [draft, sure: low] draft 'ration, even, endless' | verified 'ration, even. endless' | judge reads 'ration, even, endless'
+p0169 #1 [draft, sure: medium] draft 'y the Police' | verified 'y the Police.' | judge reads 'y the Police'
+p0280 #1 [draft, sure: medium] draft 'her Anarchist frie' | verified 'her Auarchist frie' | judge reads 'her Anarchist frie'
+p0392 #1 [verified, sure: medium] draft 'of Anarchistic doctrines' | verified 'of Anarchistlc doctrines' | judge reads 'of Anarchistlc doctrines'
+p0527 #1 [verified, sure: medium] draft 'In this regard' | verified 'Iu this regard' | judge reads 'Iu this regard'
+p0697 #1 [verified, sure: medium] draft 'Heinrich Block.' | verified 'Heirrich Block.' | judge reads 'Heirrich Block.'
+p0702 #1 [draft, sure: medium] draft 'ohn A. Roche. <pref>' | verified 'ohn A. Roche, <pref>' | judge reads 'ohn A. Roche. <pref>'
