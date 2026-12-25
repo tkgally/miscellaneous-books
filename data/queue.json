@@ -640,7 +640,8 @@
    "place": "New York and London",
    "publisher": "G. P. Putnam's Sons (Knickerbocker Press)",
    "images": 356,
-   "status": "queued",
+   "status": "in progress",
+   "started": "2026-12-26",
    "checked": "2026-12-18",
    "note": "Scan: University of California Libraries. Alternatives: anarchismcritici00zenkuoft (London 1898 Methuen issue, Toronto); anarchismacriti00zenkgoog, bub_gb_* (Google). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
