@@ -1,0 +1,1 @@
+{"n": 1, "is": "A", "print": "over-⏎activity (hyphen falls at the line end, so the scan cannot show whether the word itself is hyphenated)", "sure": "low"}

@@ -1,0 +1,407 @@
+{
+ "p0015": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "all those formalities, which,",
+   "replace": "all those formalities; which,",
+   "draft": " formalities, which,",
+   "verified": " formalities; which,",
+   "context": "ch home his mistress; that it would put an end presently to all those formalities, which, (though all substantial matters were agreed upon already,) "
+  }
+ ],
+ "p0040": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "overactivity",
+   "replace": "over-activity",
+   "draft": "overactivity",
+   "verified": "over-activity",
+   "context": ") are not to be imputed to the court, but to the spirit and overactivity of the lawyers themselves; who should more carefully have p"
+  }
+ ],
+ "p0143": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "vested in—&c.",
+   "replace": "vested in——&c.",
+   "draft": "vested in—&c.",
+   "verified": "vested in——&c.",
+   "context": "ceforward the militia, and all the power thereof, should be vested in—&c.” and then a large blank left for inserting names; and after"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "to execute—&c.",
+   "replace": "to execute——&c.",
+   "draft": "to execute—&c.",
+   "verified": "to execute——&c.",
+   "context": "or inserting names; and afterwards, the “absolute authority to execute—&c.” The ill meaning whereof was easily understood; and with so"
+  }
+ ],
+ "p0360": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "<i>Componit cum classe virum</i>—",
+   "replace": "<i>Componit cum classe virum</i>——",
+   "draft": "e virum</i>—",
+   "verified": "e virum</i>——",
+   "context": "s: ⏎  ⏎ <verse> ⏎ <i>Et, velut æquali bellatum sorte fuisset,</i> ⏎ <i>Componit cum classe virum</i>— ⏎ </verse> ⏎  ⏎ The truth is, a greater victory had been an unequ"
+  }
+ ],
+ "p0442": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "fœce",
+   "replace": "fæce",
+   "draft": "fœce",
+   "verified": "fæce",
+   "context": "lgent,) as if he had lived <i>in republica Platonis, non in fœce Romuli.</i> ⏎  ⏎ Two reasons prevailed with him to receive the "
+  }
+ ],
+ "p0575": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "For the better doing",
+   "replace": "For the beter doing",
+   "draft": "For the better doing",
+   "verified": "For the beter doing",
+   "context": "they would carry him into any part of the Christian world.” For the better doing whereof, from that minute, they took care that there was al"
+  }
+ ],
+ "p0590": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Withal, they said",
+   "replace": "Withal. they said",
+   "draft": "Withal, they said",
+   "verified": "Withal. they said",
+   "context": " themselves, and as many horse as desired to go with them.” Withal, they said, “they hoped, that his majesty would not look upon this act"
+  }
+ ],
+ "p0610": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“<i>De Montrevil",
+   "replace": "<i>De Montrevil",
+   "draft": "“<i>De Montre",
+   "verified": "<i>De Montre",
+   "context": "o put my hand and seal this first of April 1646. ⏎  ⏎ [[right]] “<i>De Montrevil, résident pour sa majestie très Chrétienne en Ecosse.</i>”]"
+  }
+ ],
+ "p0691": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "authority must be granted",
+   "replace": "authority “must be granted",
+   "draft": "authority must be gran",
+   "verified": "authority “must be gran",
+   "context": "ld think fit, and not otherwise.” All this modest power and authority must be granted to the lords and commons for twenty years.” And, as if this"
+  }
+ ],
+ "p0716": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "shortlived",
+   "replace": "short-lived",
+   "draft": "shortlived",
+   "verified": "short-lived",
+   "context": "nterprises in Scotland, which, he knew well, used not to be shortlived in that climate after once begun, but had always fresh sacr"
+  }
+ ],
+ "p0756": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "the king; but, with his",
+   "replace": "the king; but. with his",
+   "draft": "he king; but, with his",
+   "verified": "he king; but. with his",
+   "context": "t expose themselves to be imprisoned, or to be removed from the king; but, with his majesty’s leave, and having given him the best advice they "
+  }
+ ],
+ "p0846": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "the viceking of",
+   "replace": "the vice-king of",
+   "draft": "the viceking of",
+   "verified": "the vice-king of",
+   "context": "run on shore in the bay; and the vice-admiral, in which was the viceking of Mexico with his wife, and sons, and daughters, was fired by"
+  }
+ ],
+ "p0859": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "they would presently receive",
+   "replace": "they wonld presently receive",
+   "draft": "they would presently",
+   "verified": "they wonld presently",
+   "context": "r men, that the time was ripe for their appearance in arms, they would presently receive his orders; and do what he should require, how unsuccessful"
+  }
+ ],
+ "p0872": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "could not condemn without",
+   "replace": "could not condem without",
+   "draft": "d not condemn without",
+   "verified": "d not condem without",
+   "context": " possunt, nisi ut simul laudent;</i> [whom his very enemies could not condemn without commending him at the same time:] for he could never have d"
+  }
+ ],
+ "p1102": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "the king that he had upon",
+   "replace": "the king that be had upon",
+   "draft": "e king that he had upon",
+   "verified": "e king that be had upon",
+   "context": "ssador, who was a very honest man, and so desirous to serve the king that he had upon the matter lost the queen, was heartbroken; and after a lon"
+  }
+ ],
+ "p1134": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "demanded how his master",
+   "replace": "demanded “how his master",
+   "draft": "demanded how his mast",
+   "verified": "demanded “how his mast",
+   "context": "f Mentz had undertaken to procure him a commission.” He was demanded how his master stood with France, and whether he did not fear that it woul"
+  }
+ ],
+ "p1178": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "at the passing that act",
+   "replace": "at the passiug that act",
+   "draft": "at the passing that act",
+   "verified": "at the passiug that act",
+   "context": "e left for them to do; for it was generally [thought], that at the passing that act, with the rest which were ready, the king would prorogue th"
+  }
+ ],
+ "p1311": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Crane, sir—302.",
+   "replace": "Crane, sir——302.",
+   "draft": "Crane, sir—302.",
+   "verified": "Crane, sir——302.",
+   "context": "ity and poverty in 1645, 660. ⏎  ⏎ Courtney, sir WIlliam, 555. ⏎  ⏎ Crane, sir—302. ⏎  ⏎ Cranfeild, Lionel, (see earl of Middlesex.) ⏎  ⏎ Craven, Willi"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "Crew, — 110",
+   "replace": "Crew,——110",
+   "draft": "Crew, — 110",
+   "verified": "Crew,——110",
+   "context": "880, 892. ⏎  ⏎ Crequy, duke of, 860. ⏎  ⏎ Creswell, sergeant, 838. ⏎  ⏎ Crew, — 110, 219. one of the parliament commissioners to treat at Uxbri"
+  }
+ ],
+ "p1315": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Edgecomb, — <pref>584</pref>",
+   "replace": "Edgecomb, —— <pref>584</pref>",
+   "draft": "Edgecomb, — <pref>584<",
+   "verified": "Edgecomb, —— <pref>584<",
+   "context": "the town was betrayed to the parliament, <pref>527</pref>. ⏎  ⏎ Edgecomb, — <pref>584</pref>. ⏎  ⏎ Edge-hill, or Keinton, particulars of the battle of, <pre"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "Ellison, — aids",
+   "replace": "Ellison, —— aids",
+   "draft": "Ellison, — aids",
+   "verified": "Ellison, —— aids",
+   "context": "him against the earl of Bristol and lord Digby, <i>ib.</i> ⏎  ⏎ Ellison, — aids in the escape of Charles II. after the battle of Worcester,"
+  }
+ ],
+ "p1317": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "courts the parliament",
+   "replace": "eourts the parliament",
+   "draft": "courts the pa",
+   "verified": "eourts the pa",
+   "context": "23</pref>. ⏎  ⏎ Ferté, M. la Senneterre, the French ambassador, courts the parliament, <pref>327</pref>, <pref>450</pref>. recalled, <pref>450</p"
+  }
+ ],
+ "p1318": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "George,—<pref>340</pref>",
+   "replace": "George,——<pref>340</pref>",
+   "draft": "George,—<pref>340</",
+   "verified": "George,——<pref>340</",
+   "context": "s body, <pref>350</pref>. ⏎  ⏎ Generals, (see Major-generals.) ⏎  ⏎ George,—<pref>340</pref>. ⏎  ⏎ Gerard,—tried for holding correspondence with Charles II,"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "Gerard,—tried",
+   "replace": "Gerard,——tried",
+   "draft": "Gerard,—tried",
+   "verified": "Gerard,——tried",
+   "context": "enerals, (see Major-generals.) ⏎  ⏎ George,——<pref>340</pref>. ⏎  ⏎ Gerard,—tried for holding correspondence with Charles II, <pref>798</pref"
+  },
+  {
+   "n": 3,
+   "kind": "punctuation",
+   "find": "Gilvy,—<pref>826</pref>",
+   "replace": "Gilvy,——<pref>826</pref>",
+   "draft": "Gilvy,—<pref>826</",
+   "verified": "Gilvy,——<pref>826</",
+   "context": "se of commons who sat during the recess, <pref>117</pref>. ⏎  ⏎ Gilvy,—<pref>826</pref>. ⏎  ⏎ Glamorgan, earl of, (see lord Herbert.) ⏎  ⏎ Glanvile, John, "
+  }
+ ],
+ "p1341": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "in obedience to",
+   "replace": "in obediente to",
+   "draft": "in obedience to",
+   "verified": "in obediente to",
+   "context": "owed, <i>ib.</i> they forbid Skippon from repairing to York in obedience to the king’s warrant, <pref>218</pref>. and counter-order the"
+  }
+ ],
+ "p1346": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Ramsey, — commanded",
+   "replace": "Ramsey, —— commanded",
+   "draft": "Ramsey, — commanded",
+   "verified": "Ramsey, —— commanded",
+   "context": "arrison to carry him off, <i>ib.</i> is killed, <i>ib.</i> ⏎  ⏎ Ramsey, — commanded a troop of the parliament horse at the battle of Edge-hill,"
+  }
+ ],
+ "p1351": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Smith,—<pref>554</pref>",
+   "replace": "Smith,——<pref>554</pref>",
+   "draft": "Smith,—<pref>554</",
+   "verified": "Smith,——<pref>554</",
+   "context": " executed, <pref>852</pref>. an account of him, <i>ib.</i> ⏎  ⏎ Smith,—<pref>554</pref>. ⏎  ⏎ Smith, Dudley, slain in the battle of Roundway-down, <pre"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "Spurstow,—a presbyterian",
+   "replace": "Spurstow,——a presbyterian",
+   "draft": "Spurstow,—a presbyter",
+   "verified": "Spurstow,——a presbyter",
+   "context": ", <pref>35</pref>. made chancellor of Scotland, <i>ib.</i> ⏎  ⏎ Spurstow,—a presbyterian minister, his rude behaviour to Charles I, <pref>680</pref>"
+  }
+ ],
+ "p1353": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Strickland,—the",
+   "replace": "Strickland,——the",
+   "draft": "Strickland,—the",
+   "verified": "Strickland,——the",
+   "context": "ef>. (see Straghan.) ⏎  ⏎ Streater, colonel, <pref>892</pref>. ⏎  ⏎ Strickland,—the parliament’s agent in Holland, <pref>326</pref>, <pref>705<"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "Syms,—<pref>",
+   "replace": "Syms,——<pref>",
+   "draft": "Syms,—<pref>",
+   "verified": "Syms,——<pref>",
+   "context": "all the world, <pref>834</pref>. ⏎  ⏎ Sweden, <pref>51</pref>. ⏎  ⏎ Syms,—<pref>549</pref>. ⏎  ⏎ Syndercome,—<pref>858</pref>. his design agains"
+  },
+  {
+   "n": 3,
+   "kind": "punctuation",
+   "find": "Syndercome,—<pref>",
+   "replace": "Syndercome,——<pref>",
+   "draft": "Syndercome,—<pref>",
+   "verified": "Syndercome,——<pref>",
+   "context": "pref>. ⏎  ⏎ Sweden, <pref>51</pref>. ⏎  ⏎ Syms,——<pref>549</pref>. ⏎  ⏎ Syndercome,—<pref>858</pref>. his design against Cromwell, <pref>861</pref>. h"
+  },
+  {
+   "n": 4,
+   "kind": "punctuation",
+   "find": "Thomas,—signed",
+   "replace": "Thomas,——signed",
+   "draft": "Thomas,—signed",
+   "verified": "Thomas,——signed",
+   "context": ", <pref>509</pref>. ⏎  ⏎ Theodosius, (see prince of Portugal.) ⏎  ⏎ Thomas,—signed the anabaptists’ address to Charles II, <pref>855</pref>. ⏎  ⏎ "
+  },
+  {
+   "n": 5,
+   "kind": "punctuation",
+   "find": "Tichburn,—<pref>",
+   "replace": "Tichburn,——<pref>",
+   "draft": "Tichburn,—<pref>",
+   "verified": "Tichburn,——<pref>",
+   "context": "de a lord justice in Ireland, <i>ib.</i> <pref>465</pref>. ⏎  ⏎ Tichburn,—<pref>880</pref>. ⏎  ⏎ Tildesley, sir Thomas, goes to Monroe, <pref>66"
+  },
+  {
+   "n": 6,
+   "kind": "punctuation",
+   "find": "Tomkins,—a design",
+   "replace": "Tomkins,——a design",
+   "draft": "Tomkins,—a design",
+   "verified": "Tomkins,——a design",
+   "context": "on’s, <pref>624</pref>. ⏎  ⏎ Titus, captain, <pref>759</pref>. ⏎  ⏎ Tomkins,—a design discovered in London, by which he, Mr. Waller, and others, "
+  },
+  {
+   "n": 7,
+   "kind": "punctuation",
+   "find": "Trelawney,—why",
+   "replace": "Trelawney,——why",
+   "draft": "Trelawney,—why",
+   "verified": "Trelawney,——why",
+   "context": "torm by Cromwell, after a brave defence, <pref>736</pref>. ⏎  ⏎ Trelawney,—why unjustly expelled the house of commons and imprisoned, <pre"
+  }
+ ],
+ "p1357": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Wise,—mayor",
+   "replace": "Wise,——mayor",
+   "draft": "Wise,—mayor",
+   "verified": "Wise,——mayor",
+   "context": "incoln, <pref>121</pref>. ⏎  ⏎ Winter, John, <pref>157</pref>. ⏎  ⏎ Wise,—mayor of Gloucester, <pref>416</pref>. ⏎  ⏎ Wishart, Dr., <pref>709</"
+  }
+ ],
+ "p1372": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "heartbroken",
+   "replace": "heart-broken",
+   "draft": "heartbroken",
+   "verified": "heart-broken",
+   "context": "665, to command the fleet then sent out, <pref>1144</pref>. heartbroken at being refused, <i>ib.</i> commands the fleet jointly wit"
+  }
+ ]
+}

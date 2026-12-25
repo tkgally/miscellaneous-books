@@ -1,0 +1,651 @@
+{
+ "id": "history-of-the-rebellion-clarendon",
+ "version": 1,
+ "date": "2026-12-25",
+ "title": "The History of the Rebellion and Civil Wars in England",
+ "subtitle": "Also His Life Written by Himself, in Which Is Included a Continuation of His History of the Grand Rebellion",
+ "short_title": "History of the Rebellion",
+ "authors": [
+  {
+   "name": "Edward Hyde, Earl of Clarendon",
+   "sort": "Clarendon, Edward Hyde, Earl of",
+   "born": 1609,
+   "died": 1674
+  }
+ ],
+ "place": "Oxford",
+ "publisher": "At the University Press",
+ "year": 1843,
+ "edition_statement": "A new edition, from the original manuscript, with copious indexes",
+ "source": {
+  "ia_identifier": "10225089bsb",
+  "contributor": "Bavarian State Library",
+  "extra_leaves": {
+   "p0655a": {
+    "ia_identifier": "in.ernet.dli.2015.72239",
+    "n": 606,
+    "what": "printed p. 646, missing from the Munich scan (its leaf p0656 is a second photograph of p. 648)"
+   }
+  }
+ },
+ "subjects": [
+  "History",
+  "England",
+  "Biography"
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface"
+  },
+  {
+   "at": "p0011",
+   "kind": "part",
+   "toc_title": "The History of the Rebellion"
+  },
+  {
+   "at": "p0011",
+   "n": 2,
+   "kind": "chapter"
+  },
+  {
+   "at": "p0921",
+   "kind": "part",
+   "title": "The Life of Edward Earl of Clarendon"
+  },
+  {
+   "at": "p0923",
+   "kind": "preface"
+  },
+  {
+   "at": "p1293",
+   "kind": "index"
+  }
+ ],
+ "summary": [
+  "Edward Hyde, Earl of Clarendon (1609–1674), was an adviser to Charles I and Lord Chancellor to Charles II until his fall and exile in 1667.",
+  "This one-volume Oxford edition holds his History of the Rebellion, in sixteen books, from the reign of Charles I through the civil wars and the Commonwealth to the return of Charles II in 1660. It then holds his Life, written by himself, in six parts up to the Restoration, and its Continuation, which covers his years as chancellor. The text follows the author’s manuscript. Two indexes printed at the end are included in the JSON."
+ ],
+ "toc_entries": [
+  {
+   "at": "p0011",
+   "starts": "THAT posterity may not be deceived, by the pr",
+   "title": "The Duke of Buckingham’s rise; the journey into Spain; Charles’s accession"
+  },
+  {
+   "at": "p0021",
+   "starts": "This indignation, I say, so transported the d",
+   "title": "1628: The Duke of Buckingham’s assassination and character; the Court after"
+  },
+  {
+   "at": "p0031",
+   "starts": "No man had greater ambition to make his famil",
+   "title": "Characters of the Court; Sir Dudley Carleton and the rise of Laud"
+  },
+  {
+   "at": "p0042",
+   "starts": "When the king found himself possessed of all ",
+   "title": "1633–1635: The King in Scotland; the Liturgy; Archbishop Laud"
+  },
+  {
+   "at": "p0052",
+   "starts": "IT was towards the end of the year 1633, when",
+   "title": "1637–1640: The Scottish Liturgy rejected; the Covenant; a Parliament"
+  },
+  {
+   "at": "p0065",
+   "starts": "Though exceptions might have been taken again",
+   "title": "1640: Parliament dissolved; the Scots at Newcastle; the treaty at Rippon"
+  },
+  {
+   "at": "p0078",
+   "starts": "THE parliament met upon the third of November",
+   "title": "1640: A new Parliament; proceedings against the Earl of Strafford"
+  },
+  {
+   "at": "p0090",
+   "starts": "That it might appear that what was done withi",
+   "title": "1640–1641: The triennial bill; the Earl of Strafford’s trial"
+  },
+  {
+   "at": "p0102",
+   "starts": "When he had read this paper, he added; “That ",
+   "title": "1641: The bill of attainder; the army petition and plot"
+  },
+  {
+   "at": "p0113",
+   "starts": "His majesty told them, “that what was propose",
+   "title": "1641: The Earl of Strafford beheaded; Acts passed; the King’s journey"
+  },
+  {
+   "at": "p0125",
+   "starts": "WHEN the king came to York, which was about t",
+   "title": "1641: Disarming the papists; rebellion in Ireland; the remonstrance"
+  },
+  {
+   "at": "p0137",
+   "starts": "They remembered “the breach of the parliament",
+   "title": "1641: The remonstrance; the militia; Mr. Hyde refuses office"
+  },
+  {
+   "at": "p0148",
+   "starts": "He had been instrumental in promoting the thr",
+   "title": "1641–1642: The bishops sent to the Tower; the accused members"
+  },
+  {
+   "at": "p0159",
+   "starts": "It was no wonder that they, who at such a tim",
+   "title": "1642: The five members; the King leaves London; the forts and militia"
+  },
+  {
+   "at": "p0171",
+   "starts": "This answer being not only a denial, but such",
+   "title": "1642: The militia petitions; the bill against the bishops’ votes"
+  },
+  {
+   "at": "p0183",
+   "starts": "A second act of the same day, and the only wa",
+   "title": "1642: The militia ordinance; the Queen sails; the King goes to York"
+  },
+  {
+   "at": "p0194",
+   "starts": "AS soon as the king came to York, which was a",
+   "title": "1642: The King at York; declarations and petitions"
+  },
+  {
+   "at": "p0204",
+   "starts": "Though this testimony of his majesty’s clearl",
+   "title": "1642: The magazine at Hull; Ireland; Hotham’s treason"
+  },
+  {
+   "at": "p0216",
+   "starts": "Besides their declaration, votes, and orders ",
+   "title": "1642: Declarations on the militia; the King’s guard"
+  },
+  {
+   "at": "p0226",
+   "starts": "It will be wondered at hereafter, that in a j",
+   "title": "1642: The King at York; the declaration of May 19"
+  },
+  {
+   "at": "p0237",
+   "starts": "With this declaration they published the exam",
+   "title": "1642: The Lord Keeper goes to York; the remonstrance of May 26"
+  },
+  {
+   "at": "p0246",
+   "starts": "1. “That his majesty’s going to Hull was only",
+   "title": "1642: The remonstrance of May 26 and the King’s answers"
+  },
+  {
+   "at": "p0260",
+   "starts": "\nThe sermon being done, the archbishop goeth ",
+   "title": "1642: The King’s answer of May 26; the nineteen propositions"
+  },
+  {
+   "at": "p0269",
+   "starts": "And so after a sharp discourse, and explanati",
+   "title": "1642: Answer to the propositions; commissions of array"
+  },
+  {
+   "at": "p0278",
+   "starts": "To this the king replied, “That he wondered, ",
+   "title": "1642: Arms from the Queen; loss of the fleet; the King’s forces"
+  },
+  {
+   "at": "p0288",
+   "starts": "The whole court, upon the hearing that petiti",
+   "title": "1642: At Leicester; Hull; Colonel Goring and Portsmouth"
+  },
+  {
+   "at": "p0299",
+   "starts": "WHEN the king set up his standard at Nottingh",
+   "title": "1642: The standard at Nottingham; messages of peace; Worcester"
+  },
+  {
+   "at": "p0310",
+   "starts": "It will be here necessary to insert the petit",
+   "title": "1642: Money for the King; the battle of Edge-hill"
+  },
+  {
+   "at": "p0321",
+   "starts": "The lord Aubigney was a gentleman of great ho",
+   "title": "1642: After Edge-hill; Oxford, Brentford and Reading"
+  },
+  {
+   "at": "p0332",
+   "starts": "This answer being delivered, without any fart",
+   "title": "1642: Marlborough; foreign states; raising money"
+  },
+  {
+   "at": "p0343",
+   "starts": "At the same time the inhabitants of Westminst",
+   "title": "1643: London’s petition; propositions to the King; the war in the west"
+  },
+  {
+   "at": "p0353",
+   "starts": "In this battle, without the loss of any offic",
+   "title": "1643: Cornwall and the north; the Queen lands; Ireland"
+  },
+  {
+   "at": "p0364",
+   "starts": "In these jealousies and contests, the king be",
+   "title": "1643: Ireland; terms of cessation; the Scottish petition"
+  },
+  {
+   "at": "p0375",
+   "starts": "The lord Lowden and the other lay-commissione",
+   "title": "1643: The Scottish commissioners; characters of the King’s council"
+  },
+  {
+   "at": "p0386",
+   "starts": "WHEN the treaty was first consented to by the",
+   "title": "1643: The treaty; Prince Rupert’s marches; Reading surrenders"
+  },
+  {
+   "at": "p0397",
+   "starts": "The inconveniences and mischiefs, that result",
+   "title": "1643: Waller’s design; Hambden mortally wounded"
+  },
+  {
+   "at": "p0408",
+   "starts": "In this manner the fight began; the king’s fo",
+   "title": "1643: The western army; Lansdown, Roundway-down and Bristol"
+  },
+  {
+   "at": "p0419",
+   "starts": "8. “That, for avoiding inconveniences and dis",
+   "title": "1643: After Bristol; the march to Gloucester; petitions on peace"
+  },
+  {
+   "at": "p0430",
+   "starts": "The fame of all these distractions and disord",
+   "title": "1643: The siege of Gloucester; the battle of Newbury; Lord Falkland"
+  },
+  {
+   "at": "p0442",
+   "starts": "For this reason, when he heard it first whisp",
+   "title": "1643: Lord Falkland; the court at Oxford; the solemn league and covenant"
+  },
+  {
+   "at": "p0453",
+   "starts": "The parliament met at the day; and duke Hamil",
+   "title": "1643: The Scottish treaty; divisions at Oxford; the French ambassador"
+  },
+  {
+   "at": "p0464",
+   "starts": "As this made them exceeding terrible to those",
+   "title": "1643: The Scots enter England; the cessation of arms in Ireland"
+  },
+  {
+   "at": "p0475",
+   "starts": "| Jo. Borlase. | Hen. Tichborne. | Rich. Bolt",
+   "title": "1643–1644: The Oxford parliament; Scotland; the death of Mr. Pym"
+  },
+  {
+   "at": "p0486",
+   "starts": "AS the winter had been very unprosperous and ",
+   "title": "1644: Newark and Arundel Castle; the King’s affairs at Oxford"
+  },
+  {
+   "at": "p0497",
+   "starts": "Now the king sent colonel Fielding, and, lest",
+   "title": "1644: Cropredy-bridge; Marston-moor; the Queen retires to France"
+  },
+  {
+   "at": "p0507",
+   "starts": "The earl received his nephew very kindly; who",
+   "title": "1644: The Earl of Essex in the west; Basing-house"
+  },
+  {
+   "at": "p0518",
+   "starts": "Though the relief of Banbury succeeded to wis",
+   "title": "1644: Second battle of Newbury; the self-denying ordinance"
+  },
+  {
+   "at": "p0529",
+   "starts": "He defended himself with great and undaunted ",
+   "title": "1644: Archbishop of Canterbury beheaded; the treaty at Uxbridge"
+  },
+  {
+   "at": "p0539",
+   "starts": "Of the commissioners of the house of commons,",
+   "title": "1644–1645: End of the Uxbridge treaty; Montrose in Scotland"
+  },
+  {
+   "at": "p0550",
+   "starts": "WE are now entering upon a time, the represen",
+   "title": "1645: The self-denying ordinance; the Prince in the west"
+  },
+  {
+   "at": "p0561",
+   "starts": "Whereas the truth of the design upon Taunton ",
+   "title": "1645: Leicester and Naseby; Goring and Greenvil in the west"
+  },
+  {
+   "at": "p0571",
+   "starts": "Now when sir Richard Greenvil desired at Barn",
+   "title": "1645: Goring and Greenvil; the King in Wales and after"
+  },
+  {
+   "at": "p0582",
+   "starts": "Upon the whole matter, comparing his words an",
+   "title": "1645–1646: The King’s marches; Lord Digby; the western forces"
+  },
+  {
+   "at": "p0592",
+   "starts": "The lord Hopton very generously told the prin",
+   "title": "1646: Hopton’s army dissolved; treating with the Scots"
+  },
+  {
+   "at": "p0603",
+   "starts": "THE actions of the last year were attended wi",
+   "title": "1646: The Prince and the Queen; the King goes to the Scottish army"
+  },
+  {
+   "at": "p0615",
+   "starts": "Whilst these things were thus transacted in o",
+   "title": "1646–1647: The King given up by the Scots; the army seizes him"
+  },
+  {
+   "at": "p0627",
+   "starts": "The militia of the city had been in the begin",
+   "title": "1647: The army and London; Hampton Court; the Isle of Wight"
+  },
+  {
+   "at": "p0639",
+   "starts": "His majesty conceived that their return witho",
+   "title": "1647–1648: No more addresses; the Scottish treaty; independents"
+  },
+  {
+   "at": "p0651",
+   "starts": "Deut. xxix. 24. Even all nations shall say, W",
+   "title": "1648: Scotland; the duke of York’s escape; risings in Kent"
+  },
+  {
+   "at": "p0661",
+   "starts": "The lord Byron had been sent from Paris, upon",
+   "title": "1648: Hamilton enters England and is routed; the Prince’s fleet"
+  },
+  {
+   "at": "p0672",
+   "starts": "The English marched into the bishopric of Dur",
+   "title": "1648: Colchester; Pontefract castle; the fleet"
+  },
+  {
+   "at": "p0683",
+   "starts": "After which summons, though received by the l",
+   "title": "1648: Irish affairs; the treaty in the Isle of Wight"
+  },
+  {
+   "at": "p0693",
+   "starts": "All this being past, and the king believing a",
+   "title": "1648: The treaty; the King at Hurst castle; the court of justice"
+  },
+  {
+   "at": "p0703",
+   "starts": "The king was now sent for from Hurst castle, ",
+   "title": "1648–1649: The King’s trial and death; Lords executed"
+  },
+  {
+   "at": "p0714",
+   "starts": "\n2 Chron. xxviii. 10. And now ye purpose to k",
+   "title": "1649: The young King at the Hague; Scottish commissioners; Montrose"
+  },
+  {
+   "at": "p0724",
+   "starts": "The king satisfied himself with having all th",
+   "title": "1649: The King’s plans for Ireland; embassy to Spain"
+  },
+  {
+   "at": "p0735",
+   "starts": "France had too good an excuse at this time fo",
+   "title": "1649: The ambassadors in Spain; Prince Rupert at Lisbon"
+  },
+  {
+   "at": "p0746",
+   "starts": "This imperious style made such an impression ",
+   "title": "1650: The invitation to Scotland; Montrose executed; Ireland"
+  },
+  {
+   "at": "p0756",
+   "starts": "THE marquis of Argyle, who did not believe th",
+   "title": "1650: The King in Scotland; Dunbar; the ambassadors leave Spain"
+  },
+  {
+   "at": "p0767",
+   "starts": "When the duke of Lorrain saw how the affairs ",
+   "title": "1650–1651: The King’s coronation; Worcester and the King’s escape"
+  },
+  {
+   "at": "p0778",
+   "starts": "The king inquired of the monk of the reputati",
+   "title": "1651: The King’s escape; Paris; a new council"
+  },
+  {
+   "at": "p0790",
+   "starts": "There was another accident, which fell out at",
+   "title": "1652–1653: The court in France; the Dutch war; Ireland"
+  },
+  {
+   "at": "p0801",
+   "starts": "IF God had not reserved the deliverance and r",
+   "title": "1653–1654: Cromwell made protector; the Dutch war"
+  },
+  {
+   "at": "p0811",
+   "starts": "This engagement the major part of the members",
+   "title": "1655: Cromwell and Parliament; plots at the exiled court"
+  },
+  {
+   "at": "p0821",
+   "starts": "But in this he received some ease quickly; fo",
+   "title": "1655: The King leaves Paris; Spa, Aken and Cologne"
+  },
+  {
+   "at": "p0831",
+   "starts": "The marquis behaved himself with so much wisd",
+   "title": "1655: The rising at Salisbury; Manning’s treachery"
+  },
+  {
+   "at": "p0841",
+   "starts": "THE king remained at Cologne above two years,",
+   "title": "1655–1657: Cromwell’s government; the King in Flanders; the title of king"
+  },
+  {
+   "at": "p0852",
+   "starts": "These domestic triumphs were confirmed and im",
+   "title": "1658: Blake’s death; plots; trials of royalists"
+  },
+  {
+   "at": "p0865",
+   "starts": "| W. Howard. | John Wildman. |\n| Ralph Jennin",
+   "title": "1658: The Anabaptists’ address; Dunkirk; Cromwell’s death"
+  },
+  {
+   "at": "p0874",
+   "starts": "CONTRARY to all expectation both at home and ",
+   "title": "1659: Richard Cromwell; the long parliament; Sir G. Booth"
+  },
+  {
+   "at": "p0886",
+   "starts": "For Portugal, it was agreed that there should",
+   "title": "1659–1660: Lambert and Monk; Monk marches into London"
+  },
+  {
+   "at": "p0898",
+   "starts": "This petition was received with great approba",
+   "title": "1660: A new parliament; Sir J. Greenvil; the King goes to Breda"
+  },
+  {
+   "at": "p0910",
+   "starts": "Given at our court at Breda, this 4/14th day ",
+   "title": "1660: The Declaration from Breda; the King proclaimed and returns"
+  },
+  {
+   "at": "p0925",
+   "starts": "HE was born in Dinton in the county of Wilts,",
+   "title": "Family and education; the study of the law; first notice from Laud"
+  },
+  {
+   "at": "p0937",
+   "starts": "But all his parts, abilities, and faculties, ",
+   "title": "His friends and character; Laud; the parliaments of 1640 and 1641"
+  },
+  {
+   "at": "p1002",
+   "starts": "Reflections upon the most material passages w",
+   "title": "1660: The king’s council; the return to England; divided royalists"
+  },
+  {
+   "at": "p1013",
+   "starts": "This unhappy temper and constitution of the r",
+   "title": "1660: Places at court; the duke of York and the chancellor’s daughter"
+  },
+  {
+   "at": "p1024",
+   "starts": "The satisfaction the king and the duke had in",
+   "title": "1660: The duchess acknowledged; grants declined; Scotland"
+  },
+  {
+   "at": "p1036",
+   "starts": "2. There were many other deputies of several ",
+   "title": "1660: Claims in Ireland; the act of indemnity; the presbyterians"
+  },
+  {
+   "at": "p1047",
+   "starts": "His majesty said, “that he had only answered ",
+   "title": "1661: The Portuguese marriage treaty; the earl of Bristol and Spain"
+  },
+  {
+   "at": "p1058",
+   "starts": "Another great work was performed, between the",
+   "title": "1661: The coronation; the settlement of Ireland"
+  },
+  {
+   "at": "p1069",
+   "starts": "And the king and the duke of Ormond came one ",
+   "title": "Ireland under Ormond: the claims commission; the marquis of Antrim"
+  },
+  {
+   "at": "p1080",
+   "starts": "And there cannot be a greater instance of the",
+   "title": "1661–62: The bishops restored; the Catholics; the Act of Uniformity"
+  },
+  {
+   "at": "p1092",
+   "starts": "The chancellor, who did really believe that t",
+   "title": "1662: Uniformity enforced; the queen and the lady of the bedchamber"
+  },
+  {
+   "at": "p1103",
+   "starts": "All these mortifications were too heavy to be",
+   "title": "1663: Bennet and Coventry rise; Nicholas retires; the Guinea trade"
+  },
+  {
+   "at": "p1114",
+   "starts": "These, and better arguments which the king’s ",
+   "title": "The sale of Dunkirk; Bristol accuses the chancellor; Scotland"
+  },
+  {
+   "at": "p1125",
+   "starts": "He renewed his thanks to them “for the free s",
+   "title": "1664: Nearing war with the Dutch; a large supply; the bishop of Munster"
+  },
+  {
+   "at": "p1136",
+   "starts": "All the offices which belonged to the ships, ",
+   "title": "1665: Prize money; the bill for indulgence; the Canary company"
+  },
+  {
+   "at": "p1148",
+   "starts": "I am not willing to resume this discourse in ",
+   "title": "1665: Victory over the Dutch; the plague; the attempt at Bergen"
+  },
+  {
+   "at": "p1159",
+   "starts": "The earl of Sandwich thought not fit to run a",
+   "title": "1665: The French mediation; the parliament at Oxford; court quarrels"
+  },
+  {
+   "at": "p1170",
+   "starts": "He was a gentleman of so excellent a temper a",
+   "title": "1665: The earl of Sandwich and the prize goods; the treasury proviso"
+  },
+  {
+   "at": "p1181",
+   "starts": "But his majesty was not willing to enter agai",
+   "title": "1666: The treasury; war with France; monsieur Bewett’s design in Holland"
+  },
+  {
+   "at": "p1192",
+   "starts": "It appeared very soon after, which secretary ",
+   "title": "1666: Battles at sea; the Fire of London; talk against the court"
+  },
+  {
+   "at": "p1203",
+   "starts": "One day the king and the duke came to the cha",
+   "title": "1666: Colonel Talbot; the public accounts; the Irish cattle bill"
+  },
+  {
+   "at": "p1215",
+   "starts": "And this parliament, that was upon the dissol",
+   "title": "1667: Parliament and privilege; the fleet laid up; peace overtures"
+  },
+  {
+   "at": "p1226",
+   "starts": "But then the place for the treaty was not so ",
+   "title": "1667: The death of Southampton; the Dutch in the river; Breda"
+  },
+  {
+   "at": "p1237",
+   "starts": "He said, “he knew well upon what disadvantage",
+   "title": "1667: The duke of Buckingham’s arrest; the chancellor loses the seal"
+  },
+  {
+   "at": "p1248",
+   "starts": "The parliament met upon the 10th of October, ",
+   "title": "1667: The impeachment; the withdrawal to France; the address to the lords"
+  },
+  {
+   "at": "p1259",
+   "starts": "\nand many whereof, upon my representation to ",
+   "title": "1667–68: Banishment; the assault by English seamen; the first charges"
+  },
+  {
+   "at": "p1271",
+   "starts": "What was meant “by his having procured his ma",
+   "title": "The answer to the charges: the customs, his estate and Barbados"
+  },
+  {
+   "at": "p1282",
+   "starts": "There remains only one other treaty to be men",
+   "title": "The answer on treaties and war; reflections on his three retirements"
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-25",
+   "note": "First publication."
+  }
+ ],
+ "omitted_from_reading": "The two indexes are in the JSON only.",
+ "notes_on_text": [
+  "The entries in the contents under each book of the History, under parts of the Life, and under the Continuation are the editor’s, made from the running heads and the text; the book has no table of contents.",
+  "Printed page 646 is missing from the copy scanned (Bavarian State Library) and was taken from another copy of the same edition (Digital Library of India).",
+  "The running titles repeated above the opening of Books II to XVI are left out."
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0656",
+   "why": "a second photograph of printed p. 648 in the scan, left out; printed p. 646 is in p0655a"
+  }
+ ]
+}
