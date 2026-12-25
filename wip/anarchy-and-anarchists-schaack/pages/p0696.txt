@@ -1,307 +1,53 @@
 [[page 692]]
 
-George Rosenzweig.
-
-Robert W. Ebill.
-
-S. Heidenbluth.
-
-William Luetzgerath.
-
-R. Lauterbach.
-
-Ernst Fischer.
-
-Carl Schroeder.
-
-Otto Voigt.
-
-Heinrich Menge.
-
-John Neunkirchen.
-
-William Kaune.
-
-Chris Ammer.
-
-Carl Leukert.
-
-H. Boeltscher.
-
-H. Vogelsaenger.
-
-B. Leber.
-
-Joseph Mattius.
-
-John Holm.
-
-William Walteck.
-
-Carl Puder.
-
-N. Willes.
-
-William Linden.
-
-George Menge.
-
-Louis Krauthahn.
-
-Wilhelm Schleuter.
-
-Paul Riedel.
-
-Fritz Huebner.
-
-Louis Liebl.
-
-Rudolph Effinger.
-
-Wilhelm Lindner.
-
-Conrad Meier.
-
-August Baer.
-
-Wilhelm Rieger.
-
-Hans Reindel.
-
-Rudolph Schnaubelt.
-
-William Heinze.
-
-Anton Schmidt.
-
-Fritz Schmidt.
-
-Albert Wilke.
-
-Gustav Schroth.
-
-Carl Meier.
-
-George Engelett.
-
-H. Marcmann.
-
-H. Albert.
-
-Ch. Blendow.
-
-August Neuhaus.
-
-Chr. Hase.
-
-H. C. Eden.
-
-H. Thomser.
-
-Claus Boege.
-
-Frederick Boecer.
-
-H. Kirvitt.
-
-H. Lehman.
-
-Nic Schroegel.
-
-Max Biehle,
-
-Andrew Decker.
-
-Johann Mass.
-
-Hermann Klug.
-
-H. Honsel.
-
-Edward Koelble.
-
-Adolph Greschner.
-
-Guenther Bock.
-
-Fritz Bock.
-
-C. Bock.
-
-Fritz Linden.
-
-Leo Wierig.
-
-Nic Keller.
-
-Aug. Wassilof.
-
-Linarz.
-
-Fr. Rathke.
-
-Baehrendt.
-
-Henry Schmidt.
-
-Franz Hein.
-
-Chas. Meyer.
-
-Otto Bathke.
-
-Louis Peters.
-
-Wm. Seliger.
-
-Christ Jansen.
-
-Chas. Scholl.
-
-B. Horschke.
-
-Kinder.
-
-Robert Moench.
-
-Latinker.
-
-Leopold Miller.
-
-E. Trolson.
-
-Otto Blonk.
-
-Ludwig Sitzberger.
-
-Albert Sommer.
-
-Albert Dilke.
-
-Alfred Bartels.
-
-August Asher.
-
-Henry Slvetera.
-
-Hermann Pabst.
-
-John Richlich.
-
-Ernst J. Nitschke.
-
-Fritz Roeber.
-
-W. Callinius.
-
-E. Hoffmann.
-
-W. Matuspkirvitz.
-
-Carl Pundt.
-
-E. Rudolph.
-
-Franz Stahr.
-
-Hermann Weg.
-
-H. Judknecht.
-
-Christ. Drawert.
-
-Julius Blecksmith.
-
-Carl Rick.
-
-Carl Leukert.
-
-Gustav Stolze.
-
-Edward Heis.
-
-Wilhelm Waldeck.
-
-Ludwig Lintz
-
-August Pavel.
-
-H. Hildemann.
-
-Ernst Altenhofer.
-
-John Kleinsten.
-
-Hermann Hoges.
-
-Wilhelm Alb.
-
-H. Markmann.
-
-H. Albert.
-
-Blendow.
-
-H. C. Eden.
-
-John Maas.
-
-Hermann Klug.
-
-H. Hansel.
-
-F. Thiesen.
-
-Henry Abelman.
-
-Joseph Neder.
-
-Leo Wierig.
-
-Nic Keller.
-
-Max Hollock.
-
-George Binder.
-
-Wm. Lueneberg.
-
-Anton Besser.
-
-Franz Springer.
-
-O. Deichman.
-
-Joseph Schramm.
-
-Carl Kroger.
-
-Franz Turban.
-
-George Binder.
-
-John Kerr.
-
-Wenzel Kinzill.
-
-Ernst Niendorf.
-
-Theodore Blumbach.
-
-H. Zwierlein.
-
-August Metschke.
-
-K. Kumberg.
-
-Charles Lovitte.
-
-H. Kauney.
-
-H. Mathge.
-
-Ludwig Luetzeberger.
-
-Frederick Schmiecke.
-
-Christ Wegemann.
+[[cont]]| George Rosenzweig. | H. Kirvitt. | Hermann Weg. |
+| Robert W. Ebill. | H. Lehman. | H. Judknecht. |
+| S. Heidenbluth. | Nic Schroegel. | Christ. Drawert. |
+| William Luetzgerath. | Max Biehle, | Julius Blecksmith. |
+| R. Lauterbach. | Andrew Decker. | Carl Rick. |
+| Ernst Fischer. | Johann Mass. | Carl Leukert. |
+| Carl Schroeder. | Hermann Klug. | Gustav Stolze. |
+| Otto Voigt. | H. Honsel. | Edward Heis. |
+| Heinrich Menge. | Edward Koelble. | Wilhelm Waldeck. |
+| John Neunkirchen. | Adolph Greschner. | Ludwig Lintz |
+| William Kaune. | Guenther Bock. | August Pavel. |
+| Chris Ammer. | Fritz Bock. | H. Hildemann. |
+| Carl Leukert. | C. Bock. | Ernst Altenhofer. |
+| H. Boeltscher. | Fritz Linden. | John Kleinsten. |
+| H. Vogelsaenger. | Leo Wierig. | Hermann Hoges. |
+| B. Leber. | Nic Keller. | Wilhelm Alb. |
+| Joseph Mattius. | Aug. Wassilof. | H. Markmann. |
+| John Holm. | Linarz. | H. Albert. |
+| William Walteck. | Fr. Rathke. | Blendow. |
+| Carl Puder. | Baehrendt. | H. C. Eden. |
+| N. Willes. | Henry Schmidt. | John Maas. |
+| William Linden. | Franz Hein. | Hermann Klug. |
+| George Menge. | Chas. Meyer. | H. Hansel. |
+| Louis Krauthahn. | Otto Bathke. | F. Thiesen. |
+| Wilhelm Schleuter. | Louis Peters. | Henry Abelman. |
+| Paul Riedel. | Wm. Seliger. | Joseph Neder. |
+| Fritz Huebner. | Christ Jansen. | Leo Wierig. |
+| Louis Liebl. | Chas. Scholl. | Nic Keller. |
+| Rudolph Effinger. | B. Horschke. | Max Hollock. |
+| Wilhelm Lindner. | Kinder. | George Binder. |
+| Conrad Meier. | Robert Moench. | Wm. Lueneberg. |
+| August Baer. | Latinker. | Anton Besser. |
+| Wilhelm Rieger. | Leopold Miller. | Franz Springer. |
+| Hans Reindel. | E. Trolson. | O. Deichman. |
+| Rudolph Schnaubelt. | Otto Blonk. | Joseph Schramm. |
+| William Heinze. | Ludwig Sitzberger. | Carl Kroger. |
+| Anton Schmidt. | Albert Sommer. | Franz Turban. |
+| Fritz Schmidt. | Albert Dilke. | George Binder. |
+| Albert Wilke. | Alfred Bartels. | John Kerr. |
+| Gustav Schroth. | August Asher. | Wenzel Kinzill. |
+| Carl Meier. | Henry Slvetera. | Ernst Niendorf. |
+| George Engelett. | Hermann Pabst. | Theodore Blumbach. |
+| H. Marcmann. | John Richlich. | H. Zwierlein. |
+| H. Albert. | Ernst J. Nitschke. | August Metschke. |
+| Ch. Blendow. | Fritz Roeber. | K. Kumberg. |
+| August Neuhaus. | W. Callinius. | Charles Lovitte. |
+| Chr. Hase. | E. Hoffmann. | H. Kauney. |
+| H. C. Eden. | W. Matuspkirvitz. | H. Mathge. |
+| H. Thomser. | Carl Pundt. | Ludwig Luetzeberger. |
+| Claus Boege. | E. Rudolph. | Frederick Schmiecke. |
+| Frederick Boecer. | Franz Stahr. | Christ Wegemann. |

@@ -262,5 +262,20 @@
  ],
  "ornaments": [
   "p0007-1"
- ]
+ ],
+ "keep_hyphens": [
+  "p0407",
+  "p0571"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-26",
+  "pages": 40,
+  "words": 21176,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "anarchy-and-anarchists-schaack v1"
+ }
 }

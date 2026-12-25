@@ -7,7 +7,7 @@
 15 <i>March.</i> An abortive explosion of lignin dynamite outside a window at the <i>Times</i> office.
 <i>April.</i> Two infernal machines, containing 28 lbs. of lignin dynamite (probably home-made), discovered at Liverpool. Four persons were convicted and sentenced to penal servitude for life.
 <i>April.</i> The discovery of a factory of nitro-glycerine at Birmingham, and of a large amount of nitro-glycerine brought thence to London. The occupier of the house and others were subsequently convicted and sentenced to penal servitude for life.
-30 <i>October.</i> An explosion in the Metropolitian Railway, between Charing Cross and Westminster, unattended with personal or serious structural injury.
+30 <i>October.</i> An explosion in the [[corr Metropolitian|Metropolitan]] Railway, between Charing Cross and Westminster, unattended with personal or serious structural injury.
 30 <i>October.</i> An explosion on the Metropolitan Railway, near Praed Street. Three carriages sustained serious injury, and about sixty-two persons were cut by the broken glass and debris, and otherwise injured.
 <i>November.</i> Two infernal machines discovered in a house in Westminster, occupied by a German named Woolf. Two men were tried, and in the result the jury disagreed and a <i>nolle prosequi</i> was entered on behalf of the Crown.
 1884 <i>January.</i> The discovery of some slabs of Atlas Powder A (American make), in Primose Hill tunnel.
@@ -21,7 +21,7 @@
 30 <i>May.</i> An explosion of dynamite in a urinal under a room occupied by some of the detective staff in Scotland Yard. It brought down a portion of the building, besides severely injuring a policeman and some persons who were at an adjacent public-house.
 30 <i>May.</i> A discovery of Atlas Powder A, with fuse and detonators, in Trafalgar Square.
 28 <i>November.</i> An attempted destruction of a house at Edenburn, near Tralee, occupied by Mr. Hussey. The injury, which was doubtless accomplished with dynamite, was less serious than was intended, and no one sustained bodily harm.
-12 <i>December.</i> An explosion of a charge of dynamite or other nitro-compound under London Bridge, fortunately doing very littte damage.
+12 <i>December.</i> An explosion of a charge of dynamite or other nitro-compound under London Bridge, fortunately doing very [[corr littte|little]] damage.
 1885: 2 <i>January.</i> An explosion in the Gower Street tunnel of the Metropolitan Railway, caused by about two pounds of some nitro-compound fired apparently by a percussion fuse. Damage inconsiderable.
 24 <i>January.</i> An explosion in the Tower of London, caused, beyond all reasonable doubt, by about five to eight pounds of Atlas Powder A (American make). Three or four persons were slightly injured, and considerable damage was done to the Armory.
 </blockquote>
