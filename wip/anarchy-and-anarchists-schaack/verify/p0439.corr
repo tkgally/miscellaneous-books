@@ -1,8 +1,0 @@
-{"find": "<blockquote>\n[[cont]]carried", "replace": "[[cont]]carried"}
-{"find": "<i>Daily News.</i>”\n</blockquote>", "replace": "<i>Daily News.</i>”"}
-{"find": "<blockquote>\n“Parsons told", "replace": "“Parsons told"}
-{"find": "brought against them.”\n</blockquote>", "replace": "brought against them.”"}
-{"find": "<blockquote>\n“There was nobody", "replace": "“There was nobody"}
-{"find": "three others.”\n</blockquote>", "replace": "three others.”"}
-{"find": "<blockquote>\n“I know a man", "replace": "“I know a man"}
-{"find": "(indicating manuscript\n</blockquote>", "replace": "(indicating manuscript"}

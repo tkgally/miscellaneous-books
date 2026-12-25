@@ -272,6 +272,11 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
 - Contents entries of the editor's: places and dates per chapter, proposed by a subagent (a cheaper model) reading the draft text
   (no scans), checked at each chapter opening, said in `notes_on_text` (*Autumn Tour in Western Persia*, 2026-11-20).
 
+## Trigger: long quotations in smaller type (trial testimony, speeches, documents)
+- Drafts wrap such quotations in `<blockquote>` page by page, so a quotation running over dozens of pages is set both ways and preflight `compile` shows “[[cont]] with nothing to continue” (*Anarchy and Anarchists*, 2026-12-26: about 600 paragraphs unmarked on 150 pages). Classify every paragraph by the baseline spacing of tesseract’s hOCR lines that hold its words (two sizes show as two clear peaks), leaving out lines of one word (specks, signature numbers gave false small type), and rewrap by script; look at a sample on the scan. A `[[cont]]` paragraph follows the class of the page before. A candidate for a tool.
+- An `[[image:]]` line inside a `<blockquote>` shows as markup (preflight `stray-markup`): close the quotation round the picture.
+- The checker model’s safeguards can refuse a page in the corrections pass (p0638 there). Do not retry: the draft stands, `tess_compare.py` is its second reading, and the log says so.
+
 ## Trigger: quotations set in the text type
 - A list of short lines (a menu, a list of flats) typed inside `<blockquote>` as one paragraph a line renders with the first line flush and the rest indented: type it as `<verse>` (*A Year on the Irrawaddy*, 2026-11-28: caught by the rendered look). The same for such a list typed as plain paragraphs (an appendix's own contents, names printed in two columns): the editions justify and indent them (*Our Home in Cyprus*, 2026-11-29: caught by the rendered look; a candidate for a preflight list at the review).
 - Speeches or letters printed full width in italic are italic paragraphs, not `<blockquote>`: the drafts wrap some pages' parts and not others (*Our Journey to Japan*, 2026-11-23: caught by the rendered look). Check the indent on the scan before keeping a blockquote.
