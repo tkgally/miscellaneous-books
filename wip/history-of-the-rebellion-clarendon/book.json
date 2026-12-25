@@ -1,0 +1,36 @@
+{
+ "id": "history-of-the-rebellion-clarendon",
+ "version": 1,
+ "date": "2026-12-25",
+ "title": "The History of the Rebellion and Civil Wars in England",
+ "subtitle": "Also His Life Written by Himself, in Which Is Included a Continuation of His History of the Grand Rebellion",
+ "short_title": "History of the Rebellion",
+ "authors": [
+  {
+   "name": "Edward Hyde, Earl of Clarendon",
+   "sort": "Clarendon, Edward Hyde, Earl of",
+   "born": 1609,
+   "died": 1674
+  }
+ ],
+ "place": "Oxford",
+ "publisher": "At the University Press",
+ "year": 1843,
+ "edition_statement": "A new edition, from the original manuscript, with copious indexes",
+ "source": {
+  "ia_identifier": "10225089bsb",
+  "contributor": "Bavarian State Library",
+  "extra_leaves": {
+   "p0655a": {
+    "ia_identifier": "in.ernet.dli.2015.72239",
+    "n": 606,
+    "what": "printed p. 646, missing from the Munich scan (its leaf p0656 is a second photograph of p. 648)"
+   }
+  }
+ },
+ "subjects": [
+  "History",
+  "England",
+  "Biography"
+ ]
+}
