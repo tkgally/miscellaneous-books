@@ -659,10 +659,12 @@
    "place": "Chicago",
    "publisher": "F. J. Schulte & Company",
    "images": 710,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-26",
    "checked": "2026-12-18",
-   "note": "Scan: University of Illinois Urbana-Champaign. Alternatives: anarchyanarchist00schauoft (Toronto, same pages, good alternative); anarchyandanarc00schagoog (Google); in.ernet.dli.2015.513541, dli.bengal.* (DLI); nby_661639. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
+   "note": "Scan: University of Illinois Urbana-Champaign. Alternatives: anarchyanarchist00schauoft (Toronto, same pages, good alternative); anarchyandanarc00schagoog (Google); in.ernet.dli.2015.513541, dli.bengal.* (DLI); nby_661639. Scan chosen by a search subagent (2026-12-18); scan check not yet done.",
+   "version": 1,
+   "published": "2026-12-26"
   },
   {
    "order": 33,

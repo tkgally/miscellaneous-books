@@ -1,0 +1,281 @@
+{
+ "id": "anarchy-and-anarchists-schaack",
+ "version": 1,
+ "date": "2026-12-26",
+ "title": "Anarchy and Anarchists",
+ "subtitle": "A History of the Red Terror and the Social Revolution in America and Europe",
+ "short_title": "Anarchy and Anarchists",
+ "authors": [
+  {
+   "name": "Michael J. Schaack",
+   "sort": "Schaack, Michael J.",
+   "born": 1843,
+   "died": 1898
+  }
+ ],
+ "place": "Chicago",
+ "publisher": "F. J. Schulte & Company",
+ "year": 1889,
+ "edition_statement": "First edition",
+ "subjects": [
+  "Anarchism",
+  "History",
+  "Politics",
+  "United States"
+ ],
+ "source": {
+  "ia_identifier": "anarchyanarchist00schailli",
+  "contributor": "University of Illinois Urbana-Champaign"
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-26",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0023",
+   "kind": "chapter",
+   "toc_title": "Chapter I. The Origins and Growth of Socialism and Anarchism"
+  },
+  {
+   "at": "p0034",
+   "kind": "chapter",
+   "toc_title": "Chapter II. Dynamite, Political Assassinations, and the Russian Nihilists"
+  },
+  {
+   "at": "p0050",
+   "kind": "chapter",
+   "toc_title": "Chapter III. The Rise of Socialist Organizations in Chicago"
+  },
+  {
+   "at": "p0080",
+   "kind": "chapter",
+   "toc_title": "Chapter IV. Anarchist Theory, Practice, and the German Plotter Reinsdorf"
+  },
+  {
+   "at": "p0110",
+   "kind": "chapter",
+   "toc_title": "Chapter V. The Anarchists and the Eight-Hour Movement"
+  },
+  {
+   "at": "p0118",
+   "kind": "chapter",
+   "toc_title": "Chapter VI. The McCormick Lock-out and the First Secret Meeting"
+  },
+  {
+   "at": "p0135",
+   "kind": "chapter",
+   "toc_title": "Chapter VII. The “Revenge” Circular and the Haymarket Plan"
+  },
+  {
+   "at": "p0145",
+   "kind": "chapter",
+   "toc_title": "Chapter VIII. The Haymarket Meeting and the Bomb"
+  },
+  {
+   "at": "p0155",
+   "kind": "chapter",
+   "toc_title": "Chapter IX. The Dead and the Wounded"
+  },
+  {
+   "at": "p0162",
+   "kind": "chapter",
+   "toc_title": "Chapter X. The First Arrests and Trouble at Police Headquarters"
+  },
+  {
+   "at": "p0189",
+   "kind": "chapter",
+   "toc_title": "Chapter XI. The Author Takes Up the Case"
+  },
+  {
+   "at": "p0212",
+   "kind": "chapter",
+   "toc_title": "Chapter XII. Tracking the Conspirators and Protecting the Jury"
+  },
+  {
+   "at": "p0236",
+   "kind": "chapter",
+   "toc_title": "Chapter XIII. The Seligers, John Thielen, and Other Arrests"
+  },
+  {
+   "at": "p0262",
+   "kind": "chapter",
+   "toc_title": "Chapter XIV. The Hunt for Lingg and His Capture"
+  },
+  {
+   "at": "p0289",
+   "kind": "chapter",
+   "toc_title": "Chapter XV. Engel, Waller’s Confession, and the Armed Sections"
+  },
+  {
+   "at": "p0318",
+   "kind": "chapter",
+   "toc_title": "Chapter XVI. More Arrests and Revelations of Anarchist Plans"
+  },
+  {
+   "at": "p0340",
+   "kind": "chapter",
+   "toc_title": "Chapter XVII. Confessions and Statements from Lesser Anarchists"
+  },
+  {
+   "at": "p0370",
+   "kind": "chapter",
+   "toc_title": "Chapter XVIII. Fire-cans, Bombs, and Plots against the Police"
+  },
+  {
+   "at": "p0382",
+   "kind": "chapter",
+   "toc_title": "Chapter XIX. The Indictments and Selection of the Jury"
+  },
+  {
+   "at": "p0396",
+   "kind": "chapter",
+   "toc_title": "Chapter XX. Grinnell’s Opening Statement for the Prosecution"
+  },
+  {
+   "at": "p0410",
+   "kind": "chapter",
+   "toc_title": "Chapter XXI. The Trial Opens with Bonfield and Waller"
+  },
+  {
+   "at": "p0425",
+   "kind": "chapter",
+   "toc_title": "Chapter XXII. Testimony of Capt. Ward, Seliger, and Others"
+  },
+  {
+   "at": "p0451",
+   "kind": "chapter",
+   "toc_title": "Chapter XXIII. Testimony of a Pinkerton Detective and Others"
+  },
+  {
+   "at": "p0463",
+   "kind": "chapter",
+   "toc_title": "Chapter XXIV. Gilmer’s Story and the Close of the Prosecution"
+  },
+  {
+   "at": "p0484",
+   "kind": "chapter",
+   "toc_title": "Chapter XXV. The Defense Opens Its Case"
+  },
+  {
+   "at": "p0497",
+   "kind": "chapter",
+   "toc_title": "Chapter XXVI. Testimony for the Defense, Including Fielden’s"
+  },
+  {
+   "at": "p0512",
+   "kind": "chapter",
+   "toc_title": "Chapter XXVII. Schwab, Spies, and Parsons on the Stand"
+  },
+  {
+   "at": "p0531",
+   "kind": "chapter",
+   "toc_title": "Chapter XXVIII. Walker’s Argument for the Prosecution"
+  },
+  {
+   "at": "p0541",
+   "kind": "chapter",
+   "toc_title": "Chapter XXIX. Arguments for the Defendants and Ingham’s Answer"
+  },
+  {
+   "at": "p0551",
+   "kind": "chapter",
+   "toc_title": "Chapter XXX. Foster and Black Address the Jury"
+  },
+  {
+   "at": "p0566",
+   "kind": "chapter",
+   "toc_title": "Chapter XXXI. Grinnell’s Closing Argument"
+  },
+  {
+   "at": "p0584",
+   "kind": "chapter",
+   "toc_title": "Chapter XXXII. The Jury Instructions, Verdict, and Sentences"
+  },
+  {
+   "at": "p0593",
+   "kind": "chapter",
+   "toc_title": "Chapter XXXIII. The Condemned Men’s Speeches in Court"
+  },
+  {
+   "at": "p0614",
+   "kind": "chapter",
+   "toc_title": "Chapter XXXIV. The Appeal to the Illinois Supreme Court"
+  },
+  {
+   "at": "p0626",
+   "kind": "chapter",
+   "toc_title": "Chapter XXXV. Pleas for Mercy and Lingg’s Suicide"
+  },
+  {
+   "at": "p0645",
+   "kind": "chapter",
+   "toc_title": "Chapter XXXVI. The Executions and the Funeral"
+  },
+  {
+   "at": "p0663",
+   "kind": "chapter",
+   "toc_title": "Chapter XXXVII. Anarchism in Chicago after the Executions"
+  },
+  {
+   "at": "p0688",
+   "kind": "chapter",
+   "toc_title": "Chapter XXXVIII. Anarchism in Europe and Other American Cities"
+  },
+  {
+   "at": "p0695",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0699",
+   "kind": "illustrations"
+  }
+ ],
+ "frontispiece": [
+  "p0006-1",
+  "p0022-1"
+ ],
+ "summary": "Michael J. Schaack was a captain of the Chicago police who led much of the investigation after a bomb was thrown at police in Haymarket Square on May 4, 1886. This book, written from the police side, gives an account of anarchism, socialism, and nihilism in Europe and America, then of the Chicago movement, the Haymarket bombing, the search for the accused, their trial, and the executions of 1887. It has many illustrations: portraits, scenes, and drawings of bombs and other evidence.",
+ "omitted_from_reading": "The printed table of contents and list of illustrations are in the JSON only.",
+ "notes_on_text": [
+  "The contents give each chapter a short title of the editor’s; each chapter opens with the printed summary."
+ ],
+ "ornaments": [
+  "p0007-1"
+ ],
+ "keep_hyphens": [
+  "p0407",
+  "p0571"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-26",
+  "pages": 40,
+  "words": 21176,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "anarchy-and-anarchists-schaack v1"
+ }
+}
