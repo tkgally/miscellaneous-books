@@ -68,7 +68,8 @@
   }
  ],
  "summary": [
-  "placeholder"
+  "Edward Hyde, Earl of Clarendon (1609–1674), was an adviser to Charles I and Lord Chancellor to Charles II until his fall and exile in 1667.",
+  "This one-volume Oxford edition holds his History of the Rebellion, in sixteen books, from the reign of Charles I through the civil wars and the Commonwealth to the return of Charles II in 1660. It then holds his Life, written by himself, in six parts up to the Restoration, and its Continuation, which covers his years as chancellor. The text follows the author’s manuscript. Two indexes printed at the end are included in the JSON."
  ],
  "toc_entries": [
   {
@@ -625,6 +626,26 @@
    "at": "p1282",
    "starts": "There remains only one other treaty to be men",
    "title": "The answer on treaties and war; reflections on his three retirements"
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-25",
+   "note": "First publication."
+  }
+ ],
+ "omitted_from_reading": "The two indexes are in the JSON only.",
+ "notes_on_text": [
+  "The entries in the contents under each book of the History, under parts of the Life, and under the Continuation are the editor’s, made from the running heads and the text; the book has no table of contents.",
+  "Printed page 646 is missing from the copy scanned (Bavarian State Library) and was taken from another copy of the same edition (Digital Library of India).",
+  "The running titles repeated above the opening of Books II to XVI are left out."
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0656",
+   "why": "a second photograph of printed p. 648 in the scan, left out; printed p. 646 is in p0655a"
   }
  ]
 }
