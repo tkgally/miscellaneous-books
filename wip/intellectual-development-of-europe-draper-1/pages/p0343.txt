@@ -6,13 +6,13 @@
 
 [[subtitle]] The Three Attacks, Vandal, Persian, Arab.
 
-<sc>The Vandal Attack</sc> <i>leads to the Loss of Africa.—Recovery of that Province by Justinian after great Calamities.</i>
+[[subtitle]] <sc>The Vandal Attack</sc> <i>leads to the Loss of Africa.—Recovery of that Province by Justinian after great Calamities.</i>
 
-<sc>The Persian Attack</sc> <i>leads to the Loss of Syria and Fall of Jerusalem.—The true Cross carried away as a Trophy.—Moral Impression of these Attacks.</i>
+[[subtitle]] <sc>The Persian Attack</sc> <i>leads to the Loss of Syria and Fall of Jerusalem.—The true Cross carried away as a Trophy.—Moral Impression of these Attacks.</i>
 
-<sc>The Arab Attack.</sc>—<i>Birth, Mission, and Doctrines of Mohammed.—Rapid Spread of his Faith in Asia and Africa.—Fall of Jerusalem.—Dreadful Losses of Christianity to Mohammedanism.—The Arabs become a learned Nation.</i>
+[[subtitle]] <sc>The Arab Attack.</sc>—<i>Birth, Mission, and Doctrines of Mohammed.—Rapid Spread of his Faith in Asia and Africa.—Fall of Jerusalem.—Dreadful Losses of Christianity to Mohammedanism.—The Arabs become a learned Nation.</i>
 
-<i>Review of the Koran.—Reflexions on the Loss of Asia and Africa by Christendom.</i>
+[[subtitle]] <i>Review of the Koran.—Reflexions on the Loss of Asia and Africa by Christendom.</i>
 
 I <sc>have</sc> now to describe the end of the age of Faith in the East. The Byzantine system, out of which it [[side: Three attacks made upon the Byzantine system.]] had issued, was destroyed by three attacks: 1st, by the Vandal invasion of Africa; 2nd, by the military operations of Chosroes, the Persian king; 3rd, by Mohammedanism.
 

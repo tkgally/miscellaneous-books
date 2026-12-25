@@ -6,18 +6,18 @@
 
 [[subtitle]] The Progressive Variation of Opinions Closed by the Institution of Councils and the Concentration of Power in a Pontiff. Rise, Early Variations, Conflicts, and Final Establishment of Christianity.
 
-<i>Rise of Christianity.—Distinguished from ecclesiastical Organization.—It is demanded by the deplorable Condition of the Empire.—Its brief Conflict with Paganism.—Character of its first Organization.—Variations of Thought and Rise of Sects: their essential Difference in the East and West.—The three primitive Forms of Christianity: the Judaic Form, its End—the Gnostic Form, its End—the African Form, continues.</i>
+[[subtitle]] <i>Rise of Christianity.—Distinguished from ecclesiastical Organization.—It is demanded by the deplorable Condition of the Empire.—Its brief Conflict with Paganism.—Character of its first Organization.—Variations of Thought and Rise of Sects: their essential Difference in the East and West.—The three primitive Forms of Christianity: the Judaic Form, its End—the Gnostic Form, its End—the African Form, continues.</i>
 
-<i>Spread of Christianity from Syria.—Its Antagonism to Imperialism; their Conflicts.—Position of Affairs under Diocletian.—The Policy of Constantine.—He avails himself of the Christian Party, and through it attains supreme Power.—His personal Relations to it.</i>
+[[subtitle]] <i>Spread of Christianity from Syria.—Its Antagonism to Imperialism; their Conflicts.—Position of Affairs under Diocletian.—The Policy of Constantine.—He avails himself of the Christian Party, and through it attains supreme Power.—His personal Relations to it.</i>
 
-<i>The Trinitarian Controversy.—Story of Arius.—The Council of Nicea.</i>
+[[subtitle]] <i>The Trinitarian Controversy.—Story of Arius.—The Council of Nicea.</i>
 
-<i>The Progress of the Bishop of Rome to Supremacy.—The Roman Church; its primitive subordinate Position.—Causes of its increasing Wealth, Influence, and Corruptions.—Stages of its Advancement through the Pelagian, Nestorian, and Eutychian Disputes.—Rivalry of the Bishops of Constantinople, Alexandria, and Rome.</i>
+[[subtitle]] <i>The Progress of the Bishop of Rome to Supremacy.—The Roman Church; its primitive subordinate Position.—Causes of its increasing Wealth, Influence, and Corruptions.—Stages of its Advancement through the Pelagian, Nestorian, and Eutychian Disputes.—Rivalry of the Bishops of Constantinople, Alexandria, and Rome.</i>
 
-<i>Necessity of a Pontiff in the West and ecclesiastical Councils in the East.—Nature of those Councils and of pontifical Power.</i>
+[[subtitle]] <i>Necessity of a Pontiff in the West and ecclesiastical Councils in the East.—Nature of those Councils and of pontifical Power.</i>
 
-<i>The Period closes at the Capture and Sack of Rome by Alaric.—Defence of that Event by St. Augustine.—Criticism on his Writings.</i>
+[[subtitle]] <i>The Period closes at the Capture and Sack of Rome by Alaric.—Defence of that Event by St. Augustine.—Criticism on his Writings.</i>
 
-<i>Character of the Progress of Thought through this Period.—Destiny of the three great Bishops.</i>
+[[subtitle]] <i>Character of the Progress of Thought through this Period.—Destiny of the three great Bishops.</i>
 
 F<sc>rom</sc> the decay of Polytheism and the decline of [[side: Subject of the chapter.]] philosophy, from the moral and social disorganization of the Roman empire, I have now to turn to the most important of all events, the rise of

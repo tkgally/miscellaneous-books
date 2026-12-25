@@ -4,11 +4,11 @@
 [[subtitle]] The European Age of Faith.
 [[subtitle]] Age of Faith in the East.
 
-<i>Consolidation of the Byzantine System, or the Union of Church and State.—The consequent Paganization of Religion and Persecution of Philosophy.</i>
+[[subtitle]] <i>Consolidation of the Byzantine System, or the Union of Church and State.—The consequent Paganization of Religion and Persecution of Philosophy.</i>
 
-<i>Political Necessity for the enforcement of Patristicism, or Science of the Fathers.—Its peculiar Doctrines.</i>
+[[subtitle]] <i>Political Necessity for the enforcement of Patristicism, or Science of the Fathers.—Its peculiar Doctrines.</i>
 
-<i>Obliteration of the Vestiges of Greek Knowledge by Patristicism.—The Libraries and Serapion of Alexandria.—Destruction of the latter by Theodosius.—Death of Hypatia.—Extinction of Learning in the East by Cyril, his Associates and Successors.</i>
+[[subtitle]] <i>Obliteration of the Vestiges of Greek Knowledge by Patristicism.—The Libraries and Serapion of Alexandria.—Destruction of the latter by Theodosius.—Death of Hypatia.—Extinction of Learning in the East by Cyril, his Associates and Successors.</i>
 
 T<sc>he</sc> policy of Constantine the Great inevitably tended to the paganization of Christianity. An incorporation of its pure doctrines with decaying pagan ideas was the necessary consequence of the control that had been attained by unscrupulous politicians and placemen. The [[side: The age of Faith.]] faith, thus contaminated, gained a more general and ready popular acceptance, but at the cost of a new lease of life to those ideas. So thorough was the adulteration, that it was not until the Reformation, a period of more than a thousand years, that a separation of the true from the false could be accomplished.
 
