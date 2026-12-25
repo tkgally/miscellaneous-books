@@ -602,10 +602,12 @@
    "place": "New York",
    "publisher": "Harper & Brothers",
    "images": 464,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-25",
    "checked": "2026-12-18",
-   "note": "Scan: Cornell University Library. Alternatives: cu31924092515224 (1876 printing, title page undated, Cornell 295ppi); historyofintelle01drapiala (1876 printing, undated, California 400ppi, good alternative); historyintellec*drapgoog (Google); in.ernet.dli.* (DLI); historyofintelle00drapuoft and cu31924029764077 (one-volume original edition 1866/1870). Edition question: the work first appeared in 1863 as one volume (Harper; IA has later printings of it, e.g. cu31924029764077 1866, historyofintelle00drapuoft 1870); the two-volume \"Revised edition\" dates from 1876 (copyright 1876; this is an 1878 printing of the same setting). The revision is Draper's own; I'd keep the revised two-volume edition (as bookmarked and wanted, vol. 1). If Tom prefers the earliest printing of the revised edition, historyofintelle01drapiala (1876, 400ppi) is the alternative. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
+   "note": "Scan: Cornell University Library. Alternatives: cu31924092515224 (1876 printing, title page undated, Cornell 295ppi); historyofintelle01drapiala (1876 printing, undated, California 400ppi, good alternative); historyintellec*drapgoog (Google); in.ernet.dli.* (DLI); historyofintelle00drapuoft and cu31924029764077 (one-volume original edition 1866/1870). Edition question: the work first appeared in 1863 as one volume (Harper; IA has later printings of it, e.g. cu31924029764077 1866, historyofintelle00drapuoft 1870); the two-volume \"Revised edition\" dates from 1876 (copyright 1876; this is an 1878 printing of the same setting). The revision is Draper's own; I'd keep the revised two-volume edition (as bookmarked and wanted, vol. 1). If Tom prefers the earliest printing of the revised edition, historyofintelle01drapiala (1876, 400ppi) is the alternative. Scan chosen by a search subagent (2026-12-18); scan check not yet done.",
+   "version": 1,
+   "published": "2026-12-25"
   },
   {
    "order": 30,

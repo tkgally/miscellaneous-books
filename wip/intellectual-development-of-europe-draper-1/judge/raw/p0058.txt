@@ -1,3 +1,0 @@
-{"n": 1, "is": "B", "print": " them plough , of", "sure": "low"}
-{"n": 2, "is": "B", "print": "umfluous sea , of", "sure": "low"}
-{"n": 3, "is": "A", "print": "byan deserts , of", "sure": "low"}
