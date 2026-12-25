@@ -1,0 +1,11 @@
+{"cost": 0.039251999999999995, "completion_tokens": 254, "turns": 2, "seconds": 4.1, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0059"}
+{"cost": 0.040881200000000006, "completion_tokens": 333, "turns": 2, "seconds": 4.6, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0081"}
+{"cost": 0.04129000000000001, "completion_tokens": 360, "turns": 2, "seconds": 4.9, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0103"}
+{"cost": 0.03969640000000001, "completion_tokens": 259, "turns": 2, "seconds": 3.9, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0119"}
+{"cost": 0.0375448, "completion_tokens": 167, "turns": 2, "seconds": 3.2, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0150"}
+{"cost": 0.038365399999999994, "completion_tokens": 215, "turns": 2, "seconds": 3.8, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0179"}
+{"cost": 0.0375566, "completion_tokens": 168, "turns": 2, "seconds": 2.8, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0344"}
+{"cost": 0.037348000000000006, "completion_tokens": 167, "turns": 2, "seconds": 3.2, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0371"}
+{"cost": 0.037553, "completion_tokens": 167, "turns": 2, "seconds": 2.9, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0375"}
+{"cost": 0.0428006, "completion_tokens": 381, "turns": 2, "seconds": 5.0, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0413"}
+{"cost": 0.0410986, "completion_tokens": 300, "turns": 2, "seconds": 4.0, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0435"}

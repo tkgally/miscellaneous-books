@@ -62,6 +62,26 @@
    "at": "p0031",
    "kind": "preface",
    "title": "Address to Liberty"
+  },
+  {
+   "at": "p0033",
+   "kind": "part",
+   "title": "James I"
+  },
+  {
+   "at": "p0033",
+   "n": 2,
+   "kind": "chapter"
+  },
+  {
+   "at": "p0301",
+   "kind": "part",
+   "title": "Charles I"
+  },
+  {
+   "at": "p0301",
+   "n": 2,
+   "kind": "chapter"
   }
  ],
  "toc": {
