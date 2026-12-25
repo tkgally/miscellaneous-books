@@ -1,0 +1,7 @@
+{"n": 1, "is": "B", "print": "Strickland,——the", "sure": "high"}
+{"n": 2, "is": "A", "print": "Syms,——<pref>", "sure": "high"}
+{"n": 3, "is": "A", "print": "Syndercome,——<pref>", "sure": "high"}
+{"n": 4, "is": "A", "print": "Thomas,——signed", "sure": "high"}
+{"n": 5, "is": "B", "print": "Tichburn,——<pref>", "sure": "high"}
+{"n": 6, "is": "A", "print": "Tomkins,——a design", "sure": "high"}
+{"n": 7, "is": "A", "print": "Trelawney,——why", "sure": "high"}
