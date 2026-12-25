@@ -133,6 +133,10 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
 
 ## Trigger: eighteenth-century printing
 
+- **Margin notes beside footnote text** (*History of England*, Macaulay, 1769, 2026-12-25): drafts type them as
+  `[[side:]]` inside the `[[fn]]` line, and the compiler drops them (preflight `conservation`). Those keyed * † ‡ are
+  sub-notes of the footnote (`<sup>` and `[[fn para]]`); move the others beside the `[[fnref]]` in the text and say so.
+  Keeping them in place is a candidate for the compiler (with a test).
 - Quotations with “ repeated at every line start: models keep the repeats, which then stand mid-sentence once lines
   are joined; `tools/running_quotes.py` after the judge, its list looked at (*Embassy*, 2026-11-20). A listed mark
   just after `[[cont]]` at a page top, inside a quotation still open, is a repeat: *Journal of a Residence* v1 kept two
