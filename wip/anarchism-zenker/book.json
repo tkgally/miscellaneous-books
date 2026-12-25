@@ -5,13 +5,53 @@
  "title": "Anarchism",
  "subtitle": "A Criticism and History of the Anarchist Theory",
  "short_title": "Anarchism",
- "authors": [{"name": "E. V. Zenker", "sort": "Zenker, E. V.", "born": 1865, "died": 1946}],
+ "authors": [
+  {
+   "name": "E. V. Zenker",
+   "sort": "Zenker, E. V.",
+   "born": 1865,
+   "died": 1946
+  }
+ ],
  "place": "New York and London",
  "publisher": "G. P. Putnam’s Sons",
  "year": 1897,
  "edition_statement": "The English translation, American issue",
- "subjects": ["Anarchism", "Politics", "History"],
- "source": {"ia_identifier": "anarchismcritici00zenkiala", "contributor": "University of California Libraries"},
+ "subjects": [
+  "Anarchism",
+  "Politics",
+  "History"
+ ],
+ "source": {
+  "ia_identifier": "anarchismcritici00zenkiala",
+  "contributor": "University of California Libraries"
+ },
  "divisions": [],
- "history": [{"version": 1, "date": "2026-12-26", "note": "First publication."}]
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-26",
+   "note": "First publication."
+  }
+ ],
+ "ornaments": [
+  "p0009-1",
+  "p0015-1",
+  "p0017-1",
+  "p0019-1",
+  "p0023-1",
+  "p0052-1",
+  "p0119-1",
+  "p0120-1",
+  "p0161-1",
+  "p0191-1",
+  "p0192-1",
+  "p0232-1",
+  "p0233-1",
+  "p0265-1",
+  "p0279-1",
+  "p0280-1",
+  "p0323-1",
+  "p0324-1"
+ ]
 }
