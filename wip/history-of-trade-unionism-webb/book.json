@@ -1,0 +1,62 @@
+{
+ "id": "history-of-trade-unionism-webb",
+ "version": 1,
+ "date": "2026-12-26",
+ "title": "The History of Trade Unionism",
+ "subtitle": "Revised Edition, Extended to 1920",
+ "short_title": "The History of Trade Unionism",
+ "authors": [
+  {
+   "name": "Sidney Webb",
+   "sort": "Webb, Sidney",
+   "born": 1859,
+   "died": 1947
+  },
+  {
+   "name": "Beatrice Webb",
+   "sort": "Webb, Beatrice",
+   "born": 1858,
+   "died": 1943
+  }
+ ],
+ "place": "London",
+ "publisher": "Longmans, Green and Co.",
+ "year": 1920,
+ "edition_statement": "Revised edition, extended to 1920",
+ "subjects": [
+  "Labor Unions",
+  "History",
+  "Economics",
+  "Great Britain"
+ ],
+ "source": {
+  "ia_identifier": "cu31924006358414",
+  "contributor": "Cornell University Library"
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-26",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0023",
+   "kind": "contents"
+  }
+ ]
+}
