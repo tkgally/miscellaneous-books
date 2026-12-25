@@ -1,0 +1,37 @@
+{
+ "id": "anarchy-and-anarchists-schaack",
+ "version": 1,
+ "date": "2026-12-26",
+ "title": "Anarchy and Anarchists",
+ "subtitle": "A History of the Red Terror and the Social Revolution in America and Europe",
+ "short_title": "Anarchy and Anarchists",
+ "authors": [
+  {
+   "name": "Michael J. Schaack",
+   "sort": "Schaack, Michael J.",
+   "born": 1843,
+   "died": 1898
+  }
+ ],
+ "place": "Chicago",
+ "publisher": "F. J. Schulte & Company",
+ "year": 1889,
+ "edition_statement": "First edition",
+ "subjects": [
+  "Anarchism",
+  "History",
+  "Politics",
+  "United States"
+ ],
+ "source": {
+  "ia_identifier": "anarchyanarchist00schailli",
+  "contributor": "University of Illinois Urbana-Champaign"
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-26",
+   "note": "First publication."
+  }
+ ]
+}
