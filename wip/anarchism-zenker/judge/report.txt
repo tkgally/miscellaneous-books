@@ -1,2 +1,0 @@
-judge reader: 1 spots on 1 pages: {'verified': 1}; cost $0.04
-p0117 #1 [verified, sure: low] draft 'œconomiœ' | verified 'œconomiæ' | judge reads 'œconomiæ'
