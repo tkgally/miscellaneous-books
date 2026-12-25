@@ -580,7 +580,8 @@
    "place": "London",
    "publisher": "Edward and Charles Dilly",
    "images": 462,
-   "status": "queued",
+   "status": "in progress",
+   "started": "2026-12-25",
    "checked": "2026-12-18",
    "note": "Scan: John Adams Library at the Boston Public Library. Alternatives: bim_eighteenth-century_the-history-of-england-f_macaulay-catharine_1763_1 (vol. 1 first ed. 1763, microfilm); historyofengland01macau (1763, microform); 10225265bsb etc. (1766-68, Munich). Vol. 1 here is the 3rd edition (1769); the first edition of vol. 1 (1763, 'to that of the Brunswick line') is on IA only from microfilm. Possible textual revisions between 1763 and 1769 not checked. John Adams's copy: may carry his marginal annotations (check at scan check). Tom's comment: “Do only volume 1 for the time being”. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
