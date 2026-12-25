@@ -22,7 +22,9 @@
 
 “Do you know what the size of his whiskers was?”
 
+<blockquote>
 “About six or eight inches long.”
+</blockquote>
 
 “Did you have any talk with him when you brought him to the Central Station?”
 

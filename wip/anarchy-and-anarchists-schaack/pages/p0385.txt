@@ -14,9 +14,10 @@
 
 “Yes.”
 
+<blockquote>
 “Do you believe in the use of dynamite?”
-
 “Yes.”
+</blockquote>
 
 “You say that you should not divide your property with your neighbor. Why should the capitalist?”
 
