@@ -133,5 +133,21 @@
   "p0778"
  ],
  "omitted_from_reading": "The half-title, printed contents, index, and publisher’s list of other works are in the JSON only.",
- "summary": "Sidney Webb (1859–1947) and Beatrice Webb (1858–1943) were British social investigators and Fabian socialists. First published in 1894, this history was revised and extended to 1920. It follows trade unions in Great Britain from their beginnings in the late seventeenth century through the Combination Laws, the revolutionary years around 1830, the amalgamated societies of the mid-century, the New Unionism of 1889, and the growth of membership to 1920, and it describes the place of unions in the state and their part in forming the Labour Party. Appendices give documents and statistics."
+ "summary": "Sidney Webb (1859–1947) and Beatrice Webb (1858–1943) were British social investigators and Fabian socialists. First published in 1894, this history was revised and extended to 1920. It follows trade unions in Great Britain from their beginnings in the late seventeenth century through the Combination Laws, the revolutionary years around 1830, the amalgamated societies of the mid-century, the New Unionism of 1889, and the growth of membership to 1920, and it describes the place of unions in the state and their part in forming the Labour Party. Appendices give documents and statistics.",
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-26",
+  "pages": 40,
+  "words": 14542,
+  "differences": 2,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "history-of-trade-unionism-webb v1"
+ },
+ "notes_on_text": [
+  "The statistical tables and notes of Appendix VI (pp. 744–749) are printed across facing pages, so that a line runs from the left page to the right. They are given here in reading order, and each pair of facing tables is made one table.",
+  "Some totals in the tables of Appendix VI do not equal the sum of the figures above them, and a few percentages elsewhere do not match their figures. They are given as printed.",
+  "A former owner of the scanned copy underlined lines and marked the margins by hand. These marks are not part of the printed book and are not reproduced."
+ ]
 }

@@ -12,8 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (3)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0111: …workmen, recog-|nising the cust… (hyphen removed; check)
             - hyphen join at p0541: …le. They volun-|teered for mili… (hyphen removed; check)
@@ -37,8 +36,7 @@
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
-[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
-            - p0137: opening in plain type (no small or full capitals) ('So far we have been mainly concerned wit'); most chapters open in small capitals
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [ look (3)] accents: words the book spells with different accents (or with and without): look at each group on the scan
@@ -62,12 +60,7 @@
             - book.json summary: …lists. First published in 1894, this history was revised and extended to 1920. It…
             - book.json summary: …e growth of membership to 1920, and it describes the place of unions in the state and their part in formin…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
-[ look (5)] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
-            - p0810: '# Other Works by Sidney and Beatrice Webb.' inside the matter left out from p0809 has no divisions entry: a reading chapter
-            - p0811: '# Other Works by Sidney and Beatrice Webb.' inside the matter left out from p0809 has no divisions entry: a reading chapter
-            - p0812: '# Other Works by Sidney and Beatrice Webb.' inside the matter left out from p0809 has no divisions entry: a reading chapter
-            - p0813: '# Other Works by Sidney and Beatrice Webb.' inside the matter left out from p0809 has no divisions entry: a reading chapter
-            - p0814: '# Other Works by Sidney and Beatrice Webb.' inside the matter left out from p0809 has no divisions entry: a reading chapter
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
 [ look (2)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
             - p0176: “hear hear” in …eting—the loud cries of ‘hear hear,’ ‘bravo,…
@@ -112,4 +105,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: history-of-trade-unionism-webb v1 — 1 to fix, 0 waived; to look at: hyphen-joins 3, folios 1, contents 7, openings 1, accents 3, rare-forms 10, serial-commas 2, omitted-edges 5, doubled-words 2, closed-compounds 32 — tools@2d876738 2026-12-26
+preflight PASS: history-of-trade-unionism-webb v1 — 0 to fix, 0 waived; to look at: hyphen-joins 3, folios 1, contents 7, accents 3, rare-forms 10, serial-commas 2, doubled-words 2, closed-compounds 32 — tools@ac243f95 2026-12-26

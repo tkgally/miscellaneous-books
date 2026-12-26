@@ -1,0 +1,2 @@
+{"cost": 0.080055, "completion_tokens": 684, "turns": 4, "seconds": 7.3, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "history-of-trade-unionism-webb p0464"}
+{"cost": 0.0767612, "completion_tokens": 673, "turns": 4, "seconds": 6.3, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "history-of-trade-unionism-webb p0470"}
