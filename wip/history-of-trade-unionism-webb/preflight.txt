@@ -56,9 +56,11 @@
             - p0657: “regrading” — “regarding” is common (142; a letter dropped or transposed?)
             - p0674: “produc” — “produce” is common (518; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (4)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …lists. First published in 1894, this history was revised and extended to 1920. It…
             - book.json summary: …e growth of membership to 1920, and it describes the place of unions in the state and their part in formin…
+            - book.json toc_entries p0113: …Miners, Luddites and Solidarity…
+            - book.json toc_entries p0516: …Compositors, Shoemakers and Women Workers…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
@@ -105,4 +107,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: history-of-trade-unionism-webb v1 — 0 to fix, 0 waived; to look at: hyphen-joins 3, folios 1, contents 7, accents 3, rare-forms 10, serial-commas 2, doubled-words 2, closed-compounds 32 — tools@ac243f95 2026-12-26
+preflight PASS: history-of-trade-unionism-webb v1 — 0 to fix, 0 waived; to look at: hyphen-joins 3, folios 1, contents 7, accents 3, rare-forms 10, serial-commas 4, doubled-words 2, closed-compounds 32 — tools@bafe8ac9 2026-12-26
