@@ -716,7 +716,8 @@
    "place": "New York, Chicago, Boston",
    "publisher": "Charles Scribner's Sons",
    "images": 466,
-   "status": "queued",
+   "status": "in progress",
+   "started": "2026-12-27",
    "checked": "2026-12-18",
    "note": "Scan: University of Connecticut Libraries. Alternatives: none other on IA. Copyright 1924: before the 1931 cut-off, so fine. This is a 1924 selection with an editor's introduction and notes (Shelly, d. 1943), not an original Hazlitt collection; Tom may prefer a different selection or one of Hazlitt's own collections. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
