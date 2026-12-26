@@ -57,6 +57,81 @@
   {
    "at": "p0023",
    "kind": "contents"
+  },
+  {
+   "at": "p0025",
+   "kind": "chapter",
+   "toc_title": "Chapter I. The Origins of Trade Unionism"
+  },
+  {
+   "at": "p0088",
+   "kind": "chapter",
+   "toc_title": "Chapter II. The Struggle for Existence [1799–1825]"
+  },
+  {
+   "at": "p0137",
+   "kind": "chapter",
+   "toc_title": "Chapter III. The Revolutionary Period [1829–1842]"
+  },
+  {
+   "at": "p0204",
+   "kind": "chapter",
+   "toc_title": "Chapter IV. The New Spirit and the New Model [1843–1860]"
+  },
+  {
+   "at": "p0257",
+   "kind": "chapter",
+   "toc_title": "Chapter V. The Junta and their Allies"
+  },
+  {
+   "at": "p0323",
+   "kind": "chapter",
+   "toc_title": "Chapter VI. Sectional Developments [1863–1885]"
+  },
+  {
+   "at": "p0382",
+   "kind": "chapter",
+   "toc_title": "Chapter VII. The Old Unionism and the New [1875–1890]"
+  },
+  {
+   "at": "p0446",
+   "kind": "chapter",
+   "toc_title": "Chapter VIII. The Trade Union World [1890–1894]"
+  },
+  {
+   "at": "p0496",
+   "kind": "chapter",
+   "toc_title": "Chapter IX. Thirty Years’ Growth [1890–1920]"
+  },
+  {
+   "at": "p0618",
+   "kind": "chapter",
+   "toc_title": "Chapter X. The Place of Trade Unionism in the State [1890–1920]"
+  },
+  {
+   "at": "p0701",
+   "kind": "chapter",
+   "toc_title": "Chapter XI. Political Organisation [1900–1920]"
+  },
+  {
+   "at": "p0789",
+   "kind": "index"
+  },
+  {
+   "at": "p0809",
+   "kind": "advertisements"
   }
- ]
+ ],
+ "keep_hyphens": [
+  "p0129",
+  "p0234",
+  "p0319",
+  "p0497",
+  "p0519",
+  "p0589",
+  "p0715",
+  "p0778"
+ ],
+ "omitted_from_reading": "The half-title, printed contents, index, and publisher’s list of other works are in the JSON only.",
+ "summary": "Sidney Webb (1859–1947) and Beatrice Webb (1858–1943) were British social investigators and Fabian socialists. First published in 1894, this history was revised and extended to 1920. It follows trade unions in Great Britain from their beginnings in the late seventeenth century through the Combination Laws, the revolutionary years around 1830, the amalgamated societies of the mid-century, the New Unionism of 1889, and the growth of membership to 1920, and it describes the place of unions in the state and their part in forming the Labour Party. Appendices give documents and statistics."
 }
