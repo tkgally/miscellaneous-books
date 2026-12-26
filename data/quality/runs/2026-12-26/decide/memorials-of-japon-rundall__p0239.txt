@@ -1,0 +1,3 @@
+{"spot": 1, "printed": "A", "reading": "", "sure": "high"}
+{"spot": 2, "printed": "neither", "reading": "<i>GRANTED</i>", "sure": "high"}
+{"spot": 3, "printed": "B", "reading": "", "sure": "high"}

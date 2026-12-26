@@ -5,6 +5,18 @@
   "kind": "black-white",
   "leaf": "p0236"
  },
+ "anarchism-zenker": {
+  "white": 0.087,
+  "median": 244,
+  "kind": "grey",
+  "leaf": "p0177"
+ },
+ "anarchy-and-anarchists-schaack": {
+  "white": 0.191,
+  "median": 245,
+  "kind": "grey",
+  "leaf": "p0355"
+ },
  "bohemia-in-london-ransome": {
   "white": 0.0,
   "median": 158,
@@ -41,11 +53,23 @@
   "kind": "grey",
   "leaf": "p0263"
  },
+ "essays-hazlitt": {
+  "white": 0.0,
+  "median": 178,
+  "kind": "dark",
+  "leaf": "p0233"
+ },
  "history-of-british-india-mill-1": {
   "white": 0.001,
   "median": 222,
   "kind": "grey",
   "leaf": "p0298"
+ },
+ "history-of-england-macaulay-1": {
+  "white": 0.0,
+  "median": 199,
+  "kind": "dark",
+  "leaf": "p0230"
  },
  "history-of-india-marshman-1": {
   "white": 0.089,
@@ -65,6 +89,18 @@
   "kind": "black-white",
   "leaf": "p0394"
  },
+ "history-of-the-rebellion-clarendon": {
+  "white": 0.0,
+  "median": 172,
+  "kind": "dark",
+  "leaf": "p0691"
+ },
+ "history-of-trade-unionism-webb": {
+  "white": 0.634,
+  "median": 254,
+  "kind": "black-white",
+  "leaf": "p0410"
+ },
  "homes-of-the-london-poor-hill": {
   "white": 0.665,
   "median": 254,
@@ -76,6 +112,12 @@
   "median": 243,
   "kind": "grey",
   "leaf": "p0164"
+ },
+ "intellectual-development-of-europe-draper-1": {
+  "white": 0.587,
+  "median": 253,
+  "kind": "black-white",
+  "leaf": "p0231"
  },
  "life-and-letters-of-bayard-taylor-1": {
   "white": 0.005,
@@ -119,11 +161,23 @@
   "kind": "dark",
   "leaf": "p0251"
  },
+ "terrorism-and-communism-kautsky": {
+  "white": 0.636,
+  "median": 254,
+  "kind": "black-white",
+  "leaf": "p0124"
+ },
  "ti-ping-tien-kwoh-lindley-1": {
   "white": 0.008,
   "median": 230,
   "kind": "grey",
   "leaf": "p0257"
+ },
+ "travels-in-china-barrow": {
+  "white": 0.0,
+  "median": 169,
+  "kind": "dark",
+  "leaf": "p0339"
  },
  "trivia-gay": {
   "white": 0.0,
