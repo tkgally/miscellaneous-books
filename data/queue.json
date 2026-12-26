@@ -678,10 +678,12 @@
    "place": "London, New York, Bombay, Calcutta and Madras",
    "publisher": "Longmans, Green and Co.",
    "images": 821,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-26",
    "checked": "2026-12-18",
-   "note": "Scan: Cornell University Library. Alternatives: historyoftradeun00passuoft and historyoftradeun00webbuoft (Toronto 1920, 500ppi, good alternatives); historyoftradeu00pass (1919?); cu31924017134523 (actually a 1950 impression: no); in.ernet.dli.2015.36979, dli.bengal.* (DLI). Edition question for Tom: 1920 \"revised edition, extended to 1920\" (much enlarged, revised early chapters; ~800pp) vs the original 1894 text (see next row). The bookmarked scan does exist on IA (title page checked). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
+   "note": "Scan: Cornell University Library. Alternatives: historyoftradeun00passuoft and historyoftradeun00webbuoft (Toronto 1920, 500ppi, good alternatives); historyoftradeu00pass (1919?); cu31924017134523 (actually a 1950 impression: no); in.ernet.dli.2015.36979, dli.bengal.* (DLI). Edition question for Tom: 1920 \"revised edition, extended to 1920\" (much enlarged, revised early chapters; ~800pp) vs the original 1894 text (see next row). The bookmarked scan does exist on IA (title page checked). Scan chosen by a search subagent (2026-12-18); scan check not yet done.",
+   "version": 1,
+   "published": "2026-12-26"
   },
   {
    "order": 34,

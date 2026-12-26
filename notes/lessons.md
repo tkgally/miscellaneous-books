@@ -273,6 +273,7 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
   (no scans), checked at each chapter opening, said in `notes_on_text` (*Autumn Tour in Western Persia*, 2026-11-20).
 
 ## Trigger: long quotations in smaller type (trial testimony, speeches, documents)
+- Drafts may mark only the first and last pages of a quotation running over twenty (*History of Trade Unionism*, pp. 445–463): preflight is silent. Look at the line pitch of every page between a `<blockquote>` that does not close and the next one.
 - Drafts wrap such quotations in `<blockquote>` page by page, so a quotation running over dozens of pages is set both ways and preflight `compile` shows “[[cont]] with nothing to continue” (*Anarchy and Anarchists*, 2026-12-26: about 600 paragraphs unmarked on 150 pages). Classify every paragraph by the baseline spacing of tesseract’s hOCR lines that hold its words (two sizes show as two clear peaks), leaving out lines of one word (specks, signature numbers gave false small type), and rewrap by script; look at a sample on the scan. A `[[cont]]` paragraph follows the class of the page before. A candidate for a tool.
 - An `[[image:]]` line inside a `<blockquote>` shows as markup (preflight `stray-markup`): close the quotation round the picture.
 - The checker model’s safeguards can refuse a page in the corrections pass (p0638 there). Do not retry: the draft stands, `tess_compare.py` is its second reading, and the log says so.
@@ -322,6 +323,7 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
 
 
 ## Trigger: appendices, documents, quoted articles
+- Text, notes and tables printed across facing pages (a spread read line by line over the gutter: *History of Trade Unionism*, Appendix VI): every stage reads it page by page and the result is nonsense that no check flags. The scan check names such spreads; put them in reading order by script, moving words between the two page files.
 - Lettered notes or appendices under one `#` heading: the draft typed two of eleven as `#` (*The Southern World*, Notes F and G, 2026-12-03), which made them divisions of their own and hid the notes after them from the contents; preflight passed, the rendered look caught it. `grep '^# ' ` the back matter and compare with the printed contents; give each its `toc_entries` line.
 - A table running over several pages with its column heads printed again at each page top: drop the repeated head row and start the next page's rows with `[[cont]]`, or the editions show one table per page with different widths (*Notes on Colombia*, departments, caught by the rendered look).
 

@@ -1,0 +1,29 @@
+[[page 742]]
+
+[[cont]]| Durham | 1,024,369 | 114,810 | 11·21 |
+| Essex (without West Ham, included in London). | 396,057 | 3,370 | 0·85 |
+| Gloucestershire | 548,886 | 26,030 | 4·74 |
+| Hampshire (without Isle of Wight, treated separately). | 587,578 | 5,665 | 0·96 |
+| Herefordshire | 113,346 | 385 | 0·34 |
+| Hertfordshire | 215,179 | 1,125 | 0·52 |
+| Huntingdonshire | 50,289 | 20 | 0·04 |
+| Isle of Wight | 78,672 | 295 | 0·37 |
+| Kent (without Bromley, included in London). | 737,044 | 12,445 | 1·69 |
+| Lancashire | 3,957,906 | 331,535 | 8·63 |
+| Leicestershire | 379,286 | 27,845 | 7·34 |
+| Lincoln | 467,281 | 9,480 | 2·03 |
+| London (including Bromley, Croydon, Kingston, Richmond, West Ham and Middlesex). | 5,517,583 | 194,083 | 3·52 |
+| Norfolk | 460,362 | 4,880 | 1·06 |
+| Northamptonshire | 308,072 | 12,210 | 3·96 |
+| Northumberland | 506,030 | 56,815 | 11·23 |
+| Nottinghamshire | 505,311 | 31,050 | 6·14 |
+| Oxford | 188,220 | 1,815 | 0·96 |
+| Rutland | 22,123 | 0 | 0·00 |
+| Shropshire | 254,765 | 3,225 | 1·26 |
+| Somerset | 510,076 | 6,595 | 1·29 |
+| Staffordshire | 1,103,452 | 49,545 | 4·49 |
+| Suffolk | 353,758 | 14,885 | 4·21 |
+| Surrey (without Croydon, Kingston, and Richmond, included in London). | 275,638 | 730 | 0·26 |
+| Sussex | 554,542 | 2,810 | 0·51 |
+| Warwickshire | 801,738 | 33,600 | 4·19 |
+| Westmoreland | 66,215 | 530 | 0·80 |

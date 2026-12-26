@@ -1,0 +1,505 @@
+{
+ "id": "history-of-trade-unionism-webb",
+ "version": 1,
+ "date": "2026-12-26",
+ "title": "The History of Trade Unionism",
+ "subtitle": "Revised Edition, Extended to 1920",
+ "short_title": "The History of Trade Unionism",
+ "authors": [
+  {
+   "name": "Sidney Webb",
+   "sort": "Webb, Sidney",
+   "born": 1859,
+   "died": 1947
+  },
+  {
+   "name": "Beatrice Webb",
+   "sort": "Webb, Beatrice",
+   "born": 1858,
+   "died": 1943
+  }
+ ],
+ "place": "London",
+ "publisher": "Longmans, Green and Co.",
+ "year": 1920,
+ "edition_statement": "Revised edition, extended to 1920",
+ "subjects": [
+  "Labor Unions",
+  "History",
+  "Economics",
+  "Great Britain"
+ ],
+ "source": {
+  "ia_identifier": "cu31924006358414",
+  "contributor": "Cornell University Library"
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-26",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0023",
+   "kind": "contents"
+  },
+  {
+   "at": "p0025",
+   "kind": "chapter",
+   "toc_title": "Chapter I. The Origins of Trade Unionism"
+  },
+  {
+   "at": "p0088",
+   "kind": "chapter",
+   "toc_title": "Chapter II. The Struggle for Existence [1799–1825]"
+  },
+  {
+   "at": "p0137",
+   "kind": "chapter",
+   "toc_title": "Chapter III. The Revolutionary Period [1829–1842]"
+  },
+  {
+   "at": "p0204",
+   "kind": "chapter",
+   "toc_title": "Chapter IV. The New Spirit and the New Model [1843–1860]"
+  },
+  {
+   "at": "p0257",
+   "kind": "chapter",
+   "toc_title": "Chapter V. The Junta and their Allies"
+  },
+  {
+   "at": "p0323",
+   "kind": "chapter",
+   "toc_title": "Chapter VI. Sectional Developments [1863–1885]"
+  },
+  {
+   "at": "p0382",
+   "kind": "chapter",
+   "toc_title": "Chapter VII. The Old Unionism and the New [1875–1890]"
+  },
+  {
+   "at": "p0446",
+   "kind": "chapter",
+   "toc_title": "Chapter VIII. The Trade Union World [1890–1894]"
+  },
+  {
+   "at": "p0496",
+   "kind": "chapter",
+   "toc_title": "Chapter IX. Thirty Years’ Growth [1890–1920]"
+  },
+  {
+   "at": "p0618",
+   "kind": "chapter",
+   "toc_title": "Chapter X. The Place of Trade Unionism in the State [1890–1920]"
+  },
+  {
+   "at": "p0701",
+   "kind": "chapter",
+   "toc_title": "Chapter XI. Political Organisation [1900–1920]"
+  },
+  {
+   "at": "p0789",
+   "kind": "index"
+  },
+  {
+   "at": "p0809",
+   "kind": "advertisements"
+  }
+ ],
+ "toc_entries": [
+  {
+   "at": "p0033",
+   "starts": "But if the example of the building trades",
+   "title": "The Medieval Building Trades"
+  },
+  {
+   "at": "p0039",
+   "starts": "It is often taken for granted",
+   "title": "Craft Gilds and Trade Unions"
+  },
+  {
+   "at": "p0045",
+   "starts": "Let us now turn from the hypothetical",
+   "title": "The Beginnings of Trade Unionism"
+  },
+  {
+   "at": "p0054",
+   "starts": "More definite evidence is afforded",
+   "title": "The Tailors and Other Early Combinations"
+  },
+  {
+   "at": "p0064",
+   "starts": "But the cardinal example",
+   "title": "The Worker Divorced from the Means of Production"
+  },
+  {
+   "at": "p0072",
+   "starts": "The dominant industrial policy",
+   "title": "The Elizabethan Statute and Laisser-faire"
+  },
+  {
+   "at": "p0081",
+   "starts": "Meanwhile the despairing operatives",
+   "title": "The Appeal to the Law and the Statute’s Repeal"
+  },
+  {
+   "at": "p0095",
+   "starts": "The general Combination Act of 1800",
+   "title": "The Combination Acts of 1799 and 1800"
+  },
+  {
+   "at": "p0105",
+   "starts": "But it was in the new textile",
+   "title": "Repression in the Textile Industries"
+  },
+  {
+   "at": "p0113",
+   "starts": "The coal-miners were in many",
+   "title": "Miners, Luddites, and Solidarity"
+  },
+  {
+   "at": "p0120",
+   "starts": "Francis Place was a master tailor",
+   "title": "Francis Place and the Repeal Campaign"
+  },
+  {
+   "at": "p0129",
+   "starts": "The opening of the session of 1825",
+   "title": "The Capitalist Reaction of 1825"
+  },
+  {
+   "at": "p0149",
+   "starts": "The Grand Rules of the Builders",
+   "title": "The Builders’ Union"
+  },
+  {
+   "at": "p0159",
+   "starts": "Nothing in the annals of Unionism",
+   "title": "The Grand National Consolidated Trades Union"
+  },
+  {
+   "at": "p0168",
+   "starts": "The story of the trial and transportation",
+   "title": "The Dorchester Labourers"
+  },
+  {
+   "at": "p0178",
+   "starts": "In the bad times which followed",
+   "title": "The Owenite Influence"
+  },
+  {
+   "at": "p0188",
+   "starts": "It was under the influence of these large",
+   "title": "Why the Great Unions Collapsed"
+  },
+  {
+   "at": "p0198",
+   "starts": "The political developments of these years",
+   "title": "Trade Unionism and Chartism"
+  },
+  {
+   "at": "p0210",
+   "starts": "But the culminating point in this revival",
+   "title": "The National Association of United Trades"
+  },
+  {
+   "at": "p0222",
+   "starts": "With increased acquaintance with industrial",
+   "title": "The New Spirit"
+  },
+  {
+   "at": "p0228",
+   "starts": "To understand the rise of this remarkable",
+   "title": "The Rise of the Engineers"
+  },
+  {
+   "at": "p0238",
+   "starts": "The successful accomplishment of the amalgamation",
+   "title": "The Lock-out of 1852 and the “New Model”"
+  },
+  {
+   "at": "p0248",
+   "starts": "The five or six years following",
+   "title": "The Building Trades and the Strike of 1859"
+  },
+  {
+   "at": "p0266",
+   "starts": "The formation between 1858 and 1867",
+   "title": "The Trades Councils"
+  },
+  {
+   "at": "p0275",
+   "starts": "Early in 1863 Alexander Campbell",
+   "title": "The Master and Servant Act"
+  },
+  {
+   "at": "p0281",
+   "starts": "The Trade Unions world seems",
+   "title": "The Sheffield Outrages"
+  },
+  {
+   "at": "p0287",
+   "starts": "The first action of the Junta",
+   "title": "The Royal Commission of 1867"
+  },
+  {
+   "at": "p0298",
+   "starts": "By the beginning of 1869",
+   "title": "The Trade Union Act of 1871"
+  },
+  {
+   "at": "p0307",
+   "starts": "The wider issue which remained",
+   "title": "The Agitation against the Criminal Law"
+  },
+  {
+   "at": "p0316",
+   "starts": "The paramount importance of the legal",
+   "title": "The Legal Status Won"
+  },
+  {
+   "at": "p0331",
+   "starts": "Not less important than the somewhat",
+   "title": "The Cotton Operatives"
+  },
+  {
+   "at": "p0343",
+   "starts": "Time and growth were",
+   "title": "The Drawbacks of the Amalgamated Societies"
+  },
+  {
+   "at": "p0352",
+   "starts": "Like the outburst of 1833",
+   "title": "The Expansion of 1871–1875 and the Farm Labourers"
+  },
+  {
+   "at": "p0361",
+   "starts": "On the whole the contrast",
+   "title": "Arbitration and Sliding Scales"
+  },
+  {
+   "at": "p0369",
+   "starts": "The great struggles of 1875",
+   "title": "The Slump and Sectionalism"
+  },
+  {
+   "at": "p0390",
+   "starts": "The programme of the Parliamentary Committee",
+   "title": "The Parliamentary Programme, 1875–1885"
+  },
+  {
+   "at": "p0399",
+   "starts": "If we had to assign to any one event",
+   "title": "The New Ferment and the Socialists"
+  },
+  {
+   "at": "p0407",
+   "starts": "The working man found no more comfort",
+   "title": "John Burns and the Unemployed"
+  },
+  {
+   "at": "p0415",
+   "starts": "In the meantime the growing divergence",
+   "title": "The Miners and the Trades Union Congress"
+  },
+  {
+   "at": "p0425",
+   "starts": "The great dock strike of 1889",
+   "title": "The Dock Strike of 1889"
+  },
+  {
+   "at": "p0433",
+   "starts": "But whilst the new faith",
+   "title": "The New Unionism"
+  },
+  {
+   "at": "p0453",
+   "starts": "For the general reader, this table",
+   "title": "Unionism Trade by Trade"
+  },
+  {
+   "at": "p0467",
+   "starts": "But the influence of Trade Unionism on",
+   "title": "The Lodge and the Trades Council"
+  },
+  {
+   "at": "p0488",
+   "starts": "The foregoing narrative gives us",
+   "title": "The Trade Union Officer"
+  },
+  {
+   "at": "p0499",
+   "starts": "The Cotton Operatives",
+   "title": "The Cotton Operatives"
+  },
+  {
+   "at": "p0505",
+   "starts": "The Building Trades",
+   "title": "The Building Trades"
+  },
+  {
+   "at": "p0508",
+   "starts": "Engineering and the Metal Trades",
+   "title": "Engineering and the Metal Trades"
+  },
+  {
+   "at": "p0516",
+   "starts": "The Compositors",
+   "title": "Compositors, Shoemakers, and Women Workers"
+  },
+  {
+   "at": "p0521",
+   "starts": "The General Workers",
+   "title": "The General Workers"
+  },
+  {
+   "at": "p0527",
+   "starts": "The “Black-Coated Proletariat”",
+   "title": "The “Black-Coated Proletariat”"
+  },
+  {
+   "at": "p0534",
+   "starts": "The Miners",
+   "title": "The Miners"
+  },
+  {
+   "at": "p0546",
+   "starts": "The Railwaymen",
+   "title": "The Railwaymen"
+  },
+  {
+   "at": "p0557",
+   "starts": "At the beginning of 1914",
+   "title": "The Railway Strike of 1919"
+  },
+  {
+   "at": "p0570",
+   "starts": "Amalgamations and Federations",
+   "title": "Amalgamations and Federations"
+  },
+  {
+   "at": "p0578",
+   "starts": "The General Federation of Trade Unions",
+   "title": "The General Federation and the Trades Councils"
+  },
+  {
+   "at": "p0585",
+   "starts": "The Trades Union Congress",
+   "title": "The Trades Union Congress"
+  },
+  {
+   "at": "p0599",
+   "starts": "The Officers of the Trade Union Movement",
+   "title": "The Officers of the Trade Union Movement"
+  },
+  {
+   "at": "p0610",
+   "starts": "Quite another type, of more recent",
+   "title": "Political Officers and Office Organisation"
+  },
+  {
+   "at": "p0624",
+   "starts": "The Taff Vale Case",
+   "title": "The Taff Vale Case"
+  },
+  {
+   "at": "p0632",
+   "starts": "The Osborne Judgement",
+   "title": "The Osborne Judgement"
+  },
+  {
+   "at": "p0639",
+   "starts": "The Miscarriage of Justice",
+   "title": "A Miscarriage of Justice"
+  },
+  {
+   "at": "p0655",
+   "starts": "The Trade Union Act of 1913",
+   "title": "The Trade Union Act of 1913"
+  },
+  {
+   "at": "p0660",
+   "starts": "British Trade Unionism and the War",
+   "title": "Trade Unionism and the War"
+  },
+  {
+   "at": "p0673",
+   "starts": "The Revolution in Thought",
+   "title": "The Revolution in Thought"
+  },
+  {
+   "at": "p0687",
+   "starts": "The Increased Reliance on Direct Action",
+   "title": "Direct Action"
+  },
+  {
+   "at": "p0705",
+   "starts": "In 1887, at his first appearance",
+   "title": "Keir Hardie and the Independent Labour Party"
+  },
+  {
+   "at": "p0714",
+   "starts": "During the war (1914",
+   "title": "The Labour Party during the War"
+  },
+  {
+   "at": "p0723",
+   "starts": "It can hardly be said that during",
+   "title": "The Labour Party in Parliament and Locally"
+  },
+  {
+   "at": "p0728",
+   "starts": "It must be apparent that any history",
+   "title": "Democracy in Industry and Politics"
+  },
+  {
+   "at": "p0735",
+   "starts": "But Trade Unionism, though it has gone",
+   "title": "The Future of the Trade Unions"
+  }
+ ],
+ "keep_hyphens": [
+  "p0129",
+  "p0234",
+  "p0319",
+  "p0497",
+  "p0519",
+  "p0589",
+  "p0715",
+  "p0778"
+ ],
+ "omitted_from_reading": "The half-title, printed contents, index, and publisher’s list of other works are in the JSON only.",
+ "summary": "Sidney Webb (1859–1947) and Beatrice Webb (1858–1943) were British social investigators and Fabian socialists. First published in 1894, this history was revised and extended to 1920. It follows trade unions in Great Britain from their beginnings in the late seventeenth century through the Combination Laws, the revolutionary years around 1830, the amalgamated societies of the mid-century, the New Unionism of 1889, and the growth of membership to 1920, and it describes the place of unions in the state and their part in forming the Labour Party. Appendices give documents and statistics.",
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-26",
+  "pages": 40,
+  "words": 14542,
+  "differences": 2,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "history-of-trade-unionism-webb v1"
+ },
+ "notes_on_text": [
+  "The statistical tables and notes of Appendix VI (pp. 744–749) are printed across facing pages, so that a line runs from the left page to the right. They are given here in reading order, and each pair of facing tables is made one table.",
+  "Some totals in the tables of Appendix VI do not equal the sum of the figures above them, and a few percentages elsewhere do not match their figures. They are given as printed.",
+  "A former owner of the scanned copy underlined lines and marked the margins by hand. These marks are not part of the printed book and are not reproduced."
+ ]
+}
