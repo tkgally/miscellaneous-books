@@ -1,0 +1,83 @@
+[[page ?]]
+
+# Contents.
+
+<sc>Chapter.</sc>
+
+[[right]] <sc>Page.</sc>
+
+[[center]] I.
+
+[[center]] <sc>Revolution and Terror</sc> <pref>1</pref>
+
+[[center]] II.
+
+[[center]] <sc>Paris</sc> <pref>3</pref>
+
+[[center]] III.
+
+[[center]] <sc>The Great Revolution</sc> <pref>13</pref>
+
+[[center]] IV.
+
+[[center]] <sc>The First Paris Commune:</sc>
+
+[[center]] <sc>The Paris Proletariat and Its Fighting Methods</sc> <pref>20</pref>
+
+[[center]] <sc>The Failure of Terrorism</sc> <pref>31</pref>
+
+[[center]] V.
+
+[[center]] <sc>The Traditions of the Reign of Terror</sc> <pref>43</pref>
+
+[[center]] VI.
+
+[[center]] <sc>The Second Paris Commune:</sc>
+
+[[center]] <sc>The Origin of the Commune</sc> <pref>53</pref>
+
+[[center]] <sc>Workmen’s Councils and the Central Committee</sc> <pref>67</pref>
+
+[[center]] <sc>The Jacobins in the Commune</sc> <pref>74</pref>
+
+[[center]] <sc>The International and the Commune</sc> <pref>78</pref>
+
+[[center]] <sc>The Socialism of the Commune</sc> <pref>90</pref>
+
+[[center]] <sc>Centralisation and Federalism</sc> <pref>100</pref>
+
+[[center]] <sc>Terrorist Ideas of the Commune</sc> <pref>111</pref>
+
+[[center]] VII.
+
+[[center]] <sc>The Effect of Civilisation on Human Customs:</sc>
+
+[[center]] <sc>Brutality and Humanity</sc> <pref>121</pref>
+
+[[center]] <sc>Two Tendencies</sc> <pref>127</pref>
+
+[[center]] <sc>Slaughter and Terrorism</sc> <pref>133</pref>
+
+[[center]] <sc>The Humanising of Conduct in the Nineteenth Century</sc> <pref>140</pref>
+
+[[center]] <sc>The Effects of the War</sc> <pref>149</pref>
+
+[[center]] VIII.
+
+[[center]] <sc>The Communists at Work:</sc>
+
+[[center]] <sc>Expropriation and Organisation</sc> <pref>158</pref>
+
+[[center]] <sc>The Growth of the Proletariat</sc> <pref>172</pref>
+
+[[center]] <sc>The Dictatorship</sc> <pref>182</pref>
+
+[[center]] <sc>Corruption</sc> <pref>187</pref>
+
+[[center]] <sc>The Change in Bolshevism</sc> <pref>198</pref>
+
+[[center]] <sc>The Terror</sc> <pref>208</pref>
+
+[[center]] <sc>The Outlook for the Soviet Republic</sc> <pref>214</pref>
+
+[[center]] <sc>The Outlook for the World Revolution</sc> <pref>221</pref>

@@ -1,0 +1,222 @@
+{
+ "id": "terrorism-and-communism-kautsky",
+ "version": 1,
+ "date": "2026-12-26",
+ "title": "Terrorism and Communism",
+ "subtitle": "A Contribution to the Natural History of Revolution",
+ "short_title": "Terrorism and Communism",
+ "authors": [
+  {
+   "name": "Karl Kautsky",
+   "sort": "Kautsky, Karl",
+   "born": 1854,
+   "died": 1938
+  }
+ ],
+ "place": "London",
+ "publisher": "The National Labour Press",
+ "year": 1920,
+ "edition_statement": "English translation by W. H. Kerridge, first published in 1920",
+ "subjects": [
+  "History",
+  "Politics",
+  "Socialism",
+  "France",
+  "Russia"
+ ],
+ "source": {
+  "ia_identifier": "cu31924002196727",
+  "contributor": "Cornell University Library"
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-26",
+   "note": "First publication."
+  }
+ ],
+ "summary": [
+  "Karl Kautsky (1854–1938) was a leading Marxist theorist of German Social Democracy. He wrote this book in 1918 and 1919, after the revolutions in Russia and Germany, and dated its preface at Charlottenburg in June 1919. W. H. Kerridge translated it into English.",
+  "Kautsky examines revolutionary terror: its place in the French Revolution, the Paris Communes of the 1790s and of 1871, the changes in manners and conduct from early times to the First World War, and the economic policy and terror of the Bolshevik government. He argues against the Bolshevik use of terror and dictatorship, and closes on the outlook for the Soviet Republic and for world revolution."
+ ],
+ "divisions": [
+  {
+   "at": "p0002",
+   "kind": "front"
+  },
+  {
+   "at": "p0004",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0006",
+   "kind": "preface"
+  },
+  {
+   "at": "p0010",
+   "kind": "contents"
+  }
+ ],
+ "omitted_from_reading": "The half-title and the printed table of contents are in the JSON only.",
+ "notes_on_text": [
+  "The type of this printing is often worn or broken. A comma that shows only its dot is given as a comma.",
+  "A former owner of the copy scanned underlined passages and marked the margins; these marks are not reproduced.",
+  "The contents list the sections of chapters IV and VI–VIII under their chapters, as the printed contents does, and add one section heading of chapter IV, “The Origins of the Regiment of Terror”, that stands in the text only."
+ ],
+ "keep_hyphens": [
+  "p0122",
+  "p0240"
+ ],
+ "toc_entries": [
+  {
+   "at": "p0031",
+   "starts": "The Paris Proletariat and its Fighting Methods.",
+   "title": "The Paris Proletariat and its Fighting Methods",
+   "editor": false
+  },
+  {
+   "at": "p0036",
+   "starts": "The Origins of the Regiment of Terror.",
+   "title": "The Origins of the Regiment of Terror",
+   "editor": false
+  },
+  {
+   "at": "p0042",
+   "starts": "The Failure of Terrorism.",
+   "title": "The Failure of Terrorism",
+   "editor": false
+  },
+  {
+   "at": "p0064",
+   "starts": "The Origin of the Commune.",
+   "title": "The Origin of the Commune",
+   "editor": false
+  },
+  {
+   "at": "p0078",
+   "starts": "Workmen’s Councils and the Central Committee.",
+   "title": "Workmen’s Councils and the Central Committee",
+   "editor": false
+  },
+  {
+   "at": "p0085",
+   "starts": "The Jacobins in the Commune.",
+   "title": "The Jacobins in the Commune",
+   "editor": false
+  },
+  {
+   "at": "p0089",
+   "starts": "The International and the Commune.",
+   "title": "The International and the Commune",
+   "editor": false
+  },
+  {
+   "at": "p0101",
+   "starts": "The Socialism of the Commune.",
+   "title": "The Socialism of the Commune",
+   "editor": false
+  },
+  {
+   "at": "p0111",
+   "starts": "Centralisation and Federalism.",
+   "title": "Centralisation and Federalism",
+   "editor": false
+  },
+  {
+   "at": "p0122",
+   "starts": "Terrorist Ideas of the Commune.",
+   "title": "Terrorist Ideas of the Commune",
+   "editor": false
+  },
+  {
+   "at": "p0132",
+   "starts": "Brutality and Humanity.",
+   "title": "Brutality and Humanity",
+   "editor": false
+  },
+  {
+   "at": "p0138",
+   "starts": "Two Tendencies.",
+   "title": "Two Tendencies",
+   "editor": false
+  },
+  {
+   "at": "p0144",
+   "starts": "Slaughter and Terrorism.",
+   "title": "Slaughter and Terrorism",
+   "editor": false
+  },
+  {
+   "at": "p0151",
+   "starts": "The Humanising of Conduct in the Nineteenth Century.",
+   "title": "The Humanising of Conduct in the Nineteenth Century",
+   "editor": false
+  },
+  {
+   "at": "p0160",
+   "starts": "The Effects of the War.",
+   "title": "The Effects of the War",
+   "editor": false
+  },
+  {
+   "at": "p0169",
+   "starts": "Expropriation and Organisation.",
+   "title": "Expropriation and Organisation",
+   "editor": false
+  },
+  {
+   "at": "p0183",
+   "starts": "The Growth of the Proletariat.",
+   "title": "The Growth of the Proletariat",
+   "editor": false
+  },
+  {
+   "at": "p0193",
+   "starts": "The Dictatorship.",
+   "title": "The Dictatorship",
+   "editor": false
+  },
+  {
+   "at": "p0198",
+   "starts": "Corruption.",
+   "title": "Corruption",
+   "editor": false
+  },
+  {
+   "at": "p0209",
+   "starts": "The Change in Bolshevism.",
+   "title": "The Change in Bolshevism",
+   "editor": false
+  },
+  {
+   "at": "p0219",
+   "starts": "The Terror.",
+   "title": "The Terror",
+   "editor": false
+  },
+  {
+   "at": "p0225",
+   "starts": "The Outlook for the Soviet Republic.",
+   "title": "The Outlook for the Soviet Republic",
+   "editor": false
+  },
+  {
+   "at": "p0232",
+   "starts": "The Outlook for the World Revolution.",
+   "title": "The Outlook for the World Revolution",
+   "editor": false
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-26",
+  "pages": 40,
+  "words": 12458,
+  "differences": 2,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "terrorism-and-communism-kautsky v1"
+ }
+}
