@@ -3360,6 +3360,14 @@ class QualityAudit(unittest.TestCase):
         self.assertNotIn("<script>", page)
 
 
+class QualityRaisedLetters(unittest.TestCase):
+    def test_raised_characters_match_sup_markup(self):
+        import quality_audit as qa
+        self.assertEqual(qa.tokens("y<sup>e</sup> M<sup>r</sup> W<sup>m</sup> xij<sup>d</sup>"),
+                         qa.tokens("yᵉ Mʳ Wᵐ xijᵈ"))
+        self.assertNotEqual(qa.tokens("y<sup>e</sup>"), qa.tokens("yᵗ"))
+
+
 class Llm(unittest.TestCase):
     """tools/llm.py: vendor-neutral model calls (notes/preferences.md 2026-12-17)."""
 

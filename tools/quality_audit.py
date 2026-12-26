@@ -85,6 +85,13 @@ def plain_lines(page_text):
     return out
 
 
+def lower_raised(s):
+    """Raised letters typed as characters (yᵉ, Mʳ) -> the letters: a re-reading types them so, the page files
+    mark them <sup>, and raising is not compared (audits of 2026-12-24 and 2026-12-26)."""
+    return "".join(unicodedata.normalize("NFKC", c) if unicodedata.category(c) == "Lm"
+                   and unicodedata.decomposition(c).startswith("<super>") else c for c in s)
+
+
 def tokens(page_text):
     """[(text, style)] with '¶' between paragraphs; style is '', 'i', 'sc', 'b' or a '+' join, for words only."""
     out = []
@@ -92,6 +99,7 @@ def tokens(page_text):
         if n:
             out.append(("¶", ""))
         open_ = []
+        ln = lower_raised(ln)
         for part in re.split(r"(</?(?:i|sc|b)>)", ln):
             m = re.fullmatch(r"<(/?)(i|sc|b)>", part)
             if m:

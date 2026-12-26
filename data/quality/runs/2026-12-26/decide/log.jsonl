@@ -1,0 +1,9 @@
+{"cost": 0.0772282, "completion_tokens": 458, "turns": 4, "seconds": 4.5, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "history-of-the-mongols-howorth-1 p0355"}
+{"cost": 0.08100879999999999, "completion_tokens": 654, "turns": 4, "seconds": 6.3, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "history-of-the-mongols-howorth-1 p0449"}
+{"cost": 0.07841699999999999, "completion_tokens": 613, "turns": 4, "seconds": 5.7, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "memorials-of-japon-rundall p0239"}
+{"cost": 0.1235722, "completion_tokens": 1978, "turns": 4, "seconds": 18.1, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "dawn-of-british-trade p0234"}
+{"cost": 0.07533880000000001, "completion_tokens": 504, "turns": 4, "seconds": 4.6, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "dawn-of-british-trade p0330"}
+{"cost": 0.0789144, "completion_tokens": 635, "turns": 4, "seconds": 6.5, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "history-of-british-india-mill-1 p0101"}
+{"cost": 0.07608000000000001, "completion_tokens": 579, "turns": 4, "seconds": 5.3, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "intellectual-development-of-europe-draper-1 p0218"}
+{"cost": 0.08468039999999999, "completion_tokens": 428, "turns": 5, "seconds": 4.8, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "history-of-the-rebellion-clarendon p1193"}
+{"cost": 0.0877136, "completion_tokens": 427, "turns": 5, "seconds": 4.5, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "history-of-the-rebellion-clarendon p1255"}
