@@ -15,5 +15,5 @@
 In the same scene he afterwards affects melancholy, from pure satisfaction of heart, and professes reform, because it is the farthest thing in the world from his thoughts. He has no qualms of conscience, and therefore would as soon talk of them as of anything else when the humour takes him.
 
 <blockquote>
-“<i>Falstaff.</i> But Hal, I pr’ythee trouble me no more with vanity. I would to God thou and I knew where a commodity of good names were to be bought: an old lord of council rated me the other day in the street about you, sir; but I mark’d him not, and yet he talked very wisely, and in the street too.
+“<i>Falstaff.</i> But Hal, I pr’ythee trouble me no more with vanity. I would to God thou and I knew where a commodity of good names were to be bought: an old lord of council rated me the other day in the street about you, sir; but I mark’d him [[corr nct|not]], and yet he talked very wisely, and in the street too.
 </blockquote>
