@@ -1,0 +1,548 @@
+{
+ "kind": "weekly",
+ "date": "2026-12-26",
+ "seed": "weekly 2026-12-26",
+ "seed_int": 221351011803099,
+ "readers": [
+  "reader",
+  "checker"
+ ],
+ "corpus_pages": 14376,
+ "corpus_words": 6142092,
+ "books": 35,
+ "not_cached": {},
+ "strata": {
+  "P1 (2026-12-17–) / black-white": {
+   "words": 669106,
+   "pages": 1792,
+   "sampled": 6
+  },
+  "P1 (2026-12-17–) / dark": {
+   "words": 727022,
+   "pages": 2117,
+   "sampled": 6
+  },
+  "P1 (2026-12-17–) / grey": {
+   "words": 1596294,
+   "pages": 4699,
+   "sampled": 8
+  },
+  "P2 (2026-12-24–) / black-white": {
+   "words": 165119,
+   "pages": 445,
+   "sampled": 6
+  },
+  "P2 (2026-12-24–) / dark": {
+   "words": 1908179,
+   "pages": 2432,
+   "sampled": 10
+  },
+  "P2 (2026-12-24–) / grey": {
+   "words": 232672,
+   "pages": 758,
+   "sampled": 6
+  },
+  "P3 (2026-12-26–) / black-white": {
+   "words": 359637,
+   "pages": 1026,
+   "sampled": 6
+  },
+  "P3 (2026-12-26–) / dark": {
+   "words": 141289,
+   "pages": 447,
+   "sampled": 6
+  },
+  "P3 (2026-12-26–) / grey": {
+   "words": 342774,
+   "pages": 660,
+   "sampled": 6
+  }
+ },
+ "periods": [
+  "2026-12-17",
+  "2026-12-24",
+  "2026-12-26"
+ ],
+ "pages": [
+  {
+   "book": "america-as-i-saw-it-tweedie",
+   "leaf": "p0434",
+   "words": 303,
+   "date": "2026-12-18",
+   "scan": "black-white",
+   "stratum": "P1 (2026-12-17–) / black-white"
+  },
+  {
+   "book": "history-of-the-mongols-howorth-1",
+   "leaf": "p0253",
+   "words": 533,
+   "date": "2026-12-23",
+   "scan": "black-white",
+   "stratum": "P1 (2026-12-17–) / black-white"
+  },
+  {
+   "book": "history-of-the-mongols-howorth-1",
+   "leaf": "p0355",
+   "words": 540,
+   "date": "2026-12-23",
+   "scan": "black-white",
+   "stratum": "P1 (2026-12-17–) / black-white"
+  },
+  {
+   "book": "history-of-the-mongols-howorth-1",
+   "leaf": "p0400",
+   "words": 454,
+   "date": "2026-12-23",
+   "scan": "black-white",
+   "stratum": "P1 (2026-12-17–) / black-white"
+  },
+  {
+   "book": "history-of-the-mongols-howorth-1",
+   "leaf": "p0449",
+   "words": 526,
+   "date": "2026-12-23",
+   "scan": "black-white",
+   "stratum": "P1 (2026-12-17–) / black-white"
+  },
+  {
+   "book": "homes-of-the-london-poor-hill",
+   "leaf": "p0033",
+   "words": 364,
+   "date": "2026-12-21",
+   "scan": "black-white",
+   "stratum": "P1 (2026-12-17–) / black-white"
+  },
+  {
+   "book": "coffee-houses-robinson",
+   "leaf": "p0019",
+   "words": 197,
+   "date": "2026-12-23",
+   "scan": "dark",
+   "stratum": "P1 (2026-12-17–) / dark"
+  },
+  {
+   "book": "coffee-houses-robinson",
+   "leaf": "p0169",
+   "words": 243,
+   "date": "2026-12-23",
+   "scan": "dark",
+   "stratum": "P1 (2026-12-17–) / dark"
+  },
+  {
+   "book": "memorials-of-japon-rundall",
+   "leaf": "p0239",
+   "words": 237,
+   "date": "2026-12-23",
+   "scan": "dark",
+   "stratum": "P1 (2026-12-17–) / dark"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0112",
+   "words": 604,
+   "date": "2026-12-22",
+   "scan": "dark",
+   "stratum": "P1 (2026-12-17–) / dark"
+  },
+  {
+   "book": "north-american-indians-catlin-2",
+   "leaf": "p0351",
+   "words": 538,
+   "date": "2026-12-22",
+   "scan": "dark",
+   "stratum": "P1 (2026-12-17–) / dark"
+  },
+  {
+   "book": "wanderer-in-london-lucas",
+   "leaf": "p0295",
+   "words": 340,
+   "date": "2026-12-22",
+   "scan": "dark",
+   "stratum": "P1 (2026-12-17–) / dark"
+  },
+  {
+   "book": "dawn-of-british-trade",
+   "leaf": "p0234",
+   "words": 312,
+   "date": "2026-12-23",
+   "scan": "grey",
+   "stratum": "P1 (2026-12-17–) / grey"
+  },
+  {
+   "book": "dawn-of-british-trade",
+   "leaf": "p0330",
+   "words": 900,
+   "date": "2026-12-23",
+   "scan": "grey",
+   "stratum": "P1 (2026-12-17–) / grey"
+  },
+  {
+   "book": "doctor-syntax-through-london",
+   "leaf": "p0137",
+   "words": 181,
+   "date": "2026-12-22",
+   "scan": "grey",
+   "stratum": "P1 (2026-12-17–) / grey"
+  },
+  {
+   "book": "doctor-syntax-through-london",
+   "leaf": "p0353",
+   "words": 194,
+   "date": "2026-12-22",
+   "scan": "grey",
+   "stratum": "P1 (2026-12-17–) / grey"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0078",
+   "words": 456,
+   "date": "2026-12-23",
+   "scan": "grey",
+   "stratum": "P1 (2026-12-17–) / grey"
+  },
+  {
+   "book": "echoes-from-old-calcutta-busteed",
+   "leaf": "p0185",
+   "words": 412,
+   "date": "2026-12-23",
+   "scan": "grey",
+   "stratum": "P1 (2026-12-17–) / grey"
+  },
+  {
+   "book": "history-of-british-india-mill-1",
+   "leaf": "p0101",
+   "words": 284,
+   "date": "2026-12-23",
+   "scan": "grey",
+   "stratum": "P1 (2026-12-17–) / grey"
+  },
+  {
+   "book": "life-and-letters-of-bayard-taylor-1",
+   "leaf": "p0370",
+   "words": 288,
+   "date": "2026-12-17",
+   "scan": "grey",
+   "stratum": "P1 (2026-12-17–) / grey"
+  },
+  {
+   "book": "intellectual-development-of-europe-draper-1",
+   "leaf": "p0066",
+   "words": 374,
+   "date": "2026-12-25",
+   "scan": "black-white",
+   "stratum": "P2 (2026-12-24–) / black-white"
+  },
+  {
+   "book": "intellectual-development-of-europe-draper-1",
+   "leaf": "p0095",
+   "words": 385,
+   "date": "2026-12-25",
+   "scan": "black-white",
+   "stratum": "P2 (2026-12-24–) / black-white"
+  },
+  {
+   "book": "intellectual-development-of-europe-draper-1",
+   "leaf": "p0157",
+   "words": 392,
+   "date": "2026-12-25",
+   "scan": "black-white",
+   "stratum": "P2 (2026-12-24–) / black-white"
+  },
+  {
+   "book": "intellectual-development-of-europe-draper-1",
+   "leaf": "p0172",
+   "words": 433,
+   "date": "2026-12-25",
+   "scan": "black-white",
+   "stratum": "P2 (2026-12-24–) / black-white"
+  },
+  {
+   "book": "intellectual-development-of-europe-draper-1",
+   "leaf": "p0208",
+   "words": 352,
+   "date": "2026-12-25",
+   "scan": "black-white",
+   "stratum": "P2 (2026-12-24–) / black-white"
+  },
+  {
+   "book": "intellectual-development-of-europe-draper-1",
+   "leaf": "p0218",
+   "words": 365,
+   "date": "2026-12-25",
+   "scan": "black-white",
+   "stratum": "P2 (2026-12-24–) / black-white"
+  },
+  {
+   "book": "history-of-the-rebellion-clarendon",
+   "leaf": "p0071",
+   "words": 1232,
+   "date": "2026-12-25",
+   "scan": "dark",
+   "stratum": "P2 (2026-12-24–) / dark"
+  },
+  {
+   "book": "history-of-the-rebellion-clarendon",
+   "leaf": "p0920",
+   "words": 659,
+   "date": "2026-12-25",
+   "scan": "dark",
+   "stratum": "P2 (2026-12-24–) / dark"
+  },
+  {
+   "book": "history-of-the-rebellion-clarendon",
+   "leaf": "p1102",
+   "words": 1201,
+   "date": "2026-12-25",
+   "scan": "dark",
+   "stratum": "P2 (2026-12-24–) / dark"
+  },
+  {
+   "book": "history-of-the-rebellion-clarendon",
+   "leaf": "p1193",
+   "words": 1195,
+   "date": "2026-12-25",
+   "scan": "dark",
+   "stratum": "P2 (2026-12-24–) / dark"
+  },
+  {
+   "book": "history-of-the-rebellion-clarendon",
+   "leaf": "p1234",
+   "words": 1162,
+   "date": "2026-12-25",
+   "scan": "dark",
+   "stratum": "P2 (2026-12-24–) / dark"
+  },
+  {
+   "book": "history-of-the-rebellion-clarendon",
+   "leaf": "p1255",
+   "words": 1167,
+   "date": "2026-12-25",
+   "scan": "dark",
+   "stratum": "P2 (2026-12-24–) / dark"
+  },
+  {
+   "book": "history-of-the-rebellion-clarendon",
+   "leaf": "p1262",
+   "words": 1216,
+   "date": "2026-12-25",
+   "scan": "dark",
+   "stratum": "P2 (2026-12-24–) / dark"
+  },
+  {
+   "book": "travels-in-china-barrow",
+   "leaf": "p0036",
+   "words": 258,
+   "date": "2026-12-24",
+   "scan": "dark",
+   "stratum": "P2 (2026-12-24–) / dark"
+  },
+  {
+   "book": "travels-in-china-barrow",
+   "leaf": "p0265",
+   "words": 288,
+   "date": "2026-12-24",
+   "scan": "dark",
+   "stratum": "P2 (2026-12-24–) / dark"
+  },
+  {
+   "book": "travels-in-china-barrow",
+   "leaf": "p0552",
+   "words": 270,
+   "date": "2026-12-24",
+   "scan": "dark",
+   "stratum": "P2 (2026-12-24–) / dark"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0061",
+   "words": 248,
+   "date": "2026-12-25",
+   "scan": "grey",
+   "stratum": "P2 (2026-12-24–) / grey"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0095",
+   "words": 281,
+   "date": "2026-12-25",
+   "scan": "grey",
+   "stratum": "P2 (2026-12-24–) / grey"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0102",
+   "words": 270,
+   "date": "2026-12-25",
+   "scan": "grey",
+   "stratum": "P2 (2026-12-24–) / grey"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0139",
+   "words": 300,
+   "date": "2026-12-25",
+   "scan": "grey",
+   "stratum": "P2 (2026-12-24–) / grey"
+  },
+  {
+   "book": "anarchism-zenker",
+   "leaf": "p0164",
+   "words": 243,
+   "date": "2026-12-25",
+   "scan": "grey",
+   "stratum": "P2 (2026-12-24–) / grey"
+  },
+  {
+   "book": "ti-ping-tien-kwoh-lindley-1",
+   "leaf": "p0448",
+   "words": 358,
+   "date": "2026-12-24",
+   "scan": "grey",
+   "stratum": "P2 (2026-12-24–) / grey"
+  },
+  {
+   "book": "history-of-trade-unionism-webb",
+   "leaf": "p0244",
+   "words": 387,
+   "date": "2026-12-26",
+   "scan": "black-white",
+   "stratum": "P3 (2026-12-26–) / black-white"
+  },
+  {
+   "book": "history-of-trade-unionism-webb",
+   "leaf": "p0475",
+   "words": 454,
+   "date": "2026-12-26",
+   "scan": "black-white",
+   "stratum": "P3 (2026-12-26–) / black-white"
+  },
+  {
+   "book": "history-of-trade-unionism-webb",
+   "leaf": "p0542",
+   "words": 335,
+   "date": "2026-12-26",
+   "scan": "black-white",
+   "stratum": "P3 (2026-12-26–) / black-white"
+  },
+  {
+   "book": "history-of-trade-unionism-webb",
+   "leaf": "p0605",
+   "words": 356,
+   "date": "2026-12-26",
+   "scan": "black-white",
+   "stratum": "P3 (2026-12-26–) / black-white"
+  },
+  {
+   "book": "history-of-trade-unionism-webb",
+   "leaf": "p0653",
+   "words": 342,
+   "date": "2026-12-26",
+   "scan": "black-white",
+   "stratum": "P3 (2026-12-26–) / black-white"
+  },
+  {
+   "book": "terrorism-and-communism-kautsky",
+   "leaf": "p0042",
+   "words": 263,
+   "date": "2026-12-26",
+   "scan": "black-white",
+   "stratum": "P3 (2026-12-26–) / black-white"
+  },
+  {
+   "book": "essays-hazlitt",
+   "leaf": "p0126",
+   "words": 326,
+   "date": "2026-12-26",
+   "scan": "dark",
+   "stratum": "P3 (2026-12-26–) / dark"
+  },
+  {
+   "book": "essays-hazlitt",
+   "leaf": "p0166",
+   "words": 284,
+   "date": "2026-12-26",
+   "scan": "dark",
+   "stratum": "P3 (2026-12-26–) / dark"
+  },
+  {
+   "book": "essays-hazlitt",
+   "leaf": "p0229",
+   "words": 283,
+   "date": "2026-12-26",
+   "scan": "dark",
+   "stratum": "P3 (2026-12-26–) / dark"
+  },
+  {
+   "book": "essays-hazlitt",
+   "leaf": "p0349",
+   "words": 334,
+   "date": "2026-12-26",
+   "scan": "dark",
+   "stratum": "P3 (2026-12-26–) / dark"
+  },
+  {
+   "book": "essays-hazlitt",
+   "leaf": "p0365",
+   "words": 332,
+   "date": "2026-12-26",
+   "scan": "dark",
+   "stratum": "P3 (2026-12-26–) / dark"
+  },
+  {
+   "book": "essays-hazlitt",
+   "leaf": "p0412",
+   "words": 324,
+   "date": "2026-12-26",
+   "scan": "dark",
+   "stratum": "P3 (2026-12-26–) / dark"
+  },
+  {
+   "book": "anarchy-and-anarchists-schaack",
+   "leaf": "p0170",
+   "words": 365,
+   "date": "2026-12-26",
+   "scan": "grey",
+   "stratum": "P3 (2026-12-26–) / grey"
+  },
+  {
+   "book": "anarchy-and-anarchists-schaack",
+   "leaf": "p0191",
+   "words": 414,
+   "date": "2026-12-26",
+   "scan": "grey",
+   "stratum": "P3 (2026-12-26–) / grey"
+  },
+  {
+   "book": "anarchy-and-anarchists-schaack",
+   "leaf": "p0222",
+   "words": 507,
+   "date": "2026-12-26",
+   "scan": "grey",
+   "stratum": "P3 (2026-12-26–) / grey"
+  },
+  {
+   "book": "anarchy-and-anarchists-schaack",
+   "leaf": "p0357",
+   "words": 537,
+   "date": "2026-12-26",
+   "scan": "grey",
+   "stratum": "P3 (2026-12-26–) / grey"
+  },
+  {
+   "book": "anarchy-and-anarchists-schaack",
+   "leaf": "p0426",
+   "words": 642,
+   "date": "2026-12-26",
+   "scan": "grey",
+   "stratum": "P3 (2026-12-26–) / grey"
+  },
+  {
+   "book": "anarchy-and-anarchists-schaack",
+   "leaf": "p0602",
+   "words": 562,
+   "date": "2026-12-26",
+   "scan": "grey",
+   "stratum": "P3 (2026-12-26–) / grey"
+  }
+ ]
+}
