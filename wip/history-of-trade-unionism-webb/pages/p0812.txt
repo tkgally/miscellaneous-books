@@ -1,6 +1,6 @@
 [[page 4]]
 
-# Other Works by Sidney and Beatrice Webb.
+[[center]] OTHER WORKS BY SIDNEY AND BEATRICE WEBB.
 
 [[center]] <sc>Published by</sc>
 
@@ -8,7 +8,7 @@
 
 ## The Co-operative Movement in Great Britain.
 
-[[center]] 2s. 6d. net.
+[[center]] <b>2s. 6d. net.</b>
 
 [[center]] By BEATRICE POTTER (Mrs. <sc>Sidney Webb</sc>).
 
@@ -18,7 +18,7 @@
 
 [[center]] By SIDNEY WEBB.
 
-[[center]] 2s. 6d. net.
+[[center]] <b>2s. 6d. net.</b>
 
 “The best general view of the subject from the moderate Socialist side.”—<i>The Athenæum.</i>
 
@@ -30,6 +30,6 @@
 
 [[center]] Edited by SIDNEY WEBB.
 
-[[center]] 6s. net.
+[[center]] <b>6s. net.</b>
 
 Containing The Development of the Post Office, A Public Service of Railway and Canal Transport, The Nationalisation of the Coal Supply, A State Insurance Department, and a Revolution in the Income Tax.

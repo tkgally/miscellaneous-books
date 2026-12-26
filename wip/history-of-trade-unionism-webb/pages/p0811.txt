@@ -1,12 +1,12 @@
 [[page 3]]
 
-# Other Works by Sidney and Beatrice Webb.
+[[center]] OTHER WORKS BY SIDNEY AND BEATRICE WEBB.
 
 ## Grants in Aid: A Criticism and a Proposal.
 
 [[center]] By SIDNEY WEBB.
 
-[[center]] 6s. net.
+[[center]] <b>6s. net.</b>
 
 The only book on this important subject, affecting every Local Government Official and Councillor, and every Ratepayer.
 
@@ -14,7 +14,7 @@ The only book on this important subject, affecting every Local Government Offici
 
 [[center]] By SIDNEY <sc>and</sc> BEATRICE WEBB.
 
-[[center]] 16s. net.
+[[center]] <b>16s. net.</b>
 
 A new picture of English Country Life since 1689, drawn from original records.
 
@@ -22,7 +22,7 @@ A new picture of English Country Life since 1689, drawn from original records.
 
 [[center]] By SIDNEY <sc>and</sc> BEATRICE WEBB.
 
-[[center]] 2 vols. 25s. net.
+[[center]] 2 vols. <b>25s. net.</b>
 
 How the Municipal Boroughs and London Government grew into their present forms.
 
@@ -30,7 +30,7 @@ How the Municipal Boroughs and London Government grew into their present forms.
 
 [[center]] By SIDNEY <sc>and</sc> BEATRICE WEBB.
 
-[[center]] 6s. net.
+[[center]] <b>6s. net.</b>
 
 How the English Roads became as they are—from the chariot of Boadicea to the motor omnibus.
 
@@ -38,7 +38,7 @@ How the English Roads became as they are—from the chariot of Boadicea to the m
 
 [[center]] By SIDNEY <sc>and</sc> BEATRICE WEBB.
 
-[[center]] 2s. 6d. net.
+[[center]] <b>2s. 6d. net.</b>
 
 A record of experiments in policy with regard to the public-house, from Henry VIII.
 
