@@ -1,0 +1,6 @@
+judge reader: 5 spots on 5 pages: {'verified': 5}; cost $0.20
+p0021 #1 [verified, sure: medium] draft 'no wonder, therefore' | verified 'no wonder. therefore' | judge reads 'no wonder. therefore'
+p0032 #1 [verified, sure: low] draft 'er of France, and' | verified 'er of France. and' | judge reads 'er of France. and'
+p0036 #1 [verified, sure: medium] draft 'ution, which, in the lite' | verified 'ution, which. in the lite' | judge reads 'ution, which. in the lite'
+p0055 #1 [verified, sure: medium] draft 'ractical one, namely' | verified 'ractical one. namely' | judge reads 'ractical one. namely'
+p0111 #1 [verified, sure: medium] draft 'this Revolution' | verified 'this Rcvolution' | judge reads 'this Rcvolution'

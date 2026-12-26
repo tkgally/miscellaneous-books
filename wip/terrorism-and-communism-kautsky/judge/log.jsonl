@@ -1,0 +1,5 @@
+{"cost": 0.0396378, "completion_tokens": 161, "turns": 2, "seconds": 2.8, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0021"}
+{"cost": 0.045653200000000005, "completion_tokens": 463, "turns": 2, "seconds": 5.8, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0032"}
+{"cost": 0.0395676, "completion_tokens": 162, "turns": 2, "seconds": 2.8, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0036"}
+{"cost": 0.039576799999999995, "completion_tokens": 160, "turns": 2, "seconds": 2.7, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0055"}
+{"cost": 0.0405532, "completion_tokens": 231, "turns": 2, "seconds": 4.6, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0111"}
