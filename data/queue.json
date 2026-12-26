@@ -697,7 +697,8 @@
    "place": "London",
    "publisher": "The National Labour Press",
    "images": 250,
-   "status": "queued",
+   "status": "in progress",
+   "started": "2026-12-26",
    "checked": "2026-12-18",
    "note": "Scan: Cornell University Library. Alternatives: terrorismcommuni00kautuoft (Toronto, 500ppi, title page undated, good alternative); terrorismcommuni0000karl (IA); in.ernet.dli.2015.6865 (DLI). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
