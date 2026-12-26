@@ -2,7 +2,7 @@
 
 [[center]] <i>Table showing the aggregate Trade Union Membership in groups of Industries at the end of each of the years</i> 1892–1917 <i>inclusive.</i>[[fnref 1]]
 
-| Year. | Building. | Mining and Quarrying. | Metal, Engineering, and Shipbuilding. | Textile. | Clothing. | Transport. | Other Trades. | | | Total, all Unions. |
+| Year. | Building. | Mining and Quarrying. | Metal, Engineering, and Shipbuilding. | Textile. | Clothing. | Transport. | | Other Trades. | | Total, all Unions. |
 | 1892 | 157,971 | 315,272 | 279,534 | 204,022 | 83,299 | 154,947 | | 307,313 | | 1,502,358 |
 | 1893 | 172,870 | 318,112 | 266,813 | 205,546 | 80,768 | 142,084 | | 293,224 | | 1,479,417 |
 | 1894 | 178,721 | 307,276 | 263,572 | 214,331 | 81,786 | 123,896 | | 266,718 | | 1,436,300 |

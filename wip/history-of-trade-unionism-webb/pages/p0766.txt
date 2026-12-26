@@ -1,7 +1,6 @@
 [[page 742]]
 
-| County. | Population in 1891. | Ascertained Trade Unionists in 1892. | Number of Trade Unionists per 100 of population. |
-| Durham | 1,024,369 | 114,810 | 11·21 |
+[[cont]]| Durham | 1,024,369 | 114,810 | 11·21 |
 | Essex (without West Ham, included in London). | 396,057 | 3,370 | 0·85 |
 | Gloucestershire | 548,886 | 26,030 | 4·74 |
 | Hampshire (without Isle of Wight, treated separately). | 587,578 | 5,665 | 0·96 |
