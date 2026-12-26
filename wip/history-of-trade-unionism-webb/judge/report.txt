@@ -1,0 +1,8 @@
+judge reader: 7 spots on 7 pages: {'verified': 2, 'draft': 5}; cost $0.28
+p0044 #1 [verified, sure: medium] draft '[[fn cont]] “To attem' | verified '[[fn para]] “To attem' | judge reads '[[fn para]] “To attem'
+p0158 #1 [verified, sure: medium] draft ' night. . . . It' | verified ' night. . . It' | judge reads ' night.   . . It'
+p0349 #1 [draft, sure: medium] draft '1878–79' | verified '1878-79' | judge reads '1878–79'
+p0374 #1 [draft, sure: low] draft 'ire district” (Paper' | verified 'ire district.” (Paper' | judge reads 'ire district” (Paper'
+p0457 #1 [draft, sure: high] draft '| Totals |' | verified '| Totals. |' | judge reads '| Totals |'
+p0548 #1 [draft, sure: low] draft 'in the N.U.R. in 1913' | verified 'in the N.U.R, in 1913' | judge reads 'in the N.U.R. in 1913'
+p0773 #1 [draft, sure: high] draft 'nal Union of\n[[fn cont]] the Iron' | verified 'nal Union of the Iron' | judge reads 'nal Union of\n[[fn cont]] the Iron'

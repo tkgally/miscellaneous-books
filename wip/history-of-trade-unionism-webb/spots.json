@@ -1,0 +1,79 @@
+{
+ "p0044": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[fn cont]] “To attempt",
+   "replace": "[[fn para]] “To attempt",
+   "draft": "[[fn cont]] “To attem",
+   "verified": "[[fn para]] “To attem",
+   "context": "litical validity either of the mediæval theory of the com- ⏎  ⏎ [[fn cont]] “To attempt to find an immediate connection between the Gild and the Tr"
+  }
+ ],
+ "p0158": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "the night. . . . It",
+   "replace": "the night. . . It",
+   "draft": " night. . . . It",
+   "verified": " night. . . It",
+   "context": " and which shall come suddenly upon society like a thief in the night. . . . It is intended that national arrangements shall be formed to i"
+  }
+ ],
+ "p0349": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "1878–79",
+   "replace": "1878-79",
+   "draft": "1878–79",
+   "verified": "1878-79",
+   "context": "er to understand the disheartening collapse which ensued in 1878–79, and the subsequent splitting up of the Trade Union world i"
+  }
+ ],
+ "p0374": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "entire district” (Paper",
+   "replace": "entire district.” (Paper",
+   "draft": "ire district” (Paper",
+   "verified": "ire district.” (Paper",
+   "context": "nd to-day not a single Union is in existence throughout the entire district” (Paper at Local Conference on the Depression of Trade, <i>Bristol "
+  }
+ ],
+ "p0457": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "| Totals |",
+   "replace": "| Totals. |",
+   "draft": "| Totals |",
+   "verified": "| Totals. |",
+   "context": " | ⏎ | Sundry Building Trades | 1,500 | 1,000 | 100 | 2,600 | ⏎ | Totals | 114,500 | 24,950 | 8,550 | 148,000 | ⏎  ⏎ The Miners and Quarry"
+  }
+ ],
+ "p0548": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "merged in the N.U.R. in 1913",
+   "replace": "merged in the N.U.R, in 1913",
+   "draft": "in the N.U.R. in 1913",
+   "verified": "in the N.U.R, in 1913",
+   "context": " 1892; the United Signalmen and Pointsmen, founded in 1880, merged in the N.U.R. in 1913; the General Railway Workers’ Union, founded in 1889, merge"
+  }
+ ],
+ "p0773": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "National Union of\n[[fn cont]] the Iron",
+   "replace": "National Union of the Iron",
+   "draft": "nal Union of\n[[fn cont]] the Iron",
+   "verified": "nal Union of the Iron",
+   "context": "n cont]] and the General Railway Workers’ Union to form the National Union of ⏎ [[fn cont]] the Iron and Steel Trades Confederation. ⏎ "
+  }
+ ]
+}
