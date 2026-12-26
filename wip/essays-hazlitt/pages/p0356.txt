@@ -6,8 +6,8 @@
 
 [[fn 1]] Scroggins said of the Gas-man, that he thought he was a man of that courage, that if his hands were cut off, he would still fight on with the stumps—like that of Widrington,—
 
-<verse>
-——“in doleful dumps,
-Who, when his legs were smitten off
-Still fought upon his stumps.”
-</verse>
+[[fn para]] ——“in doleful dumps,
+
+[[fn para]] Who, when his legs were smitten off
+
+[[fn para]] Still fought upon his stumps.”

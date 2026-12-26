@@ -5,7 +5,7 @@
 Farewel! Othello’s occupation’s gone!”
 </verse>
 
-How his passion lashes itself up and swells and rages like a tide in its sounding course, when in answer to the doubts expressed of his returning love, he says,
+[[cont]]How his passion lashes itself up and swells and rages like a tide in its sounding course, when in answer to the doubts expressed of his returning love, he says,
 
 <verse>
 “Never, Iago. Like to the Pontic sea,
@@ -18,7 +18,7 @@ Till that a capable and wide revenge
 Swallow them up.”——
 </verse>
 
-The climax of his expostulation afterwards with Desdemona is at that line,
+[[cont]]The climax of his expostulation afterwards with Desdemona is at that line,
 
 <verse>
 “But there where I have garner’d up my heart,
