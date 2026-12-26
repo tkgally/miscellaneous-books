@@ -1,4 +1,0 @@
-judge reader: 7 spots on 6 pages: {'verified': 6, 'draft': 1}; cost $0.24
-p0190 #1 [verified, sure: low] draft 'to commonplace beauti' | verified 'to common-place beauti' | judge reads 'to common-[line break]place beauti'
-p0218 #1 [verified, sure: low] draft 'in his art, and at once' | verified 'in his art. and at once' | judge reads 'in his art. and at once'
-p0312 #1 [draft, sure: low] draft ' his old age, and which' | verified ' his old age. and which' | judge reads ' his old age, and which'
