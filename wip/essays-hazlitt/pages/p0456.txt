@@ -12,7 +12,7 @@ A careful and discriminating selection of the “Essays written in favor of the 
 
 ## Historical Essays
 
-[[center]] B<sc>y</sc> L<sc>ord</sc> M<sc>acaulay</sc>
+[[center]] <sc>By Lord Macaulay</sc>
 
 [[center]] Selected with an Introduction by
 
@@ -24,7 +24,7 @@ A group of the better-known historical essays which includes “John Hampden,”
 
 ## Sartor Resartus
 
-[[center]] B<sc>y</sc> T<sc>homas</sc> C<sc>arlyle</sc>
+[[center]] <sc>By Thomas Carlyle</sc>
 
 [[center]] Edited with an Introduction by
 
