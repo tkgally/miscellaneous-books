@@ -1,0 +1,67 @@
+{
+ "id": "literature-of-roguery-chandler-1",
+ "version": 1,
+ "date": "2026-12-28",
+ "title": "The Literature of Roguery",
+ "short_title": "The Literature of Roguery, Vol. I",
+ "authors": [
+  {
+   "name": "Frank Wadleigh Chandler",
+   "sort": "Chandler, Frank Wadleigh",
+   "born": 1873,
+   "died": 1947
+  }
+ ],
+ "place": "Boston and New York",
+ "publisher": "Houghton, Mifflin and Company",
+ "year": 1907,
+ "edition_statement": "First edition. Volume I",
+ "series": {
+  "id": "literature-of-roguery-chandler",
+  "volume": 1,
+  "volumes": 2
+ },
+ "subjects": [
+  "Literary history",
+  "Crime"
+ ],
+ "summary": "Frank Wadleigh Chandler (1873–1947) was an American scholar of literature, professor of English at the Polytechnic Institute of Brooklyn when this book appeared. It is a history, mainly English, of writing about rogues and criminals. This first volume treats foreign sources, the beginnings of the picaresque story in English, pamphlets exposing the tricks of thieves and beggars, criminal biographies, rogues in Elizabethan and Restoration fiction, and roguery in the drama, including The Beggar’s Opera. Each chapter is followed by a bibliography.",
+ "source": {
+  "ia_identifier": "literatureofrogu01chanuoft",
+  "contributor": "Robarts - University of Toronto",
+  "hidden_leaves": [
+   0,
+   313,
+   314,
+   315,
+   316,
+   317
+  ],
+  "extra_leaves": {
+   "p0282a": {
+    "ia_identifier": "literatureofrogu01chan",
+    "n": 282,
+    "what": "p. 265, from the Boston Public Library copy: the Toronto copy’s leaf is torn"
+   },
+   "p0282b": {
+    "ia_identifier": "literatureofrogu01chan",
+    "n": 283,
+    "what": "p. 266, from the Boston Public Library copy: the Toronto copy’s leaf is torn"
+   }
+  }
+ },
+ "ornaments": [
+  "p0011-1"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-28",
+   "note": "First publication."
+  }
+ ],
+ "notes_on_text": [
+  "Printed pages 265–266 are taken from the Boston Public Library copy of the same edition, the leaf in the scanned Toronto copy being torn.",
+  "Pencil marks and underlining by a reader of the scanned copy are not part of the text."
+ ]
+}
