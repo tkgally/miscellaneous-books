@@ -1,0 +1,4 @@
+[[page ?]]
+〓
+
+Note: this isn’t a transcription. The file `p0007.jpg` displays as a solid black image with no visible paper, text or picture. I haven’t marked it `[[blank]]` because I can’t tell whether the printed page is blank or the image failed to extract or convert. Please check this page against the source scan and re-export it. If the original is blank, replace the `〓` with `[[blank]]`.

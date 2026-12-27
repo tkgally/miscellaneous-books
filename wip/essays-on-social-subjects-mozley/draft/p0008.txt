@@ -1,0 +1,39 @@
+[[page ?]]
+
+# Contents.
+
+[[center]] <sc>busy people</sc>, <pref>1</pref>
+
+[[center]] <sc>snubbing</sc>, <pref>11</pref>
+
+[[center]] <sc>ignorance</sc>, <pref>20</pref>
+
+[[center]] <sc>foolish things</sc>, <pref>30</pref>
+
+[[center]] <sc>false shame</sc>, <pref>39</pref>
+
+[[center]] <sc>fluency</sc>, <pref>48</pref>
+
+[[center]] <sc>contempt</sc>, <pref>58</pref>
+
+[[center]] <sc>dulness as a sensation</sc>, <pref>69</pref>
+
+[[center]] <sc>mistakes in life</sc>, <pref>79</pref>
+
+[[center]] <sc>scenes</sc>, <pref>89</pref>
+
+[[center]] <sc>acquaintances and friends</sc>, <pref>99</pref>
+
+[[center]] <sc>saying disagreeable things</sc>, <pref>110</pref>
+
+[[center]] <sc>on being understood</sc>, <pref>120</pref>
+
+[[center]] <sc>study of character</sc>, <pref>130</pref>
+
+[[center]] <sc>prejudices</sc>, <pref>140</pref>
+
+[[center]] <sc>shirking</sc>, <pref>151</pref>
+
+[[center]] <sc>constancy</sc>, <pref>161</pref>
+
+[[center]] <sc>reserve</sc>, <pref>173</pref>
