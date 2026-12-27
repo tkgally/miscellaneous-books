@@ -1,2 +1,0 @@
-judge reader: 1 spots on 1 pages: {'draft': 1}; cost $0.04
-p0322 #1 [draft, sure: medium] draft '<sc>printed by william blackwood and sons, edinburgh.</sc>' | verified 'PRINTED BY WILLIAM BLACKWOOD AND SONS, EDINBURGH.' | judge reads '<sc>printed by william blackwood and sons, edinburgh.</sc>'
