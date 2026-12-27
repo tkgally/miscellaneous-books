@@ -772,7 +772,8 @@
    "place": "Edinburgh and London",
    "publisher": "William Blackwood and Sons",
    "images": 330,
-   "status": "queued",
+   "status": "in progress",
+   "started": "2026-12-28",
    "checked": "2026-12-18",
    "note": "Scan: University of California Libraries. Alternatives: bub_gb_V7hpLqRuPp0C (Google, Florence, 1865). Published anonymously. C. K. Ogden's bookplate. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
