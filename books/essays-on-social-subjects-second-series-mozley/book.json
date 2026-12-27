@@ -1,0 +1,76 @@
+{
+ "id": "essays-on-social-subjects-second-series-mozley",
+ "version": 1,
+ "date": "2026-12-28",
+ "title": "Essays on Social Subjects from the Saturday Review: Second Series",
+ "short_title": "Essays on Social Subjects, Second Series",
+ "authors": [
+  {
+   "name": "Anne Mozley",
+   "sort": "Mozley, Anne",
+   "born": 1809,
+   "died": 1891
+  }
+ ],
+ "place": "Edinburgh and London",
+ "publisher": "William Blackwood and Sons",
+ "year": 1865,
+ "edition_statement": "First edition",
+ "subjects": [
+  "Essays"
+ ],
+ "summary": "Anne Mozley (1809–1891) was an English writer and editor who contributed to periodicals, among them the Saturday Review. This is the second series of essays reprinted from that paper, published without the author’s name in 1865. Its thirty essays treat manners, character, and everyday social life: among them journals, uncritical readers, cheerfulness, leisure, grumblers, talking and reading, meanness, metaphors, games, taste, small economies, clever children, remorse, the plain style, letters, smiles, jilting, common sense, vanity, simplicity, and impatience.",
+ "source": {
+  "ia_identifier": "essaysonsocialsu00mozliala",
+  "contributor": "University of California Libraries"
+ },
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0007",
+   "kind": "preface"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-28",
+   "note": "First publication."
+  }
+ ],
+ "omitted_from_reading": "The printed contents is in the JSON only.",
+ "notes_on_text": [
+  "The book was published anonymously."
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0008",
+   "why": "Internet Archive's inserted notice, not a leaf of the book"
+  }
+ ],
+ "keep_hyphens": [
+  "p0021",
+  "p0031",
+  "p0103"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-27",
+  "pages": 40,
+  "words": 10255,
+  "differences": 2,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "essays-on-social-subjects-second-series-mozley v1"
+ }
+}
