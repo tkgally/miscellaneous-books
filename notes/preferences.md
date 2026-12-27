@@ -159,3 +159,8 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
 - **Audit fixes** (2026-12-24): an audit rewrites a settings file that the guard counts as a check, so its fixes wait
   for a later session (next: *History of the Mongols* I, two errors; *Coffee Houses in England*, one). That is the
   present rule; say if the audit’s own session should be able to publish them (it would need a change to the guard).
+- **Temple, *Essays* (Blackie, 1910): page 13 is not in the scan** (2026-12-27). It is the first page of the first essay
+  (“Upon the Gardens of Epicurus”), and the Internet Archive has no other copy of this selection. The book is set
+  aside. Which do you prefer: (a) you have or can photograph page 13 (or know another scan of this printing);
+  (b) that page is taken from another edition of the essay (the 1908 *Upon the Gardens of Epicurus*, Chatto and
+  Windus), with a note saying so, though its wording and punctuation may differ; or (c) drop the book?

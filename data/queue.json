@@ -735,8 +735,9 @@
    "place": "London",
    "publisher": "Blackie & Son",
    "images": 346,
-   "status": "in progress",
+   "status": "waiting",
    "started": "2026-12-27",
+   "reason": "The only IA scan of this edition lacks printed page 13, the first page of the first essay (question for Tom in notes/preferences.md).",
    "checked": "2026-12-18",
    "note": "Scan: University of California Libraries. Alternatives: cu31924013202191 / sirwilliamtemple00tempuoft (Spingarn's 1909 edition of two essays only); sirwilliamtempl00tempuoft (Gardens of Epicurus, 1908). Title page not in the OCR text (probably a decorative page): place, publisher and year come from IA metadata (London: Blackie, 1910); check the title page images. A modern selection with Nicklin's introduction. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
