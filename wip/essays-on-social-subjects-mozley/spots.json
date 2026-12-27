@@ -1,0 +1,24 @@
+{
+ "p0083": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "estimate the difference.",
+   "replace": "estimate the differenee.",
+   "draft": "the difference.",
+   "verified": "the differenee.",
+   "context": "compared to a lifetime? and so on. We are not in a state to estimate the difference. Life itself <i>will</i> end, and we accept this truth more "
+  }
+ ],
+ "p0309": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "who have not to think",
+   "replace": "who have hot to think",
+   "draft": "who have not to think",
+   "verified": "who have hot to think",
+   "context": "ork. The traces of a struggle are upon them all. The people who have not to think about money as an anxious subject, who have no care about i"
+  }
+ ]
+}

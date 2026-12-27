@@ -1,0 +1,3 @@
+judge reader: 2 spots on 2 pages: {'verified': 1, 'draft': 1}; cost $0.08
+p0083 #1 [verified, sure: medium] draft 'the difference.' | verified 'the differenee.' | judge reads 'the differenee.'
+p0309 #1 [draft, sure: high] draft 'who have not to think' | verified 'who have hot to think' | judge reads 'who have not to think'
