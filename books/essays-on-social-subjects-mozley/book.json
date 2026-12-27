@@ -1,0 +1,64 @@
+{
+ "id": "essays-on-social-subjects-mozley",
+ "version": 1,
+ "date": "2026-12-27",
+ "title": "Essays on Social Subjects from the Saturday Review",
+ "short_title": "Essays on Social Subjects",
+ "authors": [
+  {
+   "name": "Anne Mozley",
+   "sort": "Mozley, Anne",
+   "born": 1809,
+   "died": 1891
+  }
+ ],
+ "place": "Edinburgh and London",
+ "publisher": "William Blackwood and Sons",
+ "year": 1864,
+ "edition_statement": "First edition",
+ "subjects": [
+  "Essays"
+ ],
+ "summary": "Anne Mozley (1809–1891) was an English writer and editor who contributed to periodicals, among them the Saturday Review. This book, published without the author’s name in 1864, reprints thirty of those essays. They treat manners, character, and everyday social life: busy people, snubbing, ignorance, foolish remarks, false shame, fluent talkers, contempt, dulness, mistakes, scenes, acquaintances and friends, saying disagreeable things, prejudices, shirking, constancy, reserve, explanations, attention, strong wills, talking of oneself, folly, the passage of time, pathos, choice, having one’s own way, and the want of money.",
+ "source": {
+  "ia_identifier": "india.history.resource.107418",
+  "contributor": "Asiatic Society of Mumbai"
+ },
+ "divisions": [
+  {
+   "at": "p0004",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0006",
+   "kind": "preface"
+  },
+  {
+   "at": "p0008",
+   "kind": "contents"
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-27",
+   "note": "First publication."
+  }
+ ],
+ "omitted_from_reading": "The printed contents is in the JSON only.",
+ "notes_on_text": [
+  "The book was published anonymously."
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-27",
+  "pages": 40,
+  "words": 9840,
+  "differences": 4,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "essays-on-social-subjects-mozley v1"
+ }
+}
