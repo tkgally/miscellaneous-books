@@ -753,10 +753,12 @@
    "place": "Edinburgh and London",
    "publisher": "William Blackwood and Sons",
    "images": 320,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-27",
    "checked": "2026-12-18",
-   "note": "Scan: Asiatic Society of Mumbai. Alternatives: bub_gb_E5D39J9pFokC (bookmarked; Google scan of Florence copy, 320 images, no ppi: alternative); in.ernet.dli.2015.32023 (DLI, same edition, 324pp); essaysonsocials00mozgoog (Google, Michigan, 1865, tif only). Asiatic Society of Mumbai scan (2020, 300ppi): complete (ends THE END and printer's imprint). Chosen over the Google scan; compare image quality with bub_gb_E5D39J9pFokC if in doubt. Published anonymously. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
+   "note": "Scan: Asiatic Society of Mumbai. Alternatives: bub_gb_E5D39J9pFokC (bookmarked; Google scan of Florence copy, 320 images, no ppi: alternative); in.ernet.dli.2015.32023 (DLI, same edition, 324pp); essaysonsocials00mozgoog (Google, Michigan, 1865, tif only). Asiatic Society of Mumbai scan (2020, 300ppi): complete (ends THE END and printer's imprint). Chosen over the Google scan; compare image quality with bub_gb_E5D39J9pFokC if in doubt. Published anonymously. Scan chosen by a search subagent (2026-12-18); scan check not yet done.",
+   "version": 1,
+   "published": "2026-12-27"
   },
   {
    "order": 38,
