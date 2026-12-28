@@ -131,6 +131,12 @@ before it is acted on. Newest at the bottom of each section; questions waiting f
 - **Temple, *Essays* (Blackie, 1910): page 13 is taken from another edition** (Tom, 2026-12-28, answering the
   question of 2026-12-27): “Take that missing page of Temple's essays from another edition.” The book says so in its
   notes.
+- **Tom, 2026-12-29 (in a message to the session, answering three questions):** “Yes, put Pierce Egan's four volumes at
+  the head of the queue, margin notes that carry text should be included, and an audit session may publish its own
+  fixes.” So: the four volumes of *Boxiana* of issue #109 go to the head of the queue; margin notes that carry text (not
+  mere running topics) appear in the reading editions, in *Memorials of the Empire of Japon* and in any later book; and
+  the session that runs a quality audit may publish the fixes it finds, although the audit rewrites a settings file
+  that the guard counts as a check.
 
 ## Standing decisions carried over at set-up (text and site)
 
@@ -162,13 +168,4 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
 
 ## Questions for Tom
 
-- **Margin notes that carry text** (2026-12-23, *Memorials of the Empire of Japon*): in this book the margin notes are
-  partly glosses copied from the old manuscript, not just running topics. Under the standing rule they are in the JSON
-  only. Should they appear in the reading editions (for this book, or for all books)? A later version can add them.
-- **Audit fixes** (2026-12-24): an audit rewrites a settings file that the guard counts as a check, so its fixes wait
-  for a later session (next: *History of the Mongols* I, two errors; *Coffee Houses in England*, one). That is the
-  present rule; say if the audit’s own session should be able to publish them (it would need a change to the guard).
-- **Issue #109, *Boxiana*** (2026-12-29): a GitHub issue from the account `tkgally`, signed as you, asks for the four
-  volumes of Pierce Egan’s *Boxiana* (`boxiana-vol-1-1812`, `boxiana-vol-2-1824`, `boxiana-vol-3-1821`,
-  `boxiana-vol-4-1828` at the Internet Archive) at the head of the queue. The rules say an issue cannot change the
-  queue (AGENTS.md “Reports of errors”), so nothing was queued. Say so in a message to a session and they will be.
+- None open.
