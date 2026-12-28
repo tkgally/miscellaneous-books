@@ -96,11 +96,12 @@ python3 $R/tools/quality_audit.py report $RUN --final
 
 ## Confirmed errors: applying them (later sessions)
 
-`report --final` rewrites `data/quality/config.json`, which `tools/guard.py pr` counts as a check: merge the audit’s
-results in a pull request of their own, and leave the new versions to a later session (2026-12-24).
+The audit session may publish the fixes itself, in the same pull request as the audit's results (Tom, 2026-12-29):
+`tools/guard.py pr` allows the rewritten `data/quality/config.json` beside new versions of published books when the
+run is logged in `audits.jsonl` and only the pages per book check changed. Fixes it does not reach are applied later.
 
 `data/quality/errors.json` holds each confirmed error: book, leaf, the text's reading, the printed reading, the words
-before and after, kind, run. A session (RESUME.md §2) applies those of a book together as a new version: a small
+before and after, kind, run. A session (the audit's own, or a later one: RESUME.md §2) applies those of a book together as a new version: a small
 edit of each page file (find the words before and after; check each against the page file, and the crop if the page
 file differs from what the entry says), `version` + 1, a `history` entry ("N errors found by the quality audit
 corrected"), the audit record copied with the new version and a `"note"`, preflight, `publish.py`; then each entry's

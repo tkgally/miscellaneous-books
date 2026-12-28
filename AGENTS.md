@@ -75,7 +75,9 @@ procedures and refer to these rules by name.
   the cause: the book goes to `waiting` with the report in its log. *Enforced:* `tools/guard.py pr`, in
   `tools/check.sh`, fails a pull request that both changes a check (preflight, the quality audit, publish, the
   guard, the test runner, the quality settings, the workflows, `.claude/`, or lines removed from `tests/`) and
-  publishes a book or a new version of one.
+  publishes a book or a new version of one. One exception (Tom, 2026-12-29): an audit session may publish its own
+  fixes, although the audit rewrites the quality settings; the guard allows that change only for new versions of
+  published books, with a logged audit run, and with nothing changed in the settings but the pages per book check.
 - **Tools change only with tests.** Every tool bug fixed gets a test in the same commit, and a failing test is
   answered by fixing the tool, not the test. The tools are run on every later book by sessions that never saw
   this one.
