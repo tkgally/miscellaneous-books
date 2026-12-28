@@ -15,6 +15,9 @@ Every pull request runs `.github/workflows/checks.yml` (job `checks`, about a mi
 a build of the site, and `tools/guard.py site` on the result. A pull request is merged only when it has passed
 (`RESUME.md` §5); the deploy runs the same guard on what it built before it uploads.
 
+The deploy also writes `sitemap.xml`, the list of every page for search engines (`tools/make_sitemap.py`, tests
+`tests/test_make_sitemap.py`). The gally.net sitemap index, kept in `tkgally/gally-net`, points to it.
+
 ## Pages
 
 | Page | What | Built from |
