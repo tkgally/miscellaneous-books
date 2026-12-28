@@ -137,6 +137,8 @@ before it is acted on. Newest at the bottom of each section; questions waiting f
   mere running topics) appear in the reading editions, in *Memorials of the Empire of Japon* and in any later book; and
   the session that runs a quality audit may publish the fixes it finds, although the audit rewrites a settings file
   that the guard counts as a check.
+  (The session’s reading, to be changed if Tom says so: margin notes that are only running topics or dates stay as
+  they were; `style.md` says how the others are set.)
 
 ## Standing decisions carried over at set-up (text and site)
 

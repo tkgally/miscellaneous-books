@@ -1,7 +1,7 @@
 {
  "id": "memorials-of-japon-rundall",
- "version": 1,
- "date": "2026-12-23",
+ "version": 2,
+ "date": "2026-12-29",
  "title": "Memorials of the Empire of Japon in the XVI and XVII Centuries",
  "short_title": "Memorials of the Empire of Japon",
  "authors": [
@@ -30,6 +30,11 @@
    "version": 1,
    "date": "2026-12-23",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-29",
+   "note": "The notes printed in the margins are now given in the reading editions, as notes."
   }
  ],
  "frontispiece": "p0024-1",
@@ -109,7 +114,7 @@
  "omitted_from_reading": "The series half title, the list of the Society’s Council, the half titles, and the directions to the binder and the errata are in the JSON only. The Society’s report and list of members for 1849, bound in front of the copy scanned, are not part of the book and are not transcribed.",
  "notes_on_text": [
   "The old documents keep their spelling, including u for v and i for j.",
-  "The notes printed in the margins, many of them taken from the manuscript of the description, are in the JSON only. Where a footnote’s number is printed in a margin note, the reference has been placed at the end of the sentence beside it.",
+  "The notes printed in the margins, many of them taken from the manuscript of the description, are given as notes marked with a dagger, each beginning “[In the margin]”; the dagger is not in the print and stands near the line beside which the note is printed. Where a footnote’s number is printed in a margin note, the reference has been placed at the end of the sentence beside it.",
   "The two corrections of the printed errata list, both on page 177, have been made.",
   "The book’s map and its facsimiles of signatures and documents are shown at the width of the page, where the names on the map and much of the handwriting cannot be read; each links to the scan. The foot of the facsimile of the privileges of 1613 is cut off in the scan; its closing words are printed in Note Y."
  ],
@@ -160,14 +165,15 @@
  ],
  "audit": {
   "method": "retranscription",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-23",
   "pages": 39,
   "words": 12980,
   "differences": 11,
   "errors": 0,
   "fixed": 0,
-  "seed": "memorials-of-japon-rundall v1"
+  "seed": "memorials-of-japon-rundall v1",
+  "note": "text unchanged except listed fixes"
  },
  "css_extra": ".book td { border: none; padding: 0.1em 0.4em; }"
 }
