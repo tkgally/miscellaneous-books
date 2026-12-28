@@ -139,6 +139,8 @@ before it is acted on. Newest at the bottom of each section; questions waiting f
   that the guard counts as a check.
   (The session’s reading, to be changed if Tom says so: margin notes that are only running topics or dates stay as
   they were; `style.md` says how the others are set.)
+- **Tom, 2026-12-29 (second message):** “Yes, add the second new series volume if you can find it”: the second volume
+  of Egan’s *New Series of Boxiana*, with the other four at the head of the queue (request r004).
 
 ## Standing decisions carried over at set-up (text and site)
 
