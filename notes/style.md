@@ -53,6 +53,7 @@ change at the foot, and see `workflow.md` §"New version" for when earlier books
 | Cover, half-title, anything else before the title page | yes (kind `front`) | no |
 | Title page and its verso (kind `titlepage`) | yes | yes: the first page of the editions (Tom, 2026-11-22), every line centred unless marked `[[right]]`; the frontispiece follows the title page's first leaf; then, in the EPUB and ODT, a note on this edition and the contents |
 | Dedication, preface, introduction, chapters, appendices, author's notes, glossary | yes | yes |
+| Margin notes that carry text (glosses, quotations, remarks; not running topics or dates) | yes, as notes marked † | yes: notes at their place, each beginning “[In the margin]” (Tom, 2026-12-29); said in `notes_on_text` |
 | Printed contents, list of illustrations | yes | no (a generated contents replaces them, decided book by book: `workflow.md` stage 4 "Contents") |
 | Index | yes, page numbers tagged `<pref>` | no |
 | Errata slip | yes | no (applied) |

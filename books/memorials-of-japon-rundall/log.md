@@ -4,7 +4,7 @@ IA: memorialsofempir00rundrich (University of California Libraries; 280 images).
 Request: r003 (Tom's IA bookmarks, rated High). Edition: the only one (Hakluyt Society, 1850).
 
 ## Status
-Published, version 1 (2026-12-23). Nothing open in the book. Question for Tom: margin notes (preferences.md).
+Published, version 1 (2026-12-23). Nothing open in the book. Version 2 (2026-12-29): margin notes given as notes (Tom).
 Drive cache: folder 1f-hG8WzbxUyvNzJcj06U7UmI5g8nAiGx, all 21 parts uploaded.
 
 ## Page map
@@ -18,7 +18,8 @@ p0140 is cut off (printed again in Note Y).
 
 ## Decisions
 - Old spelling kept as printed; book-specific prompts `transcribe.md` and `verify.md` in this directory.
-- Margin notes: JSON only, as the standing rule (assumed; here they are partly the manuscript's own glosses). A
+- Margin notes: in version 1 JSON only; from version 2 all 17 are notes marked † (Tom, 2026-12-29: notes that carry
+  text are included). A
   footnote number printed in a margin note (p. 5 three, p. 9 one) is placed in the text beside it (assumed).
 - Contents (the book has none): parts I, II, and Notes, each note a chapter with its topic; appendix.
 - Footnotes of a section that ends mid-page are placed before the next heading. A table inside a footnote (p. 167)
@@ -37,6 +38,7 @@ p0140 is cut off (printed again in Note Y).
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-23 | PASS, tools@f6497d52, 8 waived | 39 pages, 12,980 words, 0 errors | first publication; waivers: repeat shots and folded views of plates |
+| 2 | 2026-12-29 | PASS, tools@308a7501; 8 waived | copied from version 1, text unchanged | 17 margin notes given in the reading editions; no model calls |
 
 ## Known issues
 - The re-transcription readings were made while the spot-read was still editing pages; the spot-read's fixes are not
