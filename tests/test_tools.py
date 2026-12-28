@@ -3619,6 +3619,22 @@ class Guard(unittest.TestCase):
             self.assertEqual(len(got), 1, changes)
             self.assertIn("b (version", got[0])
 
+    def test_an_audit_publishes_its_own_fixes(self):
+        """Tom, 2026-12-29. Only the audit's two keys of the settings, with a logged run, and only new versions."""
+        bump = {("books/b/book.json", "base"): 1, ("books/b/book.json", "head"): 2}
+        new = {("books/b/book.json", "head"): 1}
+        old = {"weekly_pages": 60, "book_check_pages": 40, "book_check_why": "a"}
+        audit = dict(old, book_check_pages=30, book_check_why="b")
+        book, settings, log = ("books/b/book.json", 4, 1), ("data/quality/config.json", 2, 2), ("data/quality/audits.jsonl", 1, 0)
+
+        def problems(changes, versions=bump, after=audit):
+            return guard.pr_problems(changes, lambda p, w: versions.get((p, w)), {"base": old, "head": after}.get)
+        self.assertEqual(problems([book, settings, log]), [])
+        self.assertEqual(len(problems([book, settings])), 1)                                       # no audit logged
+        self.assertEqual(len(problems([book, settings, log], versions=new)), 1)                    # a new book
+        self.assertEqual(len(problems([book, settings, log], after=dict(audit, weekly_pages=5))), 1)  # another setting
+        self.assertEqual(len(problems([book, settings, log, ("tools/preflight.py", 1, 1)])), 1)    # another check
+
     def test_changes_read_from_git(self):
         tmp = tempfile.mkdtemp()
         self.addCleanup(shutil.rmtree, tmp, True)
@@ -3638,7 +3654,7 @@ class Guard(unittest.TestCase):
         put("books/new/book.json", '{"id": "new", "version": 1}')
         put("books/old/book.json", '{"id": "old", "version": 1, "summary": "s"}')
         git("add", "-A"); git("commit", "-q", "-m", "a book")
-        changes, version_at = guard.git_changes("main", tmp)
+        changes, version_at = guard.git_changes("main", tmp)[:2]
         self.assertEqual(sorted(p for p, _, _ in changes), ["books/new/book.json", "books/old/book.json"])
         self.assertEqual((version_at("books/new/book.json", "base"), version_at("books/new/book.json", "head")), (None, 1))
         self.assertEqual(guard.pr_problems(changes, version_at), [])

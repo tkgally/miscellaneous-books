@@ -119,12 +119,33 @@ def site_problems(root):
 CHECK_FILES = {"tools/preflight.py", "tools/quality_audit.py", "tools/publish.py", "tools/guard.py", "tools/check.sh",
                "tools/run_tests.sh", "data/quality/config.json"}
 CHECK_DIRS = (".github/workflows/", ".claude/")
+AUDIT_SETTINGS = "data/quality/config.json"
+AUDIT_LOG = "data/quality/audits.jsonl"
+AUDIT_KEYS = {"book_check_pages", "book_check_why"}   # all that `quality_audit.py report --final` writes there
 BOOK_JSON = re.compile(r"^books/([^/]+)/book\.json$")
 
 
-def pr_problems(changes, version_at):
+def audits_own_fixes(changes, checks, version_at, settings_at):
+    """The one exception (Tom, 2026-12-29: “an audit session may publish its own fixes”): the only check file touched
+    is the quality settings, only in the keys the audit's report writes, the change logs an audit run, and every book
+    it publishes is a new version of a published one, never a new book."""
+    if checks != [AUDIT_SETTINGS] or settings_at is None:
+        return False
+    if not any(p == AUDIT_LOG and added and not deleted for p, added, deleted in changes):
+        return False
+    before, after = settings_at("base"), settings_at("head")
+    if before is None or after is None:
+        return False
+    if any(before.get(k) != after.get(k) for k in set(before) | set(after) if k not in AUDIT_KEYS):
+        return False
+    return all(version_at(p, "base") is not None for p, _, _ in changes
+               if BOOK_JSON.match(p) and version_at(p, "head") is not None)
+
+
+def pr_problems(changes, version_at, settings_at=None):
     """changes: [(path, added lines, deleted lines)] between the base and the head; version_at(path, "base"|"head")
-    -> the book.json's version there, or None if there is no such file. -> list of problems.
+    -> the book.json's version there, or None if there is no such file; settings_at("base"|"head") -> the quality
+    settings there, or None. -> list of problems.
 
     A check counts as changed when one of the files that judge a book is touched, or when lines are taken out of
     the tests (a tool fix adds its test without removing lines, and that happens beside most books). A book counts
@@ -138,7 +159,7 @@ def pr_problems(changes, version_at):
             before, after = version_at(p, "base"), version_at(p, "head")
             if after is not None and before != after:
                 books.append(f"{m.group(1)} (version {after}" + (f", was {before})" if before is not None else ", new)"))
-    if checks and books:
+    if checks and books and not audits_own_fixes(changes, checks, version_at, settings_at):
         return ["this change alters a check and publishes a book it judges: " + ", ".join(books)
                 + "; checks changed: " + ", ".join(checks)
                 + ". Publish the book in a later pull request, from another session (AGENTS.md “Checks are not edited "
@@ -147,7 +168,7 @@ def pr_problems(changes, version_at):
 
 
 def git_changes(base, repo=REPO):
-    """-> ([(path, added, deleted)], version_at) for the changes from the merge base of `base` and HEAD to HEAD."""
+    """-> ([(path, added, deleted)], version_at, settings_at) for the changes from the merge base of `base` and HEAD to HEAD."""
     def git(*a):
         return subprocess.run(["git", "-C", repo, *a], capture_output=True, text=True)
     mb = git("merge-base", base, "HEAD").stdout.strip() or base
@@ -162,7 +183,14 @@ def git_changes(base, repo=REPO):
             return json.loads(r.stdout).get("version") if r.returncode == 0 else None
         except ValueError:
             return "unreadable"
-    return changes, version_at
+
+    def settings_at(where):
+        r = git("show", f"{mb if where == 'base' else 'HEAD'}:{AUDIT_SETTINGS}")
+        try:
+            return json.loads(r.stdout) if r.returncode == 0 else None
+        except ValueError:
+            return None
+    return changes, version_at, settings_at
 
 
 def main(argv=None):
