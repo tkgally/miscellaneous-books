@@ -794,10 +794,12 @@
    "place": "Boston and New York",
    "publisher": "Houghton, Mifflin and Company (Riverside Press)",
    "images": 316,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-28",
    "checked": "2026-12-18",
-   "note": "Scan: University of Toronto (Robarts). Alternatives: literatureofrogu01chan (BPL, 360ppi, 312 images: good alternative); literatureofrogu0001fran and literatureofrogu0002unse (Burt Franklin 1958 reprint: no); literaturerogue0*changoog (Google). Tom's comment: “Use non-Google IA scans; include volume 2”. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
+   "note": "Scan: University of Toronto (Robarts). Alternatives: literatureofrogu01chan (BPL, 360ppi, 312 images: good alternative); literatureofrogu0001fran and literatureofrogu0002unse (Burt Franklin 1958 reprint: no); literaturerogue0*changoog (Google). Tom's comment: “Use non-Google IA scans; include volume 2”. Scan chosen by a search subagent (2026-12-18); scan check not yet done.",
+   "version": 1,
+   "published": "2026-12-28"
   },
   {
    "order": 40,

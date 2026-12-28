@@ -1,0 +1,11 @@
+[[page ?]]
+
+# Chapter I
+
+[[subtitle]] Scope and Foreign Sources
+
+## 1. <i>The Type Defined</i>
+
+The literature of roguery occupies a peculiar place in the history of letters. Determined by subject-matter rather than by form, and depending upon observed actuality rather than ideals, it presents low life in lieu of heroic, and manners rather than conscience and emotion. It prefers prose to verse, descriptive narrative to the drama, and is therefore primarily associated with the novel. Yet works as various as “Eulenspiegel,” the “Fourberies de Scapin,” the ballades of Villon, the “Beggar’s Opera,” a felon’s confession, and a sociological study of criminals may fall within the genre. From jest-book to cantata, from criminal pamphlet to character sketch and essay, from Jonsonian comedy to the “Newgate Calendar,” its range is surprisingly catholic. And within the scope of prose fiction proper, it can boast of narratives as unlike as “Guzman de Alfarache” and “Moll Flanders,” the “Roman Comique,” “Dead Souls,” “Vanity Fair,” and the “Amateur Cracksman.” In English alone its cultivators include such dissimilar talents as Greene, Godwin, Dickens, Nash, Fielding, and Borrow; Head, Defoe, Bulwer, Smollett, Johnstone, and Lever; Marryat, Ainsworth, Thackeray, and Reade.
+
+At the outset roguery must be distinguished from villainy. The latter is the creature of malice, if not of pathological con-
