@@ -5,17 +5,13 @@ IA: essaysofsirwilli00temp (University of California Libraries; 348 images). Oth
 Request: r003 (Tom's IA bookmarks, High). Edition: the Red Letter Library selection with J. A. Nicklin's introduction.
 
 ## Status
-Ready to resume (Tom answered on 2026-12-28: take page 13 from another edition). Nothing transcribed.
-Next step: `python3 tools/drive_cache.py fetch wip/essays-temple/source.json $B/pages` (do not fetch this edition from IA
-again), then make page 13 from the 1908 edition and go on with workflow §2.
-Page 13: `sirwilliamtempl00tempuoft` (*Upon the Gardens of Epicurus*, Chatto and Windus, 1908), viewer images
-`https://archive.org/download/sirwilliamtempl00tempuoft/page/n84.jpg`, `n85`, `n86` (its pp. 3–5). Page 13 runs from the
-start of the essay to the words “he would provide for” on n86; our p. 14 (leaf p0020) goes on “as many days”. Make one
-image `p0019a.jpg` from that stretch (the running heads left out), record it in `book.json` `source.extra_leaves`, and
-say in `notes_on_text` that p. 13 is from the 1908 edition, whose wording and punctuation may differ. Check the join
-with p0020 and the heading against the 1910 book's way of heading its other essays. Also look at the folded corner on
-p0171 (p. 165) before drafting.
-Drive cache: folder 1iujV9cx1Nki0TUdmVibVg4SQK64KmaPF (see source.json for part ids).
+Resumed 2026-12-28. p. 13 made as `p0019a.jpg` (from `sirwilliamtempl00tempuoft` viewer n84, cut after “to subdue or
+to”: our p. 14 begins “divert them”; the earlier note that p. 13 ran to n86 was wrong). Drive pages fetched.
+Draft running over leaves 5–337 (`wip/essays-temple/draft`). Next: workflow §2 end, then §3.
+Heading of the first essay: from the show-through on p0019 (“Upon the Gardens of Epicurus / Or, Of Gardening, in
+the Year 1685”), not from the 1908 page. p0171’s folded corner hides only part of the word “or” at the end of its
+last line. Cover: the title page (the front board has no title).
+Drive cache: folder 1iujV9cx1Nki0TUdmVibVg4SQK64KmaPF, all parts uploaded (p0019a is rebuilt from IA, not packed).
 
 ## Page map
 Leaf = printed page + 6. p0001 cover (no readable title) · p0005 half-title · p0008 frontispiece · p0009 title ·
