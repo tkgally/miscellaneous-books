@@ -165,3 +165,8 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
 - **Audit fixes** (2026-12-24): an audit rewrites a settings file that the guard counts as a check, so its fixes wait
   for a later session (next: *History of the Mongols* I, two errors; *Coffee Houses in England*, one). That is the
   present rule; say if the audit’s own session should be able to publish them (it would need a change to the guard).
+- **The site is not reachable at gally.net** (2026-12-28, 04:06 UTC): every address under
+  https://www.gally.net/miscellaneous-books/ returns gally.net’s “Page Not Found” (404), while the deploy succeeds and
+  https://miscellaneous-books.tomgally.workers.dev/ serves the site, new book included. Please check in the Cloudflare
+  dashboard that the `gally-net` Worker still has the `MISC_BOOKS` service binding and its `/miscellaneous-books/` line
+  in `SUBSITES` (sessions never change it). When it began is not known.
