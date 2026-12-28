@@ -5,7 +5,8 @@ IA: essaysofsirwilli00temp (University of California Libraries; 348 images). Oth
 Request: r003 (Tom's IA bookmarks, High). Edition: the Red Letter Library selection with J. A. Nicklin's introduction.
 
 ## Status
-Published 2026-12-28 (v1).
+Published 2026-12-28 (v1). Deploy succeeded; checked on the workers.dev address (gally.net path answering 404: see
+`notes/preferences.md`, Questions for Tom).
 
 ## Page map
 Leaf = printed page + 6. p0001 cover (no readable title) · p0005 half-title · p0008 frontispiece · p0009 title ·
