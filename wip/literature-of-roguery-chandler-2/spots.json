@@ -1,0 +1,35 @@
+{
+ "p0282": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "<pref>146</pref> n., <pref>254</pref>",
+   "replace": "<pref>146</pref> n.; <pref>254</pref>",
+   "draft": "46</pref> n., <pref>254</",
+   "verified": "46</pref> n.; <pref>254</",
+   "context": "ef>308</pref>, <pref>309</pref>. ⏎  ⏎ <i>Amends for Ladies</i>, <pref>146</pref> n., <pref>254</pref> n. ⏎  ⏎ <i>Americaensche Zee-Roovers, De</i>, <pref>177</pref>."
+  }
+ ],
+ "p0285": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "<pref>341</pref>, <pref>405</pref> n.",
+   "replace": "<pref>341</pref>; <pref>405</pref> n.",
+   "draft": "f>341</pref>, <pref>405</",
+   "verified": "f>341</pref>; <pref>405</",
+   "context": "s</i>, <pref>270</pref>, <pref>337</pref>–<pref>338</pref>, <pref>341</pref>, <pref>405</pref> n. ⏎  ⏎ Calvi, François de, <pref>18</pref>. ⏎  ⏎ <i>Cambridge Jests</"
+  }
+ ],
+ "p0289": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "E. S., <pref>537</pref>",
+   "replace": "E. S.; <pref>537</pref>",
+   "draft": "E. S., <pref>537</",
+   "verified": "E. S.; <pref>537</",
+   "context": "[[page 559]] ⏎  ⏎ De Pue, E. S., <pref>537</pref>. ⏎  ⏎ De Quincey, Thomas, <pref>13</pref>, <pref>183</pref>, <p"
+  }
+ ]
+}

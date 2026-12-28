@@ -25,7 +25,7 @@
   "volumes": 2
  },
  "edition_statement": "First edition. Volume II",
- "summary": "",
+ "summary": "Frank Wadleigh Chandler (1873–1947) was an American scholar of literature, professor of English at the Polytechnic Institute of Brooklyn when this book appeared. It is a history, mainly English, of writing about rogues and criminals. This second volume runs from the picaresque novels of Defoe, Fielding, and Smollett through Scott, Bulwer, Dickens, Borrow, and Thackeray to recent fiction about gypsies, boys, convicts, and gentleman thieves, and ends with the detective story. Each chapter is followed by a bibliography, and an index covers both volumes.",
  "source": {
   "ia_identifier": "literatureofrogu02chan",
   "contributor": "Boston Public Library",
@@ -42,11 +42,222 @@
    "note": "First publication."
   }
  ],
- "notes_on_text": [],
+ "notes_on_text": [
+  "Pagination continues from the first volume, so this volume runs from page 285.",
+  "Passages that the author sets in smaller type, chiefly summaries of plots, are set off here as quotations are.",
+  "The index marks important references with heavy-faced figures; the heavy face is not marked in this transcription."
+ ],
  "toc": {
   "subtitles": "all"
  },
  "ornaments": [
   "p0009-1"
- ]
+ ],
+ "toc_entries": [
+  {
+   "at": "p0015",
+   "starts": "1. Defoe",
+   "title": "1. Defoe",
+   "editor": false
+  },
+  {
+   "at": "p0030",
+   "starts": "2. Fielding",
+   "title": "2. Fielding",
+   "editor": false
+  },
+  {
+   "at": "p0039",
+   "starts": "3. Smollett",
+   "title": "3. Smollett",
+   "editor": false
+  },
+  {
+   "at": "p0050",
+   "starts": "4. Imitators and Innovators",
+   "title": "4. Imitators and Innovators",
+   "editor": false
+  },
+  {
+   "at": "p0070",
+   "starts": "Bibliography",
+   "title": "Bibliography",
+   "editor": false
+  },
+  {
+   "at": "p0072",
+   "starts": "1. Scott",
+   "title": "1. Scott",
+   "editor": false
+  },
+  {
+   "at": "p0077",
+   "starts": "2. Picaros in the Orient",
+   "title": "2. Picaros in the Orient",
+   "editor": false
+  },
+  {
+   "at": "p0089",
+   "starts": "3. James and Ainsworth",
+   "title": "3. James and Ainsworth",
+   "editor": false
+  },
+  {
+   "at": "p0100",
+   "starts": "4. Bulwer",
+   "title": "4. Bulwer",
+   "editor": false
+  },
+  {
+   "at": "p0108",
+   "starts": "Bibliography",
+   "title": "Bibliography",
+   "editor": false
+  },
+  {
+   "at": "p0110",
+   "starts": "1. Cockney Rogueries",
+   "title": "1. Cockney Rogueries",
+   "editor": false
+  },
+  {
+   "at": "p0117",
+   "starts": "2. Lever and the Irish Novel",
+   "title": "2. Lever and the Irish Novel",
+   "editor": false
+  },
+  {
+   "at": "p0127",
+   "starts": "3. Marryat and the Essayists",
+   "title": "3. Marryat and the Essayists",
+   "editor": false
+  },
+  {
+   "at": "p0139",
+   "starts": "Bibliography",
+   "title": "Bibliography",
+   "editor": false
+  },
+  {
+   "at": "p0141",
+   "starts": "1. Dickens",
+   "title": "1. Dickens",
+   "editor": false
+  },
+  {
+   "at": "p0158",
+   "starts": "2. Mayhew",
+   "title": "2. Mayhew",
+   "editor": false
+  },
+  {
+   "at": "p0161",
+   "starts": "3. Reade",
+   "title": "3. Reade",
+   "editor": false
+  },
+  {
+   "at": "p0168",
+   "starts": "Bibliography",
+   "title": "Bibliography",
+   "editor": false
+  },
+  {
+   "at": "p0169",
+   "starts": "1. Borrow",
+   "title": "1. Borrow",
+   "editor": false
+  },
+  {
+   "at": "p0180",
+   "starts": "2. Thackeray",
+   "title": "2. Thackeray",
+   "editor": false
+  },
+  {
+   "at": "p0198",
+   "starts": "Bibliography",
+   "title": "Bibliography",
+   "editor": false
+  },
+  {
+   "at": "p0199",
+   "starts": "1. The New Romanticism",
+   "title": "1. The New Romanticism",
+   "editor": false
+  },
+  {
+   "at": "p0211",
+   "starts": "2. Gypsydom",
+   "title": "2. Gypsydom",
+   "editor": false
+  },
+  {
+   "at": "p0216",
+   "starts": "3. Boy Life",
+   "title": "3. Boy Life",
+   "editor": false
+  },
+  {
+   "at": "p0223",
+   "starts": "4. The New Realism",
+   "title": "4. The New Realism",
+   "editor": false
+  },
+  {
+   "at": "p0238",
+   "starts": "5. Bushranging and Convict Life",
+   "title": "5. Bushranging and Convict Life",
+   "editor": false
+  },
+  {
+   "at": "p0245",
+   "starts": "6. Raffles and Company",
+   "title": "6. Raffles and Company",
+   "editor": false
+  },
+  {
+   "at": "p0252",
+   "starts": "Bibliography",
+   "title": "Bibliography",
+   "editor": false
+  },
+  {
+   "at": "p0279",
+   "starts": "Bibliography",
+   "title": "Bibliography",
+   "editor": false
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "advertisements",
+   "title": "The Types of English Literature"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  },
+  {
+   "at": "p0013",
+   "kind": "front",
+   "title": "Half Title"
+  },
+  {
+   "at": "p0281",
+   "kind": "index"
+  },
+  {
+   "at": "p0316",
+   "kind": "back",
+   "title": "Printer’s Colophon"
+  }
+ ],
+ "omitted_from_reading": "The series title, printed contents, half-title, index, and printer’s colophon are in the JSON only."
 }
