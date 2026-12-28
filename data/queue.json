@@ -19,6 +19,12 @@
    "date": "2026-12-18",
    "words": "Books from Tom's own Internet Archive bookmarks, rated by him on a rating page: 35 High and 82 Medium (the list, with his comment on each book, is data/requests/r003.csv; Do Not Add books left out). Per-book comments: Catlin, add both volumes; Macaulay's History of England and Brougham's Contributions to the Edinburgh Review, volume 1 only for the time being; The Literature of Roguery, use non-Google scans and include volume 2; Oxford English Prize Essays, include other volumes if available; London Assurance, add if a public-domain version is available; Mad (Fenn), The Mysteries of the Court of London and Pilkington's Memoirs, add only if all volumes are available. Other multivolume works: volume 1 of each series. Order: the High books first, ahead of the queued Bayard Taylor books; the Taylor books are Medium priority; then the Medium books.",
    "status": "open"
+  },
+  {
+   "id": "r004",
+   "date": "2026-12-29",
+   "words": "Add the four volumes of Boxiana by Pierce Egan (below) and put them at the head of the queue for priority conversion: https://archive.org/details/boxiana-vol-1-1812 https://archive.org/details/boxiana-vol-2-1824 https://archive.org/details/boxiana-vol-3-1821 https://archive.org/details/boxiana-vol-4-1828 (issue #109; confirmed by Tom in a message to a session: “Yes, put Pierce Egan's four volumes at the head of the queue”).",
+   "status": "open"
   }
  ],
  "books": [
@@ -825,7 +831,7 @@
    "published": "2026-12-29"
   },
   {
-   "order": 41,
+   "order": 45,
    "request": "r002",
    "ia": "eldoradotaylor00tayl",
    "slug": "eldorado-taylor",
@@ -841,7 +847,7 @@
    "priority": "medium"
   },
   {
-   "order": 42,
+   "order": 46,
    "request": "r002",
    "ia": "journeytocentral02tayl",
    "slug": "journey-to-central-africa-taylor",
@@ -857,7 +863,7 @@
    "priority": "medium"
   },
   {
-   "order": 43,
+   "order": 47,
    "request": "r002",
    "ia": "landsofsaracen00tayl_1",
    "slug": "lands-of-the-saracen-taylor",
@@ -873,7 +879,7 @@
    "priority": "medium"
   },
   {
-   "order": 44,
+   "order": 48,
    "request": "r002",
    "ia": "northerntravelsu0000unse",
    "slug": "northern-travel-taylor",
@@ -889,7 +895,7 @@
    "priority": "medium"
   },
   {
-   "order": 45,
+   "order": 49,
    "request": "r002",
    "ia": "travelsingreecer00tayluoft",
    "slug": "travels-in-greece-and-russia-taylor",
@@ -905,7 +911,7 @@
    "priority": "medium"
   },
   {
-   "order": 46,
+   "order": 50,
    "request": "r002",
    "ia": "athomeabroad0000baya",
    "slug": "at-home-and-abroad-taylor",
@@ -921,7 +927,7 @@
    "priority": "medium"
   },
   {
-   "order": 47,
+   "order": 51,
    "request": "r002",
    "ia": "athomeabroadsket01tayl",
    "slug": "at-home-and-abroad-second-series-taylor",
@@ -937,7 +943,7 @@
    "priority": "medium"
   },
   {
-   "order": 48,
+   "order": 52,
    "request": "r002",
    "ia": "coloradosummert00tayl",
    "slug": "colorado-taylor",
@@ -953,7 +959,7 @@
    "priority": "medium"
   },
   {
-   "order": 49,
+   "order": 53,
    "request": "r002",
    "ia": "bywaysofeurope00tayl",
    "slug": "by-ways-of-europe-taylor",
@@ -969,7 +975,7 @@
    "priority": "medium"
   },
   {
-   "order": 50,
+   "order": 54,
    "request": "r002",
    "ia": "egypticelandinye00tayl",
    "slug": "egypt-and-iceland-taylor",
@@ -985,7 +991,7 @@
    "priority": "medium"
   },
   {
-   "order": 51,
+   "order": 55,
    "request": "r002",
    "ia": "hannahthurstonst00taylrich",
    "slug": "hannah-thurston-taylor",
@@ -1001,7 +1007,7 @@
    "priority": "medium"
   },
   {
-   "order": 52,
+   "order": 56,
    "request": "r002",
    "ia": "johngodfreysfort00tayl",
    "slug": "john-godfreys-fortunes-taylor",
@@ -1017,7 +1023,7 @@
    "priority": "medium"
   },
   {
-   "order": 53,
+   "order": 57,
    "request": "r002",
    "ia": "storyofkennett00tayluoft",
    "slug": "story-of-kennett-taylor",
@@ -1033,7 +1039,7 @@
    "priority": "medium"
   },
   {
-   "order": 54,
+   "order": 58,
    "request": "r002",
    "ia": "josephandhisfrie00taylrich",
    "slug": "joseph-and-his-friend-taylor",
@@ -1049,7 +1055,7 @@
    "priority": "medium"
   },
   {
-   "order": 55,
+   "order": 59,
    "request": "r002",
    "ia": "beautybeast00taylrich",
    "slug": "beauty-and-the-beast-taylor",
@@ -1065,7 +1071,7 @@
    "priority": "medium"
   },
   {
-   "order": 56,
+   "order": 60,
    "request": "r002",
    "ia": "boysofothercount00tayl_0",
    "slug": "boys-of-other-countries-taylor",
@@ -1081,7 +1087,7 @@
    "priority": "medium"
   },
   {
-   "order": 57,
+   "order": 61,
    "request": "r002",
    "ia": "studiesingermanl00tayl",
    "slug": "studies-in-german-literature-taylor",
@@ -1097,7 +1103,7 @@
    "priority": "medium"
   },
   {
-   "order": 58,
+   "order": 62,
    "request": "r002",
    "ia": "criticalessaysli00tayluoft",
    "slug": "critical-essays-taylor",
@@ -1113,7 +1119,7 @@
    "priority": "medium"
   },
   {
-   "order": 59,
+   "order": 63,
    "request": "r002",
    "ia": "cyclopaediaofmod00taylrich",
    "slug": "cyclopaedia-of-modern-travel-taylor",
@@ -1129,7 +1135,7 @@
    "priority": "medium"
   },
   {
-   "order": 60,
+   "order": 64,
    "request": "r002",
    "ia": "handbookoflitera00ripliala",
    "slug": "hand-book-of-literature-and-the-fine-arts-taylor",
@@ -1145,7 +1151,7 @@
    "priority": "medium"
   },
   {
-   "order": 61,
+   "order": 65,
    "request": "r002",
    "ia": "japaninourday00tayluoft",
    "slug": "japan-in-our-day-taylor",
@@ -1161,7 +1167,7 @@
    "priority": "medium"
   },
   {
-   "order": 62,
+   "order": 66,
    "request": "r002",
    "ia": "travelsinarabia02tayl",
    "slug": "travels-in-arabia-taylor",
@@ -1177,7 +1183,7 @@
    "priority": "medium"
   },
   {
-   "order": 63,
+   "order": 67,
    "request": "r002",
    "ia": "travelsinsouthaf01tayl",
    "slug": "travels-in-south-africa-taylor",
@@ -1193,7 +1199,7 @@
    "priority": "medium"
   },
   {
-   "order": 64,
+   "order": 68,
    "request": "r002",
    "ia": "centralasia00tayl",
    "slug": "central-asia-taylor",
@@ -1209,7 +1215,7 @@
    "priority": "medium"
   },
   {
-   "order": 65,
+   "order": 69,
    "request": "r002",
    "ia": "lakeregionsofcen00tayl",
    "slug": "lake-regions-of-central-africa-taylor",
@@ -1225,7 +1231,7 @@
    "priority": "medium"
   },
   {
-   "order": 66,
+   "order": 70,
    "request": "r002",
    "ia": "picturesqueeurop01tayl",
    "slug": "picturesque-europe-taylor-1",
@@ -1247,7 +1253,7 @@
    "priority": "medium"
   },
   {
-   "order": 67,
+   "order": 71,
    "request": "r002",
    "ia": "picturesqueeurop02tayl",
    "slug": "picturesque-europe-taylor-2",
@@ -1269,7 +1275,7 @@
    "priority": "medium"
   },
   {
-   "order": 68,
+   "order": 72,
    "request": "r002",
    "ia": "schoolhistoryofg00tayl",
    "slug": "school-history-of-germany-taylor",
@@ -1285,7 +1291,7 @@
    "priority": "medium"
   },
   {
-   "order": 69,
+   "order": 73,
    "request": "r002",
    "ia": "echoclubotherlit00tayl",
    "slug": "echo-club-taylor",
@@ -1301,7 +1307,7 @@
    "priority": "medium"
   },
   {
-   "order": 70,
+   "order": 74,
    "request": "r003",
    "priority": "medium",
    "ia": "coryatscrudities01cory",
@@ -1320,7 +1326,7 @@
    "note": "Scan: Getty Research Institute. Alternatives: coryatscrudities01coryuoft (bookmarked; Toronto, no page images); cu31924014589828 (Cornell, is vol. II); coryatscruditie0*corygoog (Google). Edition note: this is the 1905 MacLehose reprint of the 1611 original (2 vols). The 1611 first edition itself is on IA in one volume: coryatscrudities00cory (BPL, 960 images, 500ppi) and coryatscrudities00cory_0 (Getty, 938 images). Same text, but original spelling and the engraved plates; Tom may prefer the 1611 original (one volume, whole work) to vol. 1 of the reprint. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 71,
+   "order": 75,
    "request": "r003",
    "priority": "medium",
    "ia": "descriptionofwes01mart",
@@ -1336,7 +1342,7 @@
    "note": "Scan: National Library of Scotland. Alternatives: descriptionofwes00mart (also 1716 2nd ed., NLS, despite the 1703 metadata; association copy of Johnson/Boswell); bim_eighteenth-century_..._1703 (1703 1st ed., ECCO microfilm); bub_gb_jndbAAAAQAAJ (1703 1st ed., Google). Edition question: first edition 1703 vs this second edition 1716 \"very much corrected\". Differences are corrections rather than new matter, I believe; the 1703 first edition is on IA only as a microfilm (bim_) and a Google scan, so I'd keep the 1716 NLS scan. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 72,
+   "order": 76,
    "request": "r003",
    "priority": "medium",
    "ia": "generalhistoryco0001robe",
@@ -1355,7 +1361,7 @@
    "note": "Scan: Internet Archive. Alternatives: 10465511bsb (1811 vol. 1, BSB, 72ppi metadata); india.history.resource.17368 (1811 vol. I, Asiatic Society); bwb_S0-EMF-174_2 (1811, bwb); ageneralhistory0*unkngoog (Google 1811); generalhistoryco*kerrrich (1824 reissue: vol. 1 not on IA from that set); cihm_47794-47811 (1824, microfiche). First edition, 18 vols, 1811-1824 (vol. 1 dated 1811; the bookmarked 1824-dated set is a reissue). Scan is IA's own (2020s), 360ppi. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 73,
+   "order": 77,
    "request": "r003",
    "priority": "medium",
    "ia": "journalofresiden00jaha",
@@ -1371,7 +1377,7 @@
    "note": "Scan: Getty Research Institute. Alternatives: journalaresiden0*jahagoog, journalaresiden00merwgoog (Google); in.ernet.dli.2015.43041, dli.ministry.15585, dli.bengal.* (DLI); india.history.resource.91827. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 74,
+   "order": 78,
    "request": "r003",
    "priority": "medium",
    "ia": "narrativeofvoyag00beec",
@@ -1387,7 +1393,7 @@
    "note": "Scan: University of Pittsburgh Library System. Alternatives: narrativeofvoyag04beec (quarto 1831, both parts, John Carter Brown, 350ppi, 821 images: alternative); narrativevoyage1beec/narrativevoyage2beec, narrativeofvoyag01beec/02beec (1831 octavo 2-vol edition); narrativeofvoyag03beec, bub_gb_7YcBAAAAYAAJ (1832); cihm_*, b29351054_* , Google. The 1831 quarto, both parts in one scan (ends with the appendix and printer's imprint). Check the plates. A smaller octavo edition (2 vols, 1831) and a Philadelphia 1832 edition also exist, same text. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 75,
+   "order": 79,
    "request": "r003",
    "priority": "medium",
    "ia": "naturalhistoryof00beal",
@@ -1403,7 +1409,7 @@
    "note": "Scan: Smithsonian Libraries. Alternatives: b29332576 (Wellcome, 432 images: alternative); naturalhistorys00bealgoog (Google). none (Beale's 1835 \"A few observations on the natural history of the sperm whale\" is an earlier, much shorter work). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 76,
+   "order": 80,
    "request": "r003",
    "priority": "medium",
    "ia": "gri_33125009489184",
@@ -1422,7 +1428,7 @@
    "note": "Scan: Getty Research Institute. Alternatives: gri_33125011693575 (1788 2nd ed. vol. 1, Getty, 350 images); gri_33125011693567 (bookmarked: 1788 vol. 2); cu31924104095207 (Cornell 1788); 1792 3rd ed. (cu31924104095272/298, bsb, bim_); observationsrel0*goog (Google); bim_..._1786_1 (microfilm); observationsonse01gilpiala (1808). First edition 1786 chosen (bookmark was the 1788 second edition). The 1788 and 1792 editions are lightly revised; same plates (aquatints) — check that all plates are present. If Tom prefers the second edition, gri_33125011693575 is vol. 1 of 1788. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 77,
+   "order": 81,
    "request": "r003",
    "priority": "medium",
    "ia": "pencillingsbyway00willrich",
@@ -1438,7 +1444,7 @@
    "note": "Scan: University of California Libraries. Alternatives: pencillingsbyway00williala (1852, California); pencillingsbyway00will (1852); pencillingsbyway01will (1853); pencillingsbyway0000unse (London 1835); pencillingsbywa01will (NY 1836); Google copies. Edition question: London 1835 (3 vols, curtailed, letters suppressed), New York 1836 (copy of that), vs this 1852 \"complete edition\" restoring the suppressed letters (author's preface). I'd choose 1852 as the fullest text; check the title page wording. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 78,
+   "order": 82,
    "request": "r003",
    "priority": "medium",
    "ia": "pleasantmemories00sio",
@@ -1454,7 +1460,7 @@
    "note": "Scan: The Library of Congress. Alternatives: pleasantmemorie0*sigogoog (Google 1842/1844); pleasantmemories00sigo, pleasantmem00sigorich (1856 ed.). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 79,
+   "order": 83,
    "request": "r003",
    "priority": "medium",
    "ia": "reportofexplorin00frem_1",
@@ -1470,7 +1476,7 @@
    "note": "Scan: Boston College Libraries. Alternatives: reportofexplorin00fr (758), reportofexplorin00frem_0 (760), reportoftheexplor1845eng (754); cihm_38820, cihm_35180 (microfiche); bub_gb_3LzPAAAAMAAJ, reportexploring00frgoog (Google). Senate printing (Gales and Seaton); a House printing (Blair and Rives) of the same text also exists. Check that the plates and the large folding map are present. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 80,
+   "order": 84,
    "request": "r003",
    "priority": "medium",
    "ia": "throughcitiespra00hardrich",
@@ -1486,7 +1492,7 @@
    "note": "Scan: University of California Libraries. Alternatives: throughcitiespra0000hard (bookmarked; NY Worthington 1881, IA scan 300ppi); throughcitiespra00har (NY, LoC, 500ppi); throughcitiespra00hard (NY, Illinois); throughcitiespra00hard_0 (NY, Getty); throughcitiespra0000duff (NY); throughcitiesand00hardiala (1882); cihm_05362. Chose the London first edition (author British) over the bookmarked New York issue of the same year; if the American issue is preferred, throughcitiespra00har (LoC) is best. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 81,
+   "order": 85,
    "request": "r003",
    "priority": "medium",
    "ia": "india.history.resource.86177",
@@ -1502,7 +1508,7 @@
    "note": "Scan: Asiatic Society of Mumbai. Alternatives: avoyageroundwor00campgoog (bookmarked; NY 1817, Google, tif only); voyageroundworld0000arch_p1w8 (1969 Israel/Da Capo facsimile of 1816: post-1931 reprint); voyagearoundworl00camp (Charleston 1822, Duke, 500ppi); 10469294bsb (1819); dli.ministry.07079, dli.ministry.31081 (DLI, 72ppi). First edition (Edinburgh 1816) with chart; Asiatic Society of Mumbai scan, complete (296 pages, ends THE END). Image quality unchecked. Later editions (1817 NY, 1819, 1822 Charleston) add little; I'd keep 1816. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 82,
+   "order": 86,
    "request": "r003",
    "priority": "medium",
    "ia": "analbumofstreetl00arylrich",
@@ -1518,7 +1524,7 @@
    "note": "Scan: University of California Libraries (Bancroft). Alternatives: none (unique item). No title page or author: a bound album of broadside ballads and street sheets; title, dates and printers are the library's. Tom to decide how to present it (title, author line). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 83,
+   "order": 87,
    "request": "r003",
    "priority": "medium",
    "ia": "criesoflondonexh00smit",
@@ -1534,7 +1540,7 @@
    "note": "Scan: University of Pittsburgh Library System. Alternatives: none other looked at (bookmark is a good 400 ppi library scan). Has a half-title making it 'Vagabondiana ... volume II' (a sequel to Smith's Vagabondiana, 1817); it is a complete separate work, single volume. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 84,
+   "order": 88,
    "request": "r003",
    "priority": "medium",
    "ia": "CriminalPrisionsOfLondon",
@@ -1550,7 +1556,7 @@
    "note": "Scan: Ohio State University Libraries (contributor field blank in metadata). Alternatives: cu31924024894481 (Cornell, 300 ppi, lower resolution; second copy); criminalprisons00binngoog (Google). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 85,
+   "order": 89,
    "request": "r003",
    "priority": "medium",
    "ia": "GilbertCrystalPalaceThatFoxBuilt",
@@ -1566,7 +1572,7 @@
    "note": "Scan: none given (no library named in metadata). Alternatives: none found. Contributor/source library not recorded; 32 images for a short book with 8 plates looks complete but scan origin unknown. Title page names Gilbert only as illustrator. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 86,
+   "order": 90,
    "request": "r003",
    "priority": "medium",
    "ia": "londoncriespubli00leig",
@@ -1582,7 +1588,7 @@
    "note": "Scan: Harold B. Lee Library (BYU). Alternatives: none found. Engraved title page, undated; date 1851 from catalogue. Author appears under his pseudonym Luke Limner. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 87,
+   "order": 91,
    "request": "r003",
    "priority": "medium",
    "ia": "newcriesoflondon00bishiala",
@@ -1598,7 +1604,7 @@
    "note": "Scan: University of California Libraries (UCLA). Alternatives: none found. Undated; ca. 1844 from catalogue. 16 coloured engravings. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 88,
+   "order": 92,
    "request": "r003",
    "priority": "medium",
    "ia": "oldlondonstreetc00tuer",
@@ -1614,7 +1620,7 @@
    "note": "Scan: University of California Libraries. Alternatives: oldlondonstreet00tuergoog (1885 first edition, Harvard/Google, no jp2 images). Edition: first published 1885 (Field & Tuer); the 1887 issue calls itself an 'additionally illustrated extension at a more popular price', so text/cuts may be somewhat enlarged. The 1885 edition has no usable scan on IA (Google, no page images), so 1887 is the only choice. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 89,
+   "order": 93,
    "request": "r003",
    "priority": "medium",
    "ia": "rurallifeofengla00howiuoft",
@@ -1630,7 +1636,7 @@
    "note": "Scan: University of Toronto (Kelly), 500 ppi. Alternatives: 1838 first edition in 2 vols (rurallifeofengla01howi); 1844 3rd ed. (rurallifeofengl00howi). Tom chose the 1840 one-volume edition (2026-12-18). Title page to be confirmed at the scan check. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 90,
+   "order": 94,
    "request": "r003",
    "priority": "medium",
    "ia": "beadlesdimebooko00bead",
@@ -1646,7 +1652,7 @@
    "note": "Scan: Lincoln Financial Foundation Collection. Alternatives: none found. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 91,
+   "order": 95,
    "request": "r003",
    "priority": "medium",
    "ia": "civilwaronborder00brit",
@@ -1665,7 +1671,7 @@
    "note": "Scan: Harold B. Lee Library (BYU). Alternatives: cu31924087986034 (bookmark: Cornell, 300 ppi, vol. 1 third ed. revised 1899); civilwaronborder01brit (NYPL, vol. 1 third ed. 1899); vol. 2 (1899): civilwaronborder02brit (NYPL, 1904 printing), civilwarborder02britrich (UC, 1899), cu31924092909146 (Cornell, 1899). Edition question: vol. 1 first appeared 1890 (as a single volume); no 1890 printing found on IA. IA has the 2nd ed. revised (1891, chosen as earliest) and the 3rd ed. revised (1899, the bookmark, issued together with vol. 2 in 1899). Extent of the revisions unknown. Work is 2 vols; queued vol. 1 as instructed. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 92,
+   "order": 96,
    "request": "r003",
    "priority": "medium",
    "ia": "earlywesterntrav01thwauoft",
@@ -1684,7 +1690,7 @@
    "note": "Scan: Robarts - University of Toronto. Alternatives: earlywesterntrav0001reub (IA scan, 360 ppi, second copy); earlywesterntra00thwagoog (Google); earlywesterntrav01thwa (actually vol. XI separate issue, mislabelled v.1); bookmark earlywesterntr06thwa is vol. 6. Each volume of this series reprints different travel books; vol. 1 (Weiser, Croghan, Post, Morris journals) has entirely different contents from the bookmarked vol. 6. Queued vol. 1 as instructed. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 93,
+   "order": 97,
    "request": "r003",
    "priority": "medium",
    "ia": "historyoftammany00myeruoft",
@@ -1700,7 +1706,7 @@
    "note": "Scan: University of Toronto (Robarts), 500 ppi. Alternatives: 1901 first edition (cu31924030484426). Tom chose the 1917 revised edition (2026-12-18). Title page to be confirmed at the scan check. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 94,
+   "order": 98,
    "request": "r003",
    "priority": "medium",
    "ia": "memorialhistoryo01wilsuoft",
@@ -1719,7 +1725,7 @@
    "note": "Scan: Robarts - University of Toronto. Alternatives: cu31924024757290 (bookmark: Cornell, but it is VOLUME II, not vol. 1); memorialhistory01wilsgoog etc. (Google). Bookmark was vol. II (title page checked); replaced by Toronto vol. I. Set is 4 vols (1892-93). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 95,
+   "order": 99,
    "request": "r003",
    "priority": "medium",
    "ia": "miscegenationth00crol",
@@ -1735,7 +1741,7 @@
    "note": "Scan: Lincoln Financial Foundation Collection. Alternatives: miscegenationthe00crol (Johns Hopkins, 500 ppi, 90 img, second copy); bib_fict_499287 (Johns Hopkins, 360 ppi). A bookseller's catalogue clipping is pasted before the title page (front matter to skip). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 96,
+   "order": 100,
    "request": "r003",
    "priority": "medium",
    "ia": "cu31924029473943",
@@ -1751,7 +1757,7 @@
    "note": "Scan: Cornell University Library. Alternatives: thestoryofthemor00linnuoft (Toronto); storyofmormonsfr00linnrich (UC); storyofmormonsfr00byulinn (BYU); storymormonsfro00linngoog (Google). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 97,
+   "order": 101,
    "request": "r003",
    "priority": "medium",
    "ia": "embassyofsirthom0001will",
@@ -1770,7 +1776,7 @@
    "note": "Scan: Internet Archive (own scan, 2026, 360 ppi; source library not named). Alternatives: embassysirthoma00fostgoog (Harvard/Google vol. 1, jp2); embassysirthoma03roegoog (bookmark, Google, tif only); embassysirthoma01roegoog, 02roegoog, 04roegoog, 00roegoog, worksissuedbyha02socigoog (Google, tif only); DLI copies. The work is 2 vols (1899), not one; queued vol. 1 per the 'volume 1 of multivolume works' rule. Vol. 2's only scan with page images is embassysirthoma01fostgoog (Harvard/Google, 600 ppi). Edition question: Foster's 'new and revised edition' in one volume (1926) is a substantially revised, single-volume text - on IA only as DLI scans (dli.ernet.8109, in.ernet.dli.2015.23352, india.history.resource.111476), poor; would choose 1899. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 98,
+   "order": 102,
    "request": "r003",
    "priority": "medium",
    "ia": "gri_33125012662389",
@@ -1786,7 +1792,7 @@
    "note": "Scan: Getty Research Institute. Alternatives: laborandporcela00buregoog (Harvard/Google, tif only). Page images are in a _images.zip (Getty format), not _jp2.zip; check the fetch tool handles it. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 99,
+   "order": 103,
    "request": "r003",
    "priority": "medium",
    "ia": "lettersreceivedb01east",
@@ -1805,7 +1811,7 @@
    "note": "Scan: University of California Libraries. Alternatives: bookmark lettersreceivedb06east is vol. 6; lettersreceived05danvgoog (Google, 1896); DLI copies (in.ernet.dli.2015.103747, in.gov.ignca.13763). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 100,
+   "order": 104,
    "request": "r003",
    "priority": "medium",
    "ia": "b29287273",
@@ -1821,7 +1827,7 @@
    "note": "Scan: Wellcome Library. Alternatives: reportondepreda00sleegoog (bookmark: NYPL via Google, 600 ppi, has jp2; good second copy). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 101,
+   "order": 105,
    "request": "r003",
    "priority": "medium",
    "ia": "historyofbritain00miltuoft",
@@ -1837,7 +1843,7 @@
    "note": "Scan: University of Toronto (Robarts), 400 ppi. Alternatives: Ward Lock volume with More and Bacon (britainundertroj00miltuoft), not wanted; 1670 first edition only as EEBO microfilm. Tom asked for Milton alone (2026-12-18). Title page to be confirmed at the scan check. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 102,
+   "order": 106,
    "request": "r003",
    "priority": "medium",
    "ia": "commentariesonwa00cathrich",
@@ -1853,7 +1859,7 @@
    "note": "Scan: University of California Libraries. Alternatives: commentariesonw00cathgoog, commentariesonw00sirgoog, bub_gb_mQMKAAAAIAAJ (Google). With plans and diagrams: check folded plans are opened in the scan. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 103,
+   "order": 107,
    "request": "r003",
    "priority": "medium",
    "ia": "cu31924024313474",
@@ -1869,7 +1875,7 @@
    "note": "Scan: Cornell University Library. Alternatives: historicalviewof01mich (Duke, 1890 reprint); historicalviewf00michgoog (Google, 1888); historicalviewof0000mich (1912). Bohn's library 'new edition' of Cocks's translation (first published 1847-48); no earlier printing found on IA in a good scan. Covers only the first part of Michelet's Histoire (to 1791). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 104,
+   "order": 108,
    "request": "r003",
    "priority": "medium",
    "ia": "martyrdomofman72read",
@@ -1885,7 +1891,7 @@
    "note": "Scan: Natural History Museum Library, London. Alternatives: martyrdomofman0000winw_w9h0 (IA, 1872 per metadata, unchecked). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 105,
+   "order": 109,
    "request": "r003",
    "priority": "medium",
    "ia": "moneytradeconsid00lawj",
@@ -1901,7 +1907,7 @@
    "note": "Scan: University of California Libraries (UCLA). Alternatives: bim_eighteenth-century_money-and-trade-consider_law-john_1705 (1705 first edition, ECCO microfilm, likely bilevel); bub_gb_j_gnkNt75j4C (Google, 1750). Small-format reprint of the 1705 first edition; chose the 1750 Foulis reprint for the much better scan. The 1705 edition exists only as an ECCO microfilm scan. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 106,
+   "order": 110,
    "request": "r003",
    "priority": "medium",
    "ia": "CommonSenseAppliedToWomanSuffrage",
@@ -1917,7 +1923,7 @@
    "note": "Scan: none given (no library named in metadata; 600 ppi). Alternatives: none found. Contributor/source not recorded in metadata. (Questions of the Day series.). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 107,
+   "order": 111,
    "request": "r003",
    "priority": "medium",
    "ia": "39002086343093.med.yale.edu",
@@ -1933,7 +1939,7 @@
    "note": "Scan: Yale University, Cushing/Whitney Medical Library. Alternatives: b33770761 (Wellcome copy, also fine; second source), bastillesenglan00lowegoog (Google). Vol. 1 appears to be the only volume issued (no vol. 2 on IA); the work is effectively complete in this one volume. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 108,
+   "order": 112,
    "request": "r003",
    "priority": "medium",
    "ia": "devilgrafter00wool",
@@ -1949,7 +1955,7 @@
    "note": "Scan: The Library of Congress. Alternatives: none (only scan on IA). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 109,
+   "order": 113,
    "request": "r003",
    "priority": "medium",
    "ia": "guidetosystemati00bald",
@@ -1965,7 +1971,7 @@
    "note": "Scan: University of California, 300 ppi. Alternatives: 1895 first edition (guidetosystemati00bald_0). Tom chose the 1902 edition revised by F. T. Jones (2026-12-18). Title page to be confirmed at the scan check. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 110,
+   "order": 114,
    "request": "r003",
    "priority": "medium",
    "ia": "manualofgeograph00maur",
@@ -1981,7 +1987,7 @@
    "note": "Scan: Duke University Libraries. Alternatives: per_uncg_microfilm_maury-matthew-font_1880_ia40607716-11 (1880, microfilm). Large-format school geography with colour maps. First published 1870; later printings were revised (\"Maury's Geographical Series\"); no earlier edition on IA, so 1878 is the only usable scan. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 111,
+   "order": 115,
    "request": "r003",
    "priority": "medium",
    "ia": "manualofmutualin00russ",
@@ -1997,7 +2003,7 @@
    "note": "Scan: The Library of Congress. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 112,
+   "order": 116,
    "request": "r003",
    "priority": "medium",
    "ia": "39002086314003.med.yale.edu",
@@ -2013,7 +2019,7 @@
    "note": "Scan: Yale University, Cushing/Whitney Medical Library. Author not named on title page (Dr John Brown, of \"Rab and his friends\"; the bookmark's \"John Taylor Brown\" is the catalogue attribution, Brown's cousin, who wrote the original North British Review article). Tom may want to check authorship. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 113,
+   "order": 117,
    "request": "r003",
    "priority": "medium",
    "ia": "contributionstoe01brouiala",
@@ -2032,7 +2038,7 @@
    "note": "Scan: University of California Libraries. Alternatives: none checked beyond bookmark. Tom's comment: “Do only volume 1 for the time being”. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 114,
+   "order": 118,
    "request": "r003",
    "priority": "medium",
    "ia": "englishessayswit00lobbuoft",
@@ -2048,7 +2054,7 @@
    "note": "Scan: Robarts - University of Toronto. Alternatives: cu31924013336569 (1896, Cornell 300 ppi, second source), englishessays00lobb (bookmark: undated Blackie reprint labelled 1909 but \"Printed in Great Britain\" with Bombay/Toronto branches, possibly after 1930). Switched from the bookmark to the 1896 first edition: the bookmarked reprint's date is uncertain and may be after the 1931 cut-off. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 115,
+   "order": 119,
    "request": "r003",
    "priority": "medium",
    "ia": "bensonessays00bensrich",
@@ -2064,7 +2070,7 @@
    "note": "Scan: University of California Libraries. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 116,
+   "order": 120,
    "request": "r003",
    "priority": "medium",
    "ia": "literarystudies01bage_0",
@@ -2083,7 +2089,7 @@
    "note": "Scan: Getty Research Institute. Alternatives: literarystudies01bage (bookmark, 1884 2nd ed., Illinois), literarystudiesw02bageuoft (1879 vol. 2, Toronto), Google 1879 copies. Chose 1879 first edition vol. 1 over the bookmarked 1884 (same 2-vol text). Later editions (1895 onward) add a third volume of essays; vol. 1 contents unchanged. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 117,
+   "order": 121,
    "request": "r003",
    "priority": "medium",
    "ia": "newspaperreporti00pen",
@@ -2099,7 +2105,7 @@
    "note": "Scan: The Library of Congress. Alternatives: newspaperreporti00pend (London, Elliot Stock issue, California 400 ppi), newspaperreporti00penduoft (Stock, Toronto), b24852934 (Stock, Wellcome), newspaperreport01pendgoog (Google). The bookmark is the American issue (Armstrong) of the London Elliot Stock edition, same sheets; kept it (LoC, 500 ppi). If Tom prefers the London imprint, newspaperreporti00pend is a good substitute. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 118,
+   "order": 122,
    "request": "r003",
    "priority": "medium",
    "ia": "oxfordenglishpri01oxfouoft",
@@ -2118,7 +2124,7 @@
    "note": "Scan: Robarts - University of Toronto. Alternatives: oxfordenglishpri01oxfo (California copy). Title page not read in OCR (volume opens with a Talboys list dated 1832); year from metadata. Tom's comment: “Include other volumes if available”. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 119,
+   "order": 123,
    "request": "r003",
    "priority": "medium",
    "ia": "oxfordenglishpri02oxfouoft",
@@ -2137,7 +2143,7 @@
    "note": "Scan: Robarts - University of Toronto. Alternatives: oxfordenglishpri02oxfo, oxfordenglishpri02univ (California copies). Tom's comment: “Include other volumes if available”. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 120,
+   "order": 124,
    "request": "r003",
    "priority": "medium",
    "ia": "oxfordenglishpri03oxfouoft",
@@ -2156,7 +2162,7 @@
    "note": "Scan: Robarts - University of Toronto. Alternatives: oxfordenglishpri03oxfo (California copy). Tom's comment: “Include other volumes if available”. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 121,
+   "order": 125,
    "request": "r003",
    "priority": "medium",
    "ia": "oxfordenglishpri04oxfouoft",
@@ -2175,7 +2181,7 @@
    "note": "Scan: Robarts - University of Toronto. Alternatives: oxfordenglishpri04oxfo, oxfordenglishpri04univ (California copies). Tom's comment: “Include other volumes if available”. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 122,
+   "order": 126,
    "request": "r003",
    "priority": "medium",
    "ia": "oxfordenglishpri05univ",
@@ -2194,7 +2200,7 @@
    "note": "Scan: University of California Libraries. Alternatives: none (only scan of vol. 5). Vol. 5 (essays 1831-1836) is a later supplement to the 1830 four-volume set; its title-page year not seen in OCR (IA gives 1830-1836). Vols 1-4 from the Toronto set, vol. 5 from California. Tom's comment: “Include other volumes if available”. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 123,
+   "order": 127,
    "request": "r003",
    "priority": "medium",
    "ia": "untimelypapers00bouriala",
@@ -2210,7 +2216,7 @@
    "note": "Scan: University of California Libraries. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 124,
+   "order": 128,
    "request": "r003",
    "priority": "medium",
    "ia": "londonassurancec06bouc",
@@ -2226,7 +2232,7 @@
    "note": "Scan: The Library of Congress. Alternatives: londonassurancec00bouc / londonassurancec00bou (1910 New Haven ed., intro by W. L. Phelps, California/LoC), londonassurancec02bouc, -c04bouc (1877 De Witt), -c01bouc, -c03bouc (1889 Roorbach), -c05bouc (1911 Baker), cu31924013438415 (bookmark, 1971, not PD). No 1841 first London edition on IA. EDITION QUESTION: the 1860 French's acting edition (with stage business, cast, costumes) vs the 1910 New Haven reading edition with W. L. Phelps's introduction (162pp, reprints the full text). I chose the earliest, 1860; Tom to decide. Tom's comment: “Add if a public-domain version is available”. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 125,
+   "order": 129,
    "request": "r003",
    "priority": "medium",
    "ia": "10477351.5070.emory.edu",
@@ -2245,7 +2251,7 @@
    "note": "Scan: Emory University, Manuscript, Archives and Rare Book Library. Alternatives: mad01fenngoog (Google, vol. 1, has title page). Title page of vol. 1 not found in the OCR (opens with half-title \"Mad.\" then preface); may be missing: Google mad01fenngoog has it. Emory jp2 files are small (~16 MB for 298 pages): probably bilevel scans. All 3 vols exist, so the set is usable. Tom's comment: “Add only if all three volumes are available”. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 126,
+   "order": 130,
    "request": "r003",
    "priority": "medium",
    "ia": "10477351.5069.emory.edu",
@@ -2264,7 +2270,7 @@
    "note": "Scan: Emory University, Manuscript, Archives and Rare Book Library. Alternatives: madastorydustan00fenngoog (Google, vol. 2). Probably bilevel scan (small jp2). Tom's comment: “Add only if all three volumes are available”. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 127,
+   "order": 131,
    "request": "r003",
    "priority": "medium",
    "ia": "10477351.5068.emory.edu",
@@ -2283,7 +2289,7 @@
    "note": "Scan: Emory University, Manuscript, Archives and Rare Book Library. Alternatives: mad00fenngoog (Google, vol. 3). Probably bilevel scan (small jp2). Tom's comment: “Add only if all three volumes are available”. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 128,
+   "order": 132,
    "request": "r003",
    "priority": "medium",
    "ia": "mysteriesofcourt01reyn",
@@ -2302,7 +2308,7 @@
    "note": "Scan: University of Illinois Urbana-Champaign. Alternatives: mysteriescourtl00-12reyngoog (Google 1850 set), mysteriesofcourt00-17reynuoft (Toronto, 1860s \"Works\" reissue, incomplete), in.ernet.dli.* (DLI). Series 1 of 4 (vols. 1–2 of 8), bound as one item. Whole work = 8 vols in 4 series (1849-1856); the Illinois set has all 8, bound 2 vols per item (4 items). Each item counted as one row here. Tom's comment: “Add only if all volumes are available”. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 129,
+   "order": 133,
    "request": "r003",
    "priority": "medium",
    "ia": "mysteriesofcourt34reyn",
@@ -2321,7 +2327,7 @@
    "note": "Scan: University of Illinois Urbana-Champaign. Alternatives: as above. Series 2 of 4 (vols. 3–4 of 8), bound as one item. IA date 1849 is the first-series date; second series c. 1850-52. Tom's comment: “Add only if all volumes are available”. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 130,
+   "order": 134,
    "request": "r003",
    "priority": "medium",
    "ia": "mysteriesofcourt05reyn",
@@ -2340,7 +2346,7 @@
    "note": "Scan: University of Illinois Urbana-Champaign. Alternatives: as above. Series 3 of 4 (vols. 5–6 of 8), bound as one item. Third series c. 1852-54 (IA date generic). Tom's comment: “Add only if all volumes are available”. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 131,
+   "order": 135,
    "request": "r003",
    "priority": "medium",
    "ia": "mysteriesofcourt78reyn",
@@ -2359,7 +2365,7 @@
    "note": "Scan: University of Illinois Urbana-Champaign. Alternatives: as above. Series 4 of 4 (vols. 7–8 of 8), bound as one item. Fourth series c. 1854-56. OCR shows no title pages for vols VII-VIII (text starts straight away); title leaves may be missing. Tom's comment: “Add only if all volumes are available”. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 132,
+   "order": 136,
    "request": "r003",
    "priority": "medium",
    "ia": "essayonnatureimm02beat",
@@ -2375,7 +2381,7 @@
    "note": "Scan: Duke University Libraries. Alternatives: bim_eighteenth-century_..._1770 (1st ed., ECCO microfilm), ..._1771 (2nd ed., microfilm), essayonnatureimm00beat_0 (1772), essayonnatureimm00beat (1774), essaysontruth00beatuoft (1776 Essays, Toronto), later 1805-1812 eds. EDITION QUESTION (minor): 1st ed. Edinburgh 1770 exists only as microfilm; the 2nd ed. (1771) was corrected and added a postscript, and the 1776 \"Essays\" quarto revised it again. The 1772 third edition (London, Duke, 400 ppi) carries the corrected text; I'd keep it. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 133,
+   "order": 137,
    "request": "r003",
    "priority": "medium",
    "ia": "humaneindustryor00powe",
@@ -2391,7 +2397,7 @@
    "note": "Scan: Getty Research Institute. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 134,
+   "order": 138,
    "request": "r003",
    "priority": "medium",
    "ia": "101234883.nlm.nih.gov",
@@ -2407,7 +2413,7 @@
    "note": "Scan: U.S. National Library of Medicine. IA metadata gives no imagecount; 292 is the page count in scandata. jp2 is named 101234883_jp2.zip. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 135,
+   "order": 139,
    "request": "r003",
    "priority": "medium",
    "ia": "manresponsiblefo00tayliala",
@@ -2423,7 +2429,7 @@
    "note": "Scan: University of California Libraries. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 136,
+   "order": 140,
    "request": "r003",
    "priority": "medium",
    "ia": "moralpoliticalwo00hobb",
@@ -2439,7 +2445,7 @@
    "note": "Scan: John Adams Library at the Boston Public Library. John Adams's own copy: check for his marginal annotations (lessons: owner's ink). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 137,
+   "order": 141,
    "request": "r003",
    "priority": "medium",
    "ia": "cu31924029011902",
@@ -2455,7 +2461,7 @@
    "note": "Scan: Cornell University Library. Alternatives: observationsonma00hartuoft (1834, Toronto 400 ppi), b30529049_0001/_0002 (1749 first ed., 2 vols, Wellcome 300 ppi), observationsonma01-03hart (1791, with Pistorius notes, 3 vols), 1801 Toronto/California sets, Google copies. EDITION QUESTION: the 1749 first edition (2 vols, good Wellcome scan) vs later editions with Pistorius's notes and the son's additions (1791/1801, 3 vols) vs the one-volume 1834 sixth edition \"corrected and revised\" (bookmark). Hartley's text is the same; editorial matter differs. I kept the bookmarked 1834 one-volume; the 1749 first edition is the rules' first choice if Tom wants it (2 volumes). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 138,
+   "order": 142,
    "request": "r003",
    "priority": "medium",
    "ia": "philosophicalenq00burkrich",
@@ -2471,7 +2477,7 @@
    "note": "Scan: University of California Libraries. Alternatives: philosophicalinq00burk (bookmark, 1823 reprint), philosophicalenq00burk_5 (1767), philosophicalenq00burk_4 (1782), philosophicalenq00burk_1 (1793), philosophicalinq01burk (1806), bim_..._1757 (1st ed. 1757, microfilm only). Switched from the bookmarked 1823 reprint to the 1759 second edition, the first with the Discourse on taste and additions named in the bookmarked title (the standard text). The 1757 first edition lacks these and exists only as microfilm. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 139,
+   "order": 143,
    "request": "r003",
    "priority": "medium",
    "ia": "39002086343440.med.yale.edu",
@@ -2487,7 +2493,7 @@
    "note": "Scan: Yale University, Cushing/Whitney Medical Library. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 140,
+   "order": 144,
    "request": "r003",
    "priority": "medium",
    "ia": "journaltostellae00swifuoft",
@@ -2503,7 +2509,7 @@
    "note": "Scan: Robarts - University of Toronto (500 ppi). Alternatives: journaltostella00swifgoog (bookmark: Google, tif only, no jp2; it is really Aitken 1901 Methuen, not 1948); journaltostellaa00swif (Ryland ed., Bell 1908 reprint); proseworksofjona0002swif (Ryland 1897 first printing, Bohn Prose Works vol. 2, Trent/Kahle); cu31924064964566 (Ryland, 1900 reprint); journaltostella00swif (Scott's notes, Routledge c.1900); dli/bengal (poor). Bookmark's 1948 date is wrong IA metadata: it is Aitken's 1901 edition. Editions differ in text: Aitken 1901 (Methuen/Putnam; fresh collation of MSS, restores 'little language'), Ryland 1897 (Bohn's Prose Works vol. 2, also from MSS; best scan proseworksofjona0002swif, 1897), and Scott/Hawkesworth-Deane Swift text (Routledge c.1900, older bowdlerised text). Chose Aitken 1901 (the edition bookmarked; latest careful text pre-1931); Ryland 1897 is the alternative. Tom to confirm. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 141,
+   "order": 145,
    "request": "r003",
    "priority": "medium",
    "ia": "b29328081_0001",
@@ -2522,7 +2528,7 @@
    "note": "Scan: Wellcome Library (300 ppi). Alternatives: letterswrittenby01hearuoft (Toronto, also good); b28145136_0001 (RCP copy); letterswrittenb00aubrgoog (Google); 10402141bsb (BSB, Google-type). Title page says 'in two volumes'; IA copies bind vol. 2 in two parts (3 physical volumes). Editor John Walker is not named on the title page. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 142,
+   "order": 146,
    "request": "r003",
    "priority": "medium",
    "ia": "memoirsofmrsltit03pilk",
@@ -2541,7 +2547,7 @@
    "note": "Scan: Boston Public Library (500 ppi). Alternatives: bim_eighteenth-century_memoirs-of-mrs-ltitia-_pilkington-laetitia_1748_1 (ECCO microfilm); memoirsofmrsleti0000pilk (1928 abridged one-vol. ed.). IA volume labels are scrambled: memoirsofmrsltit03pilk is in fact Vol. I (ends 'End of the First Volume'). London reprint of the Dublin 1748 first edition. Tom's comment: “Add only if all volumes are available”. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 143,
+   "order": 147,
    "request": "r003",
    "priority": "medium",
    "ia": "memoirsofmrsltit02pilk",
@@ -2560,7 +2566,7 @@
    "note": "Scan: Boston Public Library (500 ppi). Alternatives: bim_eighteenth-century_memoirs-of-mrs-ltitia-_pilkington-laetitia_1748_2 (ECCO microfilm). This item is correctly Vol. II (ends 'End of the Second Volume'). Tom's comment: “Add only if all volumes are available”. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 144,
+   "order": 148,
    "request": "r003",
    "priority": "medium",
    "ia": "memoirsofmrsltit01pilk",
@@ -2579,7 +2585,7 @@
    "note": "Scan: Boston Public Library (514 ppi). Alternatives: bim_eighteenth-century_the-third-and-last-volum_pilkington-laetitia_1754_* (ECCO microfilm). IA labels this item v.1 but it is the third and last volume (1754, ed. by her son J. C. Pilkington, dedication dated Jan. 31, 1754). All three volumes have usable BPL scans. Tom's comment: “Add only if all volumes are available”. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 145,
+   "order": 149,
    "request": "r003",
    "priority": "medium",
    "ia": "barnum0000unse",
@@ -2595,7 +2601,7 @@
    "note": "Scan: Internet Archive (Kahle/Austin Foundation, 300 ppi). Alternatives: barnum00wern_0 (bookmark: Grosset & Dunlap reprint, no date on title page, frontispiece apparently lacking); barnum00wern (Garden City Publishing reprint); barnum0000mrwe_* and bwb_S0-BGD-448 (lending copies). Chose the Harcourt, Brace first edition over the bookmarked Grosset & Dunlap reprint (same text, reprint undated). Copyright 1923, so public domain. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 146,
+   "order": 150,
    "request": "r003",
    "priority": "medium",
    "ia": "cu31924029786088",
@@ -2611,7 +2617,7 @@
    "note": "Scan: Cornell University Library (300 ppi). Alternatives: bookofwonderfulc00wilsrich (UC, 500 ppi, also good: second choice); in.ernet.dli.2015.41705 (DLI); bwb_S0-BWM-015 (bwb). Title page undated; [1869] from catalogue. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 147,
+   "order": 151,
    "request": "r003",
    "priority": "medium",
    "ia": "classicalenigmas00ritsiala",
@@ -2627,7 +2633,7 @@
    "note": "Scan: University of California Libraries, UCLA Children's Book Collection (600 ppi). Alternatives: none (only copy on IA). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 148,
+   "order": 152,
    "request": "r003",
    "priority": "medium",
    "ia": "curiositiesforin00lond",
@@ -2643,7 +2649,7 @@
    "note": "Scan: University of California Libraries (500 ppi). Alternatives: b22016016 (2nd ed., Boys 1822, Wellcome 300 ppi); curiositiesfori00unkngoog (Philadelphia 1825, Google, no jp2); curiositiesfori01unkngoog (1822, Google). Bookmark is the 'third edition, with improvements' (1831); 2nd ed. 1822 (Wellcome) has the same contents list and pagination in the parts compared, so differences look minor; first ed. (1821) not on IA. Kept 1831 (better scan). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 149,
+   "order": 153,
    "request": "r003",
    "priority": "medium",
    "ia": "historicalgeogr00psal",
@@ -2659,7 +2665,7 @@
    "note": "Scan: Duke University Libraries (400 ppi). Alternatives: bib_fict_552132 (1704, other copy); micro_IA40244319_0054 and bim_eighteenth-century_..._1704 (microfilm); bib_fict_1855507 and bim_..._1705 (2nd ed. 1705). First edition 1704. A second edition (1705) was 'corrected' with additions to the preface; chose 1704. Plates (illustrated with cuts) not individually checked. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 150,
+   "order": 154,
    "request": "r003",
    "priority": "medium",
    "ia": "humbugsworld00barnrich",
@@ -2675,7 +2681,7 @@
    "note": "Scan: University of California Libraries (500 ppi). Alternatives: humbugsofworldac00barn (bookmark: London, Hotten 1866, Toronto 400 ppi, good, has Hotten ads); humbugsworld00barngoog/humbugsworld01barngoog/humbugsworldana00barngoog (Google); humbugsofworld0000ptba (1970 reprint). Chose the New York Carleton first edition (copyright 1865) over the bookmarked London Hotten edition; same text by word count, but each has its own publisher's note. The Hotten scan is a good fallback. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 151,
+   "order": 155,
    "request": "r003",
    "priority": "medium",
    "ia": "lifeofptbarnum5815barn",
@@ -2691,7 +2697,7 @@
    "note": "Scan: Lincoln Financial Foundation Collection (400 ppi). Alternatives: lifeptbarnum00barngoog (Google); lifeofptbarnumwr00barniala (1888 reprint). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 152,
+   "order": 156,
    "request": "r003",
    "priority": "medium",
    "ia": "moonhoax00Lock",
@@ -2707,7 +2713,7 @@
    "note": "Scan: Smithsonian Libraries (450 ppi). Alternatives: micro_IA40244320_0045 (microfilm); celebratedmoons00lockgoog (1852 'Celebrated moon story', Google). 1859 Gowans reprint (with Nicollet material); the original 1835 Sun pamphlet is not on IA. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 153,
+   "order": 157,
    "request": "r003",
    "priority": "medium",
    "ia": "strugglestriumph0000barn",
@@ -2723,7 +2729,7 @@
    "note": "Scan: Internet Archive scan, 360 ppi. Alternatives: 1869 first (strugglestriumph00barn_0); 1882 Google scans; 1888 continuation retitled Life of P. T. Barnum, written by himself (lifeofptbarnumwr00barniala). Tom asked for a later enlarged edition (2026-12-18); assumed: the 1875 Author's Edition, the latest with a good scan under this title. Title page to be confirmed at the scan check. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 154,
+   "order": 158,
    "request": "r003",
    "priority": "medium",
    "ia": "visionsbeliefsin00gregrich",
@@ -2742,7 +2748,7 @@
    "note": "Scan: University of California Libraries (500 ppi). Alternatives: isbn_9781440053009 (modern reprint). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 155,
+   "order": 159,
    "request": "r003",
    "priority": "medium",
    "ia": "cu31924032411286",
@@ -2761,7 +2767,7 @@
    "note": "Scan: Cornell University Library (300 ppi). Alternatives: visionsbeliefsin02greg (NYPL, 500 ppi, also good: second choice). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 156,
+   "order": 160,
    "request": "r003",
    "priority": "medium",
    "ia": "johnadamslibrary00john",
@@ -2777,7 +2783,7 @@
    "note": "Scan: John Adams Library at the Boston Public Library (500 ppi). Alternatives: none (unique bound volume). A Sammelband from John Adams's library: single numbers of the English Review (Nov. 1787), Monthly Review, Columbian Magazine, Universal Asylum, Impartial Review, Boston Review, American Magazine and others, chosen because they discuss Adams's Defence of the Constitutions. Not a run of any one periodical; Tom to decide whether it suits the project. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 157,
+   "order": 161,
    "request": "r003",
    "priority": "medium",
    "ia": "factorygirl1843unse",
@@ -2793,7 +2799,7 @@
    "note": "Scan: Boston Public Library (350 ppi). Alternatives: none (only copy on IA). Only two issues: vol. 1 no. 24 (New-Market, Jan. 15, 1843) and no. 2 of the next series (Exeter, Mar. 1, 1843). IA date 1842 is the start of the run. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 158,
+   "order": 162,
    "request": "r003",
    "priority": "medium",
    "ia": "factorygirlsgarl1844unse",
@@ -2809,7 +2815,7 @@
    "note": "Scan: Boston Public Library (350 ppi). Alternatives: none (only copy on IA). Only four issues: vol. 1 nos. 2-5 (Jan. 15 - Mar. 1, 1844); no. 1 missing. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 159,
+   "order": 163,
    "request": "r003",
    "priority": "medium",
    "ia": "harpersweeklyv14bonn",
@@ -2825,7 +2831,7 @@
    "note": "Scan: Lincoln Financial Foundation Collection (500 ppi). Alternatives: sim_harpers-weekly_harpers-weekly_1870-* (microfilm, one item per issue). All 53 issues Jan. 1 - Dec. 31, 1870 found in the OCR. IA date 1857 is the start of the run. Very large (910 pages, dense newspaper type). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 160,
+   "order": 164,
    "request": "r003",
    "priority": "medium",
    "ia": "b21780511",
@@ -2841,7 +2847,7 @@
    "note": "Scan: Wellcome Library (300 ppi). Alternatives: ajourneydiscove00philgoog (1867 retitled ed., Google). Title page says 'Eighteenth thousand' (preface dated Sept. 1857). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 161,
+   "order": 165,
    "request": "r003",
    "priority": "medium",
    "ia": "selectioncurious01walkiala",
@@ -2860,7 +2866,7 @@
    "note": "Scan: University of California Libraries (400 ppi). Alternatives: aselectioncurio00magagoog, aselectioncurio02magagoog (1809, Google); in.ernet.dli.2015.30673, dli.ministry.22566 (DLI); 1811 4-vol. 2nd ed. (b29339315_*, Google); 1814 3rd ed. (selectionofcurio01walkiala, b33288951_*). First edition (3 vols, 1809; preface dated Oxford, May 1, 1809). Later editions are enlarged: 2nd ed. 1811 in 4 vols, 3rd ed. 1814 in 4 vols, so 'volume 1' differs by edition. Chose 1809 vol. 1. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
-   "order": 162,
+   "order": 166,
    "request": "r003",
    "priority": "medium",
    "ia": "vanityfair00newy",
@@ -2874,6 +2880,82 @@
    "status": "queued",
    "checked": "2026-12-18",
    "note": "Scan: Lincoln Financial Foundation Collection (400 ppi). Alternatives: sim_vanity-fair-1859_vanity-fair_1862-* (microfilm, one item per issue, 800 ppi bilevel). INCOMPLETE: the issue of Apr. 26, 1862 (no. 122, about pp. 199-208) is missing from this bound volume; it exists separately as microfilm sim_vanity-fair-1859_vanity-fair_1862-04-26_5_122. Vol. 5 = Jan.-June 1862. IA date 1859 is the start of the run. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
+  },
+  {
+   "order": 41,
+   "request": "r004",
+   "priority": "high",
+   "ia": "boxiana-vol-1-1812",
+   "slug": "boxiana-egan-1",
+   "series": "boxiana-egan",
+   "volume": 1,
+   "volumes": 4,
+   "title": "Boxiana; or, Sketches of Ancient and Modern Pugilism",
+   "author": "Pierce Egan",
+   "year": 1812,
+   "place": "London",
+   "publisher": "G. Smeeton",
+   "images": 535,
+   "status": "queued",
+   "checked": "2026-12-29",
+   "note": "Scan named by Tom: National Sporting Library & Museum copy (F. Ambrose Clark Rare Book Room), an uploaded item with _jp2.zip (about 1 GB of images; fetch needs that much disk). Title page: “By one of the Fancy”, 1812. Red binding, engraved plates. Scan check not yet done."
+  },
+  {
+   "order": 42,
+   "request": "r004",
+   "priority": "high",
+   "ia": "boxiana-vol-2-1824",
+   "slug": "boxiana-egan-2",
+   "series": "boxiana-egan",
+   "volume": 2,
+   "volumes": 4,
+   "title": "Boxiana; or, Sketches of Modern Pugilism. Vol. II",
+   "author": "Pierce Egan",
+   "year": 1824,
+   "place": "London",
+   "publisher": "Sherwood, Jones, and Co.",
+   "images": 628,
+   "status": "queued",
+   "checked": "2026-12-29",
+   "note": "Scan named by Tom: National Sporting Library & Museum copy (F. Ambrose Clark Rare Book Room), an uploaded item with _jp2.zip (about 1 GB of images; fetch needs that much disk). Title page: “In two volumes”, 1824. Red binding, engraved plates. Scan check not yet done."
+  },
+  {
+   "order": 43,
+   "request": "r004",
+   "priority": "high",
+   "ia": "boxiana-vol-3-1821",
+   "slug": "boxiana-egan-3",
+   "series": "boxiana-egan",
+   "volume": 3,
+   "volumes": 4,
+   "title": "Boxiana; or, Sketches of Modern Pugilism. Vol. III",
+   "author": "Pierce Egan",
+   "year": 1821,
+   "place": "London",
+   "publisher": "Sherwood, Neely, and Jones",
+   "images": 686,
+   "status": "queued",
+   "checked": "2026-12-29",
+   "note": "Scan named by Tom: National Sporting Library & Museum copy (F. Ambrose Clark Rare Book Room), an uploaded item with _jp2.zip (about 1 GB of images; fetch needs that much disk). Title page: “In three volumes”, 1821. Red binding, engraved plates. Scan check not yet done."
+  },
+  {
+   "order": 44,
+   "request": "r004",
+   "priority": "high",
+   "ia": "boxiana-vol-4-1828",
+   "slug": "boxiana-egan-4",
+   "series": "boxiana-egan",
+   "volume": 4,
+   "volumes": 4,
+   "title": "New Series of Boxiana",
+   "author": "Pierce Egan",
+   "year": 1828,
+   "place": "London",
+   "publisher": "George Virtue",
+   "images": 714,
+   "status": "queued",
+   "checked": "2026-12-29",
+   "note": "Scan named by Tom: National Sporting Library & Museum copy (F. Ambrose Clark Rare Book Room), an uploaded item with _jp2.zip (about 1 GB of images; fetch needs that much disk). Title page: “New Series of Boxiana” (no volume number seen on it), 1828; Tom’s volume 4. Red binding, engraved plates. Scan check not yet done."
   }
  ]
 }
