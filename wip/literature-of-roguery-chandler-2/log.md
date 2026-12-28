@@ -4,7 +4,9 @@ IA: literatureofrogu02chan (Boston Public Library; 322 leaves). Request: r003 (H
 Edition: the 1907 first edition. Decisions follow volume I (books/literature-of-roguery-chandler-1/log.md).
 
 ## Status
-Scan checked; Drive upload and draft running. Next: corrections pass (workflow §3).
+Drafts, corrections, judge and structure done; Drive cache uploaded (26 parts). Now: small-type blockquote check and
+spot-read (subagent), re-transcription check in `check/` (40 pages read, seed "literature-of-roguery-chandler-2 v1").
+Next: preflight, `quality_audit.py compare`, `decide`, `todo`, confirm, rendered look, publish.
 
 ## Page map
 p0007 series title (i) · p0009 title (iii) · p0010 copyright · p0011–12 contents · p0013 half title · printed = leaf + 270 from p0015 ·

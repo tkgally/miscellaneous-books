@@ -4,9 +4,7 @@
 
 Bibliography <pref>438</pref>
 
-[[center]] <sc>Chapter</sc> XI.
-
-[[center]] <sc>Sympathetic and Satiric Rogue Realism</sc>
+[[center]] <sc>Chapter</sc> XI. <sc>Sympathetic and Satiric Rogue Realism</sc>
 
 1. Borrow <pref>439</pref>
 
@@ -14,9 +12,7 @@ Bibliography <pref>438</pref>
 
 Bibliography <pref>468</pref>
 
-[[center]] <sc>Chapter</sc> XII.
-
-[[center]] <sc>Roguery in Recent Fiction</sc>
+[[center]] <sc>Chapter</sc> XII. <sc>Roguery in Recent Fiction</sc>
 
 1. The New Romanticism <pref>469</pref>
 
@@ -32,10 +28,8 @@ Bibliography <pref>468</pref>
 
 Bibliography <pref>522</pref>
 
-[[center]] <sc>Chapter</sc> XIII.
-
-[[center]] <sc>The Literature of Crime-Detection</sc> <pref>524</pref>
+[[center]] <sc>Chapter</sc> XIII. <sc>The Literature of Crime-Detection</sc> <pref>524</pref>
 
 Bibliography <pref>549</pref>
 
-[[center]] <sc>Index</sc> <pref>551</pref>
+<sc>Index</sc> <pref>551</pref>

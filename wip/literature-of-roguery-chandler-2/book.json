@@ -50,6 +50,13 @@
  "toc": {
   "subtitles": "all"
  },
+ "keep_hyphens": [
+  "p0020",
+  "p0104",
+  "p0210",
+  "p0221",
+  "p0225"
+ ],
  "ornaments": [
   "p0009-1"
  ],
