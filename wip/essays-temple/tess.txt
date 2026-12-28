@@ -1,0 +1,25 @@
+# tess_compare: 328 pages; 21 word items; 0 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+## Words
+p0012: print?   file “seemed”, tesseract “Heseemed”
+p0054: print?   file “which”, tesseract “Bich”
+p0056: print?   file “black”, tesseract “biack”
+p0070: misread? file “ævi”, tesseract “vi,”
+p0088: print?   file “looked”, tesseract “Iooked”
+p0089: print?   file “time”, tesseract “fime.”
+p0121: print?   file “inquiry”, tesseract “inguiry”
+p0133: print?   file “several”, tesseract “seueial”
+p0142: print?   file “rules”, tesseract “tules”
+p0148: print?   file “especially”, tesseract “especiaily”
+p0179: print?   file “the”, tesseract “tne”
+p0179: print?   file “fables”, tesseract “fabies”
+p0191: print?   file “satires”, tesseract “satites”
+p0208: print?   file “age”, tesseract “ege”
+p0227: print?   file “several”, tesseract “seyeral”
+p0247: print?   file “upon”, tesseract “upbn”
+p0248: print?   file “conversant”, tesseract “conversafft,”
+p0297: print?   file “Sunderland”, tesseract “Sunderiand,”
+p0313: print?   file “favour”, tesseract “fayour,”
+p0329: print?   file “equally”, tesseract “egually”
+p0334: print?   file “retiring”, tesseract “xetiring”

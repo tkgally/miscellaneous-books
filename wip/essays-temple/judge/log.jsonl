@@ -1,0 +1,2 @@
+{"cost": 0.042016200000000004, "completion_tokens": 201, "turns": 2, "seconds": 2.9, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0009"}
+{"cost": 0.0393598, "completion_tokens": 151, "turns": 2, "seconds": 2.6, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0212"}

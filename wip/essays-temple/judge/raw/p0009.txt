@@ -1,0 +1,2 @@
+{"n": 1, "is": "A", "print": "J · A · NICKLIN", "sure": "high"}
+{"n": 2, "is": "A", "print": "BLACKIE · & · SON LTD · LONDON", "sure": "high"}

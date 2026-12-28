@@ -1,0 +1,4 @@
+judge reader: 3 spots on 2 pages: {'draft': 3}; cost $0.08
+p0009 #1 [draft, sure: high] draft 'J · A · NICKLIN' | verified 'J A NICKLIN' | judge reads 'J · A · NICKLIN'
+p0009 #2 [draft, sure: high] draft 'BLACKIE · & · SON LTD · LONDON' | verified 'BLACKIE & SON LTD LONDON' | judge reads 'BLACKIE · & · SON LTD · LONDON'
+p0212 #1 [draft, sure: high] draft 'olden verses that go' | verified 'olden verses, that go' | judge reads 'olden verses that go'
