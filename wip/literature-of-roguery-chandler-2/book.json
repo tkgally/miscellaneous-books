@@ -1,0 +1,52 @@
+{
+ "id": "literature-of-roguery-chandler-2",
+ "version": 1,
+ "date": "2026-12-29",
+ "title": "The Literature of Roguery",
+ "short_title": "The Literature of Roguery",
+ "authors": [
+  {
+   "name": "Frank Wadleigh Chandler",
+   "sort": "Chandler, Frank Wadleigh",
+   "born": 1873,
+   "died": 1947
+  }
+ ],
+ "place": "Boston and New York",
+ "publisher": "Houghton, Mifflin and Company",
+ "year": 1907,
+ "subjects": [
+  "Literary history",
+  "Crime"
+ ],
+ "series": {
+  "id": "literature-of-roguery-chandler",
+  "volume": 2,
+  "volumes": 2
+ },
+ "edition_statement": "First edition. Volume II",
+ "summary": "",
+ "source": {
+  "ia_identifier": "literatureofrogu02chan",
+  "contributor": "Boston Public Library",
+  "hidden_leaves": [
+   0,
+   319,
+   321
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-29",
+   "note": "First publication."
+  }
+ ],
+ "notes_on_text": [],
+ "toc": {
+  "subtitles": "all"
+ },
+ "ornaments": [
+  "p0009-1"
+ ]
+}
