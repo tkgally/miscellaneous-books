@@ -1,0 +1,296 @@
+{
+ "id": "essays-temple",
+ "version": 1,
+ "date": "2026-12-28",
+ "title": "Essays of Sir William Temple",
+ "short_title": "Essays",
+ "authors": [
+  {
+   "name": "Sir William Temple",
+   "sort": "Temple, William",
+   "born": 1628,
+   "died": 1699
+  },
+  {
+   "name": "J. A. Nicklin",
+   "sort": "Nicklin, J. A.",
+   "role": "editor"
+  }
+ ],
+ "place": "London",
+ "publisher": "Blackie & Son",
+ "year": 1910,
+ "edition_statement": "Selected with an introduction by J. A. Nicklin (Red Letter Library); page 13 from the 1908 Chatto and Windus edition of Upon the Gardens of Epicurus",
+ "subjects": [
+  "Essays",
+  "Gardening",
+  "Literary criticism",
+  "Memoir"
+ ],
+ "summary": "Sir William Temple (1628–1699) was an English diplomat and essayist who negotiated the Triple Alliance of 1668 and later withdrew to his gardens. This selection, with an introduction by J. A. Nicklin, holds five essays and part of Temple’s memoirs. “Upon the Gardens of Epicurus” treats philosophy and gardening; further essays describe the treatment of gout by burning moxa, and discuss health and long life, poetry, and the merits of ancient and modern learning. The memoirs, written to explain Temple’s withdrawal from public affairs, relate the court and parliamentary disputes of 1679 and 1680.",
+ "source": {
+  "ia_identifier": "essaysofsirwilli00temp",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   343,
+   344,
+   345,
+   346,
+   347
+  ],
+  "extra_leaves": {
+   "p0019a": {
+    "ia_identifier": "sirwilliamtempl00tempuoft",
+    "n": 84,
+    "what": "printed page 13, missing from this scan: the opening of “Upon the Gardens of Epicurus” as printed on p. 3 of the 1908 Chatto and Windus edition"
+   }
+  }
+ },
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0019",
+   "kind": "contents"
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "omitted_from_reading": "The half-title and the printed contents are in the JSON only.",
+ "notes_on_text": [
+  "The scanned copy lacks printed page 13, the opening of “Upon the Gardens of Epicurus.” Its text is taken from the 1908 edition of the essay published by Chatto and Windus (p. 3 there), whose wording and punctuation may differ slightly from the 1910 text. The heading is the 1910 book’s.",
+  "A folded corner of the scanned copy hides the last letter of one word on each of two pages (pp. 163 and 165); it is supplied.",
+  "The contents list entries of this edition’s own within the long essays and the memoirs, to help a reader find a place."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-28",
+   "note": "First publication."
+  }
+ ],
+ "toc_entries": [
+  {
+   "at": "p0019a",
+   "starts": "The same faculty of reason",
+   "title": "Reason, restlessness and the pleasures of gardens"
+  },
+  {
+   "at": "p0024",
+   "starts": "Whilst mankind is thus generally",
+   "title": "Philosophy, happiness and Epicurus"
+  },
+  {
+   "at": "p0034",
+   "starts": "Though Epicurus be said",
+   "title": "Gardens and fruits of the ancients"
+  },
+  {
+   "at": "p0046",
+   "starts": "In our north-west climates",
+   "title": "English climate, soil and gardens"
+  },
+  {
+   "at": "p0055",
+   "starts": "I will not enter upon",
+   "title": "The best fruits and their walls"
+  },
+  {
+   "at": "p0059",
+   "starts": "The best figure of a",
+   "title": "Moor Park and other garden forms"
+  },
+  {
+   "at": "p0065",
+   "starts": "What I have said of gardening",
+   "title": "Tree care and a retired life"
+  },
+  {
+   "at": "p0073",
+   "starts": "Nimeguen",
+   "title": "The gout among men in office"
+  },
+  {
+   "at": "p0081",
+   "starts": "From my grandfather",
+   "title": "A first attack and news of moxa"
+  },
+  {
+   "at": "p0088",
+   "starts": "Next morning I looked over",
+   "title": "The trial of the moxa"
+  },
+  {
+   "at": "p0095",
+   "starts": "During the confinement of",
+   "title": "Other remedies for the gout"
+  },
+  {
+   "at": "p0102",
+   "starts": "Let the disease be new",
+   "title": "Temperance in curing the gout"
+  },
+  {
+   "at": "p0109",
+   "starts": "I can truly say that",
+   "title": "The value of health"
+  },
+  {
+   "at": "p0115",
+   "starts": "Of what passed before the",
+   "title": "Long lives in ancient and distant lands"
+  },
+  {
+   "at": "p0120",
+   "starts": "For the honour of our",
+   "title": "Long lives in England"
+  },
+  {
+   "at": "p0128",
+   "starts": "This introduces the use",
+   "title": "The history of physic"
+  },
+  {
+   "at": "p0138",
+   "starts": "In Egypt of old",
+   "title": "Changing fashions in diseases and remedies"
+  },
+  {
+   "at": "p0143",
+   "starts": "In the midst of such",
+   "title": "Herbs and other remedies"
+  },
+  {
+   "at": "p0150",
+   "starts": "Upon the gout I have",
+   "title": "Gout, spleen and old age"
+  },
+  {
+   "at": "p0157",
+   "starts": "The two common shrines",
+   "title": "The nature and powers of poetry"
+  },
+  {
+   "at": "p0166",
+   "starts": "The more true and natural",
+   "title": "The poet’s gifts, Homer and Virgil"
+  },
+  {
+   "at": "p0173",
+   "starts": "It is, I think, generally",
+   "title": "The antiquity and subjects of poetry"
+  },
+  {
+   "at": "p0180",
+   "starts": "With him I leave the",
+   "title": "Gothic runes and the rise of rhyme"
+  },
+  {
+   "at": "p0189",
+   "starts": "In such poor wretched weeds",
+   "title": "Modern verse, conceit and ridicule"
+  },
+  {
+   "at": "p0195",
+   "starts": "Among these many decays",
+   "title": "The stage, humour and honour of poetry"
+  },
+  {
+   "at": "p0205",
+   "starts": "Juvat",
+   "title": "The guides of ancients and moderns"
+  },
+  {
+   "at": "p0214",
+   "starts": "What sort of mortals some",
+   "title": "India, China and Greek learning"
+  },
+  {
+   "at": "p0223",
+   "starts": "But after all, I do",
+   "title": "Genius, inheritance and the loss of learning"
+  },
+  {
+   "at": "p0234",
+   "starts": "But what are the sciences",
+   "title": "Modern arts and sciences compared"
+  },
+  {
+   "at": "p0244",
+   "starts": "The three modern tongues most",
+   "title": "Languages and the best books"
+  },
+  {
+   "at": "p0248",
+   "starts": "Since those accidents which contributed",
+   "title": "What has hindered modern learning"
+  },
+  {
+   "at": "p0257",
+   "starts": "[Written",
+   "title": "Recall to be secretary of state"
+  },
+  {
+   "at": "p0263",
+   "starts": "For these ends it seemed",
+   "title": "Plan for a new privy council"
+  },
+  {
+   "at": "p0269",
+   "starts": "This turn in the king",
+   "title": "Four ministers and the Duke’s succession"
+  },
+  {
+   "at": "p0276",
+   "starts": "Upon my arrival, I found",
+   "title": "A prorogation and a dissolution"
+  },
+  {
+   "at": "p0288",
+   "starts": "The summer was declining, but",
+   "title": "The king’s illness and the Duke’s return"
+  },
+  {
+   "at": "p0297",
+   "starts": "October came on, wherein the",
+   "title": "Retirement from council, Irish affairs, Spain"
+  },
+  {
+   "at": "p0308",
+   "starts": "From what seeds the discontents",
+   "title": "The bill of exclusion"
+  },
+  {
+   "at": "p0321",
+   "starts": "My lord Sunderland was, during",
+   "title": "Struck out of the council"
+  },
+  {
+   "at": "p0326",
+   "starts": "Nor was this resolution of",
+   "title": "France’s designs and a final retirement"
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-28",
+  "pages": 40,
+  "words": 10669,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "essays-temple v1"
+ }
+}
