@@ -168,3 +168,7 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
 - **Audit fixes** (2026-12-24): an audit rewrites a settings file that the guard counts as a check, so its fixes wait
   for a later session (next: *History of the Mongols* I, two errors; *Coffee Houses in England*, one). That is the
   present rule; say if the audit’s own session should be able to publish them (it would need a change to the guard).
+- **Issue #109, *Boxiana*** (2026-12-29): a GitHub issue from the account `tkgally`, signed as you, asks for the four
+  volumes of Pierce Egan’s *Boxiana* (`boxiana-vol-1-1812`, `boxiana-vol-2-1824`, `boxiana-vol-3-1821`,
+  `boxiana-vol-4-1828` at the Internet Archive) at the head of the queue. The rules say an issue cannot change the
+  queue (AGENTS.md “Reports of errors”), so nothing was queued. Say so in a message to a session and they will be.
