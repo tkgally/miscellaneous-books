@@ -1,0 +1,372 @@
+{
+ "id": "literature-of-roguery-chandler-1",
+ "version": 1,
+ "date": "2026-12-28",
+ "title": "The Literature of Roguery",
+ "short_title": "The Literature of Roguery",
+ "authors": [
+  {
+   "name": "Frank Wadleigh Chandler",
+   "sort": "Chandler, Frank Wadleigh",
+   "born": 1873,
+   "died": 1947
+  }
+ ],
+ "place": "Boston and New York",
+ "publisher": "Houghton, Mifflin and Company",
+ "year": 1907,
+ "edition_statement": "First edition. Volume I",
+ "series": {
+  "id": "literature-of-roguery-chandler",
+  "volume": 1,
+  "volumes": 2
+ },
+ "subjects": [
+  "Literary history",
+  "Crime"
+ ],
+ "summary": "Frank Wadleigh Chandler (1873–1947) was an American scholar of literature, professor of English at the Polytechnic Institute of Brooklyn when this book appeared. It is a history, mainly English, of writing about rogues and criminals. This first volume treats foreign sources, the beginnings of the picaresque story in English, pamphlets exposing the tricks of thieves and beggars, criminal biographies, rogues in Elizabethan and Restoration fiction, and roguery in the drama, including The Beggar’s Opera. Each chapter is followed by a bibliography.",
+ "source": {
+  "ia_identifier": "literatureofrogu01chanuoft",
+  "contributor": "Robarts - University of Toronto",
+  "hidden_leaves": [
+   0,
+   313,
+   314,
+   315,
+   316,
+   317
+  ],
+  "extra_leaves": {
+   "p0282a": {
+    "ia_identifier": "literatureofrogu01chan",
+    "n": 282,
+    "what": "p. 265, from the Boston Public Library copy: the Toronto copy’s leaf is torn"
+   },
+   "p0282b": {
+    "ia_identifier": "literatureofrogu01chan",
+    "n": 283,
+    "what": "p. 266, from the Boston Public Library copy: the Toronto copy’s leaf is torn"
+   }
+  }
+ },
+ "ornaments": [
+  "p0011-1"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-28",
+   "note": "First publication."
+  }
+ ],
+ "notes_on_text": [
+  "Printed pages 265–266 are taken from the Boston Public Library copy of the same edition, the leaf in the scanned Toronto copy being torn.",
+  "Pencil marks and underlining by a reader of the scanned copy are not part of the text.",
+  "Passages that the author sets in smaller type, chiefly summaries of plots, are set off here as quotations are."
+ ],
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "advertisements",
+   "title": "The Types of English Literature"
+  },
+  {
+   "at": "p0009",
+   "kind": "front",
+   "title": "Series Title"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "front",
+   "title": "Half Title"
+  },
+  {
+   "at": "p0304",
+   "kind": "back",
+   "title": "Printer’s Colophon"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "omitted_from_reading": "The series advertisement, series title, printed contents, half-title, and printer’s colophon are in the JSON only.",
+ "toc_entries": [
+  {
+   "at": "p0019",
+   "starts": "1. The Type Defined",
+   "title": "1. The Type Defined",
+   "editor": false
+  },
+  {
+   "at": "p0024",
+   "starts": "2. The Spanish Source",
+   "title": "2. The Spanish Source",
+   "editor": false
+  },
+  {
+   "at": "p0033",
+   "starts": "3. The French Tributary",
+   "title": "3. The French Tributary",
+   "editor": false
+  },
+  {
+   "at": "p0044",
+   "starts": "4. The Genre in Germany and Holland",
+   "title": "4. The Genre in Germany and Holland",
+   "editor": false
+  },
+  {
+   "at": "p0054",
+   "starts": "Bibliography",
+   "title": "Bibliography",
+   "editor": false
+  },
+  {
+   "at": "p0062",
+   "starts": "1. Roguery Before 1550",
+   "title": "1. Roguery Before 1550",
+   "editor": false
+  },
+  {
+   "at": "p0068",
+   "starts": "2. The Early Drama",
+   "title": "2. The Early Drama",
+   "editor": false
+  },
+  {
+   "at": "p0072",
+   "starts": "3. Legendary Rascals",
+   "title": "3. Legendary Rascals",
+   "editor": false
+  },
+  {
+   "at": "p0077",
+   "starts": "4. Jest-Books",
+   "title": "4. Jest-Books",
+   "editor": false
+  },
+  {
+   "at": "p0089",
+   "starts": "5. Popular Tales",
+   "title": "5. Popular Tales",
+   "editor": false
+  },
+  {
+   "at": "p0093",
+   "starts": "6. Satires and Characters",
+   "title": "6. Satires and Characters",
+   "editor": false
+  },
+  {
+   "at": "p0101",
+   "starts": "Bibliography",
+   "title": "Bibliography",
+   "editor": false
+  },
+  {
+   "at": "p0105",
+   "starts": "1. Beggar-Books",
+   "title": "1. Beggar-Books",
+   "editor": false
+  },
+  {
+   "at": "p0111",
+   "starts": "2. Conny-Catching Pamphlets",
+   "title": "2. Conny-Catching Pamphlets",
+   "editor": false
+  },
+  {
+   "at": "p0129",
+   "starts": "3. Prison Tracts and Repentances",
+   "title": "3. Prison Tracts and Repentances",
+   "editor": false
+  },
+  {
+   "at": "p0137",
+   "starts": "4. Canting Lexicons and Scoundrel Verse",
+   "title": "4. Canting Lexicons and Scoundrel Verse",
+   "editor": false
+  },
+  {
+   "at": "p0147",
+   "starts": "5. Sociological Studies of Roguery",
+   "title": "5. Sociological Studies of Roguery",
+   "editor": false
+  },
+  {
+   "at": "p0154",
+   "starts": "Bibliography",
+   "title": "Bibliography",
+   "editor": false
+  },
+  {
+   "at": "p0157",
+   "starts": "1. Early Pirates and Picaros",
+   "title": "1. Early Pirates and Picaros",
+   "editor": false
+  },
+  {
+   "at": "p0162",
+   "starts": "2. Rogues of the Seventeenth Century",
+   "title": "2. Rogues of the Seventeenth Century",
+   "editor": false
+  },
+  {
+   "at": "p0173",
+   "starts": "3. Jonathan Wild and His Circle",
+   "title": "3. Jonathan Wild and His Circle",
+   "editor": false
+  },
+  {
+   "at": "p0182",
+   "starts": "4. The Longer Criminal Biographies",
+   "title": "4. The Longer Criminal Biographies",
+   "editor": false
+  },
+  {
+   "at": "p0189",
+   "starts": "5. Collected Chronicles of Crime",
+   "title": "5. Collected Chronicles of Crime",
+   "editor": false
+  },
+  {
+   "at": "p0199",
+   "starts": "6. Literature and the Rogues of Reality",
+   "title": "6. Literature and the Rogues of Reality",
+   "editor": false
+  },
+  {
+   "at": "p0206",
+   "starts": "Bibliography",
+   "title": "Bibliography",
+   "editor": false
+  },
+  {
+   "at": "p0210",
+   "starts": "1. “The Unfortunate Traveller”",
+   "title": "1. “The Unfortunate Traveller”",
+   "editor": false
+  },
+  {
+   "at": "p0217",
+   "starts": "2. Tales by Chettle and Breton",
+   "title": "2. Tales by Chettle and Breton",
+   "editor": false
+  },
+  {
+   "at": "p0223",
+   "starts": "3. An Interval of Translation",
+   "title": "3. An Interval of Translation",
+   "editor": false
+  },
+  {
+   "at": "p0229",
+   "starts": "4. “The English Rogue”",
+   "title": "4. “The English Rogue”",
+   "editor": false
+  },
+  {
+   "at": "p0239",
+   "starts": "5. Minor Restoration Fiction",
+   "title": "5. Minor Restoration Fiction",
+   "editor": false
+  },
+  {
+   "at": "p0248",
+   "starts": "Bibliography",
+   "title": "Bibliography",
+   "editor": false
+  },
+  {
+   "at": "p0250",
+   "starts": "1. Shakespeare and Jonson",
+   "title": "1. Shakespeare and Jonson",
+   "editor": false
+  },
+  {
+   "at": "p0260",
+   "starts": "2. The Middleton Group",
+   "title": "2. The Middleton Group",
+   "editor": false
+  },
+  {
+   "at": "p0269",
+   "starts": "3. Fletcher: his Collaborators and Successors",
+   "title": "3. Fletcher: his Collaborators and Successors",
+   "editor": false
+  },
+  {
+   "at": "p0276",
+   "starts": "4. The Restoration Drama",
+   "title": "4. The Restoration Drama",
+   "editor": false
+  },
+  {
+   "at": "p0281",
+   "starts": "5. “The Beggar’s Opera” and Other Georgian Plays",
+   "title": "5. “The Beggar’s Opera” and Other Georgian Plays",
+   "editor": false
+  },
+  {
+   "at": "p0288",
+   "starts": "6. Roguery on the Nineteenth-Century Stage",
+   "title": "6. Roguery on the Nineteenth-Century Stage",
+   "editor": false
+  },
+  {
+   "at": "p0300",
+   "starts": "Bibliography",
+   "title": "Bibliography",
+   "editor": false
+  }
+ ],
+ "keep_hyphens": [
+  "p0048",
+  "p0120",
+  "p0190",
+  "p0231",
+  "p0253"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-28",
+  "pages": 60,
+  "words": 19281,
+  "differences": 11,
+  "errors": 6,
+  "fixed": 6,
+  "seed": "literature-of-roguery-chandler-1 v1; literature-of-roguery-chandler-1 v1 more"
+ },
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0283",
+   "why": "torn leaf of the Toronto copy; p. 265 is taken from the Boston copy (p0282a)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0284",
+   "why": "the other side of the torn leaf; p. 266 is taken from the Boston copy (p0282b)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0303",
+   "why": "blank page before the printer’s colophon"
+  }
+ ]
+}

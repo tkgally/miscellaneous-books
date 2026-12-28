@@ -59,6 +59,12 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
 - A leaf IA stores as an empty jp2 (a few hundred bytes, all black): the reader's draft wrote a note to the user instead of a page (*Japan, the Amoor, and the Pacific* p0155, 2026-12-15; preflight `stray-markup` caught it). `unzip -l` the jp2 zip for files under 5 KB at the scan check: blank versos, or missing pages to take from another copy.
 - A leaf fetched from IA's `page/n<N>.jpg` can be one leaf off from our `pNNNN` (*In Bamboo Lands*, 2026-12-16: n385 was p0386); confirm each by its folio before reading it.
 - A scan bound with another book (*Bush Life in Australia*, 2026-12-04, with *Western Barbary*): move the other book's page images out of the pages directory before `drive_cache.py pack`, and give the runs `--pages` (leaf numbers, `7-174`, not `p0007`); preflight `leaves` counts only leaves between the first and the last page file.
+- A script of the structure pass that restyles headings (stripping `<i>` from section headings set in italic) removes
+  the print's italics: *The Literature of Roguery* I (2026-12-28), 29 headings, caught by the re-transcription check
+  (6 of its pages). Headings keep the italics the print has; change heading lines only in level and place.
+- A book whose author sets plot summaries or other passages in smaller type: the drafts make some of them
+  `<blockquote>` and not others (*Literature of Roguery* I: about 75 pages wrapped, 7 missed). Have one subagent check
+  every page's line pitch against the files; all such passages are set off.
 
 ## Trigger: plates (tipped-in leaves) and a frontispiece
 - Engraved lettering cut by IA's crop or lost in a fold (*Travels in China*, 2026-12-25) is taken from another copy of the edition, a page at a time; a scan of the same edition can lack the coloured plates altogether, so look first.
