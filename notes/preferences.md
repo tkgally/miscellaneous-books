@@ -139,6 +139,8 @@ before it is acted on. Newest at the bottom of each section; questions waiting f
   that the guard counts as a check.
   (The session’s reading, to be changed if Tom says so: margin notes that are only running topics or dates stay as
   they were; `style.md` says how the others are set.)
+- **Tom, 2026-12-29 (second message):** “Yes, add the second new series volume if you can find it”: the second volume
+  of Egan’s *New Series of Boxiana*, with the other four at the head of the queue (request r004).
 
 ## Standing decisions carried over at set-up (text and site)
 
@@ -170,4 +172,8 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
 
 ## Questions for Tom
 
-- None open.
+- ***New Series of Boxiana*, vol. II** (2026-12-29): no scan of it was found at the Internet Archive, so no row was
+  added (request r004 stays open for it). Searched: titles with “boxiana”, Egan as creator, the collection the other
+  four scans come from. `boxianaorsketch00egangoog` (1829) is by its OCR text the old series’ vol. II, not this. Volume
+  4 as queued has “Vol. IV” signatures, so it holds one volume only. A lead outside IA, not checked: a Google Books
+  record 8PVwtQEACAAJ (1829, vol. 2). Send a link or upload a scan to IA and it will be queued after vol. 4.
