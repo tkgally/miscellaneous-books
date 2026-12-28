@@ -817,10 +817,12 @@
    "place": "Boston and New York",
    "publisher": "Houghton, Mifflin and Company (Riverside Press)",
    "images": 322,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-29",
    "checked": "2026-12-18",
-   "note": "Scan: Boston Public Library. Alternatives: literatureofrogu0002fran (IA 2026 scan, 1907 original, 322 images: alternative); literaturerogue0*changoog (Google). Tom's comment: “Use non-Google IA scans; include volume 2”. Scan chosen by a search subagent (2026-12-18); scan check not yet done."
+   "note": "Scan: Boston Public Library. Alternatives: literatureofrogu0002fran (IA 2026 scan, 1907 original, 322 images: alternative); literaturerogue0*changoog (Google). Tom's comment: “Use non-Google IA scans; include volume 2”. Scan chosen by a search subagent (2026-12-18); scan check not yet done.",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "order": 41,
