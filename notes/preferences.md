@@ -172,4 +172,8 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
 
 ## Questions for Tom
 
-- None open.
+- ***New Series of Boxiana*, vol. II** (2026-12-29): no scan of it was found at the Internet Archive, so no row was
+  added (request r004 stays open for it). Searched: titles with “boxiana”, Egan as creator, the collection the other
+  four scans come from. `boxianaorsketch00egangoog` (1829) is by its OCR text the old series’ vol. II, not this. Volume
+  4 as queued has “Vol. IV” signatures, so it holds one volume only. A lead outside IA, not checked: a Google Books
+  record 8PVwtQEACAAJ (1829, vol. 2). Send a link or upload a scan to IA and it will be queued after vol. 4.
