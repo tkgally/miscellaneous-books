@@ -202,3 +202,10 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
   copy. Missing letters were supplied from the sense; the second figure of an opponent’s weight (“1… stone”) shows as a
   gap. No other scan of the volume was found at the Internet Archive. A photograph or scan of that page from another
   copy of the 1821 printing would fill it, in a new version. The book is published as it stands.
+- ***New Series of Boxiana*, vol. I (your volume 4)** (2026-12-29): the scan is not complete, so it has not been
+  transcribed. Missing: the preface (about pp. vii–xvi; the index cites pp. vii, x, and xv) and pp. 214–215. Also,
+  on some 70 pages the ends or beginnings of lines are lost in the binding, heavily on about 24 (from p. 191 to
+  p. 475; list in `wip/boxiana-egan-4/log.md`). No other scan was found at the Internet Archive. Either send another
+  copy (a scan, a PDF, or a link; a whole second copy would serve best), or say to publish it as it is, with the gaps
+  marked and words supplied from the sense where they can be. The same library’s scans of vols. 1 and 3 had smaller
+  faults of the same kind.

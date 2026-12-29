@@ -4,12 +4,36 @@ IA: boxiana-vol-4-1828 (National Sporting Library & Museum; 714 images). Scan na
 Request: r004. Volume 4 of 4 (series boxiana-egan).
 
 ## Status
-Stage reached: started; fetching the scan from IA. Next step: prep_pages, scan check (workflow §1).
-Drive cache: not uploaded yet.
+Waiting for Tom (2026-12-29): the scan failed the completeness check; nothing has been spent on transcription.
+Question in notes/preferences.md. Next step when he answers: with pages supplied, or his word to publish with the
+gaps, set the row `in progress`, `python3 tools/drive_cache.py fetch wip/boxiana-egan-4/source.json $B/pages`, and
+start the drafts (workflow §2); full-size leaves for the plates then need IA's images.zip again.
+Drive cache: folder 167Z_3dL3wB1hhClTUllppAKC2MvYdV6M, all 48 parts uploaded.
 
-## Page map
+## Page map (leaf = pNNNN; the upload's 002.jpg is p0000)
+0 cover · 1 bookplate · 2–6 endpaper, blanks · 7 frontispiece (Fuller) · 8 title (1828) · 9 verso · 10–13 dedication
+(pp. iii–vi) · 14 blank · 15 plate (Alec Reed) · 16–653 = pp. 9–622 · 654–695 appendix (pp. 623–664; plate
+directions p. 664) · 696–707 index (pp. 665–676) · 708–713 blanks, cover.
+Leaf minus printed page: 16–79: 7; 82–141: 9; 144–178: 11; 179–226: 13; 227–241: 11; 244–347: 13; 350–421: 15;
+424–465: 17; 468–499: 19; 502–535: 21; 538–581: 23; 584–599: 25; 602–609: 27; 612–619: 29; 622–707: 31.
+Plates/blank sides: 7/6, 15/14, 80/81, 142/143, 242/243, 349/348, 422/423, 466/467, 501/500, 536/537, 583/582,
+600/601, 610/611, 621/620. Small cut: leaf 479. Money tables and bills: leaves 30, 77, 82–84, 93, 99.
+
+## Scan check 2026-12-29: FAIL
+- Missing: the preliminaries after the dedication (p. vi) up to p. 9 — the index cites pp. vii, x, and xv, so a
+  preface is lacking; and pp. 214–215 (between leaves 226 and 227). Missing from IA's own zip too.
+- pp. 166–167 are scanned twice (leaves 179–180 repeat 177–178): drop one pair. Misnumbered in print: 175 as 47,
+  268 as 286, 611 as 511.
+- Text lost in the binding (left edge of odd pages, right of even). Heavy, by printed page: 203, 207, 223, 257, 281,
+  282, 287, 289, 291, 351, 359, 367, 369, 371, 375, 377, 379, 385, 401, 403, 405, 427, 433, 435. Some letters:
+  191, 195, 211, 237, 255, 288, 290, 292, 293, 329, 343, 361, 368, 381, 383, 387, 391, 393, 395, 407, 409, 425,
+  447, 449, 451, 457, 465, 475. Read from one strip per leaf: not exhaustive.
+- Plate caption cut on leaf 7; no caption visible on the plate at leaf 349.
+- No other scan of this volume found at IA (searched by title, creator, and date) and none confirmed on the web.
 
 ## Decisions
+- Not transcribed with the gaps: Tom's word on vol. I (publish with what is missing noted) is read as for that
+  volume only (assumed).
 
 ## Runs
 | Stage | Date | Model (role, backend:model) | Pages | Cost $ | Notes |

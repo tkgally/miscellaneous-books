@@ -3715,6 +3715,11 @@ class PrepPageNumbering(unittest.TestCase):
         got = self.archive(["x_002.jpg", "x_001.jpg", "x_003.jpg"])
         self.assertEqual([(k, n) for k, n, _ in got], [(0, "x_001.jpg"), (1, "x_002.jpg"), (2, "x_003.jpg")])
 
+    def test_bare_numbers_count_leaves_from_zero(self):
+        # Boxiana vol. IV (2026-12-29): 002.jpg to 715.jpg, no prefix, for leaves 0 to 713
+        got = self.archive(["003.jpg", "002.jpg"])
+        self.assertEqual([(k, n) for k, n, _ in got], [(0, "002.jpg"), (1, "003.jpg")])
+
     def test_four_digit_numbers_are_the_leaves(self):
         self.assertEqual([k for k, _, _ in self.archive(["x_0005.jp2", "x_0004.jp2"])], [4, 5])
 
