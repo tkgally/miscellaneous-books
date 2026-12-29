@@ -1,0 +1,362 @@
+[
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0077",
+  "words": 123,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.992
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0097",
+  "words": 256,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0098",
+  "words": 299,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0108",
+  "words": 295,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0131",
+  "words": 278,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0132",
+  "words": 280,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0144",
+  "words": 389,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0145",
+  "words": 392,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0160",
+  "words": 315,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0161",
+  "words": 324,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0193",
+  "words": 292,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0205",
+  "words": 292,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0214",
+  "words": 261,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0226a",
+  "words": 303,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0249",
+  "words": 403,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.998
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0271",
+  "words": 285,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0287",
+  "words": 351,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.988
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0294",
+  "words": 393,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.998
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0328",
+  "words": 490,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.999
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0366",
+  "words": 287,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0380",
+  "words": 316,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.996
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0381",
+  "words": 270,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0471",
+  "words": 275,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0494",
+  "words": 321,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0507",
+  "words": 352,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0532",
+  "words": 279,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0577",
+  "words": 430,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0614",
+  "words": 265,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0625",
+  "words": 348,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0629",
+  "words": 412,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0642",
+  "words": 294,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0656",
+  "words": 252,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0662",
+  "words": 234,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0665",
+  "words": 223,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0671",
+  "words": 283,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0673",
+  "words": 259,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0681",
+  "words": 279,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0691",
+  "words": 247,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0694",
+  "words": 311,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0705",
+  "words": 332,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ }
+]
