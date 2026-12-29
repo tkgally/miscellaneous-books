@@ -1,0 +1,10 @@
+judge reader: 13 spots on 12 pages: {'verified': 9, 'draft': 4}; cost $0.48
+p0032 #1 [verified, sure: medium] draft 'April 10. 1750.' | verified 'April 10: 1750.' | judge reads 'April 10: 1750.'
+p0032 #2 [verified, sure: medium] draft '23. 1812. by' | verified '23: 1812: by' | judge reads '23: 1812: by'
+p0139 #1 [draft, sure: low] draft 'istol Heroes.' | verified 'istol Heroes:' | judge reads 'istol Heroes.'
+p0165 #1 [verified, sure: medium] draft 'him to proceed.' | verified 'him to procced.' | judge reads 'him to procced.'
+p0217 #1 [draft, sure: low] draft 'companions—of' | verified 'companions of' | judge reads 'companions—of'
+p0225 #1 [draft, sure: low] draft 'well known, that' | verified 'well known; that' | judge reads 'well known, that'
+p0353 #1 [verified, sure: low] draft 'with fists raised' | verified 'with hands held at his chest' | judge reads '[no printed text here; the words are an editorial description of the engraving, which shows both hands closed as fists and held in front of the chest]'
+p0437 #1 [draft, sure: medium] draft 'on his body; who' | verified 'on his body: who' | judge reads 'on his body; who'
+p0482 #1 [verified, sure: medium] draft '<i>&c.</i> seen' | verified '<i>&c</i>, seen' | judge reads '<i>&c</i>, seen'

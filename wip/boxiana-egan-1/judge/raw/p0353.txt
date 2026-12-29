@@ -1,0 +1,1 @@
+{"n": 1, "is": "A", "print": "[no printed text here; the words are an editorial description of the engraving, which shows both hands closed as fists and held in front of the chest]", "sure": "low"}
