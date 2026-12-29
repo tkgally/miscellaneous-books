@@ -1,0 +1,489 @@
+{
+ "id": "boxiana-egan-1",
+ "version": 1,
+ "date": "2026-12-29",
+ "title": "Boxiana",
+ "subtitle": "Or, Sketches of Ancient and Modern Pugilism, from the Days of the Renowned Broughton and Slack to the Heroes of the Present Milling Æra",
+ "short_title": "Boxiana",
+ "authors": [
+  {
+   "name": "Pierce Egan",
+   "sort": "Egan, Pierce",
+   "born": 1772,
+   "died": 1849
+  }
+ ],
+ "place": "London",
+ "publisher": "G. Smeeton",
+ "year": 1812,
+ "edition_statement": "Volume I, 1812",
+ "series": {
+  "id": "boxiana-egan",
+  "volume": 1,
+  "volumes": 4
+ },
+ "subjects": [
+  "Boxing",
+  "Sports",
+  "Biography"
+ ],
+ "summary": "Pierce Egan (1772–1849) was a London journalist who wrote on sport and on town life. This book, signed “One of the Fancy,” is the first volume of his history of prize-fighting with bare fists in Britain. It begins with the origin of boxing in England, then gives lives of the fighters from Figg, Broughton, and Slack in the eighteenth century to Tom Cribb’s contests with Tom Molineaux, with round-by-round reports of many fights. It ends with songs and an index. The book uses boxing slang throughout, and speaks of Black and Jewish fighters in the terms of its time.",
+ "source": {
+  "ia_identifier": "boxiana-vol-1-1812",
+  "contributor": "National Sporting Library & Museum",
+  "hidden_leaves": [],
+  "extra_leaves": {
+   "p0261a": {
+    "what": "printed page 230, from a Google Books copy of another printing"
+   },
+   "p0261b": {
+    "what": "printed page 231, from a Google Books copy of another printing"
+   },
+   "p0287a": {
+    "what": "printed page 258, from a Google Books copy of another printing"
+   },
+   "p0287b": {
+    "what": "printed page 259, from a Google Books copy of another printing"
+   },
+   "p0495a": {
+    "what": "printed page 452, from a Google Books copy of another printing"
+   },
+   "p0495b": {
+    "what": "printed page 453, from a Google Books copy of another printing"
+   }
+  }
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-29",
+   "note": "First publication."
+  }
+ ],
+ "omitted_from_reading": "The engraved title page (its picture is kept) and the index are in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from a scan of the 1812 printing in which printed pages 230–231, 258–259, and 452–453 are missing. Their text is taken from a Google Books copy of another printing of the volume, whose lines and pages are divided differently; its spelling and punctuation may differ from the 1812 printing there.",
+  "The reports of the fights are printed in smaller type than the rest; they are set here as ordinary paragraphs. Quoted letters, advertisements, and rules are set off as quotations.",
+  "Some captions under the plates are cut off at the foot in the scan and are incomplete here.",
+  "The index corrects a name on page 12 (“Macnamara, read Montgomery”); the correction is applied there."
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front"
+  },
+  {
+   "at": "p0010",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0012",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0527",
+   "kind": "index"
+  },
+  {
+   "at": "p0014",
+   "kind": "chapter",
+   "title": "Boxiana"
+  },
+  {
+   "at": "p0064",
+   "kind": "chapter",
+   "title": "Jack Broughton"
+  },
+  {
+   "at": "p0077",
+   "kind": "chapter",
+   "title": "Jack Slack"
+  },
+  {
+   "at": "p0084",
+   "kind": "chapter",
+   "title": "George Taylor"
+  },
+  {
+   "at": "p0086",
+   "kind": "chapter",
+   "title": "Edward Hunt"
+  },
+  {
+   "at": "p0088",
+   "kind": "chapter",
+   "title": "Bill Stevens—the Nailer"
+  },
+  {
+   "at": "p0091",
+   "kind": "chapter",
+   "title": "Miscellaneous Pugilism"
+  },
+  {
+   "at": "p0092",
+   "kind": "chapter",
+   "title": "Tom Faulkener"
+  },
+  {
+   "at": "p0092",
+   "kind": "chapter",
+   "title": "George Meggs",
+   "n": 2
+  },
+  {
+   "at": "p0096",
+   "kind": "chapter",
+   "title": "Battles"
+  },
+  {
+   "at": "p0101",
+   "kind": "chapter",
+   "title": "Peter Corcoran"
+  },
+  {
+   "at": "p0108",
+   "kind": "chapter",
+   "title": "Harry Sellers"
+  },
+  {
+   "at": "p0111",
+   "kind": "chapter",
+   "title": "Tom Johnson"
+  },
+  {
+   "at": "p0126",
+   "kind": "chapter",
+   "title": "Richard Humphries"
+  },
+  {
+   "at": "p0139",
+   "kind": "chapter",
+   "title": "Bristol Heroes"
+  },
+  {
+   "at": "p0140",
+   "kind": "chapter",
+   "title": "Benjamin Brain"
+  },
+  {
+   "at": "p0145",
+   "kind": "chapter",
+   "title": "William Warr: (generally called Ward.)"
+  },
+  {
+   "at": "p0148",
+   "kind": "chapter",
+   "title": "Jem Belcher"
+  },
+  {
+   "at": "p0175",
+   "kind": "chapter",
+   "title": "Henry Pearce"
+  },
+  {
+   "at": "p0205",
+   "kind": "chapter",
+   "title": "John Gulley"
+  },
+  {
+   "at": "p0217",
+   "kind": "chapter",
+   "title": "Bill Hooper, the Tinman"
+  },
+  {
+   "at": "p0224",
+   "kind": "chapter",
+   "title": "Bob Watson"
+  },
+  {
+   "at": "p0226",
+   "kind": "chapter",
+   "title": "Nicholls"
+  },
+  {
+   "at": "p0231",
+   "kind": "chapter",
+   "title": "Distinguished Heroes"
+  },
+  {
+   "at": "p0232",
+   "kind": "chapter",
+   "title": "George Maddox"
+  },
+  {
+   "at": "p0243",
+   "kind": "chapter",
+   "title": "Bill Wood, the Coachman"
+  },
+  {
+   "at": "p0248",
+   "kind": "chapter",
+   "title": "Tom Tyne—the Tailor"
+  },
+  {
+   "at": "p0252",
+   "kind": "chapter",
+   "title": "George Ingleston, the Brewer"
+  },
+  {
+   "at": "p0254",
+   "kind": "chapter",
+   "title": "Michael Ryan"
+  },
+  {
+   "at": "p0257",
+   "kind": "chapter",
+   "title": "Symonds, the old Ruffian"
+  },
+  {
+   "at": "p0258",
+   "kind": "chapter",
+   "title": "Tom (otherwise Paddington) Jones"
+  },
+  {
+   "at": "p0269",
+   "kind": "chapter",
+   "title": "Andrew Gamble"
+  },
+  {
+   "at": "p0273",
+   "kind": "chapter",
+   "title": "Elisha Crabbe, the Jew"
+  },
+  {
+   "at": "p0275",
+   "kind": "chapter",
+   "title": "Isaac Perrins"
+  },
+  {
+   "at": "p0279",
+   "kind": "chapter",
+   "title": "Jack Doyle"
+  },
+  {
+   "at": "p0280",
+   "kind": "chapter",
+   "title": "Jack Bartholomew"
+  },
+  {
+   "at": "p0283",
+   "kind": "chapter",
+   "title": "Dan Mendoza"
+  },
+  {
+   "at": "p0311",
+   "kind": "chapter",
+   "title": "John Jackson"
+  },
+  {
+   "at": "p0327",
+   "kind": "chapter",
+   "title": "Tom Tring"
+  },
+  {
+   "at": "p0330",
+   "kind": "chapter",
+   "title": "Female Pugilism"
+  },
+  {
+   "at": "p0333",
+   "kind": "chapter",
+   "title": "Caleb Baldwin"
+  },
+  {
+   "at": "p0347",
+   "kind": "chapter",
+   "title": "Celebrated Pugilists since the Days of the Renowned Champion James Belcher"
+  },
+  {
+   "at": "p0350",
+   "kind": "chapter",
+   "title": "Joe Berks, otherwise Bourke"
+  },
+  {
+   "at": "p0352",
+   "kind": "chapter",
+   "title": "Dutch Sam"
+  },
+  {
+   "at": "p0368",
+   "kind": "chapter",
+   "title": "Tom Belcher"
+  },
+  {
+   "at": "p0380",
+   "kind": "chapter",
+   "title": "Ned (the eldest) Belcher"
+  },
+  {
+   "at": "p0382",
+   "kind": "chapter",
+   "title": "Bob Gregson, P. P"
+  },
+  {
+   "at": "p0396",
+   "kind": "chapter",
+   "title": "Tom Molineaux"
+  },
+  {
+   "at": "p0407",
+   "kind": "chapter",
+   "title": "Charles Dixon"
+  },
+  {
+   "at": "p0410",
+   "kind": "chapter",
+   "title": "Charles Brannam"
+  },
+  {
+   "at": "p0414",
+   "kind": "chapter",
+   "title": "John Fosbrook"
+  },
+  {
+   "at": "p0417",
+   "kind": "chapter",
+   "title": "Tom Blake"
+  },
+  {
+   "at": "p0420",
+   "kind": "chapter",
+   "title": "Jack Warr"
+  },
+  {
+   "at": "p0424",
+   "kind": "chapter",
+   "title": "Tom Crib"
+  },
+  {
+   "at": "p0466",
+   "kind": "chapter",
+   "title": "Joe Ward"
+  },
+  {
+   "at": "p0476",
+   "kind": "chapter",
+   "title": "Bill Gibbons"
+  },
+  {
+   "at": "p0484",
+   "kind": "chapter",
+   "title": "Bill Richmond"
+  },
+  {
+   "at": "p0494",
+   "kind": "chapter",
+   "title": "Jack Carter"
+  },
+  {
+   "at": "p0499",
+   "kind": "chapter",
+   "title": "Jack Power"
+  },
+  {
+   "at": "p0506",
+   "kind": "chapter",
+   "title": "Bill Ryan"
+  },
+  {
+   "at": "p0506",
+   "kind": "chapter",
+   "title": "The “Treadways:”",
+   "n": 2
+  },
+  {
+   "at": "p0508",
+   "kind": "chapter",
+   "title": "Silverthorne"
+  },
+  {
+   "at": "p0509",
+   "kind": "chapter",
+   "title": "Dogherty"
+  },
+  {
+   "at": "p0510",
+   "kind": "chapter",
+   "title": "George Crib"
+  },
+  {
+   "at": "p0511",
+   "kind": "chapter",
+   "title": "Jack Ford"
+  },
+  {
+   "at": "p0512",
+   "kind": "chapter",
+   "title": "John Lancaster"
+  },
+  {
+   "at": "p0512",
+   "kind": "chapter",
+   "title": "Bitton, the Jew",
+   "n": 2
+  },
+  {
+   "at": "p0513",
+   "kind": "chapter",
+   "title": "Harry Harmer"
+  },
+  {
+   "at": "p0513",
+   "kind": "chapter",
+   "title": "William Jay",
+   "n": 2
+  },
+  {
+   "at": "p0514",
+   "kind": "chapter",
+   "title": "Joe Norton"
+  },
+  {
+   "at": "p0515",
+   "kind": "chapter",
+   "title": "Jack Fearby"
+  },
+  {
+   "at": "p0515",
+   "kind": "chapter",
+   "title": "Fuller",
+   "n": 2
+  },
+  {
+   "at": "p0516",
+   "kind": "chapter",
+   "title": "Bill Day and Bill Towers"
+  },
+  {
+   "at": "p0521",
+   "kind": "chapter",
+   "title": "The Most Admired Chaunts"
+  }
+ ],
+ "frontispiece": [
+  "p0007-1",
+  "p0008-1"
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0120",
+   "why": "a second photograph of p. 98 (the same page as leaf 119), taken with the folding plate partly turned: left out"
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-29",
+  "pages": 40,
+  "words": 11814,
+  "differences": 7,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "boxiana-egan-1 v1"
+ },
+ "keep_hyphens": [
+  "p0177"
+ ]
+}

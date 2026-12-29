@@ -72,6 +72,10 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
   the compiler, with a test.
 - A verse section that fills many pages: the drafts put `[[cont]]` at the top of nearly every page, though a new
   stanza begins there (*Boxiana* II, seven pages; found by the spot-read).
+- Pages taken from a different printing to fill gaps (*Boxiana* I, a PDF from Tom): take one page more on each side,
+  match the joins word for word, and transcribe them in a run of their own (`--images` of their own directory).
+- Unwrapping small-type passages by script leaves `[[cont]]` faults and half-wrapped letters: read preflight
+  `compile` and look at the pages before and after each block (*Boxiana* I).
 
 ## Trigger: plates (tipped-in leaves) and a frontispiece
 - Engraved lettering cut by IA's crop or lost in a fold (*Travels in China*, 2026-12-25) is taken from another copy of the edition, a page at a time; a scan of the same edition can lack the coloured plates altogether, so look first.

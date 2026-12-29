@@ -1559,6 +1559,11 @@ class Volumes(unittest.TestCase):
         self.assertEqual(compile_book.page_files_sorted(["p2030.txt", "p2029b.txt", "p2029.txt", "p2029a.txt"]),
                          ["p2029.txt", "p2029a.txt", "p2029b.txt", "p2030.txt"])
 
+    def test_leaf_from_a_copy_that_is_not_at_the_archive(self):
+        """Boxiana vol. I (2026-12-29): missing pages from a PDF Tom sent. No scan to link to."""
+        ctx = rh.Ctx({"source": dict(self.SRC, extra_leaves={"p2029b": {"what": "another copy"}}), "pages": [], "divisions": []}, "web", {})
+        self.assertIsNone(ctx.scan_url("p2029b"))
+
     def test_leaves_checked_per_item(self):
         items = compile_book.scan_items(self.SRC)
         pages = [(f"p{n:04d}", "") for n in list(range(1001, 1007)) + list(range(1008, 1011)) + list(range(2001, 2024)) + [2026, 2028]]
