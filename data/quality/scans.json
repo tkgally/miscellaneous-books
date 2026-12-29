@@ -23,6 +23,18 @@
   "kind": "dark",
   "leaf": "p0178"
  },
+ "boxiana-egan-1": {
+  "white": 0.146,
+  "median": 236,
+  "kind": "grey",
+  "leaf": "p0269"
+ },
+ "boxiana-egan-2": {
+  "white": 0.102,
+  "median": 227,
+  "kind": "grey",
+  "leaf": "p0314"
+ },
  "claims-of-japan-king-1": {
   "white": 0.663,
   "median": 253,
@@ -58,6 +70,24 @@
   "median": 178,
   "kind": "dark",
   "leaf": "p0233"
+ },
+ "essays-on-social-subjects-mozley": {
+  "white": 0.764,
+  "median": 255,
+  "kind": "black-white",
+  "leaf": "p0159"
+ },
+ "essays-on-social-subjects-second-series-mozley": {
+  "white": 0.507,
+  "median": 250,
+  "kind": "black-white",
+  "leaf": "p0164"
+ },
+ "essays-temple": {
+  "white": 0.004,
+  "median": 233,
+  "kind": "grey",
+  "leaf": "p0171"
  },
  "history-of-british-india-mill-1": {
   "white": 0.001,
@@ -130,6 +160,18 @@
   "median": 209,
   "kind": "grey",
   "leaf": "p0203"
+ },
+ "literature-of-roguery-chandler-1": {
+  "white": 0.0,
+  "median": 214,
+  "kind": "grey",
+  "leaf": "p0156"
+ },
+ "literature-of-roguery-chandler-2": {
+  "white": 0.0,
+  "median": 190,
+  "kind": "dark",
+  "leaf": "p0162"
  },
  "memorials-of-japon-rundall": {
   "white": 0.0,
