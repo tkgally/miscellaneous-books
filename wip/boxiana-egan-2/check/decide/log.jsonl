@@ -1,7 +1,0 @@
-{"cost": 0.0706356, "completion_tokens": 532, "turns": 4, "seconds": 5.6, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "boxiana-egan-2 p0322"}
-{"cost": 0.07085520000000001, "completion_tokens": 615, "turns": 4, "seconds": 6.3, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "boxiana-egan-2 p0384"}
-{"cost": 0.06804860000000001, "completion_tokens": 417, "turns": 4, "seconds": 4.8, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "boxiana-egan-2 p0441"}
-{"cost": 0.0689646, "completion_tokens": 534, "turns": 4, "seconds": 5.4, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "boxiana-egan-2 p0482"}
-{"cost": 0.0697272, "completion_tokens": 534, "turns": 4, "seconds": 5.4, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "boxiana-egan-2 p0500"}
-{"cost": 0.0681388, "completion_tokens": 417, "turns": 4, "seconds": 4.7, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "boxiana-egan-2 p0530"}
-{"cost": 0.0731836, "completion_tokens": 580, "turns": 4, "seconds": 5.9, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "boxiana-egan-2 p0610"}

@@ -1,0 +1,451 @@
+{
+ "id": "boxiana-egan-2",
+ "version": 1,
+ "date": "2026-12-29",
+ "title": "Boxiana",
+ "subtitle": "Or, Sketches of Modern Pugilism, from the Championship of Cribb to the Present Time",
+ "short_title": "Boxiana",
+ "authors": [
+  {
+   "name": "Pierce Egan",
+   "sort": "Egan, Pierce",
+   "born": 1772,
+   "died": 1849
+  }
+ ],
+ "place": "London",
+ "publisher": "Sherwood, Jones, and Co.",
+ "year": 1824,
+ "edition_statement": "Volume II, 1824",
+ "series": {
+  "id": "boxiana-egan",
+  "volume": 2,
+  "volumes": 4
+ },
+ "subjects": [
+  "Boxing",
+  "Sports",
+  "Biography"
+ ],
+ "summary": "Pierce Egan (1772–1849) was a London journalist who wrote on sport and on town life. This is the second volume of his history of prize-fighting with bare fists in Britain. It begins with remarks on the antiquity of boxing and on the Pugilistic Club, then gives lives of the fighters of the years after Tom Cribb became champion, among them Jack Randall, Ned Turner, Jack Scroggins, and Dan Donnelly, with round-by-round reports of their fights. It closes with anecdotes, accounts of sparring exhibitions, and songs. The book uses boxing slang throughout, and speaks of Black and Jewish fighters in the terms of its time.",
+ "source": {
+  "ia_identifier": "boxiana-vol-2-1824",
+  "contributor": "National Sporting Library & Museum",
+  "hidden_leaves": []
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-29",
+   "note": "First publication."
+  }
+ ],
+ "notes_on_text": [
+  "Transcribed from the 1824 printing named on the title page. The copy scanned also has an engraved title page dated 1829 and engraved portraits; the pictures are kept.",
+  "The reports of the fights are printed in smaller type than the rest; they are set here as ordinary paragraphs. Quoted letters, advertisements, and extracts are set off as quotations.",
+  "The foot of the captions under some plates is cut off in the scan; words supplied or missing there are marked in the JSON.",
+  "An owner of this copy wrote notes in some margins; they are not part of the book and are left out."
+ ],
+ "omitted_from_reading": "The half-title leaves, the engraved title page (its picture is kept), the printed contents, and the index are in the JSON only.",
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front"
+  },
+  {
+   "at": "p0010",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0012",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0016",
+   "kind": "contents"
+  },
+  {
+   "at": "p0613",
+   "kind": "index"
+  },
+  {
+   "at": "p0020",
+   "kind": "chapter",
+   "title": "Boxiana"
+  },
+  {
+   "at": "p0043",
+   "kind": "chapter",
+   "title": "Origin of the Pugilistic Club"
+  },
+  {
+   "at": "p0047",
+   "kind": "chapter",
+   "title": "Tom Belcher"
+  },
+  {
+   "at": "p0066",
+   "kind": "chapter",
+   "title": "Harry Harmer"
+  },
+  {
+   "at": "p0078",
+   "kind": "chapter",
+   "title": "Bill Nosworthy"
+  },
+  {
+   "at": "p0107",
+   "kind": "chapter",
+   "title": "Dutch Sam"
+  },
+  {
+   "at": "p0111",
+   "kind": "chapter",
+   "title": "Jack Power"
+  },
+  {
+   "at": "p0116",
+   "kind": "chapter",
+   "title": "Tom Oliver, the Gardener"
+  },
+  {
+   "at": "p0129",
+   "kind": "chapter",
+   "title": "Ned Painter"
+  },
+  {
+   "at": "p0147",
+   "kind": "chapter",
+   "title": "The Hero of the Black Work, Bill Richmond"
+  },
+  {
+   "at": "p0157",
+   "kind": "chapter",
+   "title": "Ned Turner"
+  },
+  {
+   "at": "p0209",
+   "kind": "chapter",
+   "title": "Tom Shelton"
+  },
+  {
+   "at": "p0217",
+   "kind": "chapter",
+   "title": "Tom Owen"
+  },
+  {
+   "at": "p0225",
+   "kind": "chapter",
+   "title": "Black Sam"
+  },
+  {
+   "at": "p0238",
+   "kind": "chapter",
+   "title": "Purcell, the Farrier"
+  },
+  {
+   "at": "p0243",
+   "kind": "chapter",
+   "title": "Jack Scroggins"
+  },
+  {
+   "at": "p0289",
+   "kind": "chapter",
+   "title": "Jack Randall"
+  },
+  {
+   "at": "p0318",
+   "kind": "chapter",
+   "title": "Bristow"
+  },
+  {
+   "at": "p0324",
+   "kind": "chapter",
+   "title": "Bill (Dolly) Smith"
+  },
+  {
+   "at": "p0331",
+   "kind": "chapter",
+   "title": "Tom Spring, the Butcher"
+  },
+  {
+   "at": "p0342",
+   "kind": "chapter",
+   "title": "Jack Carter"
+  },
+  {
+   "at": "p0354",
+   "kind": "chapter",
+   "title": "Pugilism in Scotland"
+  },
+  {
+   "at": "p0365",
+   "kind": "chapter",
+   "title": "Jack Johnson"
+  },
+  {
+   "at": "p0369",
+   "kind": "chapter",
+   "title": "Tom Molineaux"
+  },
+  {
+   "at": "p0377",
+   "kind": "chapter",
+   "title": "Griffiths and Baylis"
+  },
+  {
+   "at": "p0379",
+   "kind": "chapter",
+   "title": "Dick Alexander"
+  },
+  {
+   "at": "p0384",
+   "kind": "chapter",
+   "title": "Jack Martin, the Baker"
+  },
+  {
+   "at": "p0387",
+   "kind": "chapter",
+   "title": "Harry Holt, the Duffer"
+  },
+  {
+   "at": "p0390",
+   "kind": "chapter",
+   "title": "George Cooper"
+  },
+  {
+   "at": "p0399",
+   "kind": "chapter",
+   "title": "Henry Sutton"
+  },
+  {
+   "at": "p0410",
+   "kind": "chapter",
+   "title": "Young Fisher"
+  },
+  {
+   "at": "p0413",
+   "kind": "chapter",
+   "title": "Bill Bone, the Soldier"
+  },
+  {
+   "at": "p0415",
+   "kind": "chapter",
+   "title": "Jack Shaw"
+  },
+  {
+   "at": "p0421",
+   "kind": "chapter",
+   "title": "Dan Donnelly"
+  },
+  {
+   "at": "p0427",
+   "kind": "chapter",
+   "title": "Jack Curtis, the Groom"
+  },
+  {
+   "at": "p0436",
+   "kind": "chapter",
+   "title": "Jack Ford"
+  },
+  {
+   "at": "p0440",
+   "kind": "chapter",
+   "title": "Ned Brown and Belasco, Jun"
+  },
+  {
+   "at": "p0441",
+   "kind": "chapter",
+   "title": "Bill Eales"
+  },
+  {
+   "at": "p0443",
+   "kind": "chapter",
+   "title": "John Crockey, the Sailor"
+  },
+  {
+   "at": "p0448",
+   "kind": "chapter",
+   "title": "Jack Lancaster"
+  },
+  {
+   "at": "p0452",
+   "kind": "chapter",
+   "title": "Young Burke"
+  },
+  {
+   "at": "p0455",
+   "kind": "chapter",
+   "title": "Tom Cribb"
+  },
+  {
+   "at": "p0470",
+   "kind": "chapter",
+   "title": "Tom Reynolds"
+  },
+  {
+   "at": "p0483",
+   "kind": "chapter",
+   "title": "Dan McCarthy"
+  },
+  {
+   "at": "p0489",
+   "kind": "chapter",
+   "title": "Abraham Belasco"
+  },
+  {
+   "at": "p0494",
+   "kind": "chapter",
+   "title": "West-Country Dick"
+  },
+  {
+   "at": "p0504",
+   "kind": "chapter",
+   "title": "Joe Parish, the Waterman"
+  },
+  {
+   "at": "p0506",
+   "kind": "chapter",
+   "title": "Harry Lancaster"
+  },
+  {
+   "at": "p0508",
+   "kind": "chapter",
+   "title": "Tom Hall"
+  },
+  {
+   "at": "p0510",
+   "kind": "chapter",
+   "title": "Davis, the Navigator"
+  },
+  {
+   "at": "p0510",
+   "kind": "chapter",
+   "n": 2,
+   "title": "Bill Davis, the Milkman"
+  },
+  {
+   "at": "p0511",
+   "kind": "chapter",
+   "title": "Fuller"
+  },
+  {
+   "at": "p0512",
+   "kind": "chapter",
+   "title": "Palmer, the Butcher"
+  },
+  {
+   "at": "p0513",
+   "kind": "chapter",
+   "title": "Tom Duggan"
+  },
+  {
+   "at": "p0514",
+   "kind": "chapter",
+   "title": "Jem Bunn, the Bow Boy!"
+  },
+  {
+   "at": "p0514",
+   "kind": "chapter",
+   "n": 2,
+   "title": "Payne otherwise Jack"
+  },
+  {
+   "at": "p0516",
+   "kind": "chapter",
+   "title": "Lazarus, the Jew Boy"
+  },
+  {
+   "at": "p0517",
+   "kind": "chapter",
+   "title": "Hudson, otherwise Josh"
+  },
+  {
+   "at": "p0520",
+   "kind": "chapter",
+   "title": "Lennox"
+  },
+  {
+   "at": "p0521",
+   "kind": "chapter",
+   "title": "Provincial Boxing"
+  },
+  {
+   "at": "p0522",
+   "kind": "chapter",
+   "title": "Gadzee, otherwise Cat’s-Meat"
+  },
+  {
+   "at": "p0523",
+   "kind": "chapter",
+   "title": "Gidgeon, the Jew"
+  },
+  {
+   "at": "p0524",
+   "kind": "chapter",
+   "title": "Cabbage—of Bristol"
+  },
+  {
+   "at": "p0525",
+   "kind": "chapter",
+   "title": "Clayton"
+  },
+  {
+   "at": "p0527",
+   "kind": "chapter",
+   "title": "George Ballard"
+  },
+  {
+   "at": "p0527",
+   "kind": "chapter",
+   "n": 2,
+   "title": "Ben Burn, from Yorkshire"
+  },
+  {
+   "at": "p0530",
+   "kind": "chapter",
+   "title": "George Head"
+  },
+  {
+   "at": "p0533",
+   "kind": "chapter",
+   "title": "Original Anecdotes"
+  },
+  {
+   "at": "p0535",
+   "kind": "chapter",
+   "title": "Gregson and the Jay!"
+  },
+  {
+   "at": "p0544",
+   "kind": "chapter",
+   "title": "Sparring Exhibitions"
+  },
+  {
+   "at": "p0601",
+   "kind": "chapter",
+   "title": "Chaunts for the Fancy"
+  }
+ ],
+ "frontispiece": [
+  "p0007-1",
+  "p0008-1"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-29",
+  "pages": 40,
+  "words": 11520,
+  "differences": 10,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "boxiana-egan-2 v1"
+ },
+ "keep_hyphens": [
+  "p0405",
+  "p0495",
+  "p0522"
+ ]
+}
