@@ -155,6 +155,19 @@ before it is acted on. Newest at the bottom of each section; questions waiting f
   Missing_Boxiana_1_pages.pdf. Please note that for future reference in case this book is proofed again in the
   future.” It is in volume I’s folder; `books/boxiana-egan-1/log.md` says which pages it holds.
 
+## 2026-12-29 (Boxiana from the LA84 scans: request r005)
+
+- **Tom has found four more scans of *Boxiana***, at the LA84 Digital Library, and put their PDFs in the Drive
+  subfolder “boxiana-la84-scans” (id `15cTuyPIPsmaLlzophhXub7b_NYkB1SB9`), with the bibliography of J. C. Reid’s *Bucks
+  and Bruisers*. His whole message is in the queue (r005). In short: (1) compare them with our scans; add what ours
+  lack, as new versions; if the editions differ significantly, two versions of each volume, one for each edition; if
+  only front matter, back matter, and minor errors differ, correct the current edition; (2) say how much of the whole
+  series, by Egan or others, the scans hold; (3) make a **single-volume edition of the whole of *Boxiana***, by any
+  authors, from the best scans: “for reading, not scholarship, so give only one version of any essay that has multiple
+  versions”, with an editorial note at the beginning, brief and in plain language, that says it was written by Claude.
+- **If it takes several sessions**, they are planned for the regular scheduled routine (he has turned it off for the
+  time being); each session’s part is written down so that the routine picks it up.
+
 ## Standing decisions carried over at set-up (text and site)
 
 These were settled in the earlier work this project grew from and are part of its method from the start; the
