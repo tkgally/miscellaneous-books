@@ -6,6 +6,9 @@ Request: r004 (the four volumes of Boxiana, at the head of the queue). Volume 1 
 ## Status
 Published, version 1 (2026-12-29).
 Drive cache: folder 1VUKd_ipKeNvHIWw8u3AgT4XXY4R14bQN, complete, with the pages from Tom's PDF.
+**For any later proofreading:** Tom put the PDF of the added pages in that folder as `Missing_Boxiana_1_pages.pdf`
+(Drive file id 1zmZ5tm9EMK8p0pjewKR8heGdFCzWpie3; 14 pages: printed pp. 229–232, 257–261, and 450–454 of the other
+printing). The same pages' images are the `p0261a`-style leaves in the cache's last part (`pages-103.zip`).
 
 ## Page map
 p0000 front cover (no title) · p0001–p0006 pastedown, endpapers, blanks · p0007 frontispiece (Cribb) · p0008
