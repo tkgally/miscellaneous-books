@@ -1,10 +1,8 @@
 [       ok] meta: book.json: required fields present and sane
-[ FAIL (1)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-            - p0293: illegible mark 〓: 'T<sc>he</sc> appearance of the above hero of the fist is extremely pre'
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
 [       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
-[ FAIL (1)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
-            - text: …'with one Churchill, weighing 1〓 stone, in a large malt-room a'…
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
 [       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
@@ -61,13 +59,17 @@
             - grace: grace (p0070, p0095, p0135, p0143, p0145, p0221…); grâce (p0436)
             - ideal: ideal (p0390); idéal (p0235)
             - nonpareil: nonpareil (p0012, p0022, p0029, p0060, p0061, p0105…); nonpàreil (p0225)
-[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (7)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0293: “th” in …to his appearance among th  London boxers, was with…
+[look (10)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0143: “plase” — “please” is common (358; a letter dropped or transposed?)
             - p0182: “wights” — “weights” is common (74; a letter dropped or transposed?)
             - p0221: “bumble” — “humble” is common (301)
             - p0229: “tat” — “fat” is common (129)
             - p0244: “spirt” — “spirit” is common (1332; a letter dropped or transposed?)
+            - p0293: “althoug” — “although” is common (1259; a letter dropped or transposed?)
+            - p0293: “estimatio” — “estimation” is common (172; a letter dropped or transposed?)
+            - p0293: “matc” — “mate” is common (49)
             - p0338: “spirted” — “spirited” is common (124; a letter dropped or transposed?)
             - p0659: “covey” — “convey” is common (154; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
@@ -96,4 +98,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: boxiana-egan-3 v1 — 3 to fix, 0 waived; to look at: hyphen-joins 6, quote-balance 2, openings 1, verse-joins 13, accents 7, rare-forms 7, doubled-words 2, closed-compounds 10 — tools@baa09c0f 2026-12-29
+preflight FAIL: boxiana-egan-3 v1 — 1 to fix, 0 waived; to look at: hyphen-joins 6, quote-balance 2, openings 1, verse-joins 13, accents 7, misprints 1, rare-forms 10, doubled-words 2, closed-compounds 10 — tools@49bdc779 2026-12-29
