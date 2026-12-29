@@ -44,3 +44,4 @@
 {"method": "retranscription", "version": 1, "date": "2026-12-29", "pages": 40, "words": 12247, "differences": 2, "errors": 0, "fixed": 0, "seed": "eldorado-taylor v1", "book": "eldorado-taylor", "kinds": {}, "cost": 4.17}
 {"method": "retranscription", "version": 1, "date": "2026-12-29", "pages": 40, "words": 12144, "differences": 1, "errors": 0, "fixed": 0, "seed": "journey-to-central-africa-taylor v1", "book": "journey-to-central-africa-taylor", "kinds": {}, "cost": 4.23}
 {"method": "retranscription", "version": 1, "date": "2026-12-29", "pages": 40, "words": 12290, "differences": 7, "errors": 0, "fixed": 0, "seed": "boxiana-egan-4 v1", "book": "boxiana-egan-4", "kinds": {}, "cost": 4.49}
+{"method": "retranscription", "version": 1, "date": "2026-12-29", "pages": 40, "words": 11707, "differences": 7, "errors": 1, "fixed": 0, "seed": "boxiana-egan-1-revised v1", "book": "boxiana-egan-1-revised", "kinds": {"punctuation": 1}, "cost": 4.49}

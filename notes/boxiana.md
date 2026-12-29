@@ -50,7 +50,7 @@ One pull request each, in this order. A session that begins one finishes it or l
 
 1. Tools: scans kept outside the Archive (`source.scans`), labels for volumes (`series.label`).
 2. `boxiana-egan-4` (New Series I) from both scans. **Done, published 2026-12-29.**
-3. `boxiana-egan-1-revised` from LA84.
+3. `boxiana-egan-1-revised` from LA84. **Done, published 2026-12-29.**
 4. New versions of `boxiana-egan-1` (notes, label), `-2`, and `-3` (p. 272; errors the comparison finds).
 5. `boxiana`: the single-volume reading edition, compiled from the published page files, not transcribed again. Text of
    vol. I: the revised one (Egan’s last). Decisions below.
@@ -74,6 +74,6 @@ One pull request each, in this order. A session that begins one finishes it or l
 - **Page numbers** are the volumes' own with the volume before them (`II.187`; New Series I: `NS1.187`), so that a reference in
   the text leads to the page of its own volume.
 - Pictures at 800 pixels, so that the EPUB stays small.
-- Preflight will want: `source.json`, `audit`, a cover (`images/cover.jpg`, kept by the tool), and waivers for `metadata` “source.ia_identifier
+- Preflight will want: `source.json`, `audit`, a cover (`images/cover.jpg`, kept by the tool), and waivers for `meta` “source.ia_identifier
   missing” (several scans) and `leaves` (the title pages and contents left out). The re-transcription check: the
   volumes' page images, linked under this book's leaf names (leaf + offset), in one directory for `quality_audit.py`.
