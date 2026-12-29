@@ -841,11 +841,13 @@
    "place": "New York",
    "publisher": "G. P. Putnam",
    "images": 478,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-29",
    "checked": "2026-12-17",
    "note": "Tom chose the revised one-volume edition (2026-12-17; 44 chapters, without T. Butler King's report). This California copy is that edition though IA dates it 1850: confirm on the title page and contents. Alternates: cu31924031248374 (1856), eldoradooradvent00taylrich (1859). Scan found by a search subagent; scan check not yet done.",
-   "priority": "medium"
+   "priority": "medium",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "order": 46,

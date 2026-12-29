@@ -80,6 +80,11 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
   match the joins word for word, and transcribe them in a run of their own (`--images` of their own directory).
 - Unwrapping small-type passages by script leaves `[[cont]]` faults and half-wrapped letters: read preflight
   `compile` and look at the pages before and after each block (*Boxiana* I).
+- A late printing from worn plates loses full stops by the score (*Eldorado*, 1859: 106; preflight `missing-stop`
+  listed 32): have the spot-read follow line ends, page joins, and wide gaps, with a second copy of the same plates to
+  show which were set.
+- The queue's scan can be found short only at the scan check, and the next one too: *Eldorado* took three (a torn leaf;
+  “Missing Page” placeholders in a Cornell copy). Look in the OCR text for “Missing Page” before fetching a whole copy.
 
 ## Trigger: plates (tipped-in leaves) and a frontispiece
 - Engraved lettering cut by IA's crop or lost in a fold (*Travels in China*, 2026-12-25) is taken from another copy of the edition, a page at a time; a scan of the same edition can lack the coloured plates altogether, so look first.
