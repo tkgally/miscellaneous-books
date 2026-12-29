@@ -64,7 +64,8 @@
  "notes_on_text": [
   "Transcribed from a scan of the 1812 printing in which printed pages 230–231, 258–259, and 452–453 are missing. Their text is taken from a Google Books copy of another printing of the volume, whose lines and pages are divided differently; its spelling and punctuation may differ from the 1812 printing there.",
   "The reports of the fights are printed in smaller type than the rest; they are set here as ordinary paragraphs. Quoted letters, advertisements, and rules are set off as quotations.",
-  "Some captions under the plates are cut off at the foot in the scan and are incomplete here."
+  "Some captions under the plates are cut off at the foot in the scan and are incomplete here.",
+  "The index corrects a name on page 12 (“Macnamara, read Montgomery”); the correction is applied there."
  ],
  "divisions": [
   {
@@ -481,5 +482,8 @@
   "errors": 1,
   "fixed": 1,
   "seed": "boxiana-egan-1 v1"
- }
+ },
+ "keep_hyphens": [
+  "p0177"
+ ]
 }
