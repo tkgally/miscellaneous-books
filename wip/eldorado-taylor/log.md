@@ -5,8 +5,11 @@ cu31924031248374 (1856), eldoradooradvent00taylrich (1859).
 Request: r002. Edition: the revised one-volume edition (Tom, 2026-12-17).
 
 ## Status
-Stage reached: page images made, Drive cache uploading. Next step: scan check (workflow §1).
-Drive cache: folder 1QQsdtnKT1VcylLxnu8_HAla2QalAl_1k.
+Stage reached: the California copy failed the scan check (leaf p0113, pp. 89–90, torn at the top corner; no printed
+title leaf). Switched to the Cornell copy cu31924031248374 (1856): its scan check is running, its Drive upload too.
+Next step: scan check verdict, then the drafts (workflow §2).
+Drive cache: Cornell pages in folder 1S3Nmxhg13gyq1CoS4MWUo9NHHuVFnKWA (eldorado-taylor-cornell); the California
+pages, not used, in 1QQsdtnKT1VcylLxnu8_HAla2QalAl_1k (leave them).
 
 ## Page map
 
