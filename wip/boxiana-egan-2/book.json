@@ -27,7 +27,7 @@
   "Sports",
   "Biography"
  ],
- "summary": "",
+ "summary": "Pierce Egan (1772–1849) was a London journalist who wrote on sport and on town life. This is the second volume of his history of prize-fighting with bare fists in Britain. It begins with remarks on the antiquity of boxing and on the Pugilistic Club, then gives lives of the fighters of the years after Tom Cribb became champion, among them Jack Randall, Ned Turner, Jack Scroggins, and Dan Donnelly, with round-by-round reports of their fights. It closes with anecdotes, accounts of sparring exhibitions, and songs. The book uses boxing slang throughout, and speaks of Black and Jewish fighters in the terms of its time.",
  "source": {
   "ia_identifier": "boxiana-vol-2-1824",
   "contributor": "National Sporting Library & Museum",
@@ -40,6 +40,396 @@
    "note": "First publication."
   }
  ],
- "notes_on_text": [],
- "omitted_from_reading": ""
+ "notes_on_text": [
+  "Transcribed from the 1824 printing named on the title page. The copy scanned also has an engraved title page dated 1829 and engraved portraits; the pictures are kept.",
+  "The reports of the fights are printed in smaller type than the rest; they are set here as ordinary paragraphs. Quoted letters, advertisements, and extracts are set off as quotations.",
+  "The foot of the captions under some plates is cut off in the scan; words supplied or missing there are marked in the JSON.",
+  "An owner of this copy wrote notes in some margins; they are not part of the book and are left out."
+ ],
+ "omitted_from_reading": "The half-title leaves, the engraved title page (its picture is kept), the printed contents, and the index are in the JSON only.",
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front"
+  },
+  {
+   "at": "p0010",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0012",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0016",
+   "kind": "contents"
+  },
+  {
+   "at": "p0613",
+   "kind": "index"
+  },
+  {
+   "at": "p0020",
+   "kind": "chapter",
+   "toc_title": "Boxiana"
+  },
+  {
+   "at": "p0043",
+   "kind": "chapter",
+   "toc_title": "Origin of the Pugilistic Club"
+  },
+  {
+   "at": "p0047",
+   "kind": "chapter",
+   "toc_title": "Tom Belcher"
+  },
+  {
+   "at": "p0066",
+   "kind": "chapter",
+   "toc_title": "Harry Harmer"
+  },
+  {
+   "at": "p0078",
+   "kind": "chapter",
+   "toc_title": "Bill Nosworthy,. The Baker;"
+  },
+  {
+   "at": "p0107",
+   "kind": "chapter",
+   "toc_title": "Dutch Sam"
+  },
+  {
+   "at": "p0111",
+   "kind": "chapter",
+   "toc_title": "Jack Power"
+  },
+  {
+   "at": "p0116",
+   "kind": "chapter",
+   "toc_title": "Tom Oliver, the Gardener"
+  },
+  {
+   "at": "p0129",
+   "kind": "chapter",
+   "toc_title": "Ned Painter"
+  },
+  {
+   "at": "p0147",
+   "kind": "chapter",
+   "toc_title": "The Hero of the Black Work, Bill Richmond"
+  },
+  {
+   "at": "p0157",
+   "kind": "chapter",
+   "toc_title": "Ned Turner,. The Conqueror of (the Hardy and Almost Considered Invulnerable) Scroggins"
+  },
+  {
+   "at": "p0209",
+   "kind": "chapter",
+   "toc_title": "Tom Shelton,. The Navigator"
+  },
+  {
+   "at": "p0217",
+   "kind": "chapter",
+   "toc_title": "Tom Owen"
+  },
+  {
+   "at": "p0225",
+   "kind": "chapter",
+   "toc_title": "Black Sam,. (Otherwise Sam Robinson.)"
+  },
+  {
+   "at": "p0238",
+   "kind": "chapter",
+   "toc_title": "Purcell, the Farrier"
+  },
+  {
+   "at": "p0243",
+   "kind": "chapter",
+   "toc_title": "Jack Scroggins,. The Sailor"
+  },
+  {
+   "at": "p0289",
+   "kind": "chapter",
+   "toc_title": "Jack Randall,. denominated the Prime Irish Lad, otherwise the nonpareil"
+  },
+  {
+   "at": "p0318",
+   "kind": "chapter",
+   "toc_title": "Bristow,. (denominated Young Massa!)"
+  },
+  {
+   "at": "p0324",
+   "kind": "chapter",
+   "toc_title": "Bill (Dolly) Smith"
+  },
+  {
+   "at": "p0331",
+   "kind": "chapter",
+   "toc_title": "Tom Spring, the Butcher"
+  },
+  {
+   "at": "p0342",
+   "kind": "chapter",
+   "toc_title": "Jack Carter,. the Lancashire Hero"
+  },
+  {
+   "at": "p0354",
+   "kind": "chapter",
+   "toc_title": "Pugilism in Scotland. Great Match between Carter and Oliver"
+  },
+  {
+   "at": "p0365",
+   "kind": "chapter",
+   "toc_title": "Jack Johnson,. Of Paddington"
+  },
+  {
+   "at": "p0369",
+   "kind": "chapter",
+   "toc_title": "Tom Molineaux"
+  },
+  {
+   "at": "p0377",
+   "kind": "chapter",
+   "toc_title": "Griffiths and Baylis. Provincial Boxing"
+  },
+  {
+   "at": "p0379",
+   "kind": "chapter",
+   "toc_title": "Dick Alexander,. The Coalheaver"
+  },
+  {
+   "at": "p0384",
+   "kind": "chapter",
+   "toc_title": "Jack Martin, the Baker"
+  },
+  {
+   "at": "p0387",
+   "kind": "chapter",
+   "toc_title": "Harry Holt, the Duffer"
+  },
+  {
+   "at": "p0390",
+   "kind": "chapter",
+   "toc_title": "George Cooper,. The Bargeman"
+  },
+  {
+   "at": "p0399",
+   "kind": "chapter",
+   "toc_title": "Henry Sutton"
+  },
+  {
+   "at": "p0410",
+   "kind": "chapter",
+   "toc_title": "Young Fisher. Pugilism and Bull-baiting before the Grand Duke of Russia"
+  },
+  {
+   "at": "p0413",
+   "kind": "chapter",
+   "toc_title": "Bill Bone, the Soldier"
+  },
+  {
+   "at": "p0415",
+   "kind": "chapter",
+   "toc_title": "Jack Shaw,. The Life-Guardsman"
+  },
+  {
+   "at": "p0421",
+   "kind": "chapter",
+   "toc_title": "Dan Donnelly,. The Champion of Ireland"
+  },
+  {
+   "at": "p0427",
+   "kind": "chapter",
+   "toc_title": "Jack Curtis, the Groom"
+  },
+  {
+   "at": "p0436",
+   "kind": "chapter",
+   "toc_title": "Jack Ford"
+  },
+  {
+   "at": "p0440",
+   "kind": "chapter",
+   "toc_title": "Ned Brown and Belasco, Jun"
+  },
+  {
+   "at": "p0441",
+   "kind": "chapter",
+   "toc_title": "Bill Eales"
+  },
+  {
+   "at": "p0443",
+   "kind": "chapter",
+   "toc_title": "John Crockey, the Sailor"
+  },
+  {
+   "at": "p0448",
+   "kind": "chapter",
+   "toc_title": "Jack Lancaster"
+  },
+  {
+   "at": "p0452",
+   "kind": "chapter",
+   "toc_title": "Young Burke"
+  },
+  {
+   "at": "p0455",
+   "kind": "chapter",
+   "toc_title": "Tom Cribb"
+  },
+  {
+   "at": "p0470",
+   "kind": "chapter",
+   "toc_title": "Tom Reynolds,. The Murphy Dealer"
+  },
+  {
+   "at": "p0483",
+   "kind": "chapter",
+   "toc_title": "Dan McCarthy"
+  },
+  {
+   "at": "p0489",
+   "kind": "chapter",
+   "toc_title": "Abraham Belasco,. The Promising Jew"
+  },
+  {
+   "at": "p0494",
+   "kind": "chapter",
+   "toc_title": "West-Country Dick,. The Navigator"
+  },
+  {
+   "at": "p0504",
+   "kind": "chapter",
+   "toc_title": "Joe Parish, the Waterman"
+  },
+  {
+   "at": "p0506",
+   "kind": "chapter",
+   "toc_title": "Harry Lancaster"
+  },
+  {
+   "at": "p0508",
+   "kind": "chapter",
+   "toc_title": "Tom Hall"
+  },
+  {
+   "at": "p0510",
+   "kind": "chapter",
+   "toc_title": "Davis, the Navigator"
+  },
+  {
+   "at": "p0510",
+   "kind": "chapter",
+   "toc_title": "Bill Davis, the Milkman",
+   "n": 2
+  },
+  {
+   "at": "p0511",
+   "kind": "chapter",
+   "toc_title": "Fuller"
+  },
+  {
+   "at": "p0512",
+   "kind": "chapter",
+   "toc_title": "Palmer, the Butcher"
+  },
+  {
+   "at": "p0513",
+   "kind": "chapter",
+   "toc_title": "Tom Duggan,. The Little Paddy"
+  },
+  {
+   "at": "p0514",
+   "kind": "chapter",
+   "toc_title": "Jem Bunn, the Bow Boy!"
+  },
+  {
+   "at": "p0514",
+   "kind": "chapter",
+   "toc_title": "Payne otherwise Jack,. The Butcher",
+   "n": 2
+  },
+  {
+   "at": "p0516",
+   "kind": "chapter",
+   "toc_title": "Lazarus, the Jew Boy"
+  },
+  {
+   "at": "p0517",
+   "kind": "chapter",
+   "toc_title": "Hudson, otherwise Josh,. The Butcher"
+  },
+  {
+   "at": "p0520",
+   "kind": "chapter",
+   "toc_title": "Lennox,. Denominated “The Colonel!”"
+  },
+  {
+   "at": "p0521",
+   "kind": "chapter",
+   "toc_title": "Provincial Boxing"
+  },
+  {
+   "at": "p0522",
+   "kind": "chapter",
+   "toc_title": "Gadzee, otherwise Cat’s-Meat"
+  },
+  {
+   "at": "p0523",
+   "kind": "chapter",
+   "toc_title": "Gidgeon, the Jew"
+  },
+  {
+   "at": "p0524",
+   "kind": "chapter",
+   "toc_title": "Cabbage—of Bristol"
+  },
+  {
+   "at": "p0525",
+   "kind": "chapter",
+   "toc_title": "Clayton. Champion of Oxford"
+  },
+  {
+   "at": "p0527",
+   "kind": "chapter",
+   "toc_title": "George Ballard,. of Westminster"
+  },
+  {
+   "at": "p0527",
+   "kind": "chapter",
+   "toc_title": "Ben Burn, from Yorkshire",
+   "n": 2
+  },
+  {
+   "at": "p0530",
+   "kind": "chapter",
+   "toc_title": "George Head,. Teacher of Scientific Pugilism"
+  },
+  {
+   "at": "p0533",
+   "kind": "chapter",
+   "toc_title": "Original Anecdotes"
+  },
+  {
+   "at": "p0535",
+   "kind": "chapter",
+   "toc_title": "Gregson and the Jay!"
+  },
+  {
+   "at": "p0544",
+   "kind": "chapter",
+   "toc_title": "Sparring Exhibitions"
+  },
+  {
+   "at": "p0601",
+   "kind": "chapter",
+   "toc_title": "Chaunts for the Fancy"
+  }
+ ],
+ "frontispiece": [
+  "p0007-1",
+  "p0008-1"
+ ]
 }
