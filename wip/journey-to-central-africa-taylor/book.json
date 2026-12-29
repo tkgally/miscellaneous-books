@@ -1,0 +1,88 @@
+{
+ "id": "journey-to-central-africa-taylor",
+ "version": 1,
+ "date": "2026-12-29",
+ "title": "A Journey to Central Africa",
+ "subtitle": "Or, Life and Landscapes from Egypt to the Negro Kingdoms of the White Nile",
+ "short_title": "A Journey to Central Africa",
+ "authors": [
+  {
+   "name": "Bayard Taylor",
+   "sort": "Taylor, Bayard",
+   "born": 1825,
+   "died": 1878
+  }
+ ],
+ "place": "New York",
+ "publisher": "G. P. Putnam & Co.",
+ "year": 1856,
+ "edition_statement": "Tenth edition, 1856 (first published 1854)",
+ "subjects": [
+  "Travel"
+ ],
+ "source": {
+  "ia_identifier": "journeytocentral02tayl",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   243,
+   244,
+   287,
+   288,
+   351,
+   352,
+   447,
+   448,
+   569
+  ],
+  "extra_leaves": {
+   "p0008a": {
+    "ia_identifier": "journeytocentral01tayl",
+    "n": 545,
+    "what": "the folding map, from the Library of Congress copy of the printing of 1859"
+   }
+  }
+ },
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents",
+   "title": "Contents"
+  },
+  {
+   "at": "p0025",
+   "kind": "front"
+  }
+ ],
+ "frontispiece": [
+  "p0008-1",
+  "p0008a-1"
+ ],
+ "omitted_from_reading": "The printed contents is in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from G. P. Putnam & Co.’s tenth edition of 1856, a reprint of the first edition of 1854.",
+  "The folding map is missing from the copy transcribed; it is taken from another copy, of the printing of 1859."
+ ],
+ "summary": "",
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-29",
+   "note": "First publication."
+  }
+ ]
+}

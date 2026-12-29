@@ -1,0 +1,90 @@
+{
+ "p0066": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“Praised be",
+   "replace": "‘Praised be",
+   "draft": "“Praised be",
+   "verified": "‘Praised be",
+   "context": "ct, and Achmet with a cheerful face, turned to me and said: “Praised be Allah, master! we shall have a lucky journey.” ⏎ "
+  }
+ ],
+ "p0095": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Kordofàn",
+   "replace": "Kordofân",
+   "draft": "Kordofàn",
+   "verified": "Kordofân",
+   "context": "lls, wound the track of the yearly caravan from Dar-Fūr and Kordofàn. Our Arab guide pointed out a sandy plain, behind the cemet"
+  }
+ ],
+ "p0105": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "infusion of claret. After",
+   "replace": "infusion of claret After",
+   "draft": "on of claret. After",
+   "verified": "on of claret After",
+   "context": ", and the sweet water of the Nile, brought to a blush by an infusion of claret. After breakfast we seat ourselves on the airy divans in front of "
+  }
+ ],
+ "p0183": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Mokràt",
+   "replace": "Mokrât",
+   "draft": "Mokràt",
+   "verified": "Mokrât",
+   "context": "eeting Caravans—Plains of Gravel—The Story of Joseph—Djebel Mokràt—The Last Day in the Desert—We see the Nile again. ⏎  ⏎ <verse> ⏎ "
+  }
+ ],
+ "p0342": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "o’clock I passed",
+   "replace": "o’clock 1 passed",
+   "draft": "o’clock I passed",
+   "verified": "o’clock 1 passed",
+   "context": " which appeared for the first time in profusion. About four o’clock I passed a low, isolated hill on the eastern bank, which the sailors"
+  }
+ ],
+ "p0376": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "six hundred feet high",
+   "replace": "six hunared feet high",
+   "draft": "six hundred feet hig",
+   "verified": "six hunared feet hig",
+   "context": "[[page 352]] ⏎  ⏎ [[cont]]about six hundred feet high, which stands on the left bank of the Nile. It is in lat. 4"
+  }
+ ],
+ "p0446": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Sarony & Co. Lith.",
+   "replace": "Sarony & Cº Lith.",
+   "draft": "Sarony & Co. Lith.",
+   "verified": "Sarony & Cº Lith.",
+   "context": "ant mountain beyond]] ⏎ [[caption]] Bayard Taylor ⏎ [[caption]] Sarony & Co. Lith. N.Y. ⏎ [[caption]] Residence at Abdôm, Ethiopia. ⏎ [[caption]] "
+  }
+ ],
+ "p0515": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "softer an〓 richer",
+   "replace": "softer an richer",
+   "draft": "softer an〓 richer",
+   "verified": "softer an richer",
+   "context": "ere lower and rounder in their outlines, and the landscapes softer an〓 richer than any I had seen since leaving beautiful Dar Shygheea. B"
+  }
+ ]
+}
