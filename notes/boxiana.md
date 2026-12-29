@@ -50,7 +50,7 @@ One pull request each, in this order. A session that begins one finishes it or l
 
 1. Tools: scans kept outside the Archive (`source.scans`), labels for volumes (`series.label`).
 2. `boxiana-egan-4` (New Series I) from both scans. **Done, published 2026-12-29.**
-3. `boxiana-egan-1-revised` from LA84.
+3. `boxiana-egan-1-revised` from LA84. **Done, published 2026-12-29.**
 4. New versions of `boxiana-egan-1` (notes, label), `-2`, and `-3` (p. 272; errors the comparison finds).
 5. `boxiana`: the single-volume reading edition, compiled from the published page files, not transcribed again. Text of
    vol. I: the revised one (Egan’s last). Decisions below.

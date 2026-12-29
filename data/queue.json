@@ -2996,10 +2996,12 @@
    "place": "London",
    "publisher": "G. Smeeton; Sherwood, Neely, and Jones",
    "images": 532,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-29",
    "checked": "2026-12-29",
-   "note": "LA84 Digital Library scan (Tom’s PDF); a revised text under the 1812 title page (notes/boxiana.md)."
+   "note": "LA84 Digital Library scan (Tom’s PDF); a revised text under the 1812 title page (notes/boxiana.md).",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "order": 44.2,
