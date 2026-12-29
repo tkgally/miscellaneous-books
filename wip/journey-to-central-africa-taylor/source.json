@@ -1029,6 +1029,15 @@
     "journeytocentral02tayl_djvu.txt"
    ],
    "drive_id": "1uWHlYKCqRZFF6iOq_7kCZarEPTIG9yz1"
+  },
+  {
+   "name": "pages-058.zip",
+   "sha256": "f5dc5b5a769bed0c2ca406a0f03aa9f5969509f9ec51ac6d0a5e5df28e7964f3",
+   "bytes": 268738,
+   "files": [
+    "p0008a.jpg"
+   ],
+   "drive_id": "161g2p0iEa6ZrRbRRJxeoA72udJ4zjqkf"
   }
  ]
 }
