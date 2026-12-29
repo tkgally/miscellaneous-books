@@ -138,5 +138,40 @@
   "run": "2026-12-24",
   "status": "applied",
   "version": 3
+ },
+ {
+  "spot": "history-of-the-mongols-howorth-1:p0550:1",
+  "book": "history-of-the-mongols-howorth-1",
+  "leaf": "p0550",
+  "text": "Ante",
+  "printed": "Aute",
+  "before": "enigmatical sentence. The ¶ [note]",
+  "after": ", 420. ¶ [note] Koeppen",
+  "kind": "misread letters",
+  "found_by": [
+   "checker",
+   "reader"
+  ],
+  "note": "printed with a turned n; corrected silently, needs a corr mark",
+  "run": "2026-12-29",
+  "status": "applied",
+  "version": 3
+ },
+ {
+  "spot": "ti-ping-tien-kwoh-lindley-1:p0405:1",
+  "book": "ti-ping-tien-kwoh-lindley-1",
+  "leaf": "p0405",
+  "text": "communication",
+  "printed": "comnunication",
+  "before": "of the Ti-pings to Admiral Hope’s",
+  "after": "was obtained, states: [ref]",
+  "kind": "misread letters",
+  "found_by": [
+   "reader"
+  ],
+  "note": "misprint (com-/nunication) corrected silently, needs a corr mark",
+  "run": "2026-12-29",
+  "status": "applied",
+  "version": 2
  }
 ]

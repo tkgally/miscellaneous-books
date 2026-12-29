@@ -17,6 +17,7 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
 - A worn-type book has commas that show only a dot: the drafts read a comma, the checker a full stop, and the judge sides with the checker (*Terrorism and Communism*, 2026-12-26: all four judged stops were worn commas; a fifth, very faint, was found only by the re-transcription check). Crop every judged stop in mid-sentence.
 - **Never publish a single-model transcription.** Drafts run away, truncate, drop first lines, duplicate
   passages. Two differently biased readings, differences judged.
+- A turned letter or a small misprint in an ordinary word (“Aute” for “Ante”, “comnunication”, “wanity”) is typed as the intended word with no `[[corr]]` by both readers (three audit errors, 2026-12-22 to 2026-12-29). No script can find them; the spot-read and the check are the net, and each one found gets a `[[corr]]` mark, not a silent fix.
 - **Models silently restore what they think the text should be**: modern spellings, familiar place-names,
   regular grammar. A familiar title too: “Ta-ra-ra-ra-boom-de-ay” typed with three “ra” by every stage (*A Woman Alone*, 2026-11-22; found by the spot-read's tesseract comparison). The check is a second reading with a different bias, never the same model again.
 - A spot-reader's own `[[corr]]` marks are read by the session before they stand: in *West African Islands* (2026-12-03) it marked a comma after the year on the
