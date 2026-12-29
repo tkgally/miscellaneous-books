@@ -1,157 +1,44 @@
 [       ok] meta: book.json: required fields present and sane
-[ FAIL (3)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[ FAIL (1)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
             - p0293: illegible mark 〓: 'T<sc>he</sc> appearance of the above hero of the fist is extremely pre'
-            - p0294: illegible mark 〓: '[[caption]] <i>〓 by Percy Roberts from a Drawing by Read.</i>'
-            - p0438: illegible mark 〓: '[[caption]] <i>〓y Roberts from a Drawing by Read.</i>'
-[FAIL (49)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
-            - [[cont]] not at the top of a page, dropped: p0021
-            - [[cont]] not at the top of a page, dropped: p0021
-            - [[cont]] not at the top of a page, dropped: p0029
-            - [[cont]] not at the top of a page, dropped: p0053
-            - [[cont]] with nothing to continue, treated as a new block: p0058
-            - [[cont]] with nothing to continue, treated as a new block: p0071
-            - [[cont]] not at the top of a page, dropped: p0076
-            - [[cont]] with nothing to continue, treated as a new block: p0086
-            - [[cont]] with nothing to continue, treated as a new block: p0110
-            - [[cont]] not at the top of a page, dropped: p0116
-            - [[cont]] with nothing to continue, treated as a new block: p0149
-            - [[cont]] with nothing to continue, treated as a new block: p0184
-            - [[cont]] with nothing to continue, treated as a new block: p0201
-            - [[cont]] with nothing to continue, treated as a new block: p0247
-            - [[cont]] with nothing to continue, treated as a new block: p0256
-            - [[cont]] with nothing to continue, treated as a new block: p0279
-            - [[cont]] with nothing to continue, treated as a new block: p0326
-            - [[cont]] with nothing to continue, treated as a new block: p0335
-            - [[cont]] with nothing to continue, treated as a new block: p0368
-            - [[cont]] with nothing to continue, treated as a new block: p0387
-            - [[cont]] with nothing to continue, treated as a new block: p0415
-            - [[cont]] with nothing to continue, treated as a new block: p0449
-            - [[cont]] with nothing to continue, treated as a new block: p0483
-            - [[cont]] with nothing to continue, treated as a new block: p0485
-            - [[cont]] with nothing to continue, treated as a new block: p0541
-            - [[cont]] with nothing to continue, treated as a new block: p0546
-            - [[cont]] with nothing to continue, treated as a new block: p0568
-            - [[cont]] with nothing to continue, treated as a new block: p0644
-            - [[cont]] not at the top of a page, dropped: p0646
-            - missing image file for p0007-1 (Engraved half-length portrait of Tom Spring in a dark coat, light waistcoat and white neckcloth)
-            - missing image file for p0015-1 (Engraved half-length portrait of Barney Aaron in a double-breasted coat and white neckcloth)
-            - missing image file for p0030-1 (a hand wearing a cæstus, a thick disc of layered hides, the finger-tips projecting through it, with a fringed glove at the wrist)
-            - missing image file for p0031-1 (Engraving of a forearm and hand bound with the thongs of a cæstus, the fingers strapped across)
-            - missing image file for p0031-2 (Engraving of a forearm bound with crossed thongs, the fist covered by a rounded cæstus)
-            - missing image file for p0032-1 (a hand and forearm bound with a form of the ancient cæstus)
-            - missing image file for p0032-2 (boxing gloves grouped beneath a draped spotted handkerchief, with a purse on the ground in front)
-            - missing image file for p0049-1 (Half-length engraved portrait of George Cooper, with curly hair, in a dark coat, light waistcoat and white neckcloth)
-            - missing image file for p0089-1 (engraved half-length portrait of Dan Donnelly, in a dark coat, light waistcoat and white neckcloth)
-            - missing image file for p0282-1 (half-length engraved portrait of Tom Oliver in a dark coat, light waistcoat and white neckcloth)
-            - missing image file for p0294-1 (full-length engraved portrait of the boxer Bill Neat, stripped to the waist in a fighting stance, in a roped ring on grass)
-            - missing image file for p0311-1 (engraved half-length portrait of Tom Hickman in a dark coat, light waistcoat and patterned neckcloth)
-            - missing image file for p0319-1 (Engraved half-length portrait of Peter Crawley, in a coat, waistcoat and neckcloth)
-            - missing image file for p0330-1 (engraved half-length portrait of Tom Shelton in a dark coat, light waistcoat and knotted neckcloth)
-            - missing image file for p0389-1 (full-length engraved portrait of the boxer Cy. Davis, stripped to the waist in fighting attitude, in a roped ring with a landscape behind)
-            - missing image file for p0438-1 (full-length engraved portrait of the boxer Dick Curtis, stripped to the waist in fighting attitude, in a roped ring with a landscape behind)
-            - missing image file for p0451-1 (full-length engraved portrait of the boxer Jack Cooper in fighting attitude, stripped to the waist, in a roped ring on grass)
-            - missing image file for p0502-1 (Full-length engraved portrait of the boxer George Head in a sparring attitude, wearing boxing gloves, on a boarded stage with a railing behind)
-            - missing image file for p0558-1 (engraved half-length portrait of George Nichols, in a light coat and patterned neckerchief)
-            - note reference '†' (occurrence 2) has no note in division d080 (p0649…)
-[ FAIL (2)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
-            - pages→JSON text: texts differ from character 44037: …eures,DeuxgrandsAssautsdeBoxe,danslasalledelaVieilleRedoute,… / …eures,DeuxgrandsAssautsdeBoxe,[[cont]]danslasalledelaVieille…
-            - JSON→ODT text: texts differ from character 306: …,ANDJONES,PATERNOSTERROW.1821.DrawnbyG.Sharples.Engd.byPercy… / …,ANDJONES,PATERNOSTERROW.1821.[Illustration:Engravedhalfleng…
-[FAIL (13)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
-            - text: …' Deux grands Assauts de Boxe, [[cont]]dans la salle de la Viei'…
-            - text: …'grands Assauts de Boxe, [[cont]]dans la salle de la Vieille-Re'…
-            - text: …'in six weeks, at the Curragh. <verse> ‘Let the galled jade wince— '…
-            - text: …'ce— Our withers are unwrung.’ </verse> “Committee Room, 20, Fownes’'…
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[ FAIL (1)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
             - text: …'with one Churchill, weighing 1〓 stone, in a large malt-room a'…
-            - text: …'rd-hitting qualities of Neat. 〓 by Percy Roberts from a Drawi'…
-            - text: …' for £20 a-side. Dick Curtis.\n〓y Roberts from a Drawing by Re'…
-            - text: …'ter Mark, and wanting a Lift, [[cont]]will require no further '…
-            - text: …'rk, and wanting a Lift, [[cont]]will require no further invita'…
-            - text: …'f his father, and not to lead <verse> A dull, inglorious life! </v'…
-            - text: …'rse> A dull, inglorious life! </verse> [[cont]]anxiously seeking th'…
-            - text: …'ll, inglorious life! </verse> [[cont]]anxiously seeking the pa'…
-            - text: …'glorious life! </verse> [[cont]]anxiously seeking the path of '…
 [       ok] straight-quotes: no straight ' or " in the text
 [       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
 [       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
-[FAIL (19)] links: every link inside the book's web pages and EPUB has a target
-            - web 01.html: missing image 'images/p0007-1.jpg'
-            - web 02.html: missing image 'images/p0015-1.jpg'
-            - web 03.html: missing image 'images/p0030-1.jpg'
-            - web 03.html: missing image 'images/p0031-1.jpg'
-            - web 03.html: missing image 'images/p0031-2.jpg'
-            - web 03.html: missing image 'images/p0032-1.jpg'
-            - web 03.html: missing image 'images/p0032-2.jpg'
-            - web 04.html: missing image 'images/p0049-1.jpg'
-            - web 30.html: missing image 'images/p0451-1.jpg'
-            - web 07.html: missing image 'images/p0089-1.jpg'
-            - web 22.html: missing image 'images/p0389-1.jpg'
-            - web 14.html: missing image 'images/p0282-1.jpg'
-            - web 15.html: missing image 'images/p0294-1.jpg'
-            - web 15.html: missing image 'images/p0311-1.jpg'
-            - web 40.html: missing image 'images/p0502-1.jpg'
-            - web 29.html: missing image 'images/p0438-1.jpg'
-            - web 16.html: missing image 'images/p0319-1.jpg'
-            - web 17.html: missing image 'images/p0330-1.jpg'
-            - web 62.html: missing image 'images/p0558-1.jpg'
+[       ok] links: every link inside the book's web pages and EPUB has a target
 [       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
 [       ok] nav: contents: at least one reading division; each has a title and text
-[FAIL (19)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
-            - ERROR(RSC-007): /tmp/preflight-mazq3yon/books/boxiana-egan-3/boxiana-egan-3.epub/OEBPS/text/01.xhtml(29,145): Referenced resource "OEBPS/images/p0007-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-mazq3yon/books/boxiana-egan-3/boxiana-egan-3.epub/OEBPS/text/02.xhtml(24,141): Referenced resource "OEBPS/images/p0015-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-mazq3yon/books/boxiana-egan-3/boxiana-egan-3.epub/OEBPS/text/03.xhtml(66,178): Referenced resource "OEBPS/images/p0030-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-mazq3yon/books/boxiana-egan-3/boxiana-egan-3.epub/OEBPS/text/03.xhtml(68,227): Referenced resource "OEBPS/images/p0031-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-mazq3yon/books/boxiana-egan-3/boxiana-egan-3.epub/OEBPS/text/03.xhtml(70,136): Referenced resource "OEBPS/images/p0031-2.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-mazq3yon/books/boxiana-egan-3/boxiana-egan-3.epub/OEBPS/text/03.xhtml(72,191): Referenced resource "OEBPS/images/p0032-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-mazq3yon/books/boxiana-egan-3/boxiana-egan-3.epub/OEBPS/text/03.xhtml(74,146): Referenced resource "OEBPS/images/p0032-2.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-mazq3yon/books/boxiana-egan-3/boxiana-egan-3.epub/OEBPS/text/04.xhtml(40,166): Referenced resource "OEBPS/images/p0049-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-mazq3yon/books/boxiana-egan-3/boxiana-egan-3.epub/OEBPS/text/07.xhtml(34,148): Referenced resource "OEBPS/images/p0089-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-mazq3yon/books/boxiana-egan-3/boxiana-egan-3.epub/OEBPS/text/14.xhtml(11,145): Referenced resource "OEBPS/images/p0282-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-mazq3yon/books/boxiana-egan-3/boxiana-egan-3.epub/OEBPS/text/15.xhtml(10,172): Referenced resource "OEBPS/images/p0294-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-mazq3yon/books/boxiana-egan-3/boxiana-egan-3.epub/OEBPS/text/15.xhtml(56,150): Referenced resource "OEBPS/images/p0311-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-mazq3yon/books/boxiana-egan-3/boxiana-egan-3.epub/OEBPS/text/16.xhtml(26,132): Referenced resource "OEBPS/images/p0319-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-mazq3yon/books/boxiana-egan-3/boxiana-egan-3.epub/OEBPS/text/17.xhtml(11,148): Referenced resource "OEBPS/images/p0330-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-mazq3yon/books/boxiana-egan-3/boxiana-egan-3.epub/OEBPS/text/22.xhtml(29,187): Referenced resource "OEBPS/images/p0389-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-mazq3yon/books/boxiana-egan-3/boxiana-egan-3.epub/OEBPS/text/29.xhtml(11,189): Referenced resource "OEBPS/images/p0438-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-mazq3yon/books/boxiana-egan-3/boxiana-egan-3.epub/OEBPS/text/30.xhtml(73,174): Referenced resource "OEBPS/images/p0451-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-mazq3yon/books/boxiana-egan-3/boxiana-egan-3.epub/OEBPS/text/40.xhtml(9,192): Referenced resource "OEBPS/images/p0502-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-mazq3yon/books/boxiana-egan-3/boxiana-egan-3.epub/OEBPS/text/62.xhtml(12,140): Referenced resource "OEBPS/images/p0558-1.jpg" could not be found in the EPUB.
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
 [ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
             - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[ look (8)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[ look (6)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0218: …iamonds</i> em-|bellishing thes… (hyphen removed; check)
             - hyphen join at p0231: …t from the com-|manding officer… (hyphen removed; check)
             - hyphen join at p0313: …ritable and un-|ruly. His natur… (hyphen removed; check)
-            - hyphen join at p0384: …ver known. Pun-|<sc>cell</sc> f… (hyphen removed; check)
             - hyphen join at p0412: …his period, im-|placable enemie… (hyphen removed; check)
             - hyphen join in a quotation at p0526: … require enume-|ration. To gent… (hyphen removed; check)
-            - hyphen join at p0629: …fishing, horse-|racing, and all… (hyphen removed; check) — the book hyphenates other “horse-” words: keep_hyphens?
-            - (and 42 joins giving a word the book prints whole elsewhere: not listed)
+            - (and 51 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
 [       ok] folios: printed page numbers that break the sequence
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
-[ look (9)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
-            - p0067: closing ” with no opening “: 'Eleventh.—Shelton, as if determined to spoil the fine scienc'
+[ look (2)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
             - p0076: closing ” with no opening “: 'To be had at T. BELCHER’s, the Castle Tavern, Holborn; H. HA'
             - p0078: closing ” with no opening “: 'Hear it, ye trumps!—the Daffy Club caught this daring spirit'
-            - p0085: closing ” with no opening “: 'says my boy?” “Have you brought the pepper castor with you?”'
-            - p0170: closing ” with no opening “: 'Painter’s Benefit at Norwich.—On Saturday night (July 15), p'
-            - p0429: closing ” with no opening “: 'The above fight occasioned some difference of opinion, and e'
-            - p0457: closing ” with no opening “: 'Foot’s Cray Races.—By way of a finish to these fashionable r'
-            - p0500: closing ” with no opening “: 'earnest;” and when Lancaster was about to repeat it for the '
-            - p0643: closing ” with no opening “: 'Mr. Neat’s compliments to Mr. Shelton, and takes the liberty'
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
 [       ok] contents: entries of the printed contents with no matching heading
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
 [       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
-[ look (1)] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
-            - p0125: after the notes: '<verse>'
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
 [ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
             - p0591: opening in full capitals ('BILL GIBBONS still fills the situation o'); most chapters open in small capitals
-[look (21)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[look (13)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
             - p0043: verse continued from p0042: stanzas before [4] | here [12] (a stanza ending at the page foot needs no [[cont]])
             - p0051: verse continued from p0050: stanzas before [6] | here [24] (a stanza ending at the page foot needs no [[cont]])
             - p0065: verse continued from p0064: stanzas before [24] | here [16] (a stanza ending at the page foot needs no [[cont]])
@@ -161,20 +48,11 @@
             - p0134: verse continued from p0133: stanzas before [3] | here [5] (a stanza ending at the page foot needs no [[cont]])
             - p0135: verse continued from p0134: stanzas before [9, 4] | here [4, 9] (a stanza ending at the page foot needs no [[cont]])
             - p0136: verse continued from p0135: stanzas before [2] | here [10] (a stanza ending at the page foot needs no [[cont]])
-            - p0170: verse continued from p0169: stanzas before [4, 4, 4] | here [4, 4, 4] (a stanza ending at the page foot needs no [[cont]])
             - p0178: verse continued from p0177: stanzas before [8] | here [5] (a stanza ending at the page foot needs no [[cont]])
             - p0225: verse continued from p0224: stanzas before [8] | here [6] (a stanza ending at the page foot needs no [[cont]])
             - p0226: verse continued from p0225: stanzas before [8] | here [8] (a stanza ending at the page foot needs no [[cont]])
-            - p0650: verse continued from p0649: stanzas before [4, 4, 4] | here [4, 4, 4] (a stanza ending at the page foot needs no [[cont]])
             - p0652: verse continued from p0651: stanzas before [10, 4] | here [5, 9, 9] (a stanza ending at the page foot needs no [[cont]])
-            - p0654: verse continued from p0653: stanzas before [9, 9, 9] | here [9, 8] (a stanza ending at the page foot needs no [[cont]])
-            - p0655: verse continued from p0654: stanzas before [13] | here [10, 10] (a stanza ending at the page foot needs no [[cont]])
-            - p0656: verse continued from p0655: stanzas before [6] | here [5, 5, 5] (a stanza ending at the page foot needs no [[cont]])
-            - p0657: verse continued from p0656: stanzas before [6] | here [6, 6, 6] (a stanza ending at the page foot needs no [[cont]])
-            - p0659: verse continued from p0658: stanzas before [6, 6, 6] | here [6] (a stanza ending at the page foot needs no [[cont]])
-            - p0663: verse continued from p0662: stanzas before [4, 4, 4] | here [4, 4, 4] (a stanza ending at the page foot needs no [[cont]])
-[ FAIL (1)] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
-            - images/cover.jpg is missing (the front cover if the title is clearly readable on it, otherwise the title page)
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [ look (7)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - a: a (p0010, p0011, p0012, p0013, p0016, p0017…); à (p0008, p0052, p0286, p0379)
             - debut: debût (p0554); débût (p0494)
@@ -183,36 +61,27 @@
             - grace: grace (p0070, p0095, p0135, p0143, p0145, p0221…); grâce (p0436)
             - ideal: ideal (p0390); idéal (p0235)
             - nonpareil: nonpareil (p0012, p0022, p0029, p0060, p0061, p0105…); nonpàreil (p0225)
-[ look (3)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-            - p0190: “aud” in …ir pedestrian qualities, aud set out on foot. Every h…
-            - p0405: “aud” in …, he experienced defeat; aud also with Scroggins, in…
-            - p0517: “bnt” in …er having three seconds; bnt the country folks would…
-[look (11)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (7)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0143: “plase” — “please” is common (358; a letter dropped or transposed?)
             - p0182: “wights” — “weights” is common (74; a letter dropped or transposed?)
-            - p0190: “aud” — “and” is common (248611)
             - p0221: “bumble” — “humble” is common (301)
             - p0229: “tat” — “fat” is common (129)
             - p0244: “spirt” — “spirit” is common (1332; a letter dropped or transposed?)
-            - p0337: “decendant” — “descendant” is common (114; a letter dropped or transposed?)
             - p0338: “spirted” — “spirited” is common (124; a letter dropped or transposed?)
-            - p0517: “bnt” — “but” is common (27150)
-            - p0615: “grouud” — “ground” is common (1935)
             - p0659: “covey” — “convey” is common (154; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
-[ look (3)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
-            - p0052: “to to” in …those amateurs who wish to to be instruct…
+[ look (2)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
             - p0228: “to to” in …was on ; for the set-to to commence; a…
             - p0258: “in in” in …st, yet nevertheless ran in in good style,…
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
-[look (11)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+[look (10)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
             - p0213: “outset” (the book also has it hyphenated, 1×)
-            - p0232: “twopence” (the book also has it hyphenated, 1×)
             - p0430: “bellyfull” (the book also has it hyphenated, 1×)
             - p0440: “yellowman” (the book also has it hyphenated, 4×)
             - p0494: “tattoo” (the book also has it hyphenated, 2×)
@@ -222,12 +91,9 @@
             - p0593: “coalheaver” (the book also has it hyphenated, 3×)
             - p0611: “postchaise” (the book also has it hyphenated, 3×)
             - p0670: “coalheaver” (the book also has it hyphenated, 3×)
-[ look (3)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
-            - p0091: 'when our hero found himself “<i>half seas over</i>” towards '
-            - p0115: 'yet sufficiently low to remind <sc>Dan</sc> that a supply wa'
-            - p0253: 'but where <i>Jack the Butcher</i> made a ⋈ of it, in his con'
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
 [       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: boxiana-egan-3 v1 — 107 to fix, 0 waived; to look at: hyphen-joins 8, quote-balance 9, note-tail 1, openings 1, verse-joins 21, accents 7, misprints 3, rare-forms 11, doubled-words 3, closed-compounds 11, after-block 3 — tools@e677e4a1 2026-12-29
+preflight FAIL: boxiana-egan-3 v1 — 3 to fix, 0 waived; to look at: hyphen-joins 6, quote-balance 2, openings 1, verse-joins 13, accents 7, rare-forms 7, doubled-words 2, closed-compounds 10 — tools@baa09c0f 2026-12-29

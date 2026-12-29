@@ -14,7 +14,7 @@ Or of <i>boring a customer</i> down on the knee.
 We’re just like the flowers that bloom in that clime,
 Where all sorts of sun-shining sweetmeats are eaten,
 Blushing on, blooming on, through the whole summer time,
-And whose value’s not known till <i>most soundy they’re beaten.</i>
+And whose value’s not known till <i>most [[corr soundy|soundly]] they’re beaten.</i>
 
 ’Tis then that their soft rosy fragrance glows,
 And expands with delight as their strength dies away,
