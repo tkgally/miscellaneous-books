@@ -151,6 +151,9 @@ before it is acted on. Newest at the bottom of each section; questions waiting f
 - ***Boxiana*, vol. II:** “yes, layout the fight reports as ordinary paragraphs.”
 - **New Series of Boxiana:** he keeps looking for vol. II; “In the meantime, keep the current volumes in the queue so
   that they can be processed in due course.”
+- **The PDF of the missing pages** (Tom, 2026-12-29): “I added the PDF of those pages to the Google Drive folder as
+  Missing_Boxiana_1_pages.pdf. Please note that for future reference in case this book is proofed again in the
+  future.” It is in volume I’s folder; `books/boxiana-egan-1/log.md` says which pages it holds.
 
 ## Standing decisions carried over at set-up (text and site)
 
