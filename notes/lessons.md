@@ -31,6 +31,9 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
   misread word (*Nile* p0206 “outang”). Crop every one.
 - A judge spot that adds a hyphen at a line end (“sign-” | “setting forth”) is read with the next line: the verifier and the judge took a speck for a hyphen twice in *The Footpath and Highway* (2026-11-30), which would have joined two words.
 - **Preflight's lists miss misprints that are not words** (“capenter”, “aligators”, “susually”: *Twelve Years a Slave*, 2026-12-23, over a dozen in a carelessly set book): have the spot-read list the words that no published book has, and crop them.
+- **A word list set against sister volumes finds them before the check** (*Boxiana* I revised and New Series I, 2026-12-29: about 85
+  marked in two books): words used once in the book and never in the other volumes; for a book without sisters, those one letter
+  away from a word common in `books/*/pages`. The list (150–400 items) is read by eye, and each likely one is seen on a crop.
 - More reasoning effort is not better OCR; text-only clean-up without the image is not worth doing.
 - Take the bibliographic facts from the title page, not from IA's record.
 - Start the model runs first and do page-map work while they run — but only after the scan check has come back (a missing or damaged page found after the draft wastes it).

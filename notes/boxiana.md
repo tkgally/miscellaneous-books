@@ -60,3 +60,20 @@ One pull request each, in this order. A session that begins one finishes it or l
 
 - “For reading, not scholarship”: one version of anything that has several. An editorial note at the beginning, brief, in
   plain language, saying that Claude wrote it.
+- **Made by `tools/compile_volumes.py wip/boxiana`** from the volumes' own page files (nothing is transcribed again): the spec is
+  `wip/boxiana/compile.json`, the hand-written first pages are in `wip/boxiana/own/`. Run again after any change to a volume, and
+  when a missing volume arrives. Tried on 2026-12-29 with the three published volumes: every preflight check of the text passed.
+- **Order and choice:** a part for each volume, in the order of publication: I in the revised text (Egan's last), II, III, New
+  Series I; Badcock's IV and New Series II take their places (offsets 4000 and 6000) when we have them. Left out: the volumes'
+  title pages, printed contents and indexes. Kept: dedications, plates, appendices, songs.
+- **Nothing needs to be cut as a duplicate** beyond the first volume's two texts. All 12-word runs that come twice in the four
+  volumes were listed (2026-12-29; 714,000 words): no essay or fight report is given twice. What comes twice is short and has its
+  place in both: a few songs in the text and again among the “chaunts” (II pp. 88/568, 222/563; III pp. 156/609, 171/606), a letter
+  of Reynolds's in New Series I, a verse quoted in two volumes. A boxer has a chapter in several volumes, but each is a new account,
+  carrying on from the last: all are kept, and the note says so.
+- **Page numbers** are the volumes' own with the volume before them (`II.187`; New Series I: `NS1.187`), so that a reference in
+  the text leads to the page of its own volume.
+- Pictures at 800 pixels, so that the EPUB stays small.
+- Preflight will want: `source.json`, `audit`, a cover (`images/cover.jpg`, kept by the tool), and waivers for `metadata` “source.ia_identifier
+  missing” (several scans) and `leaves` (the title pages and contents left out). The re-transcription check: the
+  volumes' page images, linked under this book's leaf names (leaf + offset), in one directory for `quality_audit.py`.

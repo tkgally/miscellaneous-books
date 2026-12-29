@@ -115,8 +115,8 @@ def page_targets(book, names):
 def scan_links(src):
     """The scans a book was read from: [(label, name of the place, address, IA identifier or "")]. The Archive's
     item or items first, then book.json `source.scans`: [{"name", "url", "label"}], scans kept elsewhere."""
-    items = src.get("items", [])
-    if len(items) < 2:
+    items = [i for i in src.get("items", []) if i.get("ia_identifier")]
+    if len(src.get("items", [])) < 2:
         items = [{"ia_identifier": src["ia_identifier"]}] if src.get("ia_identifier") else []
     out = [(i.get("label", ""), "the Internet Archive", f'https://archive.org/details/{i["ia_identifier"]}', i["ia_identifier"]) for i in items]
     return out + [(s.get("label", ""), s["name"], s["url"], "") for s in src.get("scans", [])]
@@ -229,6 +229,8 @@ class Ctx:
     def __init__(self, book, flavor, names):
         self.book, self.flavor, self.names = book, flavor, names
         self.targets = page_targets(book, names)
+        # page II.187 of a one-volume edition (compile_volumes.py) is named II187 in <pref to="…">
+        self.by_anchor = {anchor(n): t for n, t in self.targets.items() if anchor(n) != n}
         self.seen_pg, self.seen_ref = set(), set()
         self.in_notes = False
         src = book.get("source", {})
@@ -246,6 +248,8 @@ class Ctx:
             if n >= first:
                 n -= first
                 n -= sum(1 for h in hidden if h < n)
+                if not ia:            # an item whose scan is not at the Archive (compile_volumes.py)
+                    return None
                 return f"https://archive.org/details/{ia}/page/n{n}/mode/1up"
         return None
 
@@ -290,7 +294,7 @@ class Ctx:
                     label = f' aria-label="Note {num.group(1)}"' if num else ' aria-label="Note"'
                     out.append(f'<a class="noteref"{et} role="doc-noteref" href="#{a["to"]}"{ident}{label}>'); close = "</a>"
                 elif name == "pageref":
-                    tgt = self.targets.get(a.get("n", ""))
+                    tgt = self.targets.get(a.get("n", "")) or self.by_anchor.get(a.get("n", ""))
                     out.append(f'<a class="pageref" href="{attr(tgt)}">' if tgt else "")
                     close = "</a>" if tgt else ""
                 elif name == "corr":

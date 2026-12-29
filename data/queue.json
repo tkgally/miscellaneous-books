@@ -3011,8 +3011,10 @@
    "place": "London",
    "publisher": "",
    "images": 0,
-   "status": "queued",
-   "note": "The single-volume reading edition, compiled from the published volumes, not transcribed again: notes/boxiana.md §The single-volume edition."
+   "status": "in progress",
+   "started": "2026-12-29",
+   "checked": "2026-12-29",
+   "note": "The single-volume reading edition, compiled from the published volumes, not transcribed again: notes/boxiana.md §The single-volume edition. The last of the Boxiana pieces: its log says what comes first."
   }
  ]
 }

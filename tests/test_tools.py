@@ -10,7 +10,7 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.environ.setdefault("MB_BACKEND", "claude")   # the tests that mock model calls mock the claude command line (CI has none)
 sys.path.insert(0, os.path.join(REPO, "tools"))
 import text_widths  # noqa: E402
-import build_site, carousel, compile_book, releases, ledger, running_quotes, corrections, crop_image, drive_cache, inline, judge, normalize, preflight, render_epub, render_odt, review, session_meter  # noqa: E402
+import build_site, carousel, compile_book, compile_volumes, releases, ledger, running_quotes, corrections, crop_image, drive_cache, inline, judge, normalize, preflight, render_epub, render_odt, review, session_meter  # noqa: E402
 import render_html as rh  # noqa: E402
 import guard  # noqa: E402
 
@@ -235,6 +235,72 @@ class Compile(unittest.TestCase):
         b = book["divisions"][0]["blocks"]
         self.assertEqual(b[1]["caption"], "THE CART.")
         self.assertEqual(b[2]["rows"], [["a", "b"], ["c", "d"]])
+
+
+class CompileVolumes(unittest.TestCase):
+    """compile_volumes.py: one book from the page files of several published volumes (*Boxiana*, 2026-12-29)."""
+
+    def setUp(self):
+        self.repo = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, self.repo)
+        for vol, ia in (("v1", None), ("v2", "scan-two")):
+            self.write(f"books/{vol}/pages/p0001.txt", "[[page ?]]\n\n[[image: A man]]\n[[caption]] A Man\n")
+            self.write(f"books/{vol}/pages/p0002.txt", "[[page ?]]\n\n[[center]] TITLE\n")
+            self.write(f"books/{vol}/pages/p0003.txt", f"[[page 1]]\n\n# First of {vol}\n\nSee page <pref>2</pref>, and so-\n")
+            self.write(f"books/{vol}/pages/p0004.txt", "[[page 2]]\n\n[[cont]] called <pref to=\"1\">above</pref>.\n\n# Second\n\nText.\n")
+            self.write(f"books/{vol}/pages/p0005.txt", "[[page 3]]\n\n# Index\n")
+            from PIL import Image
+            os.makedirs(os.path.join(self.repo, f"books/{vol}/images"))
+            Image.new("L", (100, 50)).save(os.path.join(self.repo, f"books/{vol}/images/p0001-1.jpg"))
+            self.write(f"books/{vol}/book.json", json.dumps({
+                "source": {"ia_identifier": ia} if ia else {}, "keep_hyphens": ["p0003"],
+                "divisions": [{"at": "p0001", "kind": "front"}, {"at": "p0005", "kind": "index"},
+                              {"at": "p0003", "kind": "chapter", "title": "First"}, {"at": "p0004", "kind": "chapter", "title": "Second"}]}))
+        part = {"leaves": "p0001-p0004", "drop": ["p0002"], "divisions": {"p0001": None, "p0004": {"title": "Changed"}}}
+        self.out = os.path.join(self.repo, "wip", "all")
+        self.write("wip/all/own/p0001.txt", "[[page ?]]\n\n# Note\n\nA note.\n")
+        self.write("wip/all/book.json", json.dumps({"id": "all", "version": 1, "date": "2026-12-29", "title": "All", "authors": [], "divisions": [{"at": "p0001", "kind": "preface"}]}))
+        self.write("wip/all/compile.json", json.dumps({"image_max": 40, "parts": [
+            dict(part, book="v1", offset=1000, pages="I", title="Volume I", subtitle="First published in 1812"),
+            dict(part, book="v2", offset=2000, pages="II", title="Volume II")]}))
+        self.write("wip/all/pages/p7777.txt", "left from an earlier run")
+
+    def write(self, path, text):
+        path = os.path.join(self.repo, path)
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(text)
+
+    def test_pages_divisions_and_pictures_are_renumbered(self):
+        for _ in range(2):                                   # a second run gives the same book
+            self.assertEqual(compile_volumes.build(self.out, self.repo), {"v1": 3, "v2": 3})
+            self.assertEqual(sorted(os.listdir(os.path.join(self.out, "pages"))),
+                             [f"p{n}.txt" for n in ("0001", "1000", "1001", "1003", "1004", "2000", "2001", "2003", "2004")])
+            cfg = json.loads(compile_volumes.read(os.path.join(self.out, "book.json")))
+            self.assertEqual([(d["at"], d["kind"], d.get("title")) for d in cfg["divisions"]],
+                             [("p0001", "preface", None), ("p1000", "part", "Volume I"), ("p1003", "chapter", "First"), ("p1004", "chapter", "Changed"),
+                              ("p2000", "part", "Volume II"), ("p2003", "chapter", "First"), ("p2004", "chapter", "Changed")])
+            self.assertEqual(cfg["keep_hyphens"], ["p1003", "p2003"])
+        from PIL import Image
+        with Image.open(os.path.join(self.out, "images", "p2001-1.jpg")) as im:
+            self.assertEqual(im.size, (40, 20))
+
+    def test_a_page_number_leads_to_the_page_of_its_own_volume(self):
+        compile_volumes.build(self.out, self.repo)
+        cfg = json.loads(compile_volumes.read(os.path.join(self.out, "book.json")))
+        pages = [(f[:-4], compile_volumes.read(os.path.join(self.out, "pages", f)))
+                 for f in sorted(os.listdir(os.path.join(self.out, "pages")))]
+        book, _ = compile_book.compile_pages(cfg, pages, {})
+        names = {d["id"]: d["id"] for d in book["divisions"]}
+        targets = rh.page_targets(book, names)
+        self.assertEqual({k: v.split("#")[1] for k, v in targets.items()},
+                         {"I.1": "pg-I1", "I.2": "pg-I2", "II.1": "pg-II1", "II.2": "pg-II2"})
+        html = "".join(rh.Ctx(book, "web", names).blocks(d) for d in book["divisions"] if d["id"] in ("d006", "d007"))
+        self.assertIn('#pg-II2"', html)
+        self.assertIn('#pg-II1"', html)
+        self.assertNotIn("&lt;pref", html)
+        self.assertIsNone(rh.Ctx(book, "web", names).scan_url("p1003"))
+        self.assertIn("scan-two/page/n3/", rh.Ctx(book, "web", names).scan_url("p2003"))
 
 
 class LongItalics(unittest.TestCase):

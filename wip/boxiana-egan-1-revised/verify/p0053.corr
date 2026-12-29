@@ -1,0 +1,3 @@
+{"find": "[[center]] AT\n", "replace": "[[center]] <sc>at</sc>\n"}
+{"find": "SATURDAY", "replace": "SATUR-DAY"}
+{"find": "[[center]] ALSO,", "replace": "[[center]] <sc>also</sc>,"}
