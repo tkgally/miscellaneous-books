@@ -1,1 +1,0 @@
-{"n": 1, "is": "A", "print": "<i><sc>to the editor of pierce egan’s life in london.</sc></i>", "sure": "medium"}
