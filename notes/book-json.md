@@ -29,7 +29,9 @@
             rarely, one volume split across two IA items adds "items": [{"ia_identifier": "…", "first_leaf": "p1000",
             "hidden_leaves": […], "label": "Part 1"}, …]: that item's IA leaf k is page file p1000+k (scan links,
             preflight leaves; the book page links and embeds every item, by its label). Not for the volumes of a
-            work: each volume is a book of its own, with `series`
+            work: each volume is a book of its own, with `series`. In a one-volume edition made from the page files of
+            several books (`tools/compile_volumes.py`, which writes the items) an item without an identifier is a scan
+            kept elsewhere: its page numbers link nowhere
  "source.scans": [{"name": "the LA84 Digital Library", "url": "https://…", "label": "pages 9–622"}],
                                         scans kept elsewhere than at the Archive: linked on the book's page, in the EPUB, and
                                         in the ODT after the Archive's item, if there is one. `label` (what part it gave) is

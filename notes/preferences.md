@@ -216,10 +216,6 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
   2. **New Series, vol. II (1829), by Egan**: no free scan found. One place to look:
      https://catalog.hathitrust.org/Record/100221319 (a five-volume set of 1829; its vol. 5 would be this book). Elibron
      sells a reprint (814 pages).
-- ***Boxiana*, vol. III, page 272** (2026-12-29): the ends of several lines are hidden in the binding of the scanned
-  copy. Missing letters were supplied from the sense; the second figure of an opponent’s weight (“1… stone”) shows as a
-  gap. No other scan of the volume was found at the Internet Archive. A photograph or scan of that page from another
-  copy of the 1821 printing would fill it, in a new version. The book is published as it stands.
 - ***New Series of Boxiana*, vol. I (your volume 4): the preliminaries** (2026-12-29): with the LA84 scan the volume is
   complete but for the pages after the dedication (after p. vi; its index cites pp. vii, x, and xv: how the author fared
   in Chancery). Neither scan has them, so the book is published without them, and says so. A scan or photograph of

@@ -1,0 +1,62 @@
+{
+ "image_max": 800,
+ "parts": [
+  {
+   "book": "boxiana-egan-1-revised",
+   "offset": 1000,
+   "pages": "I",
+   "leaves": "p0001-p0516",
+   "drop": [
+    "p0002-p0007"
+   ],
+   "title": "Volume I",
+   "subtitle": "First published in 1812; the author’s revised text of 1821",
+   "divisions": {
+    "p0001": null
+   }
+  },
+  {
+   "book": "boxiana-egan-2",
+   "offset": 2000,
+   "pages": "II",
+   "leaves": "p0007-p0612",
+   "drop": [
+    "p0008-p0011",
+    "p0016-p0019"
+   ],
+   "title": "Volume II",
+   "subtitle": "First published in 1818",
+   "divisions": {
+    "p0007": null
+   }
+  },
+  {
+   "book": "boxiana-egan-3",
+   "offset": 3000,
+   "pages": "III",
+   "leaves": "p0007-p0663",
+   "drop": [
+    "p0008-p0009"
+   ],
+   "title": "Volume III",
+   "subtitle": "First published in 1821",
+   "divisions": {
+    "p0007": null
+   }
+  },
+  {
+   "book": "boxiana-egan-4",
+   "offset": 5000,
+   "pages": "NS1",
+   "leaves": "p0007-p0695",
+   "drop": [
+    "p0008-p0009"
+   ],
+   "title": "New Series, Volume I",
+   "subtitle": "First published in 1828",
+   "divisions": {
+    "p0007": null
+   }
+  }
+ ]
+}

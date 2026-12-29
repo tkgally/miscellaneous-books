@@ -192,7 +192,7 @@ def scan_items(src):
     the item whose "first_leaf" is p2000 are p2000, p2001 … for IA's leaves 0, 1 …"""
     items = src.get("items") or ([{"ia_identifier": src["ia_identifier"], "first_leaf": "p0000",
                                    "hidden_leaves": src.get("hidden_leaves", [])}] if src.get("ia_identifier") else [])
-    out = [(int(re.search(r"\d+", it.get("first_leaf", "p0000")).group(0)), it["ia_identifier"], [int(h) for h in it.get("hidden_leaves", [])])
+    out = [(int(re.search(r"\d+", it.get("first_leaf", "p0000")).group(0)), it.get("ia_identifier"), [int(h) for h in it.get("hidden_leaves", [])])
            for it in items]
     return sorted(out, reverse=True)
 

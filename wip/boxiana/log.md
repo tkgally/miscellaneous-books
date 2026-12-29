@@ -1,0 +1,23 @@
+# Boxiana, the single-volume edition
+
+Request: r005, part 3. Decisions and what preflight will want: `notes/boxiana.md` §The single-volume edition.
+
+## Status
+Prepared 2026-12-29: `compile.json` (the four volumes we hold), `own/` (title page and a first draft of the editorial note),
+and a bare `book.json`. **The last of the *Boxiana* pieces: each before it is a session's work of its own** (one
+pull request each). A session that finds the next of these undone does that instead of this book:
+(i) `boxiana-egan-4` published; (ii) `boxiana-egan-1-revised` published; (iii) version 2 of `boxiana-egan-1`, `-2` and `-3` together, a
+batch (the open rows of `notes/errata.md`; `notes/boxiana-checks.md`). Then this book:
+1. `python3 tools/compile_volumes.py wip/boxiana`; look at the leaf ranges against the finished volumes' divisions.
+2. Go over the editorial note against `notes/boxiana.md` (the dates, which volumes are in it, that nothing else exists in two versions).
+3. Cover, summary, notes_on_text, scans, `source.json`, waivers; preflight; `verify`; the re-transcription check; publish.
+
+## Runs
+| Stage | Date | Model (role, backend:model) | Pages | Cost $ | Notes |
+|---|---|---|---|---|---|
+
+## Versions
+| Version | Date | Preflight stamp | Audit | Notes |
+|---|---|---|---|---|
+
+## Known issues
