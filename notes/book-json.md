@@ -35,7 +35,7 @@
  "source.scans": [{"name": "the LA84 Digital Library", "url": "https://…", "label": "pages 9–622"}],
                                         scans kept elsewhere than at the Archive: linked on the book's page, in the EPUB, and
                                         in the ODT after the Archive's item, if there is one. `label` (what part it gave) is
-                                        optional. A book with no Archive item at all needs a waiver of preflight `metadata`
+                                        optional. A book with no Archive item at all needs a waiver of preflight `meta`
                                         (match "source.ia_identifier missing"); its page numbers link nowhere
  "source.extra_leaves": {"p2029b": {"ia_identifier": "…", "n": 30, "what": "…"}},  a leaf missing from the scan,
                                         taken from another scan of the same edition (IA page nN): file p2029b sorts after p2029

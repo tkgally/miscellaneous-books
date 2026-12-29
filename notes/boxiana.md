@@ -74,6 +74,6 @@ One pull request each, in this order. A session that begins one finishes it or l
 - **Page numbers** are the volumes' own with the volume before them (`II.187`; New Series I: `NS1.187`), so that a reference in
   the text leads to the page of its own volume.
 - Pictures at 800 pixels, so that the EPUB stays small.
-- Preflight will want: `source.json`, `audit`, a cover (`images/cover.jpg`, kept by the tool), and waivers for `metadata` “source.ia_identifier
+- Preflight will want: `source.json`, `audit`, a cover (`images/cover.jpg`, kept by the tool), and waivers for `meta` “source.ia_identifier
   missing” (several scans) and `leaves` (the title pages and contents left out). The re-transcription check: the
   volumes' page images, linked under this book's leaf names (leaf + offset), in one directory for `quality_audit.py`.

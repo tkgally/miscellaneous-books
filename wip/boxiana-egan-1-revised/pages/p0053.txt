@@ -1,5 +1,6 @@
 [[page 44]]
 
+<blockquote>
 [[center]] <sc>at</sc>
 
 [[center]] FIG’S GREAT TIL’D BOOTH,
@@ -37,11 +38,14 @@ To begin each Day at Twelve o’Clock, and close at Ten.
 [[right]] <i>Vivat Rex.</i>
 
 N. B. The Booth is fitted up in a most commodious manner, for the better reception of Gentlemen, &c. &c.
+</blockquote>
 
 [[break]]
 
+<blockquote>
 [[right]] “<i>Daily Advertiser</i>, April 26, 1742.
 
 “At the Great Booth, Tottenham-Court, on Wednesday next, the 28th instant, will be a trial of manhood, between the two following champions:
 
 “Whereas I, <sc>William Willis</sc>, commonly known by the name of the <i>fighting</i> Quaker, have fought Mr. <sc>Smallwood</sc> about twelve months since, and held him the tightest to it, and bruised and battered him more than any one he ever encountered, though I had the ill-fortune to be beat by an accidental fall; the said <sc>Smallwood</sc>, flushed with the success
+</blockquote>
