@@ -1,0 +1,6 @@
+judge reader: 6 spots on 5 pages: {'draft': 2, 'verified': 4}; cost $0.19
+p0101 #1 [draft, sure: high] draft 'téthered' | verified 'tethered' | judge reads 'téthered'
+p0259 #1 [verified, sure: medium] draft 'Further on, in' | verified 'Further on. in' | judge reads 'Further on. in'
+p0259 #2 [verified, sure: medium] draft 'oung Indians, who' | verified 'oung Indians. who' | judge reads 'oung Indians. who'
+p0363 #1 [verified, sure: medium] draft '<i>Meson del Ange' | verified '<i>Méson del Ange' | judge reads '<i>Méson del Ange'
+p0415 #1 [draft, sure: medium] draft 'Güatitlan' | verified 'Guatitlan' | judge reads 'Güatitlan'
