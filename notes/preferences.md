@@ -177,3 +177,7 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
   four scans come from. `boxianaorsketch00egangoog` (1829) is by its OCR text the old series’ vol. II, not this. Volume
   4 as queued has “Vol. IV” signatures, so it holds one volume only. A lead outside IA, not checked: a Google Books
   record 8PVwtQEACAAJ (1829, vol. 2). Send a link or upload a scan to IA and it will be queued after vol. 4.
+- ***Boxiana*, vol. I (1812): six printed pages are not in the scan** (2026-12-29): pp. 230–231, 258–259, and 452–453
+  were skipped when it was photographed, and some captions under plates are cut off at the foot. The Internet Archive has
+  no other scan of the 1812 printing (its 1829 Google scan holds different text). The book waits. Either: (a) send a link
+  to another copy of the 1812 printing, or photographs of the six pages; or (b) say to publish it with the gaps marked.
