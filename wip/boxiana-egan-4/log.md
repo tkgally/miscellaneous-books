@@ -4,14 +4,10 @@ IA: boxiana-vol-4-1828 (National Sporting Library & Museum; 714 images). Scan na
 Request: r004. Volume 4 of 4 (series boxiana-egan).
 
 ## Status
-In progress (2026-12-29, request r005): text drafted from two scans together (701 pages, none refused), corrected by
-the second reader, judged, and in `pages/`; the pictures and the cover are cropped in `images/`. **Next: the structure pass** (`notes/workflow.md` §4), then summary and notes, preflight, `verify`, the re-transcription check.
-- Fight reports are ordinary paragraphs, not `<blockquote>` (Tom, for vol. II); one contents entry per chapter; kinds: p0007 front (or
-  frontispiece), p0008 titlepage, p0010 dedication, p0654 appendix, p0696 index.
-- Captions of the plates: complete them from the table “Plates” below. p0349 has no caption (it faces “John Langan”).
-- `notes_on_text`: the two scans; the pages missing after p. vi in both; the Hudson portrait and the cup bound the other way
-  round than the directions on p. 664 say; five crops with the lettering beside the drawing painted out.
-- Page images for the later steps: `drive_cache.py` with this `source.json`.
+2026-12-29: structure pass done, re-transcription check done (40 pages, 0 errors), rendered look ok; the spot-read is the
+last step before preflight and `publish.py`.
+Drive cache of the page images: folder 17WQR-xEvd5tE8xwQW4XfHLyHqIRA-As7, 39 parts (ids in `source.json`; the first
+upload of `pages-002.zip` is still there, unrecorded).
 
 The page images: the Archive leaves under
 their own numbers, with the images of printed pp. 9–622 replaced by the LA84 scan’s (Tom’s PDF `Boxiana_vol_4_LA84.pdf`,
@@ -57,6 +53,15 @@ p0142, p0242, p0422, p0466. No other pictures in the book.
 - Compared with the LA84 text layer, 614 pages: no line or phrase is missing from ours.
 - Not transcribed with the gaps: Tom's word on vol. I (publish with what is missing noted) is read as for that
   volume only (assumed).
+
+## Structure pass (2026-12-29)
+- **Printed p. 32 had not been transcribed**: the LA84 scan has a plate of Tom Hickman facing it that the Archive copy
+  lacks, and the offset table put the plate’s image at leaf p0039 in place of the page. Now p0039 is p. 32 (IA page n39),
+  the plate is the extra leaf p0038a; p. 32 drafted, corrected (no differences), in `pages/`. The other steps in the
+  `[[page]]` numbers were checked: none.
+- One division per `#` chapter; two appendices, their printed headings as contents entries. 53 small-type fight reports
+  unwrapped from `<blockquote>` by script, six more by hand.
+- Waived: preflight `leaves` p0179, p0180 (pp. 166–167 photographed twice).
 
 ## Runs
 | Stage | Date | Model (role, backend:model) | Pages | Cost $ | Notes |
