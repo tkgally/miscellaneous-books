@@ -1,2 +1,0 @@
-{"find": "a deposit of £5 on", "replace": "a deposit of <i>£5</i> on"}
-{"find": "But the £5 was", "replace": "But the <i>£5</i> was"}

@@ -1,2 +1,0 @@
-{"n": 1, "is": "B", "print": "RECOLLECTI (large display capitals, a section heading below a double rule; no heading-level mark is printed, so the level is inferred from the layout)", "sure": "low"}
-{"n": 2, "is": "A", "print": "CHILD DAN (smaller capitals, a subheading below a short rule under the main heading; no heading-level mark is printed, so the level is inferred from the layout)", "sure": "low"}

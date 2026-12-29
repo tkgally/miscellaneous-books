@@ -1,0 +1,99 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (6)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0218: …iamonds</i> em-|bellishing thes… (hyphen removed; check)
+            - hyphen join at p0231: …t from the com-|manding officer… (hyphen removed; check)
+            - hyphen join at p0313: …ritable and un-|ruly. His natur… (hyphen removed; check)
+            - hyphen join at p0412: …his period, im-|placable enemie… (hyphen removed; check)
+            - hyphen join in a quotation at p0526: … require enume-|ration. To gent… (hyphen removed; check)
+            - (and 51 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (2)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0076: closing ” with no opening “: 'To be had at T. BELCHER’s, the Castle Tavern, Holborn; H. HA'
+            - p0078: closing ” with no opening “: 'Hear it, ye trumps!—the Daffy Club caught this daring spirit'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0591: opening in full capitals ('BILL GIBBONS still fills the situation o'); most chapters open in small capitals
+[look (12)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0043: verse continued from p0042: stanzas before [4] | here [12] (a stanza ending at the page foot needs no [[cont]])
+            - p0051: verse continued from p0050: stanzas before [6] | here [24] (a stanza ending at the page foot needs no [[cont]])
+            - p0065: verse continued from p0064: stanzas before [24] | here [16] (a stanza ending at the page foot needs no [[cont]])
+            - p0076: verse continued from p0075: stanzas before [10] | here [28] (a stanza ending at the page foot needs no [[cont]])
+            - p0128: verse continued from p0127: stanzas before [7, 8, 2] | here [7, 19] (a stanza ending at the page foot needs no [[cont]])
+            - p0133: verse continued from p0132: stanzas before [3] | here [5] (a stanza ending at the page foot needs no [[cont]])
+            - p0134: verse continued from p0133: stanzas before [3] | here [5] (a stanza ending at the page foot needs no [[cont]])
+            - p0135: verse continued from p0134: stanzas before [9, 4] | here [4, 9] (a stanza ending at the page foot needs no [[cont]])
+            - p0136: verse continued from p0135: stanzas before [2] | here [10] (a stanza ending at the page foot needs no [[cont]])
+            - p0178: verse continued from p0177: stanzas before [8] | here [5] (a stanza ending at the page foot needs no [[cont]])
+            - p0225: verse continued from p0224: stanzas before [8] | here [6] (a stanza ending at the page foot needs no [[cont]])
+            - p0652: verse continued from p0651: stanzas before [10, 4] | here [5, 9, 9] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (7)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0010, p0011, p0012, p0013, p0016, p0017…); à (p0008, p0052, p0286, p0379)
+            - debut: debût (p0554); débût (p0494)
+            - eclat: eclat (p0095); eclât (p0530)
+            - gout: gout (p0043, p0045, p0599, p0641); goût (p0095, p0465)
+            - grace: grace (p0070, p0095, p0135, p0143, p0145, p0221…); grâce (p0436)
+            - ideal: ideal (p0390); idéal (p0235)
+            - nonpareil: nonpareil (p0012, p0022, p0029, p0060, p0061, p0105…); nonpàreil (p0225)
+[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0293: “th” in …to his appearance among th  London boxers, was with…
+[look (10)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0143: “plase” — “please” is common (358; a letter dropped or transposed?)
+            - p0182: “wights” — “weights” is common (74; a letter dropped or transposed?)
+            - p0221: “bumble” — “humble” is common (301)
+            - p0229: “tat” — “fat” is common (129)
+            - p0244: “spirt” — “spirit” is common (1332; a letter dropped or transposed?)
+            - p0293: “althoug” — “although” is common (1259; a letter dropped or transposed?)
+            - p0293: “estimatio” — “estimation” is common (172; a letter dropped or transposed?)
+            - p0293: “matc” — “mate” is common (49)
+            - p0338: “spirted” — “spirited” is common (124; a letter dropped or transposed?)
+            - p0659: “covey” — “convey” is common (154; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (2)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0228: “to to” in …was on ; for the set-to to commence; a…
+            - p0258: “in in” in …st, yet nevertheless ran in in good style,…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (10)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0213: “outset” (the book also has it hyphenated, 1×)
+            - p0430: “bellyfull” (the book also has it hyphenated, 1×)
+            - p0440: “yellowman” (the book also has it hyphenated, 4×)
+            - p0494: “tattoo” (the book also has it hyphenated, 2×)
+            - p0531: “postchaise” (the book also has it hyphenated, 3×)
+            - p0587: “handywork” (the book also has it hyphenated, 4×)
+            - p0590: “hailstones” (the book also has it hyphenated, 2×)
+            - p0593: “coalheaver” (the book also has it hyphenated, 3×)
+            - p0611: “postchaise” (the book also has it hyphenated, 3×)
+            - p0670: “coalheaver” (the book also has it hyphenated, 3×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: boxiana-egan-3 v1 — 0 to fix, 0 waived; to look at: hyphen-joins 6, quote-balance 2, openings 1, verse-joins 12, accents 7, misprints 1, rare-forms 10, doubled-words 2, closed-compounds 10 — tools@c17637b6 2026-12-29
