@@ -1,0 +1,340 @@
+{
+ "kind": "book",
+ "book": "eldorado-taylor",
+ "bookdir": "wip/eldorado-taylor",
+ "version": 1,
+ "seed": "eldorado-taylor v1",
+ "readers": [
+  "reader"
+ ],
+ "corpus_words": 136296,
+ "strata": {
+  "book": {
+   "words": 136296,
+   "pages": 442,
+   "sampled": 40
+  }
+ },
+ "pages": [
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0012",
+   "words": 132,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0025",
+   "words": 314,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0064",
+   "words": 332,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0072",
+   "words": 234,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0081",
+   "words": 224,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0088",
+   "words": 322,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0155",
+   "words": 321,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0169",
+   "words": 309,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0172",
+   "words": 318,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0174",
+   "words": 315,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0182",
+   "words": 327,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0184",
+   "words": 333,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0187",
+   "words": 222,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0189",
+   "words": 351,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0201",
+   "words": 321,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0202",
+   "words": 308,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0217",
+   "words": 324,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0237",
+   "words": 321,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0238",
+   "words": 347,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0276",
+   "words": 326,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0277",
+   "words": 252,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0295",
+   "words": 326,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0301",
+   "words": 310,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0303",
+   "words": 324,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0316",
+   "words": 340,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0333",
+   "words": 231,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0336",
+   "words": 322,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0337",
+   "words": 339,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0340",
+   "words": 355,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0343",
+   "words": 267,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0350",
+   "words": 329,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0352",
+   "words": 337,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0357",
+   "words": 325,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0382",
+   "words": 336,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0398",
+   "words": 327,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0400",
+   "words": 229,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0403",
+   "words": 343,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0404",
+   "words": 333,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0461",
+   "words": 322,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "eldorado-taylor",
+   "leaf": "p0462",
+   "words": 299,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
