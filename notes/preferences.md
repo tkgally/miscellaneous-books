@@ -142,6 +142,16 @@ before it is acted on. Newest at the bottom of each section; questions waiting f
 - **Tom, 2026-12-29 (second message):** “Yes, add the second new series volume if you can find it”: the second volume
   of Egan’s *New Series of Boxiana*, with the other four at the head of the queue (request r004).
 
+## 2026-12-29 (in the session that published Boxiana vol. II)
+
+- ***Boxiana*, vol. I:** Tom sent a PDF (Google Books, a slightly different printing) with the missing pages: “Please
+  process this, fit it in together with the text from your version, and finish processing Volume 1. If any text seems
+  to be missing despite these additions, please note that but publish the book anyway.”
+- **A pull request whose checks never start:** “can you cancel it and try again?” (of #116).
+- ***Boxiana*, vol. II:** “yes, layout the fight reports as ordinary paragraphs.”
+- **New Series of Boxiana:** he keeps looking for vol. II; “In the meantime, keep the current volumes in the queue so
+  that they can be processed in due course.”
+
 ## Standing decisions carried over at set-up (text and site)
 
 These were settled in the earlier work this project grew from and are part of its method from the start; the
@@ -177,10 +187,3 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
   four scans come from. `boxianaorsketch00egangoog` (1829) is by its OCR text the old series’ vol. II, not this. Volume
   4 as queued has “Vol. IV” signatures, so it holds one volume only. A lead outside IA, not checked: a Google Books
   record 8PVwtQEACAAJ (1829, vol. 2). Send a link or upload a scan to IA and it will be queued after vol. 4.
-- ***Boxiana*, vol. I (1812): six printed pages are not in the scan** (2026-12-29): pp. 230–231, 258–259, and 452–453
-  were skipped when it was photographed, and some captions under plates are cut off at the foot. The Internet Archive has
-  no other scan of the 1812 printing (its 1829 Google scan holds different text). The book waits. Either: (a) send a link
-  to another copy of the 1812 printing, or photographs of the six pages; or (b) say to publish it with the gaps marked.
-- ***Boxiana*: the fight reports in small type** (2026-12-29, vol. II published; assumed, changeable in a new version):
-  they are set as ordinary paragraphs, not set off as quotations, since they are Egan’s own narrative. Say if you
-  would rather have them set off.
