@@ -24,7 +24,7 @@ def archive(src):
 def members(path):
     """(leaf number, name in the archive, archive path) for each page image, in leaf order. A derived archive names
     its images by leaf in four digits (…_0012.jp2). An uploader's own images.zip may number them from 1 in fewer
-    (…_001.jpg): the Archive's leaves are then their places in that order, counted from 0 (leafNum in scandata)."""
+    (…_001.jpg, or bare 001.jpg, not always beginning at 1): the Archive's leaves are then their places in that order, counted from 0 (leafNum in scandata)."""
     if path.endswith(".zip"):
         names = zipfile.ZipFile(path).namelist()
     else:
@@ -32,7 +32,7 @@ def members(path):
     four = [(int(m.group(1)), n, path) for n in names if (m := re.search(r"_(\d{4})\.(jp2|tif|jpg)$", n))]
     if four:
         return sorted(four)
-    other = sorted((int(m.group(1)), n, path) for n in names if (m := re.search(r"_(\d{1,3})\.(jp2|tif|jpg)$", n)))
+    other = sorted((int(m.group(1)), n, path) for n in names if (m := re.search(r"(?:^|[_/])(\d{1,3})\.(jp2|tif|jpg)$", n)))
     if other and [k for k, _, _ in other] != list(range(other[0][0], other[0][0] + len(other))):
         sys.exit("page images are not numbered in one unbroken run: match them to the leaves by hand")
     return [(i, n, path) for i, (_, n, path) in enumerate(other)]
