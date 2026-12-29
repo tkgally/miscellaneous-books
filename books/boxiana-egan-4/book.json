@@ -1,0 +1,428 @@
+{
+ "id": "boxiana-egan-4",
+ "version": 1,
+ "date": "2026-12-29",
+ "title": "New Series of Boxiana",
+ "authors": [
+  {
+   "name": "Pierce Egan",
+   "sort": "Egan, Pierce",
+   "born": 1772,
+   "died": 1849
+  }
+ ],
+ "place": "London",
+ "publisher": "George Virtue",
+ "year": 1828,
+ "series": {
+  "id": "boxiana-egan",
+  "volume": 5,
+  "volumes": 6,
+  "label": "New Series, Volume I"
+ },
+ "source": {
+  "ia_identifier": "boxiana-vol-4-1828",
+  "contributor": "National Sporting Library & Museum",
+  "hidden_leaves": [],
+  "scans": [
+   {
+    "name": "the LA84 Digital Library",
+    "url": "https://digital.la84.org/digital/collection/p17103coll21/id/2023",
+    "label": "printed pages 9–622"
+   }
+  ],
+  "extra_leaves": {
+   "p0226a": {
+    "what": "printed page 214, from the LA84 scan"
+   },
+   "p0226b": {
+    "what": "printed page 215, from the LA84 scan"
+   },
+   "p0038a": {
+    "what": "the plate of Tom Hickman, facing printed page 32, from the LA84 scan (the Archive’s copy does not have it)"
+   }
+  }
+ },
+ "edition_statement": "New Series, Volume I, 1828",
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front"
+  },
+  {
+   "at": "p0008",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0010",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0016",
+   "kind": "chapter",
+   "title": "New Series of Boxiana"
+  },
+  {
+   "at": "p0029",
+   "kind": "chapter",
+   "title": "William Fuller"
+  },
+  {
+   "at": "p0040",
+   "kind": "chapter",
+   "title": "Tom Hickman"
+  },
+  {
+   "at": "p0100",
+   "kind": "chapter",
+   "title": "Jack Randall"
+  },
+  {
+   "at": "p0133",
+   "kind": "chapter",
+   "title": "Jack Martin"
+  },
+  {
+   "at": "p0141",
+   "kind": "chapter",
+   "title": "Richard Curtis"
+  },
+  {
+   "at": "p0160",
+   "kind": "chapter",
+   "title": "Bill Abbot"
+  },
+  {
+   "at": "p0176",
+   "kind": "chapter",
+   "title": "Cyrus Davis"
+  },
+  {
+   "at": "p0189",
+   "kind": "chapter",
+   "title": "Ned Brown"
+  },
+  {
+   "at": "p0203",
+   "kind": "chapter",
+   "title": "Ould Joe Norton"
+  },
+  {
+   "at": "p0207",
+   "kind": "chapter",
+   "title": "Jack Cooper"
+  },
+  {
+   "at": "p0234",
+   "kind": "chapter",
+   "title": "Boxing Between Two Trumps of the East!"
+  },
+  {
+   "at": "p0238",
+   "kind": "chapter",
+   "title": "Philip Sampson"
+  },
+  {
+   "at": "p0252",
+   "kind": "chapter",
+   "title": "The Champion of England, Thomas Winter (Spring)"
+  },
+  {
+   "at": "p0350",
+   "kind": "chapter",
+   "title": "John Langan"
+  },
+  {
+   "at": "p0421",
+   "kind": "chapter",
+   "title": "Josh. Hudson"
+  },
+  {
+   "at": "p0485",
+   "kind": "chapter",
+   "title": "Rough Robin"
+  },
+  {
+   "at": "p0492",
+   "kind": "chapter",
+   "title": "Recollections of the Late Mr. George Kent"
+  },
+  {
+   "at": "p0502",
+   "kind": "chapter",
+   "title": "Tom Gaynor"
+  },
+  {
+   "at": "p0513",
+   "kind": "chapter",
+   "title": "Tom Brown"
+  },
+  {
+   "at": "p0535",
+   "kind": "chapter",
+   "title": "Jem Ward"
+  },
+  {
+   "at": "p0609",
+   "kind": "chapter",
+   "title": "Young Dutch Sam"
+  },
+  {
+   "at": "p0654",
+   "kind": "appendix",
+   "title": "Appendix"
+  },
+  {
+   "at": "p0668",
+   "kind": "appendix",
+   "title": "Poetical Effusions and Milling Chaunts"
+  },
+  {
+   "at": "p0696",
+   "kind": "index",
+   "title": "Index"
+  }
+ ],
+ "frontispiece": "p0007-1",
+ "toc_entries": [
+  {
+   "at": "p0654",
+   "starts": "Splendid Service of ",
+   "title": "Splendid Service of Plate, Presented to John Jackson, Esq",
+   "editor": false
+  },
+  {
+   "at": "p0655",
+   "starts": "The Benefit for the ",
+   "title": "The Benefit for the Starving Peasantry of Ireland",
+   "editor": false
+  },
+  {
+   "at": "p0656",
+   "starts": "Illustrations of Rom",
+   "title": "Illustrations of Roman History",
+   "editor": false
+  },
+  {
+   "at": "p0660",
+   "starts": "Sporting a Toe on th",
+   "title": "Sporting a Toe on the Water",
+   "editor": false
+  },
+  {
+   "at": "p0662",
+   "starts": "Sound Bottom; or, Un",
+   "title": "Sound Bottom; or, University Passport",
+   "editor": false
+  },
+  {
+   "at": "p0663",
+   "starts": "The Ring, but No Fig",
+   "title": "The Ring, but No Fighting, yet a Good Day’s Play among the Sheenies, and a Night into the Bargain!",
+   "editor": false
+  },
+  {
+   "at": "p0665",
+   "starts": "The “Nonpareil” and ",
+   "title": "The “Nonpareil” and the Mayor of Canterbury",
+   "editor": false
+  },
+  {
+   "at": "p0667",
+   "starts": "Sketch.—The Pugilist",
+   "title": "Sketch.—The Pugilist",
+   "editor": false
+  },
+  {
+   "at": "p0668",
+   "starts": "Alphabet for the Fan",
+   "title": "Alphabet for the Fancy",
+   "editor": false
+  },
+  {
+   "at": "p0669",
+   "starts": "The Swell’s Apology ",
+   "title": "The Swell’s Apology for Joining the Fancy",
+   "editor": false
+  },
+  {
+   "at": "p0670",
+   "starts": "Milling; a New Song ",
+   "title": "Milling; a New Song to an Old Tune",
+   "editor": false
+  },
+  {
+   "at": "p0671",
+   "starts": "The Mill.",
+   "title": "The Mill",
+   "editor": false
+  },
+  {
+   "at": "p0673",
+   "starts": "Milling Ho!",
+   "title": "Milling Ho!",
+   "editor": false
+  },
+  {
+   "at": "p0674",
+   "starts": "Pugilistic Paradoxes",
+   "title": "Pugilistic Paradoxes",
+   "editor": false
+  },
+  {
+   "at": "p0676",
+   "starts": "The Brave Unfortunat",
+   "title": "The Brave Unfortunate Oliver",
+   "editor": false
+  },
+  {
+   "at": "p0677",
+   "starts": "Caleb Baldwin’s Sent",
+   "title": "Caleb Baldwin’s Sentimental Soliloquy",
+   "editor": false
+  },
+  {
+   "at": "p0677",
+   "starts": "Tom Spring’s Canzone",
+   "title": "Tom Spring’s Canzonet to His Swell Patron",
+   "editor": false
+  },
+  {
+   "at": "p0678",
+   "starts": "Parody on Part of Gr",
+   "title": "Parody on Part of Gray’s “Elegy in a Churchyard:”",
+   "editor": false
+  },
+  {
+   "at": "p0679",
+   "starts": "The Championship: A ",
+   "title": "The Championship: A New Song",
+   "editor": false
+  },
+  {
+   "at": "p0681",
+   "starts": "Capers at Chichester",
+   "title": "Capers at Chichester",
+   "editor": false
+  },
+  {
+   "at": "p0682",
+   "starts": "The Plough and Milli",
+   "title": "The Plough and Milling Heroes",
+   "editor": false
+  },
+  {
+   "at": "p0684",
+   "starts": "The Two Brums.",
+   "title": "The Two Brums",
+   "editor": false
+  },
+  {
+   "at": "p0685",
+   "starts": "The Tears of the Eas",
+   "title": "The Tears of the East, for the Defeat of Josh. Hudson",
+   "editor": false
+  },
+  {
+   "at": "p0686",
+   "starts": "The Laurels of Sprin",
+   "title": "The Laurels of Spring",
+   "editor": false
+  },
+  {
+   "at": "p0687",
+   "starts": "The Battle of Birdha",
+   "title": "The Battle of Birdham Bridge",
+   "editor": false
+  },
+  {
+   "at": "p0689",
+   "starts": "A New Song on Spring",
+   "title": "A New Song on Spring and Langan",
+   "editor": false
+  },
+  {
+   "at": "p0690",
+   "starts": "On the Great Fight b",
+   "title": "On the Great Fight between Cannon and Hudson",
+   "editor": false
+  },
+  {
+   "at": "p0691",
+   "starts": "England’s Champion.",
+   "title": "England’s Champion",
+   "editor": false
+  },
+  {
+   "at": "p0691",
+   "starts": "Pulling and Hauling.",
+   "title": "Pulling and Hauling",
+   "editor": false
+  },
+  {
+   "at": "p0693",
+   "starts": "On the Fight between",
+   "title": "On the Fight between Boscow the Butcher & Paddy M‘Gee",
+   "editor": false
+  },
+  {
+   "at": "p0694",
+   "starts": "On the True Principl",
+   "title": "On the True Principles of Milling",
+   "editor": false
+  }
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0179",
+   "why": "printed pp. 166–167 were photographed twice; the second pair of images (p0179, p0180) is left out"
+  },
+  {
+   "check": "leaves",
+   "match": "p0180",
+   "why": "printed pp. 166–167 were photographed twice; the second pair of images (p0179, p0180) is left out"
+  }
+ ],
+ "subtitle": "Being the Only Original and Complete Lives of the Boxers",
+ "short_title": "New Series of Boxiana",
+ "subjects": [
+  "Boxing",
+  "Sports",
+  "Biography"
+ ],
+ "summary": "Pierce Egan (1772–1849) was a London journalist who wrote on sport and on town life. After a Chancery case with his former publisher he continued his history of bare-fist prize-fighting under the title New Series of Boxiana; this is its first volume, published in 1828. It gives lives of fighters of the 1820s, among them Tom Hickman, Jack Randall, Dick Curtis, Tom Spring, John Langan, Josh. Hudson, and Jem Ward, with round-by-round reports of their fights, many letters and challenges, an appendix, and songs. The book uses boxing slang throughout, and speaks of Black, Irish, and Jewish fighters in the terms of its time.",
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-29",
+   "note": "First publication."
+  }
+ ],
+ "notes_on_text": [
+  "Transcribed from two scans of the 1828 printing named on the title page. Printed pages 9–31 and 33–622 are read from the scan at the LA84 Digital Library; the rest, including page 32, from the National Sporting Library & Museum’s scan at the Internet Archive.",
+  "Neither scan has the pages that follow the dedication (after p. vi): the index cites pp. vii, x, and xv, so a preface or other preliminary matter is missing.",
+  "The plate of Tom Hickman is in the LA84 scan only; it carries that library’s mark. The plates of Josh. Hudson and of his silver cup are bound the other way round from the directions on p. 664. Engravers’ names and a title beside some drawings have been painted out of the pictures.",
+  "The reports of the fights are printed in smaller type than the rest; they are set here as ordinary paragraphs. Quoted letters, advertisements, and extracts are set off as quotations."
+ ],
+ "omitted_from_reading": "The half-title leaves and the index are in the JSON only.",
+ "keep_hyphens": [
+  "p0070",
+  "p0160",
+  "p0217",
+  "p0317",
+  "p0430"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-29",
+  "pages": 40,
+  "words": 12290,
+  "differences": 7,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "boxiana-egan-4 v1"
+ }
+}

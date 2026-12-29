@@ -2974,10 +2974,12 @@
    "place": "London",
    "publisher": "George Virtue",
    "images": 714,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-29",
    "checked": "2026-12-29",
-   "note": "Two scans together (notes/boxiana.md): the text pages 9–622 from LA84 (its vol. 4), the front matter, plates, appendix, and index from the Archive copy (boxiana-vol-4-1828, which lacks pp. 214–215 and many line ends). The pages after p. vi of the preliminaries are in neither."
+   "note": "Two scans together (notes/boxiana.md): the text pages 9–622 from LA84 (its vol. 4), the front matter, plates, appendix, and index from the Archive copy (boxiana-vol-4-1828, which lacks pp. 214–215 and many line ends). The pages after p. vi of the preliminaries are in neither.",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "order": 44.1,

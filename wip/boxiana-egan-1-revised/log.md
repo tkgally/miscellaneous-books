@@ -18,6 +18,8 @@ In progress (2026-12-29): text drafted (532 pages, none refused), corrected by t
 Drive cache of the page
 images: folder 1sTo6uwUcxbD89TgblOUeakeAxfSM9J68, all 29 parts uploaded (ids in `source.json`). Page images: `pdftoppm -gray -jpeg -scale-to 1800` of the PDF, page N = pNNNN.
 
+Before the structure pass: list every step of more than one in the `[[page]]` numbers and see that each is a real plate, not a page lost to one (New Series I lost p. 32 that way).
+
 ## Page map
 p0001 frontispiece (Cribb) · p0002–3 blank · p0004 title · p0005 blank · p0006–7 contents (pp. vii–viii) · p0008 = printed 1 ·
 offsets (leaf minus page): 8–27: 7; 30–65: 9; 67–106: 10; 108–113: 11; 116–133: 13; 136–159: 15; 162–213: 17; 216–247: 19;
