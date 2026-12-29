@@ -35,7 +35,7 @@ Should be wrapped up in kid, like a gentleman’s son.
 But, though friends are unjust, though to fame he can’t climb,
 His <i>giving</i> and <i>taking</i> shall live with his songs;
 And, not one <i>swell cove,</i> when he’s <i>knock’d out of time,</i>
-Shall lose the remembrance of him and his wrongs
+Shall lose the remembrance of him and his [[corr wrongs|wrongs.]]
 The <i>spooney</i> shall hear of his <i>science</i> and <i>game,</i>
 Which the <i>Fancy</i> in <i>chaffing</i> tradition shall keep;
 And <i>muffs</i> and <i>curs</i> blush who have injured his name,

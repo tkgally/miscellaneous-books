@@ -12,7 +12,7 @@ All pull off the gloves to draw the <i>mittens</i> on.
 Fancy ’fore her throne ne’er saw such staunch adorers,
 Till Science lent her half her skill in <i>settlers</i> and in <i>floorers</i>,
 Ruffianing was all <i>the go</i> at Moulsey-hurst so slippery,
-Till Science took the cause in hand, and taught the art of <i>tippery</i>
+Till Science took the cause in hand, and taught the art of <i>[[corr tippery|tippery.]]</i>
 Run, dandies, &c. &c.
 
 Lawyers <i>engrossed</i> all by this odd sort of <i>fancery</i>,
@@ -33,7 +33,7 @@ The Fine Arts, awaken’d by such a proposition,
 In council resolv’d to put <i>Painter</i> in condition,
 That President Sir Thomas, at academic greeting,
 May offer heavy odds on him to <i>mill</i> the next spring meeting.
-Run, dandies, &c. &c
+Run, dandies, &c. [[corr &c|&c.]]
 
 Poets, the taste expected to environ is,
 As <i>fancy</i> is congenial, why winds may bring
@@ -43,7 +43,7 @@ Joy to thee, Fancy! If he who doth surpass man
 Should <i>weave</i> an ode or canto on <i>Belcher</i> or <i>the Gas-Man</i>,
 Full loud would it be shouted by every vet’ran thumper,
 While <i>Randall</i> and his pupils drank his Lordship in a bumper.
-Run, dandies, &c. &c
+Run, dandies, &c. [[corr &c|&c.]]
 </verse>
 
 [[fn *]] “The <sc>Plutarch</sc> of the Prize Ring.”—<i>Randall’s Diary.</i>

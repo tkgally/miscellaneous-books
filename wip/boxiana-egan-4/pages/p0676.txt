@@ -15,7 +15,7 @@ A pitying anguish holds controul;
 I grieve to think, a heart as brave
 As man e’er owned, or heaven gave,
 Should feel misfortune’s tyrant blow,
-And find least friends when most in woe
+And find least friends when most in [[corr woe|woe.]]
 
 ’Twas not a dazzling fame for fight
 That roused so oft thy daring might;
