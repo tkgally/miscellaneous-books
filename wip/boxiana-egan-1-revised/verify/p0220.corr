@@ -1,0 +1,1 @@
+{"find": "| MICHAEL RYAN, | ELISHA CRABBE, |\n| DAN MENDOZA, | SYMONDS, <i>(the Ruffian)</i> |\n| JOHN JACKSON, | DUNN, |\n| | ANDREW GAMBLE, |\n| | BILL WOOD, &c. &c. |", "replace": "| | ELISHA CRABBE, |\n| | SYMONDS, <i>(the Ruffian)</i> |\n| MICHAEL RYAN, | DUNN, |\n| DAN MENDOZA, | ANDREW GAMBLE, |\n| JOHN JACKSON, | BILL WOOD, &c. &c. |"}
