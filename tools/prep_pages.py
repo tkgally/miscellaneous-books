@@ -3,8 +3,8 @@
 
   prep_pages.py SRC_DIR OUT_DIR [--height 1800] [--quality 72] [--color] [--workers 4]
 
-SRC_DIR is what `ia.py fetch` wrote (…_jp2.zip or .tar, …_scandata.xml). Writes OUT_DIR/pNNNN.jpg, where NNNN is
-the leaf number in the archive's file names (…_0012.jp2 -> p0012.jpg), scaled to --height pixels, greyscale
+SRC_DIR is what `ia.py fetch` wrote (…_jp2.zip or .tar or …_images.zip, …_scandata.xml). Writes OUT_DIR/pNNNN.jpg, where NNNN is
+the leaf number in the archive's file names (…_0012.jp2 -> p0012.jpg; see members() for other numbering), scaled to --height pixels, greyscale
 unless --color; and OUT_DIR/leaves.json: for each leaf the Archive's page type and asserted page number, and
 "hidden_leaves" (leaves the Archive's viewer does not show, e.g. colour cards) for book.json `source`.
 These are the working set that is cached in Drive. Illustrations are cropped from full-size leaves:
@@ -22,11 +22,20 @@ def archive(src):
 
 
 def members(path):
+    """(leaf number, name in the archive, archive path) for each page image, in leaf order. A derived archive names
+    its images by leaf in four digits (…_0012.jp2). An uploader's own images.zip may number them from 1 in fewer
+    (…_001.jpg): the Archive's leaves are then their places in that order, counted from 0 (leafNum in scandata)."""
     if path.endswith(".zip"):
         names = zipfile.ZipFile(path).namelist()
     else:
         names = [m.name for m in tarfile.open(path).getmembers()]
-    return [(n, path) for n in sorted(names) if re.search(r"_\d{4}\.(jp2|tif|jpg)$", n)]
+    four = [(int(m.group(1)), n, path) for n in names if (m := re.search(r"_(\d{4})\.(jp2|tif|jpg)$", n))]
+    if four:
+        return sorted(four)
+    other = sorted((int(m.group(1)), n, path) for n in names if (m := re.search(r"_(\d{1,3})\.(jp2|tif|jpg)$", n)))
+    if other and [k for k, _, _ in other] != list(range(other[0][0], other[0][0] + len(other))):
+        sys.exit("page images are not numbered in one unbroken run: match them to the leaves by hand")
+    return [(i, n, path) for i, (_, n, path) in enumerate(other)]
 
 
 def read_member(path, name):
@@ -79,15 +88,17 @@ def main():
     if a.full:
         want = set(a.full.split(","))
         os.makedirs(os.path.join(a.out, "full"), exist_ok=True)
-        for n, read in ms:
-            leaf = "p" + re.search(r"_(\d{4})\.\w+$", n).group(1)
+        for k, n, read in ms:
+            leaf = f"p{k:04d}"
             if leaf in want:
                 jobs.append((n, read, os.path.join(a.out, "full", leaf + ".jpg"), 0, 90, True))
     else:
-        for n, read in ms:
-            leaf = "p" + re.search(r"_(\d{4})\.\w+$", n).group(1)
+        for k, n, read in ms:
+            leaf = f"p{k:04d}"
             jobs.append((n, read, os.path.join(a.out, leaf + ".jpg"), a.height, a.quality, a.color))
         info, hidden = scandata(a.src)
+        if ms and not re.search(r"_\d{4}\.\w+$", ms[0][1]) and info and len(info) != len(ms):
+            sys.exit(f"{len(ms)} page images but {len(info)} leaves in scandata: the order alone does not give the leaf")
         json.dump({"archive": os.path.basename(arc), "leaf_count": len(ms), "height": a.height, "quality": a.quality,
                    "color": a.color, "hidden_leaves": hidden, "leaves": {f"p{k:04d}": v for k, v in sorted(info.items())}},
                   open(os.path.join(a.out, "leaves.json"), "w", encoding="utf-8"), indent=1)

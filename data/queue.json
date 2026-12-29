@@ -2896,7 +2896,8 @@
    "place": "London",
    "publisher": "G. Smeeton",
    "images": 535,
-   "status": "queued",
+   "status": "waiting",
+   "started": "2026-12-29",
    "checked": "2026-12-29",
    "note": "Scan named by Tom: National Sporting Library & Museum copy (F. Ambrose Clark Rare Book Room), an uploaded item with _jp2.zip (about 1 GB of images; fetch needs that much disk). Title page: “By one of the Fancy”, 1812. Red binding, engraved plates. Scan check not yet done."
   },
@@ -2915,9 +2916,12 @@
    "place": "London",
    "publisher": "Sherwood, Jones, and Co.",
    "images": 628,
-   "status": "queued",
+   "status": "published",
+   "started": "2026-12-29",
    "checked": "2026-12-29",
-   "note": "Scan named by Tom: National Sporting Library & Museum copy (F. Ambrose Clark Rare Book Room), an uploaded item with _jp2.zip (about 1 GB of images; fetch needs that much disk). Title page: “In two volumes”, 1824. Red binding, engraved plates. Scan check not yet done."
+   "note": "Scan named by Tom: National Sporting Library & Museum copy (F. Ambrose Clark Rare Book Room), an uploaded item with _jp2.zip (about 1 GB of images; fetch needs that much disk). Title page: “In two volumes”, 1824. Red binding, engraved plates. Scan check not yet done.",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "order": 43,

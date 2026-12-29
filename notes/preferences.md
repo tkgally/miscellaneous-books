@@ -142,6 +142,16 @@ before it is acted on. Newest at the bottom of each section; questions waiting f
 - **Tom, 2026-12-29 (second message):** “Yes, add the second new series volume if you can find it”: the second volume
   of Egan’s *New Series of Boxiana*, with the other four at the head of the queue (request r004).
 
+## 2026-12-29 (in the session that published Boxiana vol. II)
+
+- ***Boxiana*, vol. I:** Tom sent a PDF (Google Books, a slightly different printing) with the missing pages: “Please
+  process this, fit it in together with the text from your version, and finish processing Volume 1. If any text seems
+  to be missing despite these additions, please note that but publish the book anyway.”
+- **A pull request whose checks never start:** “can you cancel it and try again?” (of #116).
+- ***Boxiana*, vol. II:** “yes, layout the fight reports as ordinary paragraphs.”
+- **New Series of Boxiana:** he keeps looking for vol. II; “In the meantime, keep the current volumes in the queue so
+  that they can be processed in due course.”
+
 ## Standing decisions carried over at set-up (text and site)
 
 These were settled in the earlier work this project grew from and are part of its method from the start; the

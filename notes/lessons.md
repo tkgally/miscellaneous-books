@@ -65,6 +65,13 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
 - A book whose author sets plot summaries or other passages in smaller type: the drafts make some of them
   `<blockquote>` and not others (*Literature of Roguery* I: about 75 pages wrapped, 7 missed). Have one subagent check
   every page's line pitch against the files; all such passages are set off.
+- The National Sporting Library uploads (`_images.zip`, pages numbered `_001`): vol. I of *Boxiana* skipped three
+  openings, so follow every folio from montages of the running heads before anything is spent (2026-12-29).
+- A heading printed with a closing comma and a `[[subtitle]]` under it compiles to a title like “Tom Duggan,. The
+  Little Paddy” in the pager and contents (*Boxiana* II): give the division a `title` in book.json. A candidate for
+  the compiler, with a test.
+- A verse section that fills many pages: the drafts put `[[cont]]` at the top of nearly every page, though a new
+  stanza begins there (*Boxiana* II, seven pages; found by the spot-read).
 
 ## Trigger: plates (tipped-in leaves) and a frontispiece
 - Engraved lettering cut by IA's crop or lost in a fold (*Travels in China*, 2026-12-25) is taken from another copy of the edition, a page at a time; a scan of the same edition can lack the coloured plates altogether, so look first.

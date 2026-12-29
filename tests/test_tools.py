@@ -3692,3 +3692,27 @@ class RepoFiles(unittest.TestCase):
             self.skipTest("not a git checkout")
         self.assertEqual(guard.file_problems(guard.tracked()), [])
 
+
+
+class PrepPageNumbering(unittest.TestCase):
+    """An uploader's images.zip numbers its pages from 001, not by four-digit leaf (Boxiana vol. I, 2026-12-29)."""
+    def archive(self, names):
+        import prep_pages
+        d = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, d)
+        path = os.path.join(d, "x_images.zip")
+        with zipfile.ZipFile(path, "w") as z:
+            for n in names:
+                z.writestr(n, b"")
+        return prep_pages.members(path)
+
+    def test_short_numbers_count_leaves_from_zero(self):
+        got = self.archive(["x_002.jpg", "x_001.jpg", "x_003.jpg"])
+        self.assertEqual([(k, n) for k, n, _ in got], [(0, "x_001.jpg"), (1, "x_002.jpg"), (2, "x_003.jpg")])
+
+    def test_four_digit_numbers_are_the_leaves(self):
+        self.assertEqual([k for k, _, _ in self.archive(["x_0005.jp2", "x_0004.jp2"])], [4, 5])
+
+    def test_a_gap_is_not_guessed(self):
+        with self.assertRaises(SystemExit):
+            self.archive(["x_001.jpg", "x_003.jpg"])
