@@ -36,6 +36,7 @@ Scan check (subagent, 2026-12-24): all sheets, folios 1–424 complete, no damag
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-24 | PASS, 1 waived, tools@8226961 | 0 errors / 40 pages / 13,711 words | First publication |
+| 2 | 2026-12-29 | PASS, 1 waived, tools@e4902db | copied (text unchanged except the listed fix) | Quality audit of 2026-12-29: p0405 the print has “com-/nunication”, now marked `[[corr comnunication|communication]]`. Rendered look: 12 views, no fault. |
 
 ## Known issues
 - Left as printed: “fashon” (leaf p0045, pidgin), “gaîté dé cœur”, “Chang-wang” (leaf p0349).

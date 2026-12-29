@@ -43,19 +43,17 @@
             - ti: ti (p0009, p0011, p0012, p0013, p0015, p0016…); tí (p0008)
             - yu: yu (p0211, p0300, p0425, p0439, p0456, p0470…); yü (p0489, p0490, p0493)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[look (12)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0018: “religio” — “religion” is common (370; a letter dropped or transposed?)
-            - p0033: “hags” — “bags” is common (47)
-            - p0045: “fashon” — “fashion” is common (188; a letter dropped or transposed?)
-            - p0086: “aster” — “master” is common (668; a letter dropped or transposed?)
-            - p0176: “calle” — “called” is common (1969; a letter dropped or transposed?)
-            - p0222: “razing” — “grazing” is common (43; a letter dropped or transposed?)
-            - p0242: “payed” — “played” is common (89; a letter dropped or transposed?)
-            - p0250: “hull” — “bull” is common (81)
-            - p0344: “conduced” — “conducted” is common (163; a letter dropped or transposed?)
-            - p0426: “inhabi” — “inhabit” is common (43; a letter dropped or transposed?)
-            - p0457: “chees” — “cheese” is common (43; a letter dropped or transposed?)
-            - p0482: “imperil” — “imperial” is common (123; a letter dropped or transposed?)
+[look (10)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0018: “religio” — “religion” is common (1419; a letter dropped or transposed?)
+            - p0045: “fashon” — “fashion” is common (296; a letter dropped or transposed?)
+            - p0086: “aster” — “master” is common (1588; a letter dropped or transposed?)
+            - p0222: “razing” — “grazing” is common (45; a letter dropped or transposed?)
+            - p0233: “soled” — “solved” is common (41; a letter dropped or transposed?)
+            - p0242: “payed” — “played” is common (212; a letter dropped or transposed?)
+            - p0417: “prejudical” — “prejudicial” is common (74; a letter dropped or transposed?)
+            - p0422: “politicans” — “politicians” is common (54; a letter dropped or transposed?)
+            - p0426: “inhabi” — “inhabit” is common (50; a letter dropped or transposed?)
+            - p0457: “chees” — “cheese” is common (57; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
@@ -90,4 +88,4 @@
             - p0380: “me His” in …ll temptation, and grant me His favour and prote…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: ti-ping-tien-kwoh-lindley-1 v1 — 0 to fix, 1 waived; to look at: hyphen-joins 3, verse-joins 1, accents 9, rare-forms 12, omitted-edges 1, closed-compounds 13, missing-stop 6 — tools@8226961 2026-12-24
+preflight PASS: ti-ping-tien-kwoh-lindley-1 v2 — 0 to fix, 1 waived; to look at: hyphen-joins 3, verse-joins 1, accents 9, rare-forms 10, omitted-edges 1, closed-compounds 13, missing-stop 6 — tools@e4902db5 2026-12-29

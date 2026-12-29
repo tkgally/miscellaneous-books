@@ -1,0 +1,4 @@
+{"spot": 1, "printed": "B", "reading": "", "sure": "high"}
+{"spot": 2, "printed": "B", "reading": "", "sure": "high"}
+{"spot": 3, "printed": "A", "reading": "", "sure": "high"}
+{"spot": 4, "printed": "unclear", "reading": "sea-/ports, divided at the line end, so this page cannot show whether the hyphen belongs to the word", "sure": "medium"}
