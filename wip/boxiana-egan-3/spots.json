@@ -1,0 +1,240 @@
+{
+ "p0007": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Geo. Virtue, 26, Ivy",
+   "replace": "Geo. Virtue. 26, Ivy",
+   "draft": "Geo. Virtue, 26, Ivy",
+   "verified": "Geo. Virtue. 26, Ivy",
+   "context": "berts.</i> ⏎ [[caption]] Tom Spring. ⏎ [[caption]] Published by Geo. Virtue, 26, Ivy Lane, 1829. ⏎ "
+  }
+ ],
+ "p0008": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "—HOMER.",
+   "replace": "—<sc>homer</sc>.",
+   "draft": "—HOMER.",
+   "verified": "—<sc>homer</sc>.",
+   "context": "enter]] BY P. EGAN. ⏎  ⏎ [[center]] Θάρσει μηδέ τί πω δειδισσεο.—HOMER. ⏎  ⏎ [[center]] Homo sum, humani nil à me alienum puto.—<sc>ter"
+  }
+ ],
+ "p0052": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>the original in french</sc>:",
+   "replace": "THE ORIGINAL IN FRENCH:",
+   "draft": "<sc>the original in french</sc>:",
+   "verified": "THE ORIGINAL IN FRENCH:",
+   "context": " each lesson, 20 francs entrance. ⏎ </blockquote> ⏎  ⏎ [[center]] <sc>the original in french</sc>: ⏎  ⏎ <blockquote> ⏎ MM. Carter, (Champion d’Angleterre,) Cooper, "
+  }
+ ],
+ "p0082": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "was exhausted, and he",
+   "replace": "was exhausted; and he",
+   "draft": "as exhausted, and he",
+   "verified": "as exhausted; and he",
+   "context": "care of at the Tower. The <i>patience</i> of <i>Randall</i> was exhausted, and he came up to <sc>Owen</sc> and remarked, “that he was as long"
+  }
+ ],
+ "p0113": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "East India Docks; Mr. Conway",
+   "replace": "East India Docks: Mr. Conway",
+   "draft": " India Docks; Mr. Conway",
+   "verified": " India Docks: Mr. Conway",
+   "context": "er of the West India Docks; Mr. Hume, superintendent of the East India Docks; Mr. Conway, store-keeper of foreign wines and spirits; Mr. Norton, mas"
+  }
+ ],
+ "p0134": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "## Recollections of the Late",
+   "replace": "# Recollections of the Late",
+   "draft": "## Recollecti",
+   "verified": "# Recollecti",
+   "context": "With his sprig of shilelah and shamrock so green. ⏎ </verse> ⏎  ⏎ ## Recollections of the Late Irish Champion. ⏎  ⏎ ### Child Daniel. ⏎  ⏎ <verse> ⏎ In <i>Fancy</i>"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "### Child Daniel.",
+   "replace": "## Child Daniel.",
+   "draft": "### Child Dan",
+   "verified": "## Child Dan",
+   "context": "een. ⏎ </verse> ⏎  ⏎ # Recollections of the Late Irish Champion. ⏎  ⏎ ### Child Daniel. ⏎  ⏎ <verse> ⏎ In <i>Fancy</i>-land there is a burst of woe, ⏎ The "
+  }
+ ],
+ "p0159": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "seat of—Peters",
+   "replace": "seat of——Peters",
+   "draft": "seat of—Peters",
+   "verified": "seat of——Peters",
+   "context": "rticularly where an arch is erected over the road, near the seat of—Peters, Esq. was thronged with carriages, equestrians, and pedestr"
+  }
+ ],
+ "p0225": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>Nonpareil stands</sc>",
+   "replace": "<sc>Nonpàreil stands</sc>",
+   "draft": "<sc>Nonpareil stands<",
+   "verified": "<sc>Nonpàreil stands<",
+   "context": "[[page 206]] ⏎  ⏎ <verse> ⏎ [[cont]]<i>The</i> <sc>Nonpareil stands</sc>!—<sc>Fame</sc>, whose bright eyes run o’er ⏎ With joy to see "
+  }
+ ],
+ "p0237": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“Bravo, Turner;”",
+   "replace": "“Bravo, Turner,”",
+   "draft": "ravo, Turner;”",
+   "verified": "ravo, Turner,”",
+   "context": "It was a good round; but he was now <i>really</i> hit down. “Bravo, Turner;” and “Give him a <i>little one for me</i>.” Also, “Well done"
+  }
+ ],
+ "p0282": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Neely & Jones, April 1 1821.",
+   "replace": "Neely & Jones. April 1. 1821.",
+   "draft": "eely & Jones, April 1 1821.",
+   "verified": "eely & Jones. April 1. 1821.",
+   "context": "> ⏎ [[caption]] Tom Oliver. ⏎ [[caption]] <i>Pubd. by Sherwood, Neely & Jones, April 1 1821.</i> ⏎ "
+  }
+ ],
+ "p0286": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "First round.—Shelton",
+   "replace": "“First round.—Shelton",
+   "draft": "First round.",
+   "verified": "“First round.",
+   "context": " winner. The men then shook hands and set to. ⏎  ⏎ <blockquote> ⏎ First round.—Shelton being the best acknowledged two-handed fighter on the list,"
+  }
+ ],
+ "p0293": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "weighing 〓 stone",
+   "replace": "weighing 1〓 stone",
+   "draft": "weighing 〓 stone",
+   "verified": "weighing 1〓 stone",
+   "context": "nce among the London boxers, was with one <i>Churchill</i>, weighing 〓 stone, in a large malt-room at Bristol. It was a match ⏎ "
+  }
+ ],
+ "p0416": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>Yckels</i>",
+   "replace": "<i>Yokels</i>",
+   "draft": "<i>Yckels</i>",
+   "verified": "<i>Yokels</i>",
+   "context": "t, that he invited his mother and sister to be present. The <i>Yckels</i> had also <i>booked</i> it, and provided themselves with <i>"
+  }
+ ],
+ "p0451": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Drawing by Read</i>",
+   "replace": "Drawing by Read.</i>",
+   "draft": "wing by Read</i>",
+   "verified": "wing by Read.</i>",
+   "context": " on grass]] ⏎ [[caption]] <i>Engraved by Percy Roberts from a Drawing by Read</i> ⏎ [[caption]] Jack Cooper, <i>(The Gypsey)</i> ⏎ "
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "<i>(The Gypsey)</i>",
+   "replace": "<i>(The Gypsey.)</i>",
+   "draft": ">(The Gypsey)</i>",
+   "verified": ">(The Gypsey.)</i>",
+   "context": "oberts from a Drawing by Read.</i> ⏎ [[caption]] Jack Cooper, <i>(The Gypsey)</i> ⏎ "
+  }
+ ],
+ "p0528": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "but better known in the Sporting World as",
+   "replace": "But Better Known in the Sporting World as",
+   "draft": "but better known in the ",
+   "verified": "But Better Known in the ",
+   "context": "[[page 491]] ⏎  ⏎ # Henry Abrahams, ⏎ [[subtitle]] but better known in the Sporting World as “Little Puss.” ⏎  ⏎ T<sc>his</sc> tremendous boxer, of his weig"
+  }
+ ],
+ "p0530": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>eclât</i>",
+   "replace": "<i>eclát</i>",
+   "draft": "<i>eclât</i>",
+   "verified": "<i>eclát</i>",
+   "context": "[[page 493]] ⏎  ⏎ [[cont]]He had no <i>swell</i> patron to give <i>eclât</i> to his <i>entrée;</i> and he <i>peeled</i> in Tothill-field"
+  }
+ ],
+ "p0581": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "hear a good song;",
+   "replace": "hear a good song:",
+   "draft": " a good song;",
+   "verified": " a good song:",
+   "context": "o strong, ⏎ Where he’ll <i>serve</i> you all well, and you’ll hear a good song; ⏎ The company cheerful, and <sc>Sporting</sc>’s the go; ⏎ Thoug"
+  }
+ ],
+ "p0633": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "mischiefs which constantly",
+   "replace": "mischiefs whicn constantly",
+   "draft": "schiefs which constantly",
+   "verified": "schiefs whicn constantly",
+   "context": "ter the frame. ⏎  ⏎ “But we need not go to America to learn the mischiefs which constantly arise where boxing is not in use. ⏎ "
+  }
+ ],
+ "p0662": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "<i>Randall.</i>—[The",
+   "replace": "<i>Randall.</i>——[The",
+   "draft": "andall.</i>—[The",
+   "verified": "andall.</i>——[The",
+   "context": " Captain Barclay and Caleb Baldwin, trainers and betters on <i>Randall.</i>—[The author must excuse us in observing, that he is not <i>quite"
+  }
+ ],
+ "p0665": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "——Gilham",
+   "replace": "——Gilbam",
+   "draft": "——Gilham",
+   "verified": "——Gilbam",
+   "context": "pref>537</pref> ⏎  ⏎ His battles with Robarts <pref>538</pref> ⏎  ⏎ ——Gilham <pref><i>ib.</i></pref> ⏎  ⏎ ——Horton <pref><i>ib.</i></pref> ⏎  ⏎ "
+  }
+ ]
+}

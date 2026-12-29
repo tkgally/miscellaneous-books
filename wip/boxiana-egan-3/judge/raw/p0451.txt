@@ -1,0 +1,2 @@
+{"n": 1, "is": "B", "print": "wing by Read</i>", "sure": "medium"}
+{"n": 2, "is": "A", "print": ">(The Gypsey.)</i>", "sure": "low"}

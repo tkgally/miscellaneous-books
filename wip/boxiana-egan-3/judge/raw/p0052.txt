@@ -1,0 +1,1 @@
+{"n": 1, "is": "A", "print": "<sc>the original in french</sc>:", "sure": "medium"}

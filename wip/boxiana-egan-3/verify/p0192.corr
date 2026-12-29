@@ -1,0 +1,2 @@
+{"find": "Sussex,</i> 32 <i>miles", "replace": "Sussex,</i> <i>32 miles"}
+{"find": "December</i> 5, 1818.", "replace": "December 5,</i> 1818."}
