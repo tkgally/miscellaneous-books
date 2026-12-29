@@ -206,16 +206,22 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
 
 ## Questions for Tom
 
-- ***Boxiana*, the two volumes still missing** (2026-12-29; `boxiana.md` has the whole list). The series is six volumes; the
-  Archive and LA84 scans hold four. Neither of the others could be downloaded by a session (Google Books answered with its
-  block on automated requests, HathiTrust with a refusal). Would you open these in a browser, and put any PDF in the Drive
-  folder “boxiana-la84-scans”?
-  1. **Vol. IV (1824), by John Badcock (“Jon Bee”), not Egan**: https://books.google.com/books?id=I7b00b3SQLQC (British
-     Library copy, 714 page images, “Volume 4”, with a PDF link; judged from Google’s own description, title page not
-     seen). Also https://catalog.hathitrust.org/Record/008628434.
-  2. **New Series, vol. II (1829), by Egan**: no free scan found. One place to look:
-     https://catalog.hathitrust.org/Record/100221319 (a five-volume set of 1829; its vol. 5 would be this book). Elibron
-     sells a reprint (814 pages).
+- **REMIND TOM (his request, 2026-12-29), in the next message he will read: how to get *Boxiana* Vol. IV from Google Books.** He
+  asked to be reminded to ask for one of two things: “(1) create an app that I can run on my computer to automatically click
+  through the pages of the book and take screenshots of the pages, or (2) figure out a way for you to do that yourself using a
+  browser.” Leave this item here until he has answered.
+  - He cannot download PDFs of Vol. IV or of New Series vol. II from Google Books or HathiTrust (HathiTrust gives them only to
+    members of its institutions, and his university seems not to be one). He can read Vol. IV in his browser:
+    https://play.google.com/books/reader?id=I7b00b3SQLQC&pg=GBS.PP10&hl=en
+  - Tried once that day from the session's browser: the reader page loads, with the title “Boxiana ; Or, Sketches of Ancient and
+    Modern Pugilism”, but in place of the book it says “Can’t open this book. Try again later.” Earlier the site had answered
+    with its block on automated requests. So (2) looks unlikely from a cloud session; do not work round the block.
+  - To say to him when it comes up: whether Google's terms allow automatic paging should be looked at before an app is made;
+    first check whether the British Library, whose copy it is, offers the same scan itself.
+- ***Boxiana*, the two volumes still missing** (2026-12-29; `boxiana.md` has the whole list). The Archive and LA84 scans hold
+  four of the six. Still wanted: **Vol. IV (1824), by John Badcock (“Jon Bee”)** (the item above; its title page not yet seen),
+  and **New Series, vol. II (1829), by Egan**: no free scan found (https://catalog.hathitrust.org/Record/100221319, vol. 5 of a
+  set of 1829, is closed to Tom; Elibron sells a reprint, 814 pages). The one-volume edition goes ahead without them.
 - ***New Series of Boxiana*, vol. I (your volume 4): the preliminaries** (2026-12-29): with the LA84 scan the volume is
   complete but for the pages after the dedication (after p. vi; its index cites pp. vii, x, and xv: how the author fared
   in Chancery). Neither scan has them, so the book is published without them, and says so. A scan or photograph of
