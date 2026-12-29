@@ -4,11 +4,11 @@ IA: boxiana-vol-1-1812 (National Sporting Library & Museum; 535 images). Scan na
 Request: r004 (the four volumes of Boxiana, at the head of the queue). Volume 1 of 4 (series boxiana-egan).
 
 ## Status
-Stage reached: (a) scan checked: **fails**, printed pp. 230–231, 258–259 and 452–453 are not in it (three skipped
-openings). Waiting for Tom (notes/preferences.md, Questions). Nothing transcribed; no model calls spent.
-Next step when the pages are found: `drive_cache.py fetch wip/boxiana-egan-1/source.json $B/pages`, add them as
-leaves p0261a/p0261b etc. (workflow §1.4), pack --append, drafts (workflow §2).
-Drive cache: folder 1VUKd_ipKeNvHIWw8u3AgT4XXY4R14bQN (source.json), with full-size plate leaves as full-pNNNN.jpg.
+Stage reached: the six missing pages came from Tom (PDF of a Google Books scan of another printing, uploaded to the
+session 2026-12-29); drafts running (scan leaves to draft/, the PDF's pages to pdf/draft/).
+Next step: normalize, corrections pass, review, judge for both; splice the PDF text in as leaves p0261a, p0261b,
+p0287a, p0287b, p0495a, p0495b.
+Drive cache: folder 1VUKd_ipKeNvHIWw8u3AgT4XXY4R14bQN, complete; the PDF's page images appended.
 
 ## Page map
 p0000 front cover (no title) · p0001–p0006 pastedown, endpapers, blanks · p0007 frontispiece (Cribb) · p0008
@@ -23,6 +23,11 @@ Also: lower captions cut off at the foot on p0129, p0174, p0353, p0415, p0517; p
 Footnotes (asterisks), verse, italics and small capitals, a two-column index; no long s. Cover picture: p0010.
 
 ## Decisions
+- Tom (2026-12-29): add the missing pages from his PDF, finish the volume, and publish even if text still seems
+  missing, noting it.
+- The PDF's printing differs in line and page breaks. Joins: p0261 (ends at p. 229) → PDF pp. 230–231 (less the first
+  words “man smiled”, which the scan's p. 229 already has) → p0262. p0287 → PDF pp. 258–259 → p0288 (breaks identical).
+  p0495 (ends “Bob Gregson”) → PDF p. 452 from the word after it, p. 453, and p. 454 as far as “fop from” → p0496.
 - Not transcribed with the six pages left out: that is not easily changed, so it is Tom's to decide.
 - Other copies looked for at IA (2026-12-29): none of the 1812 printing. `boxianaorsketch00egangoog` (Virtue, 1829)
   does not hold the text of the missing pages.

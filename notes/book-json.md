@@ -32,6 +32,7 @@
             work: each volume is a book of its own, with `series`
  "source.extra_leaves": {"p2029b": {"ia_identifier": "…", "n": 30, "what": "…"}},  a leaf missing from the scan,
                                         taken from another scan of the same edition (IA page nN): file p2029b sorts after p2029
+                                        (a leaf from a copy that is not at the Archive has only "what": its page number links nowhere)
  "leaf_order": [["p0469", "p0470", "p0467", "p0468"]],  leaves bound out of order in the scanned copy, read in this order
  "omitted_from_reading": "The half-title, printed contents, index and advertisements are in the JSON only.",
  "notes_on_text": ["…"],                anything a reader of the text should know (errata slip applied, a damaged page …)

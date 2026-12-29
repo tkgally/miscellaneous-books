@@ -227,7 +227,9 @@ class Ctx:
 
     def scan_url(self, leaf):
         x = self.extra.get(leaf)
-        if x:                     # a leaf taken from another scan of the same edition (book.json source.extra_leaves)
+        if x:                     # a leaf from another scan or copy (book.json source.extra_leaves)
+            if not x.get("ia_identifier"):
+                return None       # from a copy that is not at the Archive: its page numbers link nowhere
             return f"https://archive.org/details/{x['ia_identifier']}/page/n{x['n']}/mode/1up"
         n = int(re.search(r"\d+", leaf).group(0))
         for first, ia, hidden in self.items:
