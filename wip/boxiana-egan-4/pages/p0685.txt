@@ -37,7 +37,7 @@ How could a <i>Windsor costrel</i> tear the laurel from my <sc>Hudson</sc>?
 “Had <i>Tom Spring</i> overcome my boy in combat in the field,
 To <i>Shelton</i>, <i>Langan</i>, or <i>Jem Ward</i>, had he been forced to yield,
 I might have borne it; but to let this <i>Bargeman</i> win the day,—
-My tender heart! it is too much!” he said, and swoomd away.
+My tender heart! it is too much!” he said, and [[corr swoomd|swoon’d]] away.
 
 And o’er the Butcher’s Row all sad and mournful closed the night,
 For vanquish’d was their early <i>pal</i>, their pride and their delight;
