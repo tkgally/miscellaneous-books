@@ -1,21 +1,6 @@
 [       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-[FAIL (15)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
-            - [[cont]] not at the top of a page, dropped: p0017
-            - [[cont]] with nothing to continue, treated as a new block: p0033
-            - [[cont]] with nothing to continue, treated as a new block: p0114
-            - [[cont]] with nothing to continue, treated as a new block: p0117
-            - [[cont]] with nothing to continue, treated as a new block: p0263
-            - [[cont]] with nothing to continue, treated as a new block: p0296
-            - [[cont]] with nothing to continue, treated as a new block: p0323
-            - [[cont]] with nothing to continue, treated as a new block: p0325
-            - [[cont]] with nothing to continue, treated as a new block: p0327
-            - [[cont]] with nothing to continue, treated as a new block: p0331
-            - [[cont]] with nothing to continue, treated as a new block: p0386
-            - [[cont]] with nothing to continue, treated as a new block: p0419
-            - [[cont]] with nothing to continue, treated as a new block: p0535
-            - [[cont]] with nothing to continue, treated as a new block: p0557
-            - [[cont]] with nothing to continue, treated as a new block: p0571
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
@@ -33,14 +18,12 @@
             - hyphen join at p0342: …o verbal alter-|ations made in … (hyphen removed; check)
             - hyphen join at p0345: … limb was ampu-|tated; but it w… (hyphen removed; check)
             - hyphen join in a quotation at p0417: …I should be un-|deserving of th… (hyphen removed; check)
-            - (and 55 joins giving a word the book prints whole elsewhere: not listed)
+            - (and 60 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
 [       ok] folios: printed page numbers that break the sequence
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
-[ look (6)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[ look (4)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
             - p0097: closing ” with no opening “: 'Gentlemen,—That you all love a petticoat, such a numerous re'
-            - p0120: closing ” with no opening “: 'ways left ready to back them.” The remaining charge of “unge'
-            - p0262: closing ” with no opening “: 'The place and distance from London to be left entirely to Mr'
             - p0447: closing ” with no opening “: 'Ward was in tip-top condition: in fact, he could not have be'
             - p0461: closing ” with no opening “: 'By forty of his most particular Friends, as a small testimon'
             - p0572: closing ” with no opening “: 'At Tattersall’s, on the day before the fight, the subject wa'
@@ -128,4 +111,4 @@
             - p0295: “side It” in …ot get Backed For £500 a-side It would not Suit…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: boxiana-egan-4 v1 — 15 to fix, 2 waived; to look at: hyphen-joins 5, quote-balance 6, verse-joins 28, accents 5, rare-forms 5, serial-commas 2, doubled-words 1, closed-compounds 14, missing-stop 2 — tools@c624d013 2026-12-29
+preflight PASS: boxiana-egan-4 v1 — 0 to fix, 2 waived; to look at: hyphen-joins 5, quote-balance 4, verse-joins 28, accents 5, rare-forms 5, serial-commas 2, doubled-words 1, closed-compounds 14, missing-stop 2 — tools@a6faa5db 2026-12-29

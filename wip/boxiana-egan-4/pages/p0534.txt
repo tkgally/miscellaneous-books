@@ -1,5 +1,6 @@
 [[page 513]]
 
+<blockquote>
 [[cont]]immediately ready to close the match with him, and then time will show who will first cry—“Hold! enough!”
 
 [[right]] I am, Sir, yours respectfully,
@@ -7,9 +8,11 @@
 [[right]] <sc>James Ward</sc>.
 
 <i>Liverpool, Aug.</i> 8, 1827.
+</blockquote>
 
 [[break]]
 
+<blockquote>
 [[center]] <i>To the Editor of Pierce Egan’s Life in London.</i>
 
 <sc>Sir</sc>,—I will not weary your readers with a recapitulation of the <i>variety of chaffing</i> which has been resorted to by Mr. Ward and his friends, to avoid the proposed match, which I have so long been, and am still anxious to conclude between him and myself, and will only advert to his last reply to my proposal of <i>fighting him on the turf for</i> £300, viz. “That he (Ward) should return <i>direct</i> from Ireland and make the match.”
@@ -19,3 +22,4 @@ His return having been publicly announced some time past, and nothing as yet don
 With a view, therefore, of preventing this <i>degrading stigma</i> being again applied justly to either of us; and also of removing all doubt of my sincerity in this long pending affair, should a spark remain in the mind of any one possessing common discernment and impartiality, I <i>once more</i>, and for <i>the last time</i>, repeat my challenge (in opposition to the wishes of my best friends) to fight Mr. Ward <i>on the turf</i> for £300, or as much more as he can procure; the fight to take place within six months from the date hereof, and half way between this and London. A meeting to be held at Tom Cribb’s, on Thursday evening, 8th of November next, between the hours of six and nine, for the purpose of entering into Articles, making the first deposit, &c.
 
 In case of Mr. Ward’s non-acceptance of this my <i>ultimatum</i>, the same is to be considered as lying open to <sc>all England</sc>, for the space of six months from the present date; but should no one take up the Gauntlet within the
+</blockquote>
