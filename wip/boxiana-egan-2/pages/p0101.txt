@@ -7,7 +7,7 @@ It appears, that in a case once referred, a few years ago, to Sir Charles Bunbur
 In concluding this case, in all transactions of a sporting nature, we believe, it is generally understood, that “<sc>upon honour</sc>” has more weight with gentlemen than any reference to legal precedents or decisions. It is thus that <sc>Thomson</sc> feels it:—
 
 <verse>
-<sc>Honour</sc>, my Lord, is much to proud to catch
+<sc>Honour</sc>, my Lord, is much [[corr to|too]] proud to catch
 At every slender twig of nice distinctions,
 These for the <i>unfeeling</i> <sc>vulgar</sc> may do well.
 But those, whose souls are by the nicer rule

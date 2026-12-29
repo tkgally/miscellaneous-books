@@ -1,7 +1,7 @@
 [[page 565]]
 
 <verse>
-[[cont]]At half-past three o’clock, in the ring those heroes met,
+At half-past three o’clock, in the ring those heroes met,
 To see them <i>go to work</i> all the lads were on the fret;
 There were crowds of every kind from the east unto the west,
 All anxious for to know which could <i>mill</i> the best.
@@ -40,8 +40,7 @@ For to mill away, &c.
 So now the <i>mill</i> is over, to drink shall be our plan:
 Come, fill your glasses high to <sc>Joe</sc>, <i>the waterman:</i>
 We will drink success unto him wherever he does go,
-And when you see this <i>milling cove,</i> you must hail him with
-“<sc>halloo</sc>!”
+And when you see this <i>milling cove,</i> you must hail him with “<sc>halloo</sc>!”
 </verse>
 
 [[fn *]] The two backers, Mr. H. and Mr. C.

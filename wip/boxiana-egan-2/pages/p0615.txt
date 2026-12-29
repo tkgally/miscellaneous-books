@@ -80,7 +80,7 @@ CROCKEY, <sc>Jack</sc>, his pretensions as a boxer <pref>410</pref>
 
 ——Navigator <pref>412</pref>
 
-——Wheelwright <pref>413</pref>
+——[[corr Wheelwight|Wheelwright]] <pref>413</pref>
 
 His unfortunate career <i>ib.</i>
 
