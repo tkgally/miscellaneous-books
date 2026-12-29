@@ -68,6 +68,9 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
   every page's line pitch against the files; all such passages are set off.
 - The National Sporting Library uploads (`_images.zip`, pages numbered `_001`): vol. I of *Boxiana* skipped three
   openings, so follow every folio from montages of the running heads before anything is spent (2026-12-29).
+  Vol. III had the ends of one page’s lines hidden in the binding, which that check passed (the draft’s one 〓 showed it):
+  have the gutter side of every leaf checked in montage too. In these books the drafts also wrap many of the small-type
+  fight reports in `<blockquote>` (82 pages in vol. III); they are ordinary paragraphs.
 - A heading printed with a closing comma and a `[[subtitle]]` under it compiles to a title like “Tom Duggan,. The
   Little Paddy” in the pager and contents (*Boxiana* II): give the division a `title` in book.json. A candidate for
   the compiler, with a test.
