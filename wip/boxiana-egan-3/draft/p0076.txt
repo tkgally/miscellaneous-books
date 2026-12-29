@@ -1,7 +1,7 @@
 [[page 59]]
 
 <verse>
-[[cont]] With <i>Oliver</i>, <i>Painter</i>, and <i>Sutton</i>,
+[[cont]]With <i>Oliver</i>, <i>Painter</i>, and <i>Sutton</i>,
 Possessing traits, called ‘a glutton,’
 And brave <i>Harmer</i>, <i>Reynolds</i>, and <i>Dick</i>,
 Lads that can ‘lay it on’ quite thick!
@@ -33,4 +33,4 @@ Or <sc>Owen</sc> can’t accommodate.
 
 [[center]] “<i>Tickets</i>, 3<i>s. each</i>,
 
-[[cont]] To be had at T. BELCHER’s, the Castle Tavern, Holborn; H. HARMER, the Plough, Smithfield; J. RANDALL, the Hole in the Wall, Chancery-lane; J. MARTIN, Griffin, Church-street, Borough; B. BURN, the Sun, Great Windmill-street; T. SPRING, Catherine Wheel, Little St. James’s-street; and at the Theatre.”
+[[cont]]To be had at T. BELCHER’s, the Castle Tavern, Holborn; H. HARMER, the Plough, Smithfield; J. RANDALL, the Hole in the Wall, Chancery-lane; J. MARTIN, Griffin, Church-street, Borough; B. BURN, the Sun, Great Windmill-street; T. SPRING, Catherine Wheel, Little St. James’s-street; and at the Theatre.”
