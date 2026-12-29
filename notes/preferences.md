@@ -183,6 +183,14 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
 
 - **Taylor extras (Tom, 2026-12-17: "Queue the extras"):** all eleven were queued after the main Taylor books (orders 22–32): *Cyclopaedia of Modern Travel*, *Hand-book of Literature and the Fine Arts*, the five Illustrated Library of Travel volumes, *Picturesque Europe* vols. I–II (a series of 3; vol. III is not on IA), *A School History of Germany*, *The Echo Club*.
 
+## 2026-12-29 (after Boxiana vol. III was published)
+
+- **One list for matters awaiting him** (Tom, 2026-12-29): “Add the page 272 issue and missing volume issue to a list
+  of matters for me to respond to in the future. Moving forward, similarly problems should be recorded on the list and I
+  will respond when I can.” The list is “Questions for Tom” below. A session that meets a problem of this kind (text a
+  scan hides or lacks, a volume or scan not found, anything only he can settle or supply) adds it there, dated, goes on
+  with what does not depend on it, and takes it off when he has answered (the answer goes above, in his words).
+
 ## Questions for Tom
 
 - ***New Series of Boxiana*, vol. II** (2026-12-29): no scan of it was found at the Internet Archive, so no row was
@@ -190,3 +198,7 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
   four scans come from. `boxianaorsketch00egangoog` (1829) is by its OCR text the old series’ vol. II, not this. Volume
   4 as queued has “Vol. IV” signatures, so it holds one volume only. A lead outside IA, not checked: a Google Books
   record 8PVwtQEACAAJ (1829, vol. 2). Send a link or upload a scan to IA and it will be queued after vol. 4.
+- ***Boxiana*, vol. III, page 272** (2026-12-29): the ends of several lines are hidden in the binding of the scanned
+  copy. Missing letters were supplied from the sense; the second figure of an opponent’s weight (“1… stone”) shows as a
+  gap. No other scan of the volume was found at the Internet Archive. A photograph or scan of that page from another
+  copy of the 1821 printing would fill it, in a new version. The book is published as it stands.
