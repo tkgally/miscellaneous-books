@@ -470,5 +470,16 @@
    "match": "p0120",
    "why": "a second photograph of p. 98 (the same page as leaf 119), taken with the folding plate partly turned: left out"
   }
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-29",
+  "pages": 40,
+  "words": 11814,
+  "differences": 7,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "boxiana-egan-1 v1"
+ }
 }
