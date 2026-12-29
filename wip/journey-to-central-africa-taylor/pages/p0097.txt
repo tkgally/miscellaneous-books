@@ -1,11 +1,11 @@
 [[page ?]]
 
-[[image: a Nile sailing boat with large lateen sail and flag at the stern, people on deck, palm trees on the bank behind]]
-[[caption]] The Cleopatra.
-
 # Chapter VII.
 [[subtitle]] Life on the Nile.
 [[subtitle]] Independence of Nile Life—The Dahabiyeh—Our Servants—Our Residence—Our Manner of Living—The Climate—The Natives—Costume—Our Sunset Repose—My Friend—A Sensuous Life Defended.
+
+[[image: a Nile sailing boat with large lateen sail and flag at the stern, people on deck, palm trees on the bank behind]]
+[[caption]] The Cleopatra.
 
 <verse>
 ——“The life thou seek’st

@@ -1,11 +1,11 @@
 [[page ?]]
 
-[[image: Achmet, a man in a turban and embroidered jacket, seated on a stone block with his hand on a sabre]]
-[[caption]] Achmet.
-
 # Chapter V.
 [[subtitle]] The Pyramids and Memphis.
-[[subtitle]] Howling Dervishes—A Chicken Factory—Ride to the Pyramids—Quarrel with the Arabs—The Ascent—View from the Summit—Backsheesh—Effect of Pyramid climbing—The Sphinx—Playing the Cadi—We obtain Justice—Visit to Sakkara and the Mummy Pits—The Exhumation of Memphis—Interview with M. Mariette—Account of his Discoveries—Statue of Remeses II.—Return to the Nile.
+[[subtitle]] Howling Dervishes—A Chicken Factory—Ride to the Pyramids—Quarrel with the Arabs—The Ascent—View from the Summit—Backsheesh—Effect of [[corr Pyramid climbing|Pyramid-climbing]]—The Sphinx—Playing the Cadi—We obtain Justice—Visit to Sakkara and the Mummy Pits—The Exhumation of Memphis—Interview with M. Mariette—Account of his Discoveries—Statue of Remeses II.—Return to the Nile.
+
+[[image: Achmet, a man in a turban and embroidered jacket, seated on a stone block with his hand on a sabre]]
+[[caption]] Achmet.
 
 <verse>
 “And Morning opes in haste her lids,
