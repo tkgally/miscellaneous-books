@@ -4,10 +4,11 @@ IA: boxiana-vol-4-1828 (National Sporting Library & Museum; 714 images). Scan na
 Request: r004. Volume 4 of 4 (series boxiana-egan).
 
 ## Status
-Waiting for Tom (2026-12-29): the scan failed the completeness check; nothing has been spent on transcription.
-Question in notes/preferences.md. Next step when he answers: with pages supplied, or his word to publish with the
-gaps, set the row `in progress`, `python3 tools/drive_cache.py fetch wip/boxiana-egan-4/source.json $B/pages`, and
-start the drafts (workflow §2); full-size leaves for the plates then need IA's images.zip again.
+In progress (2026-12-29, request r005): draft running from two scans together. The page images: the Archive leaves under
+their own numbers, with the images of printed pp. 9–622 replaced by the LA84 scan’s (Tom’s PDF `Boxiana_vol_4_LA84.pdf`,
+Drive file 1Mt34HAHxQ9rV9s9_liTsvpWgkoylLvoA, `pdftoppm -gray -jpeg -scale-to 1800`; PDF page = printed page − 7 to p. 31,
+− 5 to 132, − 3 to 480, − 1 to 514, + 1 to 582, + 3 after), pp. 214–215 added as p0226a and p0226b, and the second shots
+179–180 left out. Lacking in both scans: the pages after p. vi of the preliminaries.
 Drive cache: folder 167Z_3dL3wB1hhClTUllppAKC2MvYdV6M, all 48 parts uploaded.
 
 ## Page map (leaf = pNNNN; the upload's 002.jpg is p0000)

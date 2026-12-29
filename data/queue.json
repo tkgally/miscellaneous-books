@@ -25,6 +25,12 @@
    "date": "2026-12-29",
    "words": "Add the four volumes of Boxiana by Pierce Egan (below) and put them at the head of the queue for priority conversion: https://archive.org/details/boxiana-vol-1-1812 https://archive.org/details/boxiana-vol-2-1824 https://archive.org/details/boxiana-vol-3-1821 https://archive.org/details/boxiana-vol-4-1828 (issue #109; confirmed by Tom in a message to a session: “Yes, put Pierce Egan's four volumes at the head of the queue”). Then, on 2026-12-29: “Yes, add the second new series volume if you can find it” (the New Series of Boxiana, vol. II).",
    "status": "open"
+  },
+  {
+   "id": "r005",
+   "date": "2026-12-29",
+   "words": "“I want you to double check, complete, and recompile the volumes of Boxiana on this site based on the scans at the LA84 Digital Library site” (https://digital.la84.org/digital/collection/p17103coll21/id/289 (vol. 1), /id/822 (vol. 2), /id/1435 (vol. 3), /id/2023 (vol. 4); PDFs in the Drive subfolder “boxiana-la84-scans”). “(1) Look at these four new PDFs and assess how their content compares with the scans for Boxiana taken from the Internet Archive (and the pages of the Google Books PDF of Volume 1 that I uploaded separately). If these LA84 contain any material not in the IA versions, digitize those sections as normal and add them to the Boxiana digital books in this project (creating new versions of those books). If there are significant differences between editions, prepare two separate versions of each volume for our site, one for each edition. (If the differences are only in front matter, back matter, and minor errors, just correct the current edition on our site.) (2) Assess to what extent the LA84 and IA scans … represent the entirety of the Boxiana series as written by Pierce Egan and/or others. Refer to the bibliography from the book ‘Bucks and Bruisers’ … as well as to any bibliographic information you can find about Boxiana online. (3) Create a single-volume digital edition of the entirety of Boxiana, by any authors, using the best scans/versions you have access to. This single-volume edition is for reading, not scholarship, so give only one version of any essay that has multiple versions. Describe the editorial and compilation process briefly and in plain language in an editorial note at the beginning of the book (noting that it was written by Claude). If this entire process needs to be done in multiple sessions, plan those sessions so that they are carried out when the regular routine fires.”",
+   "status": "open"
   }
  ],
  "books": [
@@ -2968,10 +2974,45 @@
    "place": "London",
    "publisher": "George Virtue",
    "images": 714,
-   "status": "waiting",
+   "status": "in progress",
    "started": "2026-12-29",
    "checked": "2026-12-29",
-   "note": "Scan named by Tom: National Sporting Library & Museum copy (F. Ambrose Clark Rare Book Room), an uploaded item with _jp2.zip (about 1 GB of images; fetch needs that much disk). Title page: “New Series of Boxiana” (no volume number seen on it; “Vol. IV” in the signatures), 1828; Tom’s volume 4, the New Series’ first volume. Its second volume: no scan found at IA (preferences.md, questions). Red binding, engraved plates. Scan check 2026-12-29 FAILED: the preface (about pp. vii–xvi) and pp. 214–215 are missing, and line ends or beginnings are lost in the binding on many pages (wip/boxiana-egan-4/log.md). Waiting for Tom (preferences.md, questions)."
+   "note": "Two scans together (notes/boxiana.md): the text pages 9–622 from LA84 (its vol. 4), the front matter, plates, appendix, and index from the Archive copy (boxiana-vol-4-1828, which lacks pp. 214–215 and many line ends). The pages after p. vi of the preliminaries are in neither."
+  },
+  {
+   "order": 44.1,
+   "request": "r005",
+   "priority": "high",
+   "scan": "https://digital.la84.org/digital/collection/p17103coll21/id/289",
+   "slug": "boxiana-egan-1-revised",
+   "series": "boxiana-egan",
+   "volume": 1,
+   "volumes": 6,
+   "title": "Boxiana; or, Sketches of Ancient and Modern Pugilism (revised text, about 1821)",
+   "author": "Pierce Egan",
+   "year": 1821,
+   "place": "London",
+   "publisher": "G. Smeeton; Sherwood, Neely, and Jones",
+   "images": 532,
+   "status": "in progress",
+   "started": "2026-12-29",
+   "checked": "2026-12-29",
+   "note": "LA84 Digital Library scan (Tom’s PDF); a revised text under the 1812 title page (notes/boxiana.md)."
+  },
+  {
+   "order": 44.2,
+   "request": "r005",
+   "priority": "high",
+   "scan": "https://digital.la84.org/digital/collection/p17103coll21",
+   "slug": "boxiana",
+   "title": "Boxiana: the whole work in one volume",
+   "author": "Pierce Egan",
+   "year": 1829,
+   "place": "London",
+   "publisher": "",
+   "images": 0,
+   "status": "queued",
+   "note": "The single-volume reading edition, compiled from the published volumes, not transcribed again: notes/boxiana.md §The single-volume edition."
   }
  ]
 }
