@@ -36,7 +36,7 @@
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
 [ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
             - p0591: opening in full capitals ('BILL GIBBONS still fills the situation o'); most chapters open in small capitals
-[look (13)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[look (12)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
             - p0043: verse continued from p0042: stanzas before [4] | here [12] (a stanza ending at the page foot needs no [[cont]])
             - p0051: verse continued from p0050: stanzas before [6] | here [24] (a stanza ending at the page foot needs no [[cont]])
             - p0065: verse continued from p0064: stanzas before [24] | here [16] (a stanza ending at the page foot needs no [[cont]])
@@ -48,7 +48,6 @@
             - p0136: verse continued from p0135: stanzas before [2] | here [10] (a stanza ending at the page foot needs no [[cont]])
             - p0178: verse continued from p0177: stanzas before [8] | here [5] (a stanza ending at the page foot needs no [[cont]])
             - p0225: verse continued from p0224: stanzas before [8] | here [6] (a stanza ending at the page foot needs no [[cont]])
-            - p0226: verse continued from p0225: stanzas before [8] | here [8] (a stanza ending at the page foot needs no [[cont]])
             - p0652: verse continued from p0651: stanzas before [10, 4] | here [5, 9, 9] (a stanza ending at the page foot needs no [[cont]])
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [ look (7)] accents: words the book spells with different accents (or with and without): look at each group on the scan
@@ -98,4 +97,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: boxiana-egan-3 v1 — 1 to fix, 0 waived; to look at: hyphen-joins 6, quote-balance 2, openings 1, verse-joins 13, accents 7, misprints 1, rare-forms 10, doubled-words 2, closed-compounds 10 — tools@49bdc779 2026-12-29
+preflight FAIL: boxiana-egan-3 v1 — 1 to fix, 0 waived; to look at: hyphen-joins 6, quote-balance 2, openings 1, verse-joins 12, accents 7, misprints 1, rare-forms 10, doubled-words 2, closed-compounds 10 — tools@7622e859 2026-12-29

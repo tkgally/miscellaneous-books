@@ -277,6 +277,11 @@
    "title": "Pitch-Pot Jack & Black Frank"
   },
   {
+   "at": "p0516",
+   "kind": "chapter",
+   "title": "Joe the Marine, and a Cooper"
+  },
+  {
    "at": "p0517",
    "kind": "chapter",
    "title": "Joe Carey and Tom Steevens"
@@ -326,6 +331,11 @@
    "at": "p0534",
    "kind": "chapter",
    "title": "Second Fight between Josh. Hudson and Sampson"
+  },
+  {
+   "at": "p0537",
+   "kind": "chapter",
+   "title": "Second Fight between Dav. Hudson and Green"
   },
   {
    "at": "p0542",
@@ -456,5 +466,25 @@
  "frontispiece": "p0007-1",
  "keep_hyphens": [
   "p0629"
+ ],
+ "toc_entries": [
+  {
+   "at": "p0637",
+   "starts": "Good Conduct",
+   "title": "Good Conduct of the Prize Ring",
+   "editor": false
+  },
+  {
+   "at": "p0642",
+   "starts": "Public Challenges",
+   "title": "Public Challenges and Answers",
+   "editor": false
+  },
+  {
+   "at": "p0645",
+   "starts": "Election of the Fancy",
+   "title": "Election of the Fancy",
+   "editor": false
+  }
  ]
 }
