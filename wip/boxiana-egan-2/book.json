@@ -1,0 +1,45 @@
+{
+ "id": "boxiana-egan-2",
+ "version": 1,
+ "date": "2026-12-29",
+ "title": "Boxiana",
+ "subtitle": "Or, Sketches of Modern Pugilism, from the Championship of Cribb to the Present Time",
+ "short_title": "Boxiana",
+ "authors": [
+  {
+   "name": "Pierce Egan",
+   "sort": "Egan, Pierce",
+   "born": 1772,
+   "died": 1849
+  }
+ ],
+ "place": "London",
+ "publisher": "Sherwood, Jones, and Co.",
+ "year": 1824,
+ "edition_statement": "Volume II, 1824",
+ "series": {
+  "id": "boxiana-egan",
+  "volume": 2,
+  "volumes": 4
+ },
+ "subjects": [
+  "Boxing",
+  "Sports",
+  "Biography"
+ ],
+ "summary": "",
+ "source": {
+  "ia_identifier": "boxiana-vol-2-1824",
+  "contributor": "National Sporting Library & Museum",
+  "hidden_leaves": []
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-29",
+   "note": "First publication."
+  }
+ ],
+ "notes_on_text": [],
+ "omitted_from_reading": ""
+}
