@@ -1,0 +1,15 @@
+{
+ "id": "eldorado-taylor",
+ "version": 1,
+ "date": "2026-12-29",
+ "title": "Eldorado",
+ "subtitle": "Or, Adventures in the Path of Empire",
+ "short_title": "Eldorado",
+ "authors": [{"name": "Bayard Taylor", "sort": "Taylor, Bayard", "born": 1825, "died": 1878}],
+ "place": "New York",
+ "publisher": "G. P. Putnam",
+ "year": 1859,
+ "edition_statement": "Eighteenth edition, 1859 (first published 1850), in one volume",
+ "subjects": ["Travel"],
+ "source": {"ia_identifier": "eldoradooradvent00taylrich", "contributor": "University of California Libraries", "hidden_leaves": []}
+}
