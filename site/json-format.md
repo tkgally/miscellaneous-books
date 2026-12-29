@@ -14,7 +14,7 @@ Each book has one JSON file, `books/<id>/<id>.json`. It holds everything that wa
 | `series` | optional, for one volume of a work in several volumes: `id` (an identifier shared by the volumes), `volume` (this volume’s number), `volumes` (how many there are); each volume has its own JSON file |
 | `public_domain_note` | optional: why a book published after 1930 is in the public domain in the United States |
 | `language` | optional: the language of a book not in English |
-| `source` | `ia_identifier`: the scan at the Internet Archive; `hidden_leaves`: scan images the Archive’s viewer does not show; rarely `items`, when one book is scanned in two items of the Archive |
+| `source` | `ia_identifier`: the scan at the Internet Archive; `hidden_leaves`: scan images the Archive’s viewer does not show; rarely `items`, when one book is scanned in two items of the Archive; `scans`: scans kept elsewhere (`name`, `url`, `label`) |
 | `notes_on_text`, `omitted_from_reading`, `history` | editorial notes, what the reading formats leave out, and the list of versions |
 | `corrections` | printer’s errors that were corrected: `leaf`, `division`, `printed`, `corrected` |
 | `pages` | every image of the scan that was transcribed, in order: `leaf` (`p0123` = image 123 of the scan), `number` (the printed page number, or empty), `blank`, `division` |

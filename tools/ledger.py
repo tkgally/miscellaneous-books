@@ -49,7 +49,7 @@ def check(q, repo=REPO):
         if r.get("slug") in seen:
             out.append(f"{name}: slug used twice")
         seen.add(r.get("slug"))
-        if not (r.get("ia") or r.get("status") in ("rejected", "waiting")):
+        if not (r.get("ia") or r.get("scan") or r.get("status") in ("rejected", "waiting")):
             out.append(f"{name}: no `ia` identifier")
         where = {"published": "books", "in progress": "wip", "waiting": "wip"}.get(r.get("status"))
         cfg = None
@@ -95,7 +95,7 @@ def report(q, repo=REPO):
     show("In progress", by["in progress"])
     show("Waiting", by["waiting"], lambda r: f"  — {r.get('waiting_for', '')}"[:140])
     show("Queued, in order", sorted(by["queued"], key=lambda r: r.get("order", 1e9)),
-         lambda r: f"  {r.get('images', '?')} images" + ("" if r.get("ia") else "  (scan not chosen yet)"))
+         lambda r: f"  {r.get('images', '?')} images" + ("" if r.get("ia") or r.get("scan") else "  (scan not chosen yet)"))
     lines.append(f"Rejected: {len(by['rejected'])}")
     npub = len(by["published"])
     if npub and npub % 5 == 0:

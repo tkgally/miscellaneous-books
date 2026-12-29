@@ -18,6 +18,7 @@ read when the work needs them.
 | `improvement.md` | how the method itself is reviewed and changed (a review every fifth published book) |
 | `metrics.md` | one row per published version; model selftests; preflight check history |
 | `sessions.md` | one row per session: start, end, hours, agent and model, context used, what was done, cost |
+| `boxiana.md` | *Boxiana* (requests r004, r005): its six volumes, the scans compared, the plan, the single-volume edition |
 | `errata.md` | errors reported after publication and what was done |
 
 Outside `notes/`: `data/models.json` says which model does each job (the roles `reader`, `checker`, `light`) for

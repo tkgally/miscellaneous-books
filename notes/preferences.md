@@ -206,19 +206,21 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
 
 ## Questions for Tom
 
-- ***New Series of Boxiana*, vol. II** (2026-12-29): no scan of it was found at the Internet Archive, so no row was
-  added (request r004 stays open for it). Searched: titles with “boxiana”, Egan as creator, the collection the other
-  four scans come from. `boxianaorsketch00egangoog` (1829) is by its OCR text the old series’ vol. II, not this. Volume
-  4 as queued has “Vol. IV” signatures, so it holds one volume only. A lead outside IA, not checked: a Google Books
-  record 8PVwtQEACAAJ (1829, vol. 2). Send a link or upload a scan to IA and it will be queued after vol. 4.
+- ***Boxiana*, the two volumes still missing** (2026-12-29; `boxiana.md` has the whole list). The series is six volumes; the
+  Archive and LA84 scans hold four. Neither of the others could be downloaded by a session (Google Books answered with its
+  block on automated requests, HathiTrust with a refusal). Would you open these in a browser, and put any PDF in the Drive
+  folder “boxiana-la84-scans”?
+  1. **Vol. IV (1824), by John Badcock (“Jon Bee”), not Egan**: https://books.google.com/books?id=I7b00b3SQLQC (British
+     Library copy, 714 page images, “Volume 4”, with a PDF link; judged from Google’s own description, title page not
+     seen). Also https://catalog.hathitrust.org/Record/008628434.
+  2. **New Series, vol. II (1829), by Egan**: no free scan found. One place to look:
+     https://catalog.hathitrust.org/Record/100221319 (a five-volume set of 1829; its vol. 5 would be this book). Elibron
+     sells a reprint (814 pages).
 - ***Boxiana*, vol. III, page 272** (2026-12-29): the ends of several lines are hidden in the binding of the scanned
   copy. Missing letters were supplied from the sense; the second figure of an opponent’s weight (“1… stone”) shows as a
   gap. No other scan of the volume was found at the Internet Archive. A photograph or scan of that page from another
   copy of the 1821 printing would fill it, in a new version. The book is published as it stands.
-- ***New Series of Boxiana*, vol. I (your volume 4)** (2026-12-29): the scan is not complete, so it has not been
-  transcribed. Missing: the preface (about pp. vii–xvi; the index cites pp. vii, x, and xv) and pp. 214–215. Also,
-  on some 70 pages the ends or beginnings of lines are lost in the binding, heavily on about 24 (from p. 191 to
-  p. 475; list in `wip/boxiana-egan-4/log.md`). No other scan was found at the Internet Archive. Either send another
-  copy (a scan, a PDF, or a link; a whole second copy would serve best), or say to publish it as it is, with the gaps
-  marked and words supplied from the sense where they can be. The same library’s scans of vols. 1 and 3 had smaller
-  faults of the same kind.
+- ***New Series of Boxiana*, vol. I (your volume 4): the preliminaries** (2026-12-29): with the LA84 scan the volume is
+  complete but for the pages after the dedication (after p. vi; its index cites pp. vii, x, and xv: how the author fared
+  in Chancery). Neither scan has them, so the book is published without them, and says so. A scan or photograph of
+  pp. vii–xvi from any other copy would complete it.

@@ -112,6 +112,16 @@ def page_targets(book, names):
     return where
 
 
+def scan_links(src):
+    """The scans a book was read from: [(label, name of the place, address, IA identifier or "")]. The Archive's
+    item or items first, then book.json `source.scans`: [{"name", "url", "label"}], scans kept elsewhere."""
+    items = src.get("items", [])
+    if len(items) < 2:
+        items = [{"ia_identifier": src["ia_identifier"]}] if src.get("ia_identifier") else []
+    out = [(i.get("label", ""), "the Internet Archive", f'https://archive.org/details/{i["ia_identifier"]}', i["ia_identifier"]) for i in items]
+    return out + [(s.get("label", ""), s["name"], s["url"], "") for s in src.get("scans", [])]
+
+
 def anchor(n):
     return re.sub(r"[^0-9A-Za-z]", "", n)
 

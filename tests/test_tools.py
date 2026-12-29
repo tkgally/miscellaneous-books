@@ -1219,6 +1219,35 @@ class SiteLists(unittest.TestCase):
         line = build_site.book_line(dict(shelf_book(1), series=dict(ser, volume=2)), "x")
         self.assertIn("Journey 1</cite></a> (Volume 2)", line)
 
+    def test_series_label_names_a_volume(self):
+        """Two editions of one volume, or a "new series", cannot be told apart by "Volume N" (Boxiana, 2026-12-29)."""
+        ser = {"id": "s", "volumes": 6}
+        a, b = dict(ser, volume=1, label="Volume I (1812)"), dict(ser, volume=1, label="Volume I (revised text)")
+        b1, _ = comp(["[[page 1]]\n# ONE\n\nText."], series=a)
+        b1["id"] = "s-1"
+        build_site.SERIES.clear()
+        build_site.SERIES["s"] = [{"id": "s-1", "series": a}, {"id": "s-1-revised", "series": b}, {"id": "s-2", "series": dict(ser, volume=2)}]
+        h = build_site.book_page(b1, rh.file_names(b1, ".html"))
+        build_site.SERIES.clear()
+        self.assertIn("This is: Volume I (1812).", h)
+        self.assertIn('<a href="../s-1-revised/index.html">Volume I (revised text)</a>', h)
+        self.assertIn('<a href="../s-2/index.html">Volume 2</a>', h)
+        self.assertIn("(Volume I (revised text))", build_site.book_line(dict(shelf_book(1), series=b), "x"))
+
+    def test_scans_kept_outside_the_archive(self):
+        """book.json `source.scans`: linked on the book's page and named in the EPUB and the ODT, with or without an
+        Archive item (Boxiana, 2026-12-29: scans at the LA84 Digital Library)."""
+        there = {"name": "the LA84 Digital Library", "url": "https://digital.example.org/id/289?a=1&b=2", "label": "pages 9–622"}
+        for src, n in ({"scans": [there]}, 1), ({"ia_identifier": "x1", "scans": [there]}, 2):
+            b, _ = comp(["[[page 1]]\n# ONE\n\nText."], source=src)
+            h = build_site.book_page(b, rh.file_names(b, ".html"))
+            self.assertIn('<a href="https://digital.example.org/id/289?a=1&amp;b=2" target="_blank" rel="noopener">the LA84 Digital Library</a>', h)
+            self.assertIn('The scan of pages 9–622 at the LA84 Digital Library</a>', h)
+            self.assertIn(f'<th scope="row">Scan{"s" if n > 1 else ""}</th>', h)
+            self.assertEqual("archive.org" in h, n == 2)
+            self.assertIn("https://digital.example.org/id/289?a=1&amp;b=2", render_epub.title_page(b))
+            self.assertIn("the LA84 Digital Library (pages 9–622)", render_odt.Odt(b, None).title_page())
+
 
 class Ledger(unittest.TestCase):
     """data/queue.json: Tom's requests, the books they become, and the consistency check."""
@@ -1258,6 +1287,15 @@ class Ledger(unittest.TestCase):
         os.makedirs(os.path.join(tmp, "data"))
         json.dump({"s0": "2026-12-01T10:00:00Z"}, open(os.path.join(tmp, "data", "published.json"), "w"))
         self.assertEqual(ledger.check(good, tmp), [])
+
+    def test_a_scan_outside_the_archive_is_a_scan(self):
+        """`scan`: the address of a scan that is not at the Archive (Boxiana, 2026-12-29)."""
+        tmp = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, tmp, True)
+        self.assertIn("no `ia`", "\n".join(ledger.check(self.q({"status": "queued", "ia": ""}), tmp)))
+        row = {"status": "queued", "ia": "", "scan": "https://digital.example.org/1", "order": 1.5}
+        self.assertEqual(ledger.check(self.q(row), tmp), [])
+        self.assertIn('href="https://digital.example.org/1"', build_site.queue_line(dict(self.q(row)["books"][0], volume=1)))
 
     def test_waiting_book_may_keep_its_wip_folder(self):
         """A book set to `waiting` mid-way keeps wip/<slug>/ and its log."""

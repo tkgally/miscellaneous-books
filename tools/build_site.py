@@ -98,7 +98,14 @@ SERIES = {}             # series id -> [book, …] in volume order; filled by ma
 
 def volume_label(b):
     s = b.get("series") or {}
+    if s.get("label"):          # a volume that "Volume N of M" does not name: a second edition of it, a new series
+        return s["label"]
     return f'Volume {s["volume"]} of {s["volumes"]}' if s.get("volume") and s.get("volumes") else ""
+
+
+def volume_name(b):
+    """The short name of a volume, for links and lists: its label, or "Volume N"."""
+    return volume_label(b).split(" of ")[0] if not (b.get("series") or {}).get("label") else volume_label(b)
 
 
 def book_line(b, href, root=""):
@@ -107,7 +114,7 @@ def book_line(b, href, root=""):
     if b.get("subjects"):
         meta.append(esc("; ".join(b["subjects"])))
     return (f'<li><a href="{attr(href)}"><cite>{esc(b.get("short_title") or b["title"])}</cite></a>'
-            + (f' ({esc(volume_label(b).split(" of ")[0])})' if volume_label(b) else "")
+            + (f' ({esc(volume_name(b))})' if volume_label(b) else "")
             + f', {esc(a)} ({b.get("year", "")})'
             + (f'<br/><span class="meta">{" · ".join(meta)}</span>' if meta else "") + "</li>")
 
@@ -145,7 +152,7 @@ def queue_line(x):
     vol = f' (Volume {x["volume"]})' if x.get("volume") else ""
     return (f'<li><cite>{esc(inline.smart_quotes(x["title"]))}</cite>{vol}, {esc(inline.smart_quotes(x.get("author", "")))} ({x.get("year", "")})'
             + (' <span class="meta">— in progress</span>' if x["status"] == "in progress" else "")
-            + (f' <span class="meta"><a href="https://archive.org/details/{attr(x["ia"])}">scan</a></span>' if x.get("ia") else "")
+            + (f' <span class="meta"><a href="{attr(x.get("scan") or "https://archive.org/details/" + x["ia"])}">scan</a></span>' if x.get("scan") or x.get("ia") else "")
             + "</li>")
 
 
@@ -484,7 +491,6 @@ def book_page(book, names, has_cover=False, kind=None):
     """kind: what images/cover.jpg shows, from data/carousel.json ("cover", "title page", "page of the text"); it
     words the alt text. Not yet recorded (a new book, until the next review): "Cover of the book"."""
     src = book.get("source", {})
-    ia = src.get("ia_identifier")
     slug = book["id"]
     rows = []
 
@@ -503,21 +509,21 @@ def book_page(book, names, has_cover=False, kind=None):
     ser = book.get("series") or {}
     if ser:
         sibs = SERIES.get(ser.get("id"), [])
-        links = [(f'Volume {o["series"]["volume"]}' if o["id"] == book["id"] else
-                  f'<a href="../{attr(o["id"])}/index.html">Volume {o["series"]["volume"]}</a>') for o in sibs]
-        row("Volumes", f'This is volume {ser["volume"]} of {ser["volumes"]}.'
+        links = [(esc(volume_name(o)) if o["id"] == book["id"] else
+                  f'<a href="../{attr(o["id"])}/index.html">{esc(volume_name(o))}</a>') for o in sibs]
+        row("Volumes", (f'This is: {esc(ser["label"])}.' if ser.get("label") else f'This is volume {ser["volume"]} of {ser["volumes"]}.')
             + (f' On this site: {", ".join(links)}.' if len(sibs) > 1 else ""))
     elif book.get("volumes"):
         row("Volumes", esc(str(book["volumes"])))
     row("Subjects", esc("; ".join(book.get("subjects", []))))
     row("Public domain", esc(book.get("public_domain_note", "")))
     # a work in several IA items (book.json source.items, each with a "label" such as "Volume I")
-    scans = [(it["ia_identifier"], it.get("label", "")) for it in src.get("items", [])] if len(src.get("items", [])) > 1 else \
-        ([(ia, "")] if ia else [])
-    if scans:
-        row("Scan" if len(scans) == 1 else "Scans",
-            "; ".join((f"{esc(lab)}: " if lab else "") + f'<a href="https://archive.org/details/{attr(i)}">archive.org/details/{esc(i)}</a>'
-                      for i, lab in scans)
+    links = rh.scan_links(src)
+    scans = [(i, lab) for lab, _, _, i in links if i]
+    if links:
+        row("Scan" if len(links) == 1 else "Scans",
+            "; ".join((f"{esc(lab)}: " if lab else "") + f'<a href="{attr(url)}">{esc(f"archive.org/details/{i}" if i else name)}</a>'
+                      for lab, name, url, i in links)
             + (f', from {esc(src["contributor"])}' if src.get("contributor") else ""))
     row("This edition", f'version {book["version"]}, {esc(book["date"])}')
     summary = book.get("summary", "")
@@ -559,7 +565,7 @@ def book_page(book, names, has_cover=False, kind=None):
 <li><a href="{attr(download_url(book, ".odt"))}">ODT</a> for word processors</li>
 <li><a href="{slug}.json">JSON</a>: the complete transcription, including the parts left out of the other versions
 (<a href="../../json-format.html">format</a>)</li>
-{"".join(f'<li><a href="https://archive.org/details/{attr(i)}">The scan{" of " + esc(lab) if lab else ""} at the Internet Archive</a></li>' for i, lab in scans)}
+{"".join(f'<li><a href="{attr(url)}">The scan{" of " + esc(lab) if lab else ""} at {esc(name)}</a></li>' for lab, name, url, _ in links)}
 </ul>
 {viewer}
 <h2 id="contents">Contents</h2>
@@ -567,7 +573,7 @@ def book_page(book, names, has_cover=False, kind=None):
 <h2 id="about-book">The book</h2>
 <div class="tablewrap"><table class="bib">{"".join(rows)}</table></div>
 <h2 id="text">The text</h2>
-<p>Transcribed from the scan ({npages} pages with text or pictures) with the spelling, punctuation, and wording of the original;
+<p>Transcribed from the scan{"s" if len(links) > 1 else ""} ({npages} pages with text or pictures) with the spelling, punctuation, and wording of the original;
 spaces around punctuation follow modern practice. {esc(book.get("omitted_from_reading", ""))}{added}</p>
 {f'<ul>{notes}</ul>' if notes else ''}
 {f'<h3>Printer’s errors corrected</h3><div class="tablewrap"><table class="doc"><thead><tr><th scope="col">Page</th><th scope="col">Printed</th><th scope="col">Corrected to</th></tr></thead><tbody>{corr_rows}</tbody></table></div>' if corr else '<p>No corrections were made to the printed text.</p>'}

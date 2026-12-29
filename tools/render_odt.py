@@ -13,7 +13,7 @@ Notes are real footnotes; page starts of the printed book are bookmarks named "p
 a contents list (the same entries as the EPUB's and the website's, render_html.toc_tree) links to bookmarks
 "div-ID" (start of a division) and "div-ID-sec-K" (an entry inside a division).
 """
-import io, json, os, re, struct, sys, zipfile
+import html, io, json, os, re, struct, sys, zipfile
 from xml.sax.saxutils import escape, quoteattr
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -318,9 +318,11 @@ class Odt:
         else:
             out.append(self.p("Title_20_Page_20_Verso", ""))
         out.append(self.p("Edition_20_Note", self.text(f'Miscellaneous Books edition, version {b["version"]}, {b["date"]}.')))
-        if src.get("ia_identifier"):
-            url = f'https://archive.org/details/{src["ia_identifier"]}'
-            out.append(self.p("Edition_20_Note", f'Transcribed from the scan at the Internet Archive: <text:a xlink:type="simple" xlink:href="{url}">{url}</text:a>'))
+        links = rh.scan_links(src)
+        if links:
+            out.append(self.p("Edition_20_Note", f'Transcribed from the scan{"s" if len(links) > 1 else ""} at ' + "; ".join(
+                self.text(name + (f" ({lab})" if lab else "")) + f': <text:a xlink:type="simple" xlink:href="{html.escape(url, quote=True)}">{html.escape(url)}</text:a>'
+                for lab, name, url, _ in links)))
         out.append(self.p("Edition_20_Note", self.text("The spelling and punctuation of the original are kept; printer’s errors that were corrected are listed on the book’s page at the project site. This transcription is in the public domain (CC0 1.0).")))
         return "\n".join(out)
 

@@ -65,8 +65,10 @@ def title_page(book, transcribed=False):
         imprint = ", ".join(x for x in (book.get("place"), book.get("publisher"), str(book.get("year", ""))) if x)
         lines.append(f'<p class="tp-imprint">{e(imprint)}</p>')
     note = [f'Miscellaneous Books edition, version {book["version"]}, {book["date"]}.']
-    if src.get("ia_identifier"):
-        note.append(f'Transcribed from the scan at the Internet Archive: <a href="https://archive.org/details/{src["ia_identifier"]}">archive.org/details/{e(src["ia_identifier"])}</a>.')
+    links = rh.scan_links(src)
+    if links:
+        note.append(f'Transcribed from the scan{"s" if len(links) > 1 else ""} at '
+                    + "; ".join(f'{e(name)}{" (" + e(lab) + ")" if lab else ""}: <a href="{e(url)}">{e(url.split("://")[1])}</a>' for lab, name, url, _ in links) + ".")
     note.append("The spelling and punctuation of the original are kept; printer’s errors that were corrected are listed on the book’s page at the project site. "
                 "This transcription is in the public domain (CC0 1.0).")
     lines.append('<p class="tp-note">' + " ".join(note) + "</p>")
@@ -128,7 +130,7 @@ def render(book, images_dir):
     manifest.append('<item id="style" href="style/book.css" media-type="text/css"/>')
     uid = str(uuid.uuid5(uuid.NAMESPACE_URL, "miscellaneous-books/" + book["id"]))
     src = book.get("source", {})
-    source = f'<dc:source>https://archive.org/details/{e(src["ia_identifier"])}</dc:source>' if src.get("ia_identifier") else ""
+    source = "\n".join(f'<dc:source>{e(url)}</dc:source>' for _, _, url, _ in rh.scan_links(src))
     creators = epub_creators(book.get("authors", []))
     opf = f"""<?xml version="1.0" encoding="UTF-8"?>
 <package xmlns="http://www.idpf.org/2007/opf" version="3.0" xml:lang="en" unique-identifier="pub-id">
