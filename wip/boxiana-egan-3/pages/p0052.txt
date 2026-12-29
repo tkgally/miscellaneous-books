@@ -6,7 +6,7 @@ The following is a literal translation of their advertisement, which appeared in
 
 <blockquote>
 MM. Carter, (Champion of England,) Cooper, and Gregson, the first English boxers, being now at Aix-la-Chapelle, have the honour of informing the public, that, on Wednesday, the 7th of October, 1818, at eleven in the morning and three in the afternoon, and on Thursday at the same hours, they will exhibit two grand sets-to in boxing, in the Hall of Vieille-Redoute, rue Compesbad, in this city. They have had the honour of exhibiting themselves before the first personages in Europe. Price of admission 5 francs each.
-N.B.—Messrs. Carter and Gregson at the same time offer their services to those amateurs who wish to to be instructed in their art. Terms: 5 francs for each lesson, 20 francs entrance.
+N.B.—Messrs. Carter and Gregson at the same time offer their services to those amateurs who wish [[corr to to|to]] be instructed in their art. Terms: 5 francs for each lesson, 20 francs entrance.
 </blockquote>
 
 [[center]] <sc>the original in french</sc>:
@@ -14,8 +14,8 @@ N.B.—Messrs. Carter and Gregson at the same time offer their services to those
 <blockquote>
 MM. Carter, (Champion d’Angleterre,) Cooper, et Gregson, premiers boxeurs Anglais, se trouvant à Aix-la-Chapelle, ont l’honneur d’informer le public qu’ils donneront, le Mercredi, 7 Octobre, 1818, à 11 heures du matin et à 3 de l’après-midi, et Jeudi, aux mêmes heures,
 [[center]] Deux grands Assauts de Boxe,
-[[cont]]dans la salle de la Vieille-Redoute, rue Compesbad, en cette ville.
-Ills ont en l’honneur de représenter devant les premiers personnages de l’Europe.
+dans la salle de la Vieille-Redoute, rue Compesbad, en cette ville.
+[[corr Ills|Ils]] ont [[corr en|eu]] l’honneur de représenter devant les premiers personnages de l’Europe.
 Prix d’entrée cinq francs personne.
 N.B.—Messieurs Carter et Gregson offrent en même tems leurs services aux amateurs qui voudraient se faire instruire dans leur art, à raison de cinq francs par leçon sauf à payer 20 fr. à l’entrée.
 </blockquote>

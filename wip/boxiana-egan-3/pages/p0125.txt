@@ -8,11 +8,9 @@
 
 [[fn *]] In Mrs. <sc>Thrale’s</sc> “Three Warnings,” Old Dobson grumbled to quit this life, even at four-score years of age, and worn out with infirmities:—
 
-<verse>
-“I know,” cries Death, “that at the best,
-I seldom am a welcome guest!”
-“Hold,” says the farmer, “not so fast,
-I have been lame these four years past!”
-“And no great wonder,” Death replies;
-“However, you still keep your eyes;
-</verse>
+[[fn para]] “I know,” cries Death, “that at the best,
+[[fn para]] I seldom am a welcome guest!”
+[[fn para]] “Hold,” says the farmer, “not so fast,
+[[fn para]] I have been lame these four years past!”
+[[fn para]] “And no great wonder,” Death replies;
+[[fn para]] “However, you still keep your eyes;

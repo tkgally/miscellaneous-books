@@ -22,7 +22,7 @@
 
 [[center]] LEICESTER FIELDS,
 
-[[center]] WHICH WILL BE EXHIBITED POR
+[[center]] WHICH WILL BE EXHIBITED [[corr POR|FOR]]
 
 [[center]] HIS BENEFIT,
 
@@ -34,4 +34,4 @@ The <i>Out-and-Outers</i> on the Fighting List have promised to lend him a <i>ha
 
 [[center]] ALL THE FIRST-RATE PUGILISTS
 
-[[cont]]Of the Day will exhibit in a variety of Scientific Combats. A. BELASCO will exert himself, therefore, to produce Lots of Amusement. <i>Caper-sauce</i> and <i>Bunches</i> of <i>Fives</i> may be had gratis; <i>Claret</i> free of expense; and nothing charged for <i>Electricity. The</i>
+Of the Day will exhibit in a variety of Scientific Combats. A. BELASCO will exert himself, therefore, to produce Lots of Amusement. <i>Caper-sauce</i> and <i>Bunches</i> of <i>Fives</i> may be had gratis; <i>Claret</i> free of expense; and nothing charged for <i>Electricity. The</i>
