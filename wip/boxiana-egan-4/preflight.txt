@@ -27,29 +27,21 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[ look (6)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (5)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0268: …eviously to en-|gaging; and bel… (hyphen removed; check)
             - hyphen join at p0342: …o verbal alter-|ations made in … (hyphen removed; check)
             - hyphen join at p0345: … limb was ampu-|tated; but it w… (hyphen removed; check)
-            - hyphen join at p0389: …, Spring, with-|his backer, Mr.… (hyphen removed; check)
             - hyphen join in a quotation at p0417: …I should be un-|deserving of th… (hyphen removed; check)
             - (and 55 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
 [       ok] folios: printed page numbers that break the sequence
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
-[look (12)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
-            - p0040: closing ” with no opening “: 'On Tuesday, June 12, 1821, at an early hour, the road was co'
+[ look (6)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
             - p0097: closing ” with no opening “: 'Gentlemen,—That you all love a petticoat, such a numerous re'
             - p0120: closing ” with no opening “: 'ways left ready to back them.” The remaining charge of “unge'
             - p0262: closing ” with no opening “: 'The place and distance from London to be left entirely to Mr'
-            - p0278: closing ” with no opening “: 'Seventh.—Spring was as fresh as if he had not been fighting;'
-            - p0333: closing ” with no opening “: 'Langan, on his conclusion with Belcher, made his bow, and ca'
-            - p0359: closing ” with no opening “: 'Thursday, the day appointed for the mill, was drawing on rap'
-            - p0393: closing ” with no opening “: '3. The attitudes of the combatants were highly interesting, '
             - p0447: closing ” with no opening “: 'Ward was in tip-top condition: in fact, he could not have be'
-            - p0448: closing ” with no opening “: '3. Josh. stopped well, and also got away from a heavy hit. W'
             - p0461: closing ” with no opening “: 'By forty of his most particular Friends, as a small testimon'
             - p0572: closing ” with no opening “: 'At Tattersall’s, on the day before the fight, the subject wa'
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
@@ -114,11 +106,9 @@
             - p0414: “Cæsar Cæsar” in …; you have rendered unto Cæsar Cæsar’s goods.…
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
-[look (16)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
-            - p0034: “schoolfellows” (the book also has it hyphenated, 1×)
+[look (14)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
             - p0062: “overweighted” (the book also has it hyphenated, 2×)
             - p0166: “rushlight” (the book also has it hyphenated, 1×)
-            - p0195: “handywork” (the book also has it hyphenated, 7×)
             - p0200: “yellowman” (the book also has it hyphenated, 4×)
             - p0290: “straightforward” (the book also has it hyphenated, 2×)
             - p0296: “handbill” (the book also has it hyphenated, 1×)
@@ -133,12 +123,9 @@
             - p0693: “daylights” (the book also has it hyphenated, 1×)
 [       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
 [       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
-[ look (5)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
-            - p0019: “occasion After” in …at  ; ’s, upon the above occasion After the cloth was…
-            - p0213: “so It” in …; , but they called him so It was a downrig…
+[ look (2)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
             - p0295: “yourself But” in …that you Seem to Forget yourself But look back Mr.…
             - p0295: “side It” in …ot get Backed For £500 a-side It would not Suit…
-            - p0561: “months He” in …ermined to  ;  for a few months He therefore started o…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: boxiana-egan-4 v1 — 16 to fix, 2 waived; to look at: hyphen-joins 6, quote-balance 12, verse-joins 28, accents 5, rare-forms 5, serial-commas 2, doubled-words 1, closed-compounds 16, missing-stop 5 — tools@2b1e5870 2026-12-29
+preflight FAIL: boxiana-egan-4 v1 — 15 to fix, 2 waived; to look at: hyphen-joins 5, quote-balance 6, verse-joins 28, accents 5, rare-forms 5, serial-commas 2, doubled-words 1, closed-compounds 14, missing-stop 2 — tools@c624d013 2026-12-29
