@@ -1,139 +1,50 @@
-[ FAIL (1)] meta: book.json: required fields present and sane
-            - book.json: missing 'summary'
+[       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-[FAIL (18)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
-            - [[cont]] with nothing to continue, treated as a new block: p0215
-            - missing image file for p0008-1 (engraved half-length portrait of a bearded man in a turban, embroidered vest and loose jacket, his hand on the hilt of a weapon at his waist)
-            - missing image file for p0008a-1 (fold-out map of the course of the Nile and the adjacent countries, from the Mediterranean to the unexplored region south of Abyssinia, with the routes of Bruce, Burckhardt and the author)
-            - missing image file for p0067-1 (Achmet, a man in a turban and embroidered jacket, seated on a stone block with his hand on a sabre)
-            - missing image file for p0097-1 (a Nile sailing boat with large lateen sail and flag at the stern, people on deck, palm trees on the bank behind)
-            - missing image file for p0174-1 (engraving of a seated young man in a turban and robes)
-            - missing image file for p0183-1 (Portrait of a bearded man in a large turban and robes, seated on the ground)
-            - missing image file for p0198-1 (desert valley with tents, camels and piled baggage beneath rocky mountains)
-            - missing image file for p0205-1 (view from inside a tent, with seated men, one smoking a long pipe, looking out on three camels beside a river with palms and hills beyond)
-            - missing image file for p0209-1 (two seated Abebdeh musicians, one playing a stringed tambour, the other a long flute)
-            - missing image file for p0242-1 (Lithograph of ruined pyramids on a plain, with three figures among the rocks in the foreground and hills in the distance)
-            - missing image file for p0254-1 (Moonlit river scene with a moored boat, men seated on the bank beneath trees, and figures by a fire)
-            - missing image file for p0289-1 (lithograph of a long, low white house with barred windows, seen across a garden of palms and shrubs, with figures on a terrace)
-            - missing image file for p0340-1 (Engraving of a broad river with a moored boat, a group of men seated on the bank beside a large tree, and hills in the distance)
-            - missing image file for p0350-1 (lithograph of a riverside village of conical huts beneath dense trees, with people on the bank and boats moored in the foreground)
-            - missing image file for p0446-1 (lithograph of a flat-roofed, white-walled house among tall date-palms, two figures standing beside it, with a river and a distant mountain beyond)
-            - missing image file for p0449-1 (engraving of a bearded man in white robes with a bead necklace, seated on a striped divan)
-            - missing image file for p0499-1 (a man with a spear standing beside a kneeling, saddled dromedary)
-[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
-            - JSON→ODT text: texts differ from character 190: …P.PUTNAM&CO.,321BROADWAY.1856.MapoftheCourseoftheNileandtheA… / …P.PUTNAM&CO.,321BROADWAY.1856.[Illustration:foldoutmapofthec…
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
-[FAIL (10)] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
-            - p0214:  22'…
-            - p0214:  23'…
-            - p0214:  24'…
-            - p0214:  25'…
-            - p0214:  26'…
-            - p0214:  27'…
-            - p0214:  28'…
-            - p0214:  29'…
-            - p0214:  30'…
-            - p0214:  31'…
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
 [       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
-[FAIL (17)] links: every link inside the book's web pages and EPUB has a target
-            - web 38.html: missing image 'images/p0499-1.jpg'
-            - web 01.html: missing image 'images/p0008a-1.jpg'
-            - web 01.html: missing image 'images/p0008-1.jpg'
-            - web 18.html: missing image 'images/p0209-1.jpg'
-            - web 24.html: missing image 'images/p0289-1.jpg'
-            - web 09.html: missing image 'images/p0097-1.jpg'
-            - web 35.html: missing image 'images/p0446-1.jpg'
-            - web 35.html: missing image 'images/p0449-1.jpg'
-            - web 07.html: missing image 'images/p0067-1.jpg'
-            - web 27.html: missing image 'images/p0340-1.jpg'
-            - web 20.html: missing image 'images/p0242-1.jpg'
-            - web 28.html: missing image 'images/p0350-1.jpg'
-            - web 15.html: missing image 'images/p0174-1.jpg'
-            - web 21.html: missing image 'images/p0254-1.jpg'
-            - web 16.html: missing image 'images/p0183-1.jpg'
-            - web 17.html: missing image 'images/p0198-1.jpg'
-            - web 17.html: missing image 'images/p0205-1.jpg'
+[       ok] links: every link inside the book's web pages and EPUB has a target
 [       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
 [       ok] nav: contents: at least one reading division; each has a title and text
-[FAIL (17)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
-            - ERROR(RSC-007): /tmp/preflight-w_7adkj4/books/journey-to-central-africa-taylor/journey-to-central-africa-taylor.epub/OEBPS/text/01.xhtml(19,237): Referenced resource "OEBPS/images/p0008a-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-w_7adkj4/books/journey-to-central-africa-taylor/journey-to-central-africa-taylor.epub/OEBPS/text/01.xhtml(20,190): Referenced resource "OEBPS/images/p0008-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-w_7adkj4/books/journey-to-central-africa-taylor/journey-to-central-africa-taylor.epub/OEBPS/text/07.xhtml(19,148): Referenced resource "OEBPS/images/p0067-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-w_7adkj4/books/journey-to-central-africa-taylor/journey-to-central-africa-taylor.epub/OEBPS/text/09.xhtml(28,161): Referenced resource "OEBPS/images/p0097-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-w_7adkj4/books/journey-to-central-africa-taylor/journey-to-central-africa-taylor.epub/OEBPS/text/15.xhtml(24,103): Referenced resource "OEBPS/images/p0174-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-w_7adkj4/books/journey-to-central-africa-taylor/journey-to-central-africa-taylor.epub/OEBPS/text/16.xhtml(21,125): Referenced resource "OEBPS/images/p0183-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-w_7adkj4/books/journey-to-central-africa-taylor/journey-to-central-africa-taylor.epub/OEBPS/text/17.xhtml(27,124): Referenced resource "OEBPS/images/p0198-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-w_7adkj4/books/journey-to-central-africa-taylor/journey-to-central-africa-taylor.epub/OEBPS/text/17.xhtml(35,187): Referenced resource "OEBPS/images/p0205-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-w_7adkj4/books/journey-to-central-africa-taylor/journey-to-central-africa-taylor.epub/OEBPS/text/18.xhtml(14,134): Referenced resource "OEBPS/images/p0209-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-w_7adkj4/books/journey-to-central-africa-taylor/journey-to-central-africa-taylor.epub/OEBPS/text/20.xhtml(24,170): Referenced resource "OEBPS/images/p0242-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-w_7adkj4/books/journey-to-central-africa-taylor/journey-to-central-africa-taylor.epub/OEBPS/text/21.xhtml(21,234): Referenced resource "OEBPS/images/p0254-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-w_7adkj4/books/journey-to-central-africa-taylor/journey-to-central-africa-taylor.epub/OEBPS/text/24.xhtml(11,176): Referenced resource "OEBPS/images/p0289-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-w_7adkj4/books/journey-to-central-africa-taylor/journey-to-central-africa-taylor.epub/OEBPS/text/27.xhtml(22,177): Referenced resource "OEBPS/images/p0340-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-w_7adkj4/books/journey-to-central-africa-taylor/journey-to-central-africa-taylor.epub/OEBPS/text/28.xhtml(19,179): Referenced resource "OEBPS/images/p0350-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-w_7adkj4/books/journey-to-central-africa-taylor/journey-to-central-africa-taylor.epub/OEBPS/text/35.xhtml(29,195): Referenced resource "OEBPS/images/p0446-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-w_7adkj4/books/journey-to-central-africa-taylor/journey-to-central-africa-taylor.epub/OEBPS/text/35.xhtml(30,224): Referenced resource "OEBPS/images/p0449-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-w_7adkj4/books/journey-to-central-africa-taylor/journey-to-central-africa-taylor.epub/OEBPS/text/38.xhtml(27,114): Referenced resource "OEBPS/images/p0499-1.jpg" could not be found in the EPUB.
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[look (12)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (9)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0104: …fined to thiev-|ing and other p… (hyphen removed; check)
-            - hyphen join at p0225: …ollah—the high-|priest of the m… (hyphen removed; check) — the book hyphenates other “high-” words: keep_hyphens?
             - hyphen join at p0273: … have not scru-|pled to make li… (hyphen removed; check)
             - hyphen join at p0313: … fellow-profes-|sors, and it wa… (hyphen removed; check)
             - hyphen join at p0373: …h noxious mias-|mas and filled … (hyphen removed; check)
-            - hyphen join at p0463: … bits of water-|jars which we p… (hyphen removed; check) — the book prints “water-jars” elsewhere: keep_hyphens?
-            - hyphen join at p0464: …eat the ninety-|attributes of G… (hyphen removed; check) — the book hyphenates other “ninety-” words: keep_hyphens?
             - hyphen join at p0483: …n a loud, melo-|dious, melancho… (hyphen removed; check)
             - hyphen join at p0528: …black ’Med Roo-|mee, who sat at… (hyphen removed; check)
             - hyphen join at p0548: …One day at Man-|faloot; the nex… (hyphen removed; check)
             - hyphen join at p0550: …e-lined umbrel-|las, and blue s… (hyphen removed; check)
             - (and 59 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
-[ look (2)] folios: printed page numbers that break the sequence
-            - p0307: page 281 after page 286 (p0306)
-            - p0308: page 288 after page 281 (p0307)
-[ FAIL (6)] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
-            - p0012: no page file
-            - p0024: no page file
-            - p0241: no page file
-            - p0290: no page file
-            - p0349: no page file
-            - p0445: no page file
-[ look (1)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
-            - p0540: closing ” with no opening “: 'Towards evening there was a complete calm, and every thing w'
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
 [       ok] contents: entries of the printed contents with no matching heading
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
 [       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
-[ look (1)] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
-            - p0214: after the notes: '| | | 7 <sc>a. m.</sc> | 12 <sc>m.</sc> | 2 <sc>p. m.</sc> |'
-[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
-[ look (9)] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
-            - p0067: picture p0067-1 above '# Chapter V.'
-            - p0097: picture p0097-1 above '# Chapter VII.'
-            - p0174: picture p0174-1 above '# Chapter XIII.'
-            - p0183: picture p0183-1 above '# Chapter XIV.'
-            - p0205: picture p0205-1 above '# Chapter XV.'
-            - p0254: picture p0254-1 above '# Chapter XIX.'
-            - p0340: picture p0340-1 above '# Chapter XXV.'
-            - p0449: picture p0449-1 above '# Chapter XXXIII.'
-            - p0499: picture p0499-1 above '# Chapter XXXVI.'
-[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
-            - p0143: opening in plain type (no small or full capitals) ('Two days in the tombs of the Kings and t'); most chapters open in small capitals
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[ look (1)] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+            - p0449: after the caption: '[[center]] “Under the palm-trees by the river’s side.”—<sc>K'
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
-[ FAIL (1)] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
-            - images/cover.jpg is missing (the front cover if the title is clearly readable on it, otherwise the title page)
-[look (26)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (24)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - a: a (p0009, p0011, p0013, p0014, p0015, p0017…); ā (p0478)
             - africa: africa (p0009, p0013, p0014, p0020, p0025, p0058…); africâ (p0027)
             - ak: ak (p0478); àk (p0478)
             - arakee: arakee (p0113, p0145, p0147, p0198, p0224, p0410…); àrakee (p0423)
             - attshan: attshan (p0435, p0437); attshàn (p0282)
             - barabra: barabra (p0488, p0512); baràbra (p0177)
-            - doum: doum (p0018, p0083, p0089, p0090, p0158, p0167…); doüm (p0120)
             - etat: état (p0338); étât (p0309)
             - fur: fur (p0219, p0371); für (p0108); fūr (p0020, p0023, p0095, p0170, p0189, p0238…)
             - ghazal: ghazal (p0319, p0348); ghazàl (p0367, p0373, p0377)
@@ -142,19 +53,18 @@
             - he: he (p0013, p0027, p0028, p0029, p0030, p0031…); hé (p0547)
             - howadji: howadji (p0040, p0041, p0051, p0085, p0104, p0221…); howadjî (p0107)
             - ismail: ismail (p0059, p0093, p0181, p0276, p0295); ismaïl (p0239, p0310, p0319)
-            - kordofan: kordofan (p0020, p0022, p0062, p0189, p0276, p0291…); kordofàn (p0095); kordofān (p0189)
+            - kordofan: kordofan (p0020, p0022, p0062, p0189, p0276, p0291…); kordofàn (p0095)
             - lillah: lillah (p0433); lillàh (p0201, p0513)
             - ma: ma (p0074, p0189, p0190, p0191, p0195, p0214); mà (p0479)
             - meroe: meroe (p0242, p0245); meroë (p0019, p0231, p0237, p0240, p0245, p0246…)
-            - mokrat: mokràt (p0019, p0201, p0203, p0205, p0206); mokrât (p0183)
+            - mokrat: mokràt (p0019, p0201, p0203, p0205, p0206); mokrât (p0019, p0183)
             - murr: murr (p0198); mûrr (p0019, p0183, p0197, p0199, p0200, p0204)
             - nuehrs: nuehrs (p0021, p0369, p0373, p0375); nuèhrs (p0412)
             - paras: paras (p0235, p0261, p0491); paràs (p0061, p0487)
-            - rahad: ràhad (p0319); râhad (p0166, p0315)
             - said: said (p0035, p0040, p0051, p0062, p0066, p0068…); saïd (p0090, p0420, p0425, p0426, p0437, p0468)
             - soudan: soudan (p0062, p0317, p0408); soudân (p0020, p0022, p0173, p0180, p0184, p0199…)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[look (11)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[look (10)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0026: “boated” — “boasted” is common (59; a letter dropped or transposed?)
             - p0046: “ambling” — “gambling” is common (45; a letter dropped or transposed?)
             - p0101: “alloted” — “allotted” is common (59; a letter dropped or transposed?)
@@ -164,10 +74,12 @@
             - p0346: “beaches” — “breaches” is common (40; a letter dropped or transposed?)
             - p0422: “pursed” — “pursued” is common (450; a letter dropped or transposed?)
             - p0480: “rankly” — “frankly” is common (129; a letter dropped or transposed?)
-            - p0521: “exhihit” — “exhibit” is common (161)
             - p0548: “crowed” — “crowded” is common (252; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …s the country of the Shillooks, then back through Dongola and Egypt in the spring …
+            - book.json notes_on_text: …inting was made from were worn, and a number of full stops and hyphens did not prin…
+            - book.json notes_on_text: …page 435 with nothing after it, in this and two other printings.…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
@@ -175,14 +87,13 @@
             - p0140: “the The” in …f subject kings to Amun, the The-…
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
-[look (12)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+[look (11)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
             - p0033: “donkeyback” (the book also has it hyphenated, 1×)
             - p0034: “fireplace” (the book also has it hyphenated, 1×)
             - p0049: “network” (the book also has it hyphenated, 1×)
             - p0056: “beefsteak” (the book also has it hyphenated, 1×)
             - p0139: “snakelike” (the book also has it hyphenated, 1×)
             - p0194: “footprints” (the book also has it hyphenated, 2×)
-            - p0195: “midday” (the book also has it hyphenated, 3×)
             - p0204: “fanlike” (the book also has it hyphenated, 2×)
             - p0330: “crossbow” (the book also has it hyphenated, 1×)
             - p0356: “footprints” (the book also has it hyphenated, 2×)
@@ -190,18 +101,7 @@
             - p0473: “graveyards” (the book also has it hyphenated, 1×)
 [       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
 [       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
-[look (11)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
-            - p0029: “delightful After” in …ver the head, was really delightful After a plunge in…
-            - p0105: “claret After” in …blush by an infusion of claret After breakfast we seat o…
-            - p0112: “guard We” in …heir clubs, to rouse the guard We wandered for some…
-            - p0147: “hips The” in …the shawls around their hips The dance commenced…
-            - p0171: “rapid There” in …a view of the principal rapid There is nothing l…
-            - p0189: “ague This” in …imself attacked with the ague This decided him to re…
-            - p0215: “country The” in …mmencement of the Berber country The inhabitants, who dwel…
-            - p0240: “hands We” in …up humbly and kissed our hands We commanded him to go…
-            - p0315: “interior The” in …handful of rice from the interior The only additiona…
-            - p0373: “mosquitoes The” in …less swarms of gnats and mosquitoes The water of the ri…
-            - p0536: “to The” in …oats were obliged to lay to The morning found our…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: journey-to-central-africa-taylor v1 — 72 to fix, 0 waived; to look at: hyphen-joins 12, folios 2, quote-balance 1, note-tail 1, image-before-heading 9, openings 1, accents 26, rare-forms 11, doubled-words 1, closed-compounds 12, missing-stop 11 — tools@84318a53 2026-12-29
+preflight PASS: journey-to-central-africa-taylor v1 — 0 to fix, 0 waived; to look at: hyphen-joins 9, caption-tail 1, accents 24, rare-forms 10, serial-commas 3, doubled-words 1, closed-compounds 11 — tools@cb1916d1 2026-12-29

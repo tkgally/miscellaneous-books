@@ -2,7 +2,7 @@
 
 # Chapter XXV.
 [[subtitle]] Voyage up the White Nile.
-[[subtitle]] Departure from Khartoum—We enter the White Nile—Mirage and Landscape—The Consul returns—Progress—Loss of the Flag—Scenery of the Shores—Territory of the Hassaniyehs—Curious Conjugal Custom—Multitudes of Water Fowls—Increased Richness of Vegetation—Apes—Sunset on the White Nile—We reach the Kingdom of the Shillook Negroes.
+[[subtitle]] Departure from Khartoum—We enter the White Nile—Mirage and Landscape—The Consul returns—Progress—Loss of the Flag—Scenery of the Shores—Territory of the Hassaniyehs—Curious Conjugal [[corr Cnstom|Custom]]—Multitudes of Water Fowls—Increased Richness of Vegetation—Apes—Sunset on the White Nile—We reach the Kingdom of the Shillook Negroes.
 
 [[image: Engraving of a broad river with a moored boat, a group of men seated on the bank beside a large tree, and hills in the distance]]
 [[caption]] The White Nile.
