@@ -181,3 +181,6 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
   were skipped when it was photographed, and some captions under plates are cut off at the foot. The Internet Archive has
   no other scan of the 1812 printing (its 1829 Google scan holds different text). The book waits. Either: (a) send a link
   to another copy of the 1812 printing, or photographs of the six pages; or (b) say to publish it with the gaps marked.
+- ***Boxiana*: the fight reports in small type** (2026-12-29, vol. II published; assumed, changeable in a new version):
+  they are set as ordinary paragraphs, not set off as quotations, since they are Egan’s own narrative. Say if you
+  would rather have them set off.
