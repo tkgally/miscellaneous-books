@@ -1,7 +1,0 @@
-judge reader: 8 spots on 8 pages: {'verified': 5, 'draft': 3}; cost $0.32
-p0066 #1 [verified, sure: medium] draft '“Praised be' | verified '‘Praised be' | judge reads '‘ Praised be'
-p0095 #1 [draft, sure: medium] draft 'Kordofàn' | verified 'Kordofân' | judge reads 'Kordofàn'
-p0183 #1 [verified, sure: medium] draft 'Mokràt' | verified 'Mokrât' | judge reads 'Mokrât'
-p0342 #1 [draft, sure: medium] draft 'o’clock I passed' | verified 'o’clock 1 passed' | judge reads 'o’clock I passed'
-p0376 #1 [draft, sure: medium] draft 'six hundred feet hig' | verified 'six hunared feet hig' | judge reads 'six hundred feet hig'
-p0515 #1 [verified, sure: medium] draft 'softer an〓 richer' | verified 'softer an richer' | judge reads 'softer an richer'

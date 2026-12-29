@@ -87,6 +87,7 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
   “Missing Page” placeholders in a Cornell copy). Look in the OCR text for “Missing Page” before fetching a whole copy.
 
 ## Trigger: plates (tipped-in leaves) and a frontispiece
+- A title page that says “With a Map”: look for it at the scan check; where the scan has none, another copy’s `scandata.xml` shows which leaf is its `Foldout` (*A Journey to Central Africa*, 2026-12-29: taken from the 1859 printing). With `frontispiece`, list two pictures in the reverse of the order wanted.
 - Engraved lettering cut by IA's crop or lost in a fold (*Travels in China*, 2026-12-25) is taken from another copy of the edition, a page at a time; a scan of the same edition can lack the coloured plates altogether, so look first.
 
 - A folding plate or chart bound after the contents can have a page of its own where it is bound: a `divisions` entry `{"at": …, "kind": "front", "title": …, "reading": true}`. With `frontispiece`, two such pictures landed at the head of the Introduction in reverse order (*Claims of Japan* vol. 1, 2026-12-23).
