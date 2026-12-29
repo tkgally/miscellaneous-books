@@ -1,0 +1,132 @@
+{
+ "p0022": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "igneas.—<sc>",
+   "replace": "igneas.——<sc>",
+   "draft": "igneas.—<sc>",
+   "verified": "igneas.——<sc>",
+   "context": "se> ⏎ Hac Arte Pollux et vagus Hercules ⏎ Innixus arces attigit igneas.—<sc>Horace.</sc> ⏎ </verse> ⏎  ⏎ <blockquote> ⏎ Pollux and wandering Her"
+  }
+ ],
+ "p0230": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "<i>Carter,</i> for a purse",
+   "replace": "<i>Carter;</i> for a purse",
+   "draft": "<i>Carter,</i> for a p",
+   "verified": "<i>Carter;</i> for a p",
+   "context": "stic roll of fame, felt no hesitation in being matched with <i>Carter,</i> for a purse of 25 guineas, given by the P. C. in addition to the stakes"
+  }
+ ],
+ "p0272": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Fifth.—This",
+   "replace": "Fifth,—This",
+   "draft": "Fifth.—This",
+   "verified": "Fifth,—This",
+   "context": "osing, both went down. Scroggins went over like a tumbler. ⏎  ⏎ Fifth.—This was rather a severe round, and, in closing, Church endeavou"
+  }
+ ],
+ "p0278": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "“thought he",
+   "replace": "“thonght he",
+   "draft": "“thought he",
+   "verified": "“thonght he",
+   "context": "ting, considering his engagement with <i>Turner</i>. Mr. J. “thought he ought not!” But <sc>Scroggins</sc> over-ruled this objectio"
+  }
+ ],
+ "p0377": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Provincial Boxing.",
+   "replace": "Provincial Boxing,",
+   "draft": "ncial Boxing.",
+   "verified": "ncial Boxing,",
+   "context": "e fine athletic form. ⏎  ⏎ # Griffiths and Baylis. ⏎ [[subtitle]] Provincial Boxing. ⏎  ⏎ T<sc>he</sc> above combatants, it seems, were the <sc>Cham"
+  }
+ ],
+ "p0395": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "<i>facer,</i>",
+   "replace": "<i>facer;</i>",
+   "draft": "<i>facer,</i>",
+   "verified": "<i>facer;</i>",
+   "context": "est of him in an easy style. The latter put in a tremendous <i>facer,</i> which <i>floored</i> the Black like a shot. ⏎ Seventh to nint"
+  }
+ ],
+ "p0424": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "must win; and",
+   "replace": "must win, and",
+   "draft": "must win; and",
+   "verified": "must win, and",
+   "context": " upon the alert in favour of their countryman, and Donnelly must win; and nothing else, was the general cry. Every eye was on the str"
+  }
+ ],
+ "p0535": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>Cribh</i>",
+   "replace": "<i>Cribb</i>",
+   "draft": "<i>Cribh</i>",
+   "verified": "<i>Cribb</i>",
+   "context": "e brave opponent of <i>Gulley</i>, and severe antagonist of <i>Cribh</i>, tamely to put up with. <sc>Bob’s</sc> choler began to rise"
+  }
+ ],
+ "p0615": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "CARTER, <sc>Jack</sc>",
+   "replace": "CARTER „<sc>Jack</sc>",
+   "draft": "CARTER, <sc>Jack</sc",
+   "verified": "CARTER „<sc>Jack</sc",
+   "context": "his battles with Manby <pref>487</pref> ⏎  ⏎ ——Hall <i>ib.</i> ⏎  ⏎ CARTER, <sc>Jack</sc>, his Sparring Tour <pref>311</pref> ⏎  ⏎ His battles with Steph"
+  }
+ ],
+ "p0617": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "—set-to with Tom",
+   "replace": "——set-to with Tom",
+   "draft": "—set-to with",
+   "verified": "——set-to with",
+   "context": " with Bully Hooper <pref>492</pref> ⏎  ⏎ ———Gregson <i>ib.</i> ⏎  ⏎ —set-to with Tom Belcher, at the Fives Court <pref>410</pref> <pref>493</pre"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "—Connelly",
+   "replace": "——Connelly",
+   "draft": "—Connelly",
+   "verified": "——Connelly",
+   "context": "ef>456</pref> ⏎  ⏎ His battles with C. Martin <pref>483</pref> ⏎  ⏎ —Connelly <i>ib.</i> ⏎  ⏎ HUDSON, <sc>David</sc> <i>ib.</i> ⏎  ⏎ ## J ⏎  ⏎ JACKSO"
+  }
+ ],
+ "p0620": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "—Battles with Belasco",
+   "replace": "——Battles with Belasco",
+   "draft": "—Battles wit",
+   "verified": "——Battles wit",
+   "context": ">435</pref> ⏎  ⏎ His turn-up with George Head <pref>437</pref> ⏎  ⏎ —Battles with Belasco <pref>438</pref> ⏎  ⏎ ——— Church <pref>443</pref> ⏎  ⏎ ———Johnson, "
+  }
+ ]
+}
