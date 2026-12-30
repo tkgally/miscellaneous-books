@@ -1,0 +1,121 @@
+{
+ "p0011": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Feb.y 2, 182〓",
+   "replace": "Feb.y 2. 182〓",
+   "draft": "Feb.y 2, 182〓",
+   "verified": "Feb.y 2. 182〓",
+   "context": "Read.</i> ⏎ [[caption]] <i>Published by Sherwood, Jones & Co. Feb.y 2, 182〓</i> ⏎ "
+  }
+ ],
+ "p0087": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "<i>he</i>.......?",
+   "replace": "<i>he</i>......?",
+   "draft": "he</i>.......?",
+   "verified": "he</i>......?",
+   "context": "i>Hickman</i> exclaimed at sight of <sc>Neat</sc>, “Is this <i>he</i>.......? oh, I’ll take the <i>shine</i> out of him in seven minutes."
+  }
+ ],
+ "p0192": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "another Oliver now;” but",
+   "replace": "another Oliver now;’ but",
+   "draft": " Oliver now;” but",
+   "verified": " Oliver now;’ but",
+   "context": "t move. Hickman immediately jumped up and said, “I can lick another Oliver now;” but he immediately went up and shook Oliver by the hand. The ⏎ "
+  }
+ ],
+ "p0202": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "The courage he",
+   "replace": "The conrage he",
+   "draft": "The courage he",
+   "verified": "The conrage he",
+   "context": " been lost upon him, his backers have no right to complain. The courage he displayed is beyond description; but it may serve in future"
+  }
+ ],
+ "p0276": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Seventh—Oliver",
+   "replace": "Seventh.—Oliver",
+   "draft": "Seventh—Oliver",
+   "verified": "Seventh.—Oliver",
+   "context": "k, an’t it, Tom? surely you don’t call this fighting.</i>” ⏎  ⏎ Seventh—Oliver got away; when Abbot, in following him, hit short, and napt"
+  }
+ ],
+ "p0292": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Feb. 2. 1824.",
+   "replace": "Feby. 2. 1824.",
+   "draft": "Feb. 2. 1824.",
+   "verified": "Feby. 2. 1824.",
+   "context": " Read.</i> ⏎ [[caption]] <i>Published by Sherwood Jones & Co. Feb. 2. 1824.</i> ⏎ "
+  }
+ ],
+ "p0374": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[right]] <sc>Cyrus Davis.</sc>\n\n<i>Bear Tap, Smithfield, Jan.</i> 26, 1822.",
+   "replace": "<i>Bear Tap, Smithfield, Jan.</i> 26, 1822.\n\n[[right]] <sc>Cyrus Davis.</sc>",
+   "draft": "[[right]] <sc>Cyrus Davis.</sc>\n\n<i>Bear Tap, Smithfield, Jan.</i> 26, 1822.",
+   "verified": "<i>Bear Tap, Smithfield, Jan.</i> 26, 1822.\n\n[[right]] <sc>Cyrus Davis.</sc>",
+   "context": "th all due respect, ⏎  ⏎ [[right]] Your most obedient servant, ⏎  ⏎ [[right]] <sc>Cyrus Davis.</sc> ⏎  ⏎ <i>Bear Tap, Smithfield, Jan.</i> 26, 1822. ⏎ </blockquote> ⏎  ⏎ Of <sc>Cy Davis’s</sc> sparring tour to his "
+  }
+ ],
+ "p0401": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "18th of August",
+   "replace": "13th of August",
+   "draft": "18th of August",
+   "verified": "13th of August",
+   "context": "material is set free from the material part of him. ⏎  ⏎ On the 18th of August, 1819, did <i>Jemmy</i> seek for <sc>George</sc> up and dow"
+  }
+ ],
+ "p0675": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "that he appeared",
+   "replace": "that be appeared",
+   "draft": "that he appeared",
+   "verified": "that be appeared",
+   "context": "o much <i>pepper</i> in the <i>brisket</i> and spring-ribs, that he appeared <i>groggy</i>, and threw up lots of <i>claret.</i> ⏎  ⏎ Fifth a"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "Thirtieth.—In",
+   "replace": "Thirtieth,—In",
+   "draft": "Thirtieth.—In",
+   "verified": "Thirtieth,—In",
+   "context": "e</i> to the scratch. Any odds, no takers. ⏎  ⏎ Twenty-first to Thirtieth.—In these ten rounds Arthur had ⏎ "
+  }
+ ],
+ "p0696": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>Charley</sc>",
+   "replace": "<sc>Charlet</sc>",
+   "draft": "<sc>Charley</sc>",
+   "verified": "<sc>Charlet</sc>",
+   "context": ", not conducive to victory <pref>291</pref> ⏎  ⏎ ## G ⏎  ⏎ GIBLETS, <sc>Charley</sc>, biographical sketch of <pref>360</pref> ⏎  ⏎ His many names, a"
+  }
+ ]
+}
