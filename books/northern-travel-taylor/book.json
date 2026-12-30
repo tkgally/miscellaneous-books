@@ -1,0 +1,118 @@
+{
+ "id": "northern-travel-taylor",
+ "version": 1,
+ "date": "2026-12-30",
+ "title": "Northern Travel",
+ "subtitle": "Summer and Winter Pictures of Sweden, Denmark and Lapland",
+ "short_title": "Northern Travel",
+ "authors": [
+  {
+   "name": "Bayard Taylor",
+   "sort": "Taylor, Bayard",
+   "born": 1825,
+   "died": 1878
+  }
+ ],
+ "place": "New York",
+ "publisher": "G. P. Putnam",
+ "year": 1858,
+ "edition_statement": "First edition (copyright 1857)",
+ "subjects": [
+  "Travel"
+ ],
+ "source": {
+  "ia_identifier": "northerntravelsu0000unse",
+  "contributor": "Internet Archive",
+  "hidden_leaves": [
+   0,
+   453
+  ],
+  "extra_leaves": {
+   "p0002a": {
+    "ia_identifier": "northerntravelsw00tayl",
+    "n": 7,
+    "what": "portrait frontispiece, lacking in this copy, from a copy of the 1883 printing"
+   },
+   "p0002b": {
+    "ia_identifier": "northerntravelsu00tayl",
+    "n": 10,
+    "what": "picture from the engraved title page, lacking in this copy, from a later printing"
+   },
+   "p0009a": {
+    "ia_identifier": "northerntravelsu00tayl",
+    "n": 19,
+    "what": "contents, p. x, lacking in this copy"
+   },
+   "p0009b": {
+    "ia_identifier": "northerntravelsu00tayl",
+    "n": 20,
+    "what": "contents, p. xi, lacking in this copy"
+   }
+  }
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-30",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0003",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0005",
+   "kind": "preface"
+  },
+  {
+   "at": "p0007",
+   "kind": "contents",
+   "title": "Contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0439",
+   "kind": "advertisements",
+   "title": "Advertisements"
+  }
+ ],
+ "frontispiece": [
+  "p0002b-1",
+  "p0002a-1"
+ ],
+ "omitted_from_reading": "The printed contents and the publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from a copy of the first edition (G. P. Putnam, New York, 1858).",
+  "That copy lacks the portrait frontispiece, the engraved title page, and the leaf of the contents with pages x and xi. The portrait is taken from a copy of the printing of 1883, the picture from the engraved title page from a copy of a later printing, and the two pages of the contents from a copy of a later Putnam printing.",
+  "In the temperature table of chapter XVI the footnote to which it belongs has no mark in the text of the print; the note and its table are given at the end of the chapter as printed there.",
+  "A few semicolons and letters that did not print in this copy (pages 34, 62, 203, 243, 287, and 318) are read from a copy of a later printing from the same plates.",
+  "Misprinted forms of proper names are left as printed."
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "summary": "Bayard Taylor (1825–1878), an American poet, travel writer, and novelist, travelled in the north of Europe in 1856 and 1857. This book follows him in winter from Stockholm up the Gulf of Bothnia to Lapland and Kautokeino in Finnmark, through long nights and great cold, then back to Stockholm, and in summer to Norway, north by steamer to the midnight sun, and through its valleys and past its waterfalls. It describes the Swedes, Norwegians, Lapps, and Finns, and uses the language of its time about them.",
+ "keep_hyphens": [
+  "p0348",
+  "p0387",
+  "p0403",
+  "p0422"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-30",
+  "pages": 39,
+  "words": 11572,
+  "differences": 10,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "northern-travel-taylor v1"
+ }
+}

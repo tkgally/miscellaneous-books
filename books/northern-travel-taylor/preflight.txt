@@ -1,0 +1,153 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[look (12)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0006: … give complete-|ness to my pict… (hyphen removed; check)
+            - hyphen join at p0078: …nd, nor a rein-|deer skin to co… (hyphen removed; check) — the book prints “rein-deer” elsewhere: keep_hyphens?
+            - hyphen join at p0086: …of snowy adorn-|ment. The weepi… (hyphen removed; check)
+            - hyphen join at p0105: …a glutinous in-|gredient, which… (hyphen removed; check)
+            - hyphen join at p0124: …far from recon-|ciling me to th… (hyphen removed; check)
+            - hyphen join at p0178: …ced were a Cos-|sack sentry, wh… (hyphen removed; check)
+            - hyphen join at p0200: …ars later, Bir-|ger Jarl, on th… (hyphen removed; check)
+            - hyphen join at p0259: …nplastic, insu-|lated Englishme… (hyphen removed; check)
+            - hyphen join at p0265: … to stalk rein-|deer. I did not… (hyphen removed; check) — the book prints “rein-deer” elsewhere: keep_hyphens?
+            - hyphen join at p0351: … but just awak-|ing to the fact… (hyphen removed; check)
+            - hyphen join at p0404: …ustache. Schwe-|igaard, the fir… (hyphen removed; check)
+            - (and 38 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (1)] folios: printed page numbers that break the sequence
+            - p0440: page 2 after page 436 (p0438)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[look (40)] contents: entries of the printed contents with no matching heading
+            - p0007: 'Embarking at Lübeck—Put into a Hut—The Company on Board—Night on the B'
+            - p0007: 'Departure in Sleds—A Meteor—Winter Scenery—Swedish Post-Stations—View '
+            - p0007: 'A Swedish Diligence—Aspect of the Country—Upsala—A Fellow-Passenger—Th'
+            - p0008: 'Sundsvall and the Norrlanders—Purchase Sleighs—Start again—Driving on '
+            - p0008: 'Progress Northward—A Storm.'
+            - p0008: 'Christmas Temperature—First Experience of intense Cold—Phenomena there'
+            - p0008: 'Torment—Under the Aurora Borealis—A Dismal Night—Around the Bothnian G'
+            - p0008: 'Medical Treatment—The Kind Fredrika—Morals in the North—Our Quarters a'
+            - p0009: 'Journey up the Torneå—Wonders of the Winter Woods—Lapps and Reindeer—M'
+            - p0009: 'Reception at Muoniovara—Mr. Wolley—Our Lapland Home—A Finnish Bath—Sen'
+            - p0009: 'Preparations for the Journey—Departure—A lazy Deer—“Long Isaac”—An Aur'
+            - p0009: 'Lapland Etiquette—The Inn—Quarters at the Länsman’s—Situation of Kauto'
+            - p0009a: 'Advantages of Lapp Costume—Turning Southward—Departure from Kautokeino'
+            - p0009a: 'Change of Plans—Winter in Lapland—The Finns—Their Physical Appearance—'
+            - p0009a: 'Departure from Muoniovara—50° below Zero—A terrible Day—An Arctic Nigh'
+            - p0009a: 'Mild Weather!—Miraculous Scenery—Näsby—Swedish Honesty—Adventures at L'
+            - p0009b: 'Warmth and Daylight—Swedish Linen—The Northern Women—Progress Southwar'
+            - p0009b: 'Stockholm—Its Position and Appearance—The Streets and Houses—Manner of'
+            - p0009b: 'Hospitality of the Swedes—Northern Frenchmen—Stockholm Manners—Dress—C'
+            - p0009b: 'Appearance of Spring—Departure from Stockholm—The Gotha Canal—Vreta Kl'
+            - p0010: 'Visit to Germany and England—The Steamer at Hull—The North Sea—Fellow-'
+            - p0010: 'Disinterested Advice—Departure—Alarm—Descending the Hills—The Skyds Sy'
+            - p0010: 'Lillehammer—A Sabbath Morning—A Picture of Dahi—Guldbrandsdel—Annoyanc'
+            - p0010: 'Panorama of Drontheim—Its Streets and Houses—Quarters at the Hotel—Pro'
+            - p0011: 'Habits of the Arctic Summer—The Lofoden Islands—Mosköe—The Myth of the'
+            - p0011: 'Finnark and Hammerfest.'
+            - p0011: 'Visit to the Lapps—Scenery of Tromsdal—Phenomena of the Arctic Summer—'
+            - p0011: 'Plans of Travellers—Ship for the Varanger Fjord—Scenery of Mageröe—Mir'
+            - p0011: 'The Tana Fjord—Another Midnight—Desolation—Arctic Life—The Varanger Fj'
+            - p0012: 'Splendour of the Northern Coast Scenery—Growth of Vegetation—Governmen'
+            - p0012: 'Drontheim and Bergen.'
+            - p0012: 'Trouble at Drontheim—Valley of the Nid—The Lierfoss—Picture of Christi'
+            - p0012: 'Parting View of Bergen—Lovely Scenery—Interested Kindness—The Roads of'
+            - p0013: 'Sketches from the Bergenstift.'
+            - p0013: 'Peder’s Embarrassment—His Drowning—The Landlady—Morning at Ulvik—A Nor'
+            - p0013: 'Roads to Christiania—Southern Sunshine—Saltenaaset—The Church of Borgu'
+            - p0013: 'The Silver Mines of Kongsberg—Roads in Tellemark—Bargaining for Horses'
+            - p0013: 'Norwegian Honesty—The Country People—Illicit Connections—The Icelandic'
+            - p0014: 'Our Route—Leaving Carlstad—The Scenery—Valley of the Klar Elv—Ohlsäter'
+            - p0014: 'Mora Scenery—“The Parsonage of Mora”—The Magister—Peasants from Upper '
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (3)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0074: opening in plain type (no small or full capitals) ('I was obliged to remain three days in Ha'); most chapters open in small capitals
+            - p0100: opening in plain type (no small or full capitals) ('As we drove up to the red two-story hous'); most chapters open in small capitals
+            - p0212: opening in plain type (no small or full capitals) ('As a people, the Swedes are very hospita'); most chapters open in small capitals
+[ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0356: verse continued from p0355: stanzas before [4] | here [4] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (20)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0005, p0007, p0008, p0009, p0009a, p0009b…); à (p0171, p0364)
+            - aerial: aerial (p0259); aërial (p0056)
+            - blaa: blaa (p0369); blåa (p0438)
+            - bodo: bodö (p0011); bödo (p0281, p0283)
+            - dal: dal (p0013, p0032, p0193, p0389, p0390, p0395…); däl (p0391, p0392)
+            - e: e (p0015, p0035, p0052, p0085, p0112, p0156…); è (p0035)
+            - for: for (p0004, p0007, p0008, p0009, p0009a, p0010…); för (p0438)
+            - forbud: forbud (p0377, p0378, p0380); förbud (p0007, p0033, p0034, p0036, p0039, p0040…)
+            - gotha: gotha (p0009b, p0211, p0224); götha (p0009b, p0228, p0408)
+            - hindoe: hindoë (p0328); hindöe (p0284, p0288, p0289)
+            - justizrad: justizrad (p0209); justizråd (p0209)
+            - kuckula: kuckula (p0080); kuckulä (p0176)
+            - lubeck: lubeck (p0015, p0016); lübeck (p0007)
+            - man: man (p0013, p0022, p0026, p0042, p0048, p0063…); män (p0223)
+            - moen: moen (p0386); möen (p0017)
+            - naive: naive (p0344); naïve (p0222, p0234, p0419)
+            - oar: oar (p0371); öar (p0438)
+            - pitea: pitea (p0062, p0063); piteå (p0008, p0009b, p0061, p0064, p0181, p0182…)
+            - so: so (p0016, p0017, p0018, p0019, p0020, p0021…); sö (p0388)
+            - tornea: tornea (p0021, p0067); torneå (p0008, p0009, p0009a, p0026, p0031, p0034…)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (4)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0143: “eider” — “elder” is common (152)
+            - p0211: “olation” — “oblation” is common (41; a letter dropped or transposed?)
+            - p0351: “hank” — “bank” is common (579)
+            - p0394: “beaded” — “headed” is common (206)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (4)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …t, travel writer, and novelist, travelled in the north of Europe in 1856 and 1857. This book foll…
+            - book.json summary: …and and Kautokeino in Finnmark, through long nights and great cold, then bac…
+            - book.json summary: …by steamer to the midnight sun, and through its valleys and past its waterfalls.…
+            - book.json notes_on_text: …piece, the engraved title page, and the leaf of the contents with pages x and xi. The portrait is …
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (20)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0028: “halfway” (the book also has it hyphenated, 7×)
+            - p0038: “haphazard” (the book also has it hyphenated, 1×)
+            - p0042: “repacking” (the book also has it hyphenated, 1×)
+            - p0046: “farmhouses” (the book also has it hyphenated, 8×)
+            - p0048: “buttergoose” (the book also has it hyphenated, 1×)
+            - p0059: “handmaiden” (the book also has it hyphenated, 1×)
+            - p0126: “deerskins” (the book also has it hyphenated, 2×)
+            - p0131: “fireplace” (the book also has it hyphenated, 2×)
+            - p0262: “hillside” (the book also has it hyphenated, 3×)
+            - p0317: “grogshop” (the book also has it hyphenated, 1×)
+            - p0317: “postmaster” (the book also has it hyphenated, 5×)
+            - p0344: “farmhouses” (the book also has it hyphenated, 8×)
+            - p0350: “farmhouses” (the book also has it hyphenated, 8×)
+            - p0352: “farmhouse” (the book also has it hyphenated, 1×)
+            - p0353: “farmhouses” (the book also has it hyphenated, 8×)
+            - p0356: “footpath” (the book also has it hyphenated, 1×)
+            - p0372: “hillsides” (the book also has it hyphenated, 1×)
+            - p0386: “postmaster” (the book also has it hyphenated, 5×)
+            - p0415: “farmhouses” (the book also has it hyphenated, 8×)
+            - p0417: “courtyard” (the book also has it hyphenated, 2×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: northern-travel-taylor v1 — 0 to fix, 0 waived; to look at: hyphen-joins 12, folios 1, contents 40, openings 3, verse-joins 1, accents 20, rare-forms 4, serial-commas 4, closed-compounds 20 — tools@c7b24fda 2026-12-30
