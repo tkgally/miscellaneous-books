@@ -1,0 +1,5 @@
+{"page": "p0011", "n": 1, "who": "verified", "draft": "& Co 1855</i>", "verified": "& Co 1855.</i>", "judge": {"n": 1, "is": "A", "print": "& Co 1855.</i>", "sure": "low"}}
+{"page": "p0138", "n": 1, "who": "verified", "draft": "You bring your", "verified": "Ycu bring your", "judge": {"n": 1, "is": "B", "print": "Ycu bring your", "sure": "medium"}}
+{"page": "p0151", "n": 1, "who": "draft", "draft": "march〓 The", "verified": "march. The", "judge": {"n": 1, "is": "A", "print": "march〓 The (the lower part of the 'h' is broken away and no period is visible, only a wide sentence-space gap where one would have stood)", "sure": "medium"}}
+{"page": "p0309", "n": 1, "who": "draft", "draft": "purple of the hills", "verified": "purple ot the hills", "judge": {"n": 1, "is": "A", "print": "purple of the hills", "sure": "medium"}}
+{"page": "p0434", "n": 1, "who": "draft", "draft": "Mateo says", "verified": "Matec says", "judge": {"n": 1, "is": "B", "print": "Mateo says", "sure": "low"}}
