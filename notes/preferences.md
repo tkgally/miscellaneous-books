@@ -218,8 +218,10 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
 ## Questions for Tom
 
 - ***Boxiana*, the one volume still missing: New Series, vol. II (1829), by Egan** (2026-12-29; `boxiana.md`). No free scan
-  found; https://catalog.hathitrust.org/Record/100221319, vol. 5 of a set of 1829, is the one place known (Elibron sells a reprint,
-  814 pages). The one-volume edition goes ahead without it. (Vol. IV came on 2026-12-30: above.)
+  found. **Neither HathiTrust set of 1829 has it** (2026-12-30): https://catalog.hathitrust.org/Record/100221319 (Sherwood, Ohio State)
+  lists only volumes 1 and 2, the ordinary I and II (its vol. 2 has the chapters of our II on the same pages), and Tom looked at
+  https://catalog.hathitrust.org/Record/009723605 (Virtue): “No volume 5”. The one lead left is a paper reprint of the 1829 edition
+  (Elibron Classics, 814 pages). The one-volume edition goes ahead without it. (Vol. IV came on 2026-12-30: above.)
 - ***New Series of Boxiana*, vol. I (your volume 4): the preliminaries** (2026-12-29): with the LA84 scan the volume is
   complete but for the pages after the dedication (after p. vi; its index cites pp. vii, x, and xv: how the author fared
   in Chancery). Neither scan has them, so the book is published without them, and says so. A scan or photograph of
