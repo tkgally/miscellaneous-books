@@ -1,0 +1,602 @@
+[
+ {
+  "book": "america-as-i-saw-it-tweedie",
+  "leaf": "p0207",
+  "words": 206,
+  "stratum": "P1 (2026-12-17–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "claims-of-japan-king-1",
+  "leaf": "p0193",
+  "words": 193,
+  "stratum": "P1 (2026-12-17–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-the-mongols-howorth-1",
+  "leaf": "p0479",
+  "words": 502,
+  "stratum": "P1 (2026-12-17–) / black-white",
+  "similarity": {
+   "reader": 0.998,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-the-mongols-howorth-1",
+  "leaf": "p0736",
+  "words": 606,
+  "stratum": "P1 (2026-12-17–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "twelve-years-a-slave-northup",
+  "leaf": "p0031",
+  "words": 259,
+  "stratum": "P1 (2026-12-17–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "twelve-years-a-slave-northup",
+  "leaf": "p0080",
+  "words": 254,
+  "stratum": "P1 (2026-12-17–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "bohemia-in-london-ransome",
+  "leaf": "p0127",
+  "words": 264,
+  "stratum": "P1 (2026-12-17–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "memorials-of-japon-rundall",
+  "leaf": "p0105",
+  "words": 356,
+  "stratum": "P1 (2026-12-17–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "wanderer-in-london-lucas",
+  "leaf": "p0086",
+  "words": 233,
+  "stratum": "P1 (2026-12-17–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "wanderer-in-london-lucas",
+  "leaf": "p0204",
+  "words": 316,
+  "stratum": "P1 (2026-12-17–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "world-displayed-1",
+  "leaf": "p0223",
+  "words": 302,
+  "stratum": "P1 (2026-12-17–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "world-displayed-1",
+  "leaf": "p0349",
+  "words": 260,
+  "stratum": "P1 (2026-12-17–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 0.997
+  }
+ },
+ {
+  "book": "doctor-syntax-through-london",
+  "leaf": "p0205",
+  "words": 211,
+  "stratum": "P1 (2026-12-17–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-india-marshman-1",
+  "leaf": "p0044",
+  "words": 349,
+  "stratum": "P1 (2026-12-17–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-india-marshman-1",
+  "leaf": "p0368",
+  "words": 360,
+  "stratum": "P1 (2026-12-17–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-london-entick-1",
+  "leaf": "p0056",
+  "words": 279,
+  "stratum": "P1 (2026-12-17–) / grey",
+  "similarity": {
+   "reader": 0.999,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-london-entick-1",
+  "leaf": "p0395",
+  "words": 253,
+  "stratum": "P1 (2026-12-17–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "life-and-letters-of-bayard-taylor-1",
+  "leaf": "p0059",
+  "words": 159,
+  "stratum": "P1 (2026-12-17–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "mongols-curtin",
+  "leaf": "p0047",
+  "words": 415,
+  "stratum": "P1 (2026-12-17–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-trade-unionism-webb",
+  "leaf": "p0162",
+  "words": 342,
+  "stratum": "P2 (2026-12-24–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-trade-unionism-webb",
+  "leaf": "p0188",
+  "words": 355,
+  "stratum": "P2 (2026-12-24–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-trade-unionism-webb",
+  "leaf": "p0511",
+  "words": 390,
+  "stratum": "P2 (2026-12-24–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-trade-unionism-webb",
+  "leaf": "p0583",
+  "words": 360,
+  "stratum": "P2 (2026-12-24–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "intellectual-development-of-europe-draper-1",
+  "leaf": "p0265",
+  "words": 380,
+  "stratum": "P2 (2026-12-24–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "intellectual-development-of-europe-draper-1",
+  "leaf": "p0339",
+  "words": 360,
+  "stratum": "P2 (2026-12-24–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "essays-hazlitt",
+  "leaf": "p0160",
+  "words": 334,
+  "stratum": "P2 (2026-12-24–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-the-rebellion-clarendon",
+  "leaf": "p0098",
+  "words": 1151,
+  "stratum": "P2 (2026-12-24–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-the-rebellion-clarendon",
+  "leaf": "p0682",
+  "words": 1138,
+  "stratum": "P2 (2026-12-24–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-the-rebellion-clarendon",
+  "leaf": "p0810",
+  "words": 1166,
+  "stratum": "P2 (2026-12-24–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-the-rebellion-clarendon",
+  "leaf": "p0832",
+  "words": 1233,
+  "stratum": "P2 (2026-12-24–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-the-rebellion-clarendon",
+  "leaf": "p0916",
+  "words": 1160,
+  "stratum": "P2 (2026-12-24–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-the-rebellion-clarendon",
+  "leaf": "p0966",
+  "words": 1203,
+  "stratum": "P2 (2026-12-24–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-the-rebellion-clarendon",
+  "leaf": "p0999",
+  "words": 1177,
+  "stratum": "P2 (2026-12-24–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "history-of-the-rebellion-clarendon",
+  "leaf": "p1222",
+  "words": 1188,
+  "stratum": "P2 (2026-12-24–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "travels-in-china-barrow",
+  "leaf": "p0600",
+  "words": 291,
+  "stratum": "P2 (2026-12-24–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "anarchism-zenker",
+  "leaf": "p0117",
+  "words": 278,
+  "stratum": "P2 (2026-12-24–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "anarchy-and-anarchists-schaack",
+  "leaf": "p0050",
+  "words": 479,
+  "stratum": "P2 (2026-12-24–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "anarchy-and-anarchists-schaack",
+  "leaf": "p0690",
+  "words": 603,
+  "stratum": "P2 (2026-12-24–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "ti-ping-tien-kwoh-lindley-1",
+  "leaf": "p0222",
+  "words": 315,
+  "stratum": "P2 (2026-12-24–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "ti-ping-tien-kwoh-lindley-1",
+  "leaf": "p0343",
+  "words": 529,
+  "stratum": "P2 (2026-12-24–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "ti-ping-tien-kwoh-lindley-1",
+  "leaf": "p0491",
+  "words": 463,
+  "stratum": "P2 (2026-12-24–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "boxiana-badcock-4",
+  "leaf": "p0071",
+  "words": 206,
+  "stratum": "P3 (2026-12-27–) / black-white",
+  "similarity": {
+   "reader": 0.995,
+   "checker": 0.991
+  }
+ },
+ {
+  "book": "boxiana-badcock-4",
+  "leaf": "p0407",
+  "words": 221,
+  "stratum": "P3 (2026-12-27–) / black-white",
+  "similarity": {
+   "reader": 0.983,
+   "checker": 0.976
+  }
+ },
+ {
+  "book": "boxiana-badcock-4",
+  "leaf": "p0483",
+  "words": 280,
+  "stratum": "P3 (2026-12-27–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "boxiana-badcock-4",
+  "leaf": "p0652",
+  "words": 287,
+  "stratum": "P3 (2026-12-27–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "essays-on-social-subjects-second-series-mozley",
+  "leaf": "p0175",
+  "words": 277,
+  "stratum": "P3 (2026-12-27–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "essays-on-social-subjects-second-series-mozley",
+  "leaf": "p0262",
+  "words": 281,
+  "stratum": "P3 (2026-12-27–) / black-white",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "literature-of-roguery-chandler-2",
+  "leaf": "p0037",
+  "words": 311,
+  "stratum": "P3 (2026-12-27–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "literature-of-roguery-chandler-2",
+  "leaf": "p0065",
+  "words": 400,
+  "stratum": "P3 (2026-12-27–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "literature-of-roguery-chandler-2",
+  "leaf": "p0097",
+  "words": 315,
+  "stratum": "P3 (2026-12-27–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "literature-of-roguery-chandler-2",
+  "leaf": "p0100",
+  "words": 278,
+  "stratum": "P3 (2026-12-27–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "literature-of-roguery-chandler-2",
+  "leaf": "p0194",
+  "words": 335,
+  "stratum": "P3 (2026-12-27–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "literature-of-roguery-chandler-2",
+  "leaf": "p0260",
+  "words": 285,
+  "stratum": "P3 (2026-12-27–) / dark",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-2",
+  "leaf": "p0524",
+  "words": 270,
+  "stratum": "P3 (2026-12-27–) / grey",
+  "similarity": {
+   "reader": 0.995,
+   "checker": 0.995
+  }
+ },
+ {
+  "book": "boxiana-egan-2",
+  "leaf": "p0559",
+  "words": 255,
+  "stratum": "P3 (2026-12-27–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-3",
+  "leaf": "p0443",
+  "words": 316,
+  "stratum": "P3 (2026-12-27–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "boxiana-egan-4",
+  "leaf": "p0284",
+  "words": 283,
+  "stratum": "P3 (2026-12-27–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "eldorado-taylor",
+  "leaf": "p0055",
+  "words": 314,
+  "stratum": "P3 (2026-12-27–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "journey-to-central-africa-taylor",
+  "leaf": "p0403",
+  "words": 302,
+  "stratum": "P3 (2026-12-27–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ },
+ {
+  "book": "literature-of-roguery-chandler-1",
+  "leaf": "p0086",
+  "words": 339,
+  "stratum": "P3 (2026-12-27–) / grey",
+  "similarity": {
+   "reader": 1.0,
+   "checker": 1.0
+  }
+ }
+]
