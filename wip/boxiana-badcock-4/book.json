@@ -1,0 +1,95 @@
+{
+ "id": "boxiana-badcock-4",
+ "version": 1,
+ "date": "2026-12-30",
+ "title": "Boxiana",
+ "subtitle": "Or, Sketches of Modern Pugilism, Containing All the Transactions of Note, Connected with the Prize Ring, during the Years 1821, 1822, 1823",
+ "short_title": "Boxiana",
+ "authors": [
+  {
+   "name": "John Badcock",
+   "sort": "Badcock, John"
+  }
+ ],
+ "place": "London",
+ "publisher": "Sherwood, Jones, and Co.",
+ "year": 1824,
+ "edition_statement": "Volume IV, 1824",
+ "series": {
+  "id": "boxiana-egan",
+  "volume": 4,
+  "volumes": 6,
+  "label": "Volume IV"
+ },
+ "subjects": [
+  "Boxing",
+  "Sports",
+  "Biography"
+ ],
+ "source": {
+  "contributor": "Harvard University",
+  "hidden_leaves": [],
+  "scans": [
+   {
+    "name": "HathiTrust",
+    "url": "https://hdl.handle.net/2027/hvd.hwsqbh"
+   },
+   {
+    "name": "Google Books",
+    "url": "https://books.google.com/books?id=I7b00b3SQLQC",
+    "label": "printed pages 229–230"
+   }
+  ],
+  "extra_leaves": {
+   "p0252": {
+    "what": "printed page 229, from the British Library’s copy (Google Books)"
+   },
+   "p0253": {
+    "what": "printed page 230, from the British Library’s copy (Google Books)"
+   }
+  }
+ },
+ "waivers": [
+  {
+   "check": "meta",
+   "match": "source.ia_identifier missing",
+   "why": "The scan of this book is at HathiTrust, not at the Internet Archive; the address is in source.scans."
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-30",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "front"
+  },
+  {
+   "at": "p0012",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0014",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0018",
+   "kind": "preface",
+   "title": "Advertisement"
+  },
+  {
+   "at": "p0682",
+   "kind": "appendix",
+   "title": "Appendix"
+  },
+  {
+   "at": "p0694",
+   "kind": "index"
+  }
+ ]
+}

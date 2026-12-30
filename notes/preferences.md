@@ -211,6 +211,9 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
   `hvd-hwsqbh-1798595216_reduced.pdf` (a lighter version he made of it). “Look at this last version first. If it seems adequate,
   please update the instructions to the routine so that, beginning with the next run, it will produce Volume 4 of the
   volume-by-volume series based on hvd-hwsqbh-1798595216_reduced.pdf and update the combined volume to include this.”
+  Looked at the same day: adequate for the text, not for the engravings, which come from the large file; one torn leaf from the
+  Google file. All set out in `wip/boxiana-badcock-4/log.md`, which the next run follows. The combined volume had not been made yet: it will be made
+  with Vol. IV in it (`boxiana.md`, Plan).
 
 ## Questions for Tom
 

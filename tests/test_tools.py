@@ -10,7 +10,7 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.environ.setdefault("MB_BACKEND", "claude")   # the tests that mock model calls mock the claude command line (CI has none)
 sys.path.insert(0, os.path.join(REPO, "tools"))
 import text_widths  # noqa: E402
-import build_site, carousel, compile_book, compile_volumes, releases, ledger, running_quotes, corrections, crop_image, drive_cache, inline, judge, normalize, preflight, render_epub, render_odt, review, session_meter  # noqa: E402
+import build_site, carousel, compile_book, compile_volumes, releases, ledger, running_quotes, corrections, crop_image, drive_cache, inline, judge, normalize, preflight, repeated_passages, render_epub, render_odt, review, session_meter  # noqa: E402
 import render_html as rh  # noqa: E402
 import guard  # noqa: E402
 
@@ -301,6 +301,21 @@ class CompileVolumes(unittest.TestCase):
         self.assertNotIn("&lt;pref", html)
         self.assertIsNone(rh.Ctx(book, "web", names).scan_url("p1003"))
         self.assertIn("scan-two/page/n3/", rh.Ctx(book, "web", names).scan_url("p2003"))
+
+
+class RepeatedPassages(unittest.TestCase):
+    """repeated_passages.py: a report printed in two volumes, with a word changed and over a page (*Boxiana* IV, 2026-12-30)."""
+
+    def test_a_report_with_a_changed_word_is_one_passage(self):
+        def vol(*pages):
+            return [(w, f"p{i:04d}") for i, t in enumerate(pages, 1) for w in repeated_passages.words(t)]
+        report = "The men set to with great <i>caution</i> and for a minute nothing was [[corr dnoe|done]] by either of them"
+        a = vol("Quite another matter altogether at the start of this.", report, "until Neat went down in a manner that surprised everybody present")
+        b = vol(report.replace("a minute", "two minutes") + " until Neat went down in a manner", "that surprised everybody present. An end of its own.")
+        found = repeated_passages.passages(a, b, least=20)
+        self.assertEqual([p[:4] for p in found], [("p0002", "p0003", "p0001", "p0002")])
+        self.assertTrue(found[0][5].startswith("the men set to with great caution and"), found)
+        self.assertEqual(repeated_passages.passages(a, vol("Nothing here is the same as in the other volume at all."), least=1), [])
 
 
 class LongItalics(unittest.TestCase):

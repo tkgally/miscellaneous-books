@@ -3004,6 +3004,26 @@
    "published": "2026-12-29"
   },
   {
+   "order": 44.15,
+   "request": "r005",
+   "priority": "high",
+   "scan": "https://hdl.handle.net/2027/hvd.hwsqbh",
+   "slug": "boxiana-badcock-4",
+   "series": "boxiana-egan",
+   "volume": 4,
+   "volumes": 6,
+   "title": "Boxiana; or, Sketches of Modern Pugilism, Vol. IV",
+   "author": "John Badcock",
+   "year": 1824,
+   "place": "London",
+   "publisher": "Sherwood, Jones, and Co.",
+   "images": 713,
+   "status": "in progress",
+   "started": "2026-12-30",
+   "checked": "2026-12-30",
+   "note": "The next book (Tom, 2026-12-30): HathiTrust’s scan of the Harvard copy, from Tom’s PDFs in Drive; everything is in wip/boxiana-badcock-4/log.md. By “The Editor”, John Badcock (“Jon Bee”), not Egan."
+  },
+  {
    "order": 44.2,
    "request": "r005",
    "priority": "high",
