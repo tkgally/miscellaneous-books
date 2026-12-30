@@ -6,17 +6,77 @@
  "subtitle": "Or, Pictures of Palestine, Asia Minor, Sicily, and Spain",
  "short_title": "The Lands of the Saracen",
  "authors": [
-  {"name": "Bayard Taylor", "sort": "Taylor, Bayard", "born": 1825, "died": 1878}
+  {
+   "name": "Bayard Taylor",
+   "sort": "Taylor, Bayard",
+   "born": 1825,
+   "died": 1878
+  }
  ],
  "place": "New York",
  "publisher": "G. P. Putnam & Co.",
  "year": 1856,
  "edition_statement": "Printing of 1856 (copyright 1855)",
- "subjects": ["Travel"],
+ "subjects": [
+  "Travel"
+ ],
  "source": {
   "ia_identifier": "landsofsaracen00tayl_1",
   "contributor": "The Library of Congress",
-  "hidden_leaves": [0, 9, 10, 176, 177, 477]
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   176,
+   177,
+   477
+  ]
  },
- "history": [{"version": 1, "date": "2026-12-30", "note": "First publication."}]
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-30",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0013",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0015",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0017",
+   "kind": "preface"
+  },
+  {
+   "at": "p0019",
+   "kind": "contents",
+   "title": "Contents"
+  },
+  {
+   "at": "p0029",
+   "kind": "front"
+  },
+  {
+   "at": "p0029",
+   "n": 2,
+   "kind": "chapter"
+  }
+ ],
+ "frontispiece": [
+  "p0008-1",
+  "p0011-1"
+ ],
+ "omitted_from_reading": "The printed contents is in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the printing of 1856 by G. P. Putnam & Co. (copyright 1855).",
+  "The folding map of Syria and part of Asia Minor, bound at the back of the book, is placed at the end of the text."
+ ],
+ "summary": "Bayard Taylor (1825–1878), an American poet, travel writer, and novelist, travelled from Egypt through the Near East and Europe in 1852. This book follows him from quarantine in Beirut through Palestine to Jerusalem, north to Damascus and Aleppo, across Asia Minor to Constantinople, and on to Malta, Sicily, and southern Spain. It describes landscapes, towns, ruins, and daily life on the road, including his experiments with hashish, and uses the language of its time about Arabs, Turks, Jews, and others."
 }

@@ -1,6 +1,6 @@
 [[page ?]]
 
-[[center]] THE LANDS OF THE SARACEN.
+# The Lands of the Saracen.
 
 # Chapter I.
 [[subtitle]] Life in a Syrian Quarantine.
