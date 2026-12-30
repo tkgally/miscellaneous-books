@@ -5,7 +5,8 @@ Request: r005, part 3. Decisions and what preflight will want: `notes/boxiana.md
 ## Status
 Published 2026-12-30 (v1). Next: only if New Series II is found (a book of its own, then a new version of this one: add the part at
 offset 6000 in `compile.json`), or if a volume's pages change (then: `python3 tools/compile_volumes.py books/boxiana`, preflight,
-a new version). A cut whose words no longer stand once on their leaf stops the compile.
+a new version). A cut whose words no longer stand once on their leaf stops the compile. `quality_audit.py` leaves
+compiled books out of the periodic audit (changed after publication, in a pull request of its own).
 
 ## Decisions
 - One version of a report, letter, or song that Vol. IV and New Series I both print (Tom: "only one version of any essay that has

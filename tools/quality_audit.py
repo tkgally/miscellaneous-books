@@ -277,8 +277,8 @@ def corpus(books_dir, scans, skipped=None):
     out = []
     for slug in sorted(os.listdir(books_dir)):
         bj = os.path.join(books_dir, slug, "book.json")
-        if not os.path.exists(bj):
-            continue
+        if not os.path.exists(bj) or os.path.exists(os.path.join(books_dir, slug, "compile.json")):
+            continue          # a book compiled from other books (compile_volumes.py) is checked in those
         cfg = json.load(open(bj, encoding="utf-8"))
         pd = os.path.join(books_dir, slug, "pages")
         cached = cached_leaves(os.path.join(books_dir, slug))
@@ -466,7 +466,7 @@ def cmd_scans(a):
     scans = load_json(sf, {})
     books = sorted(d for d in os.listdir(os.path.join(REPO, "books")) if os.path.exists(os.path.join(REPO, "books", d, "book.json")))
     for slug in books:
-        if slug in scans and not a.again:
+        if slug in scans and not a.again or os.path.exists(os.path.join(REPO, "books", slug, "compile.json")):
             continue
         bdir = os.path.join(REPO, "books", slug)
         leaf = text_leaf(bdir)

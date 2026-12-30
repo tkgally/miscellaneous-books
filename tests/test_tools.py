@@ -3343,6 +3343,10 @@ class QualityAudit(unittest.TestCase):
         self.assertEqual({p["leaf"] for p in pool} - {"p0002", "p0003"}, set())
         self.assertGreater(skipped.get("sample-journey-doe", 0), 0)
         self.assertIn(self.qa.text_leaf(b), ("p0002", "p0003"))
+        # a book compiled from other books has no scans of its own, and its text is checked in those
+        open(os.path.join(b, "compile.json"), "w").write("{}")
+        with mock.patch.object(self.qa, "MIN_WORDS", 5):
+            self.assertEqual(self.qa.corpus(books, {}, {}), [])
 
     def test_estimate(self):
         lo, hi = self.qa.poisson_ci(0)

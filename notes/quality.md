@@ -27,6 +27,9 @@ requires `fixed` = `errors`), re-run preflight. Five or more errors: 20 more pag
 
 ## The periodic audit
 
+A book compiled from other published books (`tools/compile_volumes.py`; it has a `compile.json`) is left out of the
+audit: it has no scans of its own, and its text is checked in the books it is made from.
+
 When `ledger.py` says **QUALITY AUDIT DUE** or **QUALITY AUDIT IN PROGRESS**, the audit is the next piece of work,
 before any new book (RESUME.md §2). It is ordinary work, not a session of its own: a book in progress may be finished
 first, and other small work may share the session. It may stop at any step and commit; the next session continues
