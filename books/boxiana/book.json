@@ -1,0 +1,2322 @@
+{
+ "id": "boxiana",
+ "version": 1,
+ "date": "2026-12-30",
+ "title": "Boxiana",
+ "subtitle": "The Volumes in One",
+ "short_title": "Boxiana",
+ "authors": [
+  {
+   "name": "Pierce Egan",
+   "sort": "Egan, Pierce",
+   "born": 1772,
+   "died": 1849
+  },
+  {
+   "name": "John Badcock",
+   "sort": "Badcock, John"
+  }
+ ],
+ "place": "London",
+ "publisher": "G. Smeeton; Sherwood, Neely, and Jones; George Virtue",
+ "year": 1812,
+ "series": {
+  "id": "boxiana-egan",
+  "volume": 0,
+  "volumes": 6,
+  "label": "the whole work in one volume"
+ },
+ "subjects": [
+  "Boxing",
+  "Sports",
+  "Biography"
+ ],
+ "source": {
+  "contributor": "National Sporting Library & Museum; LA84 Foundation; Harvard University",
+  "scans": [
+   {
+    "name": "the LA84 Digital Library",
+    "url": "https://digital.la84.org/digital/collection/p17103coll21/id/289",
+    "label": "Volume I"
+   },
+   {
+    "name": "the LA84 Digital Library",
+    "url": "https://digital.la84.org/digital/collection/p17103coll21/id/822",
+    "label": "a plate and readings in Volume II"
+   },
+   {
+    "name": "the LA84 Digital Library",
+    "url": "https://digital.la84.org/digital/collection/p17103coll21/id/1435",
+    "label": "readings on page 272 of Volume III"
+   },
+   {
+    "name": "the LA84 Digital Library",
+    "url": "https://digital.la84.org/digital/collection/p17103coll21/id/2023",
+    "label": "New Series, pages 9–622"
+   },
+   {
+    "name": "HathiTrust",
+    "url": "https://hdl.handle.net/2027/hvd.hwsqbh",
+    "label": "Volume IV"
+   },
+   {
+    "name": "Google Books",
+    "url": "https://books.google.com/books?id=I7b00b3SQLQC",
+    "label": "Volume IV, pages 229–230"
+   }
+  ],
+  "items": [
+   {
+    "first_leaf": "p1000",
+    "hidden_leaves": [],
+    "label": "Volume I"
+   },
+   {
+    "first_leaf": "p2000",
+    "hidden_leaves": [],
+    "label": "Volume II",
+    "ia_identifier": "boxiana-vol-2-1824"
+   },
+   {
+    "first_leaf": "p3000",
+    "hidden_leaves": [],
+    "label": "Volume III",
+    "ia_identifier": "boxiana-vol-3-1821"
+   },
+   {
+    "first_leaf": "p4000",
+    "hidden_leaves": [],
+    "label": "Volume IV"
+   },
+   {
+    "first_leaf": "p5000",
+    "hidden_leaves": [],
+    "label": "New Series, Volume I",
+    "ia_identifier": "boxiana-vol-4-1828"
+   }
+  ]
+ },
+ "omitted_from_reading": "The title pages, printed tables of contents, and indexes of the separate volumes are left out.",
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-30",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0001",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0002",
+   "kind": "preface",
+   "title": "Editorial Note"
+  },
+  {
+   "at": "p1000",
+   "kind": "part",
+   "title": "Volume I"
+  },
+  {
+   "at": "p1008",
+   "kind": "chapter",
+   "title": "Boxiana"
+  },
+  {
+   "at": "p1056",
+   "kind": "chapter",
+   "title": "Jack Broughton"
+  },
+  {
+   "at": "p1070",
+   "kind": "chapter",
+   "title": "Jack Slack"
+  },
+  {
+   "at": "p1075",
+   "kind": "chapter",
+   "title": "George Taylor"
+  },
+  {
+   "at": "p1077",
+   "kind": "chapter",
+   "title": "Edward Hunt"
+  },
+  {
+   "at": "p1079",
+   "kind": "chapter",
+   "title": "Bill Stevens—the Nailer"
+  },
+  {
+   "at": "p1082",
+   "kind": "chapter",
+   "title": "Miscellaneous Pugilism"
+  },
+  {
+   "at": "p1083",
+   "kind": "chapter",
+   "title": "Tom Faulkener"
+  },
+  {
+   "at": "p1083",
+   "kind": "chapter",
+   "title": "George Meggs",
+   "n": 2
+  },
+  {
+   "at": "p1087",
+   "kind": "chapter",
+   "title": "Battles"
+  },
+  {
+   "at": "p1092",
+   "kind": "chapter",
+   "title": "Peter Corcoran"
+  },
+  {
+   "at": "p1097",
+   "kind": "chapter",
+   "title": "Harry Sellers"
+  },
+  {
+   "at": "p1100",
+   "kind": "chapter",
+   "title": "Tom Johnson"
+  },
+  {
+   "at": "p1113",
+   "kind": "chapter",
+   "title": "Richard Humphries"
+  },
+  {
+   "at": "p1124",
+   "kind": "chapter",
+   "title": "Bristol Heroes"
+  },
+  {
+   "at": "p1125",
+   "kind": "chapter",
+   "title": "Benjamin Brain"
+  },
+  {
+   "at": "p1130",
+   "kind": "chapter",
+   "title": "William Warr: (generally called Ward.)"
+  },
+  {
+   "at": "p1133",
+   "kind": "chapter",
+   "title": "Jem Belcher"
+  },
+  {
+   "at": "p1162",
+   "kind": "chapter",
+   "title": "Henry Pearce"
+  },
+  {
+   "at": "p1192",
+   "kind": "chapter",
+   "title": "John Gulley"
+  },
+  {
+   "at": "p1204",
+   "kind": "chapter",
+   "title": "Bill Hooper, the Tinman"
+  },
+  {
+   "at": "p1211",
+   "kind": "chapter",
+   "title": "Bob Watson"
+  },
+  {
+   "at": "p1213",
+   "kind": "chapter",
+   "title": "George Nicholls"
+  },
+  {
+   "at": "p1220",
+   "kind": "chapter",
+   "title": "Distinguished Heroes"
+  },
+  {
+   "at": "p1221",
+   "kind": "chapter",
+   "title": "George Maddox"
+  },
+  {
+   "at": "p1232",
+   "kind": "chapter",
+   "title": "Bill Wood, the Coachman"
+  },
+  {
+   "at": "p1237",
+   "kind": "chapter",
+   "title": "Tom Tyne—the Tailor"
+  },
+  {
+   "at": "p1241",
+   "kind": "chapter",
+   "title": "George Ingleston, the Brewer"
+  },
+  {
+   "at": "p1243",
+   "kind": "chapter",
+   "title": "Michael Ryan"
+  },
+  {
+   "at": "p1246",
+   "kind": "chapter",
+   "title": "Symonds, the old Ruffian"
+  },
+  {
+   "at": "p1247",
+   "kind": "chapter",
+   "title": "Tom (otherwise Paddington) Jones"
+  },
+  {
+   "at": "p1260",
+   "kind": "chapter",
+   "title": "Andrew Gamble"
+  },
+  {
+   "at": "p1264",
+   "kind": "chapter",
+   "title": "Elisha Crabbe, the Jew"
+  },
+  {
+   "at": "p1266",
+   "kind": "chapter",
+   "title": "Isaac Perrins"
+  },
+  {
+   "at": "p1270",
+   "kind": "chapter",
+   "title": "Jack Doyle"
+  },
+  {
+   "at": "p1271",
+   "kind": "chapter",
+   "title": "Jack Bartholomew"
+  },
+  {
+   "at": "p1274",
+   "kind": "chapter",
+   "title": "Dan Mendoza"
+  },
+  {
+   "at": "p1304",
+   "kind": "chapter",
+   "title": "John Jackson"
+  },
+  {
+   "at": "p1320",
+   "kind": "chapter",
+   "title": "Tom Tring"
+  },
+  {
+   "at": "p1323",
+   "kind": "chapter",
+   "title": "Female Pugilism"
+  },
+  {
+   "at": "p1324",
+   "kind": "chapter",
+   "title": "Caleb Baldwin"
+  },
+  {
+   "at": "p1338",
+   "kind": "chapter",
+   "title": "Celebrated Pugilists since the Days of the Renowned Champion James Belcher"
+  },
+  {
+   "at": "p1341",
+   "kind": "chapter",
+   "title": "Joe Berks, otherwise Bourke"
+  },
+  {
+   "at": "p1345",
+   "kind": "chapter",
+   "title": "Dutch Sam"
+  },
+  {
+   "at": "p1361",
+   "kind": "chapter",
+   "title": "Tom Belcher"
+  },
+  {
+   "at": "p1371",
+   "kind": "chapter",
+   "title": "Ned (the eldest) Belcher"
+  },
+  {
+   "at": "p1373",
+   "kind": "chapter",
+   "title": "Bob Gregson, P. P"
+  },
+  {
+   "at": "p1387",
+   "kind": "chapter",
+   "title": "Tom Molineaux"
+  },
+  {
+   "at": "p1398",
+   "kind": "chapter",
+   "title": "Charles Dixon"
+  },
+  {
+   "at": "p1401",
+   "kind": "chapter",
+   "title": "Charles Brannam"
+  },
+  {
+   "at": "p1405",
+   "kind": "chapter",
+   "title": "John Fosbrook"
+  },
+  {
+   "at": "p1406",
+   "kind": "chapter",
+   "title": "Tom Blake"
+  },
+  {
+   "at": "p1409",
+   "kind": "chapter",
+   "title": "Jack Warr"
+  },
+  {
+   "at": "p1413",
+   "kind": "chapter",
+   "title": "Tom Cribb"
+  },
+  {
+   "at": "p1453",
+   "kind": "chapter",
+   "title": "Joe Ward"
+  },
+  {
+   "at": "p1461",
+   "kind": "chapter",
+   "title": "Bill Gibbons"
+  },
+  {
+   "at": "p1471",
+   "kind": "chapter",
+   "title": "Bill Richmond"
+  },
+  {
+   "at": "p1481",
+   "kind": "chapter",
+   "title": "Jack Carter"
+  },
+  {
+   "at": "p1490",
+   "kind": "chapter",
+   "title": "Jack Power"
+  },
+  {
+   "at": "p1497",
+   "kind": "chapter",
+   "title": "Bill Ryan"
+  },
+  {
+   "at": "p1497",
+   "kind": "chapter",
+   "title": "The “Treadways:”",
+   "n": 2
+  },
+  {
+   "at": "p1499",
+   "kind": "chapter",
+   "title": "Silverthorne"
+  },
+  {
+   "at": "p1500",
+   "kind": "chapter",
+   "title": "Dogherty"
+  },
+  {
+   "at": "p1501",
+   "kind": "chapter",
+   "title": "George Crib"
+  },
+  {
+   "at": "p1502",
+   "kind": "chapter",
+   "title": "Jack Ford"
+  },
+  {
+   "at": "p1503",
+   "kind": "chapter",
+   "title": "John Lancaster"
+  },
+  {
+   "at": "p1503",
+   "kind": "chapter",
+   "title": "Bitton, the Jew",
+   "n": 2
+  },
+  {
+   "at": "p1504",
+   "kind": "chapter",
+   "title": "Harry Harmer"
+  },
+  {
+   "at": "p1504",
+   "kind": "chapter",
+   "title": "William Jay",
+   "n": 2
+  },
+  {
+   "at": "p1505",
+   "kind": "chapter",
+   "title": "Joe Norton"
+  },
+  {
+   "at": "p1506",
+   "kind": "chapter",
+   "title": "Jack Fearby"
+  },
+  {
+   "at": "p1506",
+   "kind": "chapter",
+   "title": "Fuller",
+   "n": 2
+  },
+  {
+   "at": "p1507",
+   "kind": "chapter",
+   "title": "Bill Day and Bill Towers"
+  },
+  {
+   "at": "p1510",
+   "kind": "chapter",
+   "title": "The Most Admired Chaunts"
+  },
+  {
+   "at": "p2006",
+   "kind": "part",
+   "title": "Volume II"
+  },
+  {
+   "at": "p2012",
+   "kind": "dedication"
+  },
+  {
+   "at": "p2020",
+   "kind": "chapter",
+   "title": "Boxiana"
+  },
+  {
+   "at": "p2043",
+   "kind": "chapter",
+   "title": "Origin of the Pugilistic Club"
+  },
+  {
+   "at": "p2047",
+   "kind": "chapter",
+   "title": "Tom Belcher"
+  },
+  {
+   "at": "p2066",
+   "kind": "chapter",
+   "title": "Harry Harmer"
+  },
+  {
+   "at": "p2078",
+   "kind": "chapter",
+   "title": "Bill Nosworthy"
+  },
+  {
+   "at": "p2107",
+   "kind": "chapter",
+   "title": "Dutch Sam"
+  },
+  {
+   "at": "p2111",
+   "kind": "chapter",
+   "title": "Jack Power"
+  },
+  {
+   "at": "p2116",
+   "kind": "chapter",
+   "title": "Tom Oliver, the Gardener"
+  },
+  {
+   "at": "p2129",
+   "kind": "chapter",
+   "title": "Ned Painter"
+  },
+  {
+   "at": "p2147",
+   "kind": "chapter",
+   "title": "The Hero of the Black Work, Bill Richmond"
+  },
+  {
+   "at": "p2157",
+   "kind": "chapter",
+   "title": "Ned Turner"
+  },
+  {
+   "at": "p2209",
+   "kind": "chapter",
+   "title": "Tom Shelton"
+  },
+  {
+   "at": "p2217",
+   "kind": "chapter",
+   "title": "Tom Owen"
+  },
+  {
+   "at": "p2225",
+   "kind": "chapter",
+   "title": "Black Sam"
+  },
+  {
+   "at": "p2238",
+   "kind": "chapter",
+   "title": "Purcell, the Farrier"
+  },
+  {
+   "at": "p2243",
+   "kind": "chapter",
+   "title": "Jack Scroggins"
+  },
+  {
+   "at": "p2289",
+   "kind": "chapter",
+   "title": "Jack Randall"
+  },
+  {
+   "at": "p2318",
+   "kind": "chapter",
+   "title": "Bristow"
+  },
+  {
+   "at": "p2324",
+   "kind": "chapter",
+   "title": "Bill (Dolly) Smith"
+  },
+  {
+   "at": "p2331",
+   "kind": "chapter",
+   "title": "Tom Spring, the Butcher"
+  },
+  {
+   "at": "p2342",
+   "kind": "chapter",
+   "title": "Jack Carter"
+  },
+  {
+   "at": "p2354",
+   "kind": "chapter",
+   "title": "Pugilism in Scotland"
+  },
+  {
+   "at": "p2365",
+   "kind": "chapter",
+   "title": "Jack Johnson"
+  },
+  {
+   "at": "p2369",
+   "kind": "chapter",
+   "title": "Tom Molineaux"
+  },
+  {
+   "at": "p2377",
+   "kind": "chapter",
+   "title": "Griffiths and Baylis"
+  },
+  {
+   "at": "p2379",
+   "kind": "chapter",
+   "title": "Dick Alexander"
+  },
+  {
+   "at": "p2384",
+   "kind": "chapter",
+   "title": "Jack Martin, the Baker"
+  },
+  {
+   "at": "p2387",
+   "kind": "chapter",
+   "title": "Harry Holt, the Duffer"
+  },
+  {
+   "at": "p2390",
+   "kind": "chapter",
+   "title": "George Cooper"
+  },
+  {
+   "at": "p2399",
+   "kind": "chapter",
+   "title": "Henry Sutton"
+  },
+  {
+   "at": "p2410",
+   "kind": "chapter",
+   "title": "Young Fisher"
+  },
+  {
+   "at": "p2413",
+   "kind": "chapter",
+   "title": "Bill Bone, the Soldier"
+  },
+  {
+   "at": "p2415",
+   "kind": "chapter",
+   "title": "Jack Shaw"
+  },
+  {
+   "at": "p2421",
+   "kind": "chapter",
+   "title": "Dan Donnelly"
+  },
+  {
+   "at": "p2427",
+   "kind": "chapter",
+   "title": "Jack Curtis, the Groom"
+  },
+  {
+   "at": "p2436",
+   "kind": "chapter",
+   "title": "Jack Ford"
+  },
+  {
+   "at": "p2440",
+   "kind": "chapter",
+   "title": "Ned Brown and Belasco, Jun"
+  },
+  {
+   "at": "p2441",
+   "kind": "chapter",
+   "title": "Bill Eales"
+  },
+  {
+   "at": "p2443",
+   "kind": "chapter",
+   "title": "John Crockey, the Sailor"
+  },
+  {
+   "at": "p2448",
+   "kind": "chapter",
+   "title": "Jack Lancaster"
+  },
+  {
+   "at": "p2452",
+   "kind": "chapter",
+   "title": "Young Burke"
+  },
+  {
+   "at": "p2455",
+   "kind": "chapter",
+   "title": "Tom Cribb"
+  },
+  {
+   "at": "p2470",
+   "kind": "chapter",
+   "title": "Tom Reynolds"
+  },
+  {
+   "at": "p2483",
+   "kind": "chapter",
+   "title": "Dan McCarthy"
+  },
+  {
+   "at": "p2489",
+   "kind": "chapter",
+   "title": "Abraham Belasco"
+  },
+  {
+   "at": "p2494",
+   "kind": "chapter",
+   "title": "West-Country Dick"
+  },
+  {
+   "at": "p2504",
+   "kind": "chapter",
+   "title": "Joe Parish, the Waterman"
+  },
+  {
+   "at": "p2506",
+   "kind": "chapter",
+   "title": "Harry Lancaster"
+  },
+  {
+   "at": "p2508",
+   "kind": "chapter",
+   "title": "Tom Hall"
+  },
+  {
+   "at": "p2510",
+   "kind": "chapter",
+   "title": "Davis, the Navigator"
+  },
+  {
+   "at": "p2510",
+   "kind": "chapter",
+   "n": 2,
+   "title": "Bill Davis, the Milkman"
+  },
+  {
+   "at": "p2511",
+   "kind": "chapter",
+   "title": "Fuller"
+  },
+  {
+   "at": "p2512",
+   "kind": "chapter",
+   "title": "Palmer, the Butcher"
+  },
+  {
+   "at": "p2513",
+   "kind": "chapter",
+   "title": "Tom Duggan"
+  },
+  {
+   "at": "p2514",
+   "kind": "chapter",
+   "title": "Jem Bunn, the Bow Boy!"
+  },
+  {
+   "at": "p2514",
+   "kind": "chapter",
+   "n": 2,
+   "title": "Payne otherwise Jack"
+  },
+  {
+   "at": "p2516",
+   "kind": "chapter",
+   "title": "Lazarus, the Jew Boy"
+  },
+  {
+   "at": "p2517",
+   "kind": "chapter",
+   "title": "Hudson, otherwise Josh"
+  },
+  {
+   "at": "p2520",
+   "kind": "chapter",
+   "title": "Lennox"
+  },
+  {
+   "at": "p2521",
+   "kind": "chapter",
+   "title": "Provincial Boxing"
+  },
+  {
+   "at": "p2522",
+   "kind": "chapter",
+   "title": "Gadzee, otherwise Cat’s-Meat"
+  },
+  {
+   "at": "p2523",
+   "kind": "chapter",
+   "title": "Gidgeon, the Jew"
+  },
+  {
+   "at": "p2524",
+   "kind": "chapter",
+   "title": "Cabbage—of Bristol"
+  },
+  {
+   "at": "p2525",
+   "kind": "chapter",
+   "title": "Clayton"
+  },
+  {
+   "at": "p2527",
+   "kind": "chapter",
+   "title": "George Ballard"
+  },
+  {
+   "at": "p2527",
+   "kind": "chapter",
+   "n": 2,
+   "title": "Ben Burn, from Yorkshire"
+  },
+  {
+   "at": "p2530",
+   "kind": "chapter",
+   "title": "George Head"
+  },
+  {
+   "at": "p2533",
+   "kind": "chapter",
+   "title": "Original Anecdotes"
+  },
+  {
+   "at": "p2535",
+   "kind": "chapter",
+   "title": "Gregson and the Jay!"
+  },
+  {
+   "at": "p2544",
+   "kind": "chapter",
+   "title": "Sparring Exhibitions"
+  },
+  {
+   "at": "p2601",
+   "kind": "chapter",
+   "title": "Chaunts for the Fancy"
+  },
+  {
+   "at": "p3006",
+   "kind": "part",
+   "title": "Volume III"
+  },
+  {
+   "at": "p3010",
+   "kind": "dedication"
+  },
+  {
+   "at": "p3016",
+   "kind": "chapter",
+   "title": "Boxiana"
+  },
+  {
+   "at": "p3036",
+   "kind": "chapter",
+   "title": "The Champion of England, Tom Cribb"
+  },
+  {
+   "at": "p3050",
+   "kind": "chapter",
+   "title": "George Cooper"
+  },
+  {
+   "at": "p3072",
+   "kind": "chapter",
+   "title": "Tom Owen"
+  },
+  {
+   "at": "p3077",
+   "kind": "chapter",
+   "title": "Boxing between Owen and Mendoza; or, Days of Old Revived"
+  },
+  {
+   "at": "p3090",
+   "kind": "chapter",
+   "title": "(Sir) Dan Donnelly, Knt"
+  },
+  {
+   "at": "p3146",
+   "kind": "chapter",
+   "title": "Bill Eales"
+  },
+  {
+   "at": "p3152",
+   "kind": "chapter",
+   "title": "Ned Painter"
+  },
+  {
+   "at": "p3177",
+   "kind": "chapter",
+   "title": "Jack Randall"
+  },
+  {
+   "at": "p3233",
+   "kind": "chapter",
+   "title": "Ned Turner"
+  },
+  {
+   "at": "p3251",
+   "kind": "chapter",
+   "title": "Jack Martin"
+  },
+  {
+   "at": "p3281",
+   "kind": "chapter",
+   "title": "Tom Oliver"
+  },
+  {
+   "at": "p3293",
+   "kind": "chapter",
+   "title": "Bill Neat"
+  },
+  {
+   "at": "p3312",
+   "kind": "chapter",
+   "title": "Tom Hickman, the Gas-Light Man"
+  },
+  {
+   "at": "p3329",
+   "kind": "chapter",
+   "title": "Tom Shelton"
+  },
+  {
+   "at": "p3342",
+   "kind": "chapter",
+   "title": "Pugilism—and No Pugilism"
+  },
+  {
+   "at": "p3353",
+   "kind": "chapter",
+   "title": "Tom Spring"
+  },
+  {
+   "at": "p3372",
+   "kind": "chapter",
+   "title": "Joe Parish"
+  },
+  {
+   "at": "p3377",
+   "kind": "chapter",
+   "title": "Pugilism in Ireland"
+  },
+  {
+   "at": "p3381",
+   "kind": "chapter",
+   "title": "Bob Purcell"
+  },
+  {
+   "at": "p3390",
+   "kind": "chapter",
+   "title": "Cyrus Davis"
+  },
+  {
+   "at": "p3398",
+   "kind": "chapter",
+   "title": "Jack Scroggins"
+  },
+  {
+   "at": "p3403",
+   "kind": "chapter",
+   "title": "Henry Josiah Holt"
+  },
+  {
+   "at": "p3406",
+   "kind": "chapter",
+   "title": "Joshua Hudson"
+  },
+  {
+   "at": "p3423",
+   "kind": "chapter",
+   "title": "Philip Sampson"
+  },
+  {
+   "at": "p3434",
+   "kind": "chapter",
+   "title": "Bill Richmond"
+  },
+  {
+   "at": "p3437",
+   "kind": "chapter",
+   "title": "Richard Curtis"
+  },
+  {
+   "at": "p3442",
+   "kind": "chapter",
+   "title": "Rasher"
+  },
+  {
+   "at": "p3452",
+   "kind": "chapter",
+   "title": "The Giblet Pye; but whose real designation is Charles Grantham"
+  },
+  {
+   "at": "p3452",
+   "kind": "chapter",
+   "title": "Jack Cooper",
+   "n": 2
+  },
+  {
+   "at": "p3459",
+   "kind": "chapter",
+   "title": "Jem Hawkins"
+  },
+  {
+   "at": "p3463",
+   "kind": "chapter",
+   "title": "Bill Abbot"
+  },
+  {
+   "at": "p3475",
+   "kind": "chapter",
+   "title": "West Country Dick"
+  },
+  {
+   "at": "p3479",
+   "kind": "chapter",
+   "title": "David Hudson"
+  },
+  {
+   "at": "p3489",
+   "kind": "chapter",
+   "title": "Abraham Newton"
+  },
+  {
+   "at": "p3493",
+   "kind": "chapter",
+   "title": "Tom Reynolds"
+  },
+  {
+   "at": "p3498",
+   "kind": "chapter",
+   "title": "Jack Lancaster"
+  },
+  {
+   "at": "p3501",
+   "kind": "chapter",
+   "title": "George Head"
+  },
+  {
+   "at": "p3505",
+   "kind": "chapter",
+   "title": "Wike and Green"
+  },
+  {
+   "at": "p3507",
+   "kind": "chapter",
+   "title": "Lansdown Fair"
+  },
+  {
+   "at": "p3510",
+   "kind": "chapter",
+   "title": "Cabbage, otherwise Jack Strong"
+  },
+  {
+   "at": "p3513",
+   "kind": "chapter",
+   "title": "Jack Benniworth"
+  },
+  {
+   "at": "p3515",
+   "kind": "chapter",
+   "title": "Pitch-Pot Jack & Black Frank"
+  },
+  {
+   "at": "p3516",
+   "kind": "chapter",
+   "title": "Joe the Marine, and a Cooper"
+  },
+  {
+   "at": "p3517",
+   "kind": "chapter",
+   "title": "Joe Carey and Tom Steevens"
+  },
+  {
+   "at": "p3519",
+   "kind": "chapter",
+   "title": "Jem Garrol"
+  },
+  {
+   "at": "p3520",
+   "kind": "chapter",
+   "title": "Dick Hares"
+  },
+  {
+   "at": "p3524",
+   "kind": "chapter",
+   "title": "Little Lenney"
+  },
+  {
+   "at": "p3525",
+   "kind": "chapter",
+   "title": "Dan Mendoza"
+  },
+  {
+   "at": "p3528",
+   "kind": "chapter",
+   "title": "Henry Abrahams"
+  },
+  {
+   "at": "p3528",
+   "kind": "chapter",
+   "title": "George Ballard",
+   "n": 2
+  },
+  {
+   "at": "p3529",
+   "kind": "chapter",
+   "title": "Tom Molineaux"
+  },
+  {
+   "at": "p3532",
+   "kind": "chapter",
+   "title": "Ould Joe Ward"
+  },
+  {
+   "at": "p3534",
+   "kind": "chapter",
+   "title": "Second Fight between Josh. Hudson and Sampson"
+  },
+  {
+   "at": "p3537",
+   "kind": "chapter",
+   "title": "Second Fight between Dav. Hudson and Green"
+  },
+  {
+   "at": "p3542",
+   "kind": "chapter",
+   "title": "Spring and Oliver"
+  },
+  {
+   "at": "p3547",
+   "kind": "chapter",
+   "title": "Jem Johnson"
+  },
+  {
+   "at": "p3549",
+   "kind": "chapter",
+   "title": "Abraham Belasco"
+  },
+  {
+   "at": "p3550",
+   "kind": "chapter",
+   "title": "Jack Carter"
+  },
+  {
+   "at": "p3554",
+   "kind": "chapter",
+   "title": "Larkin, the Life-Guardsman"
+  },
+  {
+   "at": "p3555",
+   "kind": "chapter",
+   "title": "Harry Sutton"
+  },
+  {
+   "at": "p3557",
+   "kind": "chapter",
+   "title": "George Nicholls"
+  },
+  {
+   "at": "p3563",
+   "kind": "chapter",
+   "title": "Scroggins and Parish"
+  },
+  {
+   "at": "p3565",
+   "kind": "chapter",
+   "title": "Harris and Green"
+  },
+  {
+   "at": "p3566",
+   "kind": "chapter",
+   "title": "Caleb Stephen Ramsbottom, otherwise Baldwin"
+  },
+  {
+   "at": "p3568",
+   "kind": "chapter",
+   "title": "Bill Perdue"
+  },
+  {
+   "at": "p3574",
+   "kind": "chapter",
+   "title": "Jack Teasdale"
+  },
+  {
+   "at": "p3576",
+   "kind": "chapter",
+   "title": "Ned Brown"
+  },
+  {
+   "at": "p3579",
+   "kind": "chapter",
+   "title": "John Belasco"
+  },
+  {
+   "at": "p3580",
+   "kind": "chapter",
+   "title": "Goddard and Cummins"
+  },
+  {
+   "at": "p3581",
+   "kind": "chapter",
+   "title": "Tom Belcher"
+  },
+  {
+   "at": "p3584",
+   "kind": "chapter",
+   "title": "Townshend & Browning"
+  },
+  {
+   "at": "p3585",
+   "kind": "chapter",
+   "title": "Ned Davis"
+  },
+  {
+   "at": "p3587",
+   "kind": "chapter",
+   "title": "Sprees of the Fancy"
+  },
+  {
+   "at": "p3591",
+   "kind": "chapter",
+   "title": "Some Slight Sketches of Boxers"
+  },
+  {
+   "at": "p3605",
+   "kind": "chapter",
+   "title": "American Mode of Fighting"
+  },
+  {
+   "at": "p3606",
+   "kind": "chapter",
+   "title": "Second Fight between Cooper and Hickman"
+  },
+  {
+   "at": "p3616",
+   "kind": "appendix",
+   "title": "Appendix"
+  },
+  {
+   "at": "p3649",
+   "kind": "appendix",
+   "title": "Chaunts for the Fancy"
+  },
+  {
+   "at": "p4010",
+   "kind": "part",
+   "title": "Volume IV"
+  },
+  {
+   "at": "p4014",
+   "kind": "dedication"
+  },
+  {
+   "at": "p4018",
+   "kind": "preface",
+   "title": "Advertisement"
+  },
+  {
+   "at": "p4020",
+   "kind": "chapter",
+   "title": "The Art of Training"
+  },
+  {
+   "at": "p4026",
+   "kind": "chapter",
+   "title": "Captain Barclay’s Method of Training the Pedestrian; and, by Natural Inference, the Pugilist Also"
+  },
+  {
+   "at": "p4045",
+   "kind": "chapter",
+   "title": "Practical Advice on Training, with a Particular View to Pugilistic Encounters"
+  },
+  {
+   "at": "p4074",
+   "kind": "chapter",
+   "title": "Bill Neat"
+  },
+  {
+   "at": "p4136",
+   "kind": "chapter",
+   "title": "Josh Hudson"
+  },
+  {
+   "at": "p4176",
+   "kind": "chapter",
+   "title": "Tom Hickman"
+  },
+  {
+   "at": "p4248",
+   "kind": "chapter",
+   "title": "Of Tom Rowe"
+  },
+  {
+   "at": "p4256",
+   "kind": "chapter",
+   "title": "Tom Oliver"
+  },
+  {
+   "at": "p4273",
+   "kind": "chapter",
+   "title": "Bill Abbot"
+  },
+  {
+   "at": "p4294",
+   "kind": "chapter",
+   "title": "Peter Crawley"
+  },
+  {
+   "at": "p4322",
+   "kind": "chapter",
+   "title": "Jack Carter"
+  },
+  {
+   "at": "p4333",
+   "kind": "chapter",
+   "title": "Tom Spring"
+  },
+  {
+   "at": "p4372",
+   "kind": "chapter",
+   "title": "Cy Davis"
+  },
+  {
+   "at": "p4387",
+   "kind": "chapter",
+   "title": "Charley Giblets"
+  },
+  {
+   "at": "p4396",
+   "kind": "chapter",
+   "title": "The Inimitable George Head"
+  },
+  {
+   "at": "p4408",
+   "kind": "chapter",
+   "title": "Jack Randall"
+  },
+  {
+   "at": "p4445",
+   "kind": "chapter",
+   "title": "Jack Martin"
+  },
+  {
+   "at": "p4476",
+   "kind": "chapter",
+   "title": "Jack Cabbage"
+  },
+  {
+   "at": "p4490",
+   "kind": "chapter",
+   "title": "Ned Neale"
+  },
+  {
+   "at": "p4508",
+   "kind": "chapter",
+   "title": "Dick Curtis"
+  },
+  {
+   "at": "p4526",
+   "kind": "chapter",
+   "title": "George Curtis"
+  },
+  {
+   "at": "p4527",
+   "kind": "chapter",
+   "title": "Peter Warren"
+  },
+  {
+   "at": "p4532",
+   "kind": "chapter",
+   "title": "Paddington Jones"
+  },
+  {
+   "at": "p4539",
+   "kind": "chapter",
+   "title": "Tom Shelton"
+  },
+  {
+   "at": "p4549",
+   "kind": "chapter",
+   "title": "Ben Burn"
+  },
+  {
+   "at": "p4552",
+   "kind": "chapter",
+   "title": "Aby Belasco"
+  },
+  {
+   "at": "p4569",
+   "kind": "chapter",
+   "title": "Pat Halton"
+  },
+  {
+   "at": "p4577",
+   "kind": "chapter",
+   "title": "Phil Sampson"
+  },
+  {
+   "at": "p4596",
+   "kind": "chapter",
+   "title": "Jack Cooper"
+  },
+  {
+   "at": "p4617",
+   "kind": "chapter",
+   "title": "Dav Hudson"
+  },
+  {
+   "at": "p4620",
+   "kind": "chapter",
+   "title": "Hudson the Third"
+  },
+  {
+   "at": "p4621",
+   "kind": "chapter",
+   "title": "Issy Belasco"
+  },
+  {
+   "at": "p4625",
+   "kind": "chapter",
+   "title": "Peace Inglis"
+  },
+  {
+   "at": "p4635",
+   "kind": "chapter",
+   "title": "Jem Ward"
+  },
+  {
+   "at": "p4659",
+   "kind": "chapter",
+   "title": "Bill Hall"
+  },
+  {
+   "at": "p4667",
+   "kind": "chapter",
+   "title": "Aleck Reid"
+  },
+  {
+   "at": "p4669",
+   "kind": "chapter",
+   "title": "Dick Defoe"
+  },
+  {
+   "at": "p4672",
+   "kind": "chapter",
+   "title": "Arthur Mathison"
+  },
+  {
+   "at": "p4682",
+   "kind": "appendix",
+   "title": "Appendix"
+  },
+  {
+   "at": "p5006",
+   "kind": "part",
+   "title": "New Series, Volume I"
+  },
+  {
+   "at": "p5010",
+   "kind": "dedication"
+  },
+  {
+   "at": "p5016",
+   "kind": "chapter",
+   "title": "New Series of Boxiana"
+  },
+  {
+   "at": "p5029",
+   "kind": "chapter",
+   "title": "William Fuller"
+  },
+  {
+   "at": "p5040",
+   "kind": "chapter",
+   "title": "Tom Hickman"
+  },
+  {
+   "at": "p5100",
+   "kind": "chapter",
+   "title": "Jack Randall"
+  },
+  {
+   "at": "p5133",
+   "kind": "chapter",
+   "title": "Jack Martin"
+  },
+  {
+   "at": "p5141",
+   "kind": "chapter",
+   "title": "Richard Curtis"
+  },
+  {
+   "at": "p5160",
+   "kind": "chapter",
+   "title": "Bill Abbot"
+  },
+  {
+   "at": "p5176",
+   "kind": "chapter",
+   "title": "Cyrus Davis"
+  },
+  {
+   "at": "p5189",
+   "kind": "chapter",
+   "title": "Ned Brown"
+  },
+  {
+   "at": "p5203",
+   "kind": "chapter",
+   "title": "Ould Joe Norton"
+  },
+  {
+   "at": "p5207",
+   "kind": "chapter",
+   "title": "Jack Cooper"
+  },
+  {
+   "at": "p5234",
+   "kind": "chapter",
+   "title": "Boxing Between Two Trumps of the East!"
+  },
+  {
+   "at": "p5238",
+   "kind": "chapter",
+   "title": "Philip Sampson"
+  },
+  {
+   "at": "p5252",
+   "kind": "chapter",
+   "title": "The Champion of England, Thomas Winter (Spring)"
+  },
+  {
+   "at": "p5350",
+   "kind": "chapter",
+   "title": "John Langan"
+  },
+  {
+   "at": "p5421",
+   "kind": "chapter",
+   "title": "Josh. Hudson"
+  },
+  {
+   "at": "p5485",
+   "kind": "chapter",
+   "title": "Rough Robin"
+  },
+  {
+   "at": "p5492",
+   "kind": "chapter",
+   "title": "Recollections of the Late Mr. George Kent"
+  },
+  {
+   "at": "p5502",
+   "kind": "chapter",
+   "title": "Tom Gaynor"
+  },
+  {
+   "at": "p5513",
+   "kind": "chapter",
+   "title": "Tom Brown"
+  },
+  {
+   "at": "p5535",
+   "kind": "chapter",
+   "title": "Jem Ward"
+  },
+  {
+   "at": "p5609",
+   "kind": "chapter",
+   "title": "Young Dutch Sam"
+  },
+  {
+   "at": "p5654",
+   "kind": "appendix",
+   "title": "Appendix"
+  },
+  {
+   "at": "p5668",
+   "kind": "appendix",
+   "title": "Poetical Effusions and Milling Chaunts"
+  }
+ ],
+ "edition_statement": "The volumes of 1812 (as revised to 1821), 1818, 1821, 1824, and the New Series of 1828, in one volume",
+ "summary": "Boxiana is a history of bare-fist prize-fighting in England, published in London a volume at a time from 1812. Pierce Egan (1772–1849), a journalist who wrote on sport and town life, wrote all of it but the fourth volume, which John Badcock wrote for the publisher after the two had fallen out. This edition puts five of the six volumes into one, from the early champions, Figg, Broughton, and Slack, to the fighters of the 1820s, with round-by-round reports, letters, challenges, and songs. Fight reports that two volumes print nearly word for word are given once. The second volume of Egan’s New Series is not included. The book uses boxing slang throughout and speaks of Black, Irish, and Jewish fighters in the terms of its time.",
+ "notes_on_text": [
+  "This edition was compiled for reading from the separate volumes published on this site; the Editorial Note says what was chosen. Each separate volume has its own notes on the copy it was transcribed from.",
+  "Where Volume IV and the New Series print the same report, letter, or song nearly word for word, it is given once and a line in brackets and italics stands in the other place. The separate volumes keep both.",
+  "The first volume is given in the text as revised to October 1821, not the text of 1812.",
+  "The reports of the fights are printed in smaller type than some of the text; they are set here as ordinary paragraphs. Quoted letters, advertisements, and extracts are set off as quotations."
+ ],
+ "waivers": [
+  {
+   "check": "meta",
+   "match": "source.ia_identifier missing",
+   "why": "The book is compiled from several volumes, some scanned outside the Internet Archive; the addresses are in source.scans and source.items."
+  },
+  {
+   "check": "leaves",
+   "match": "p1002:",
+   "why": "Volume I: a title page, printed contents, or other preliminary leaf of the separate volume, left out of the one-volume edition"
+  },
+  {
+   "check": "leaves",
+   "match": "p1003:",
+   "why": "Volume I: a title page, printed contents, or other preliminary leaf of the separate volume, left out of the one-volume edition"
+  },
+  {
+   "check": "leaves",
+   "match": "p1004:",
+   "why": "Volume I: a title page, printed contents, or other preliminary leaf of the separate volume, left out of the one-volume edition"
+  },
+  {
+   "check": "leaves",
+   "match": "p1005:",
+   "why": "Volume I: a title page, printed contents, or other preliminary leaf of the separate volume, left out of the one-volume edition"
+  },
+  {
+   "check": "leaves",
+   "match": "p1006:",
+   "why": "Volume I: a title page, printed contents, or other preliminary leaf of the separate volume, left out of the one-volume edition"
+  },
+  {
+   "check": "leaves",
+   "match": "p1007:",
+   "why": "Volume I: a title page, printed contents, or other preliminary leaf of the separate volume, left out of the one-volume edition"
+  },
+  {
+   "check": "leaves",
+   "match": "p2008:",
+   "why": "Volume II: a title page, printed contents, or other preliminary leaf of the separate volume, left out of the one-volume edition"
+  },
+  {
+   "check": "leaves",
+   "match": "p2009:",
+   "why": "Volume II: a title page, printed contents, or other preliminary leaf of the separate volume, left out of the one-volume edition"
+  },
+  {
+   "check": "leaves",
+   "match": "p2010:",
+   "why": "Volume II: a title page, printed contents, or other preliminary leaf of the separate volume, left out of the one-volume edition"
+  },
+  {
+   "check": "leaves",
+   "match": "p2011:",
+   "why": "Volume II: a title page, printed contents, or other preliminary leaf of the separate volume, left out of the one-volume edition"
+  },
+  {
+   "check": "leaves",
+   "match": "p2016:",
+   "why": "Volume II: a title page, printed contents, or other preliminary leaf of the separate volume, left out of the one-volume edition"
+  },
+  {
+   "check": "leaves",
+   "match": "p2017:",
+   "why": "Volume II: a title page, printed contents, or other preliminary leaf of the separate volume, left out of the one-volume edition"
+  },
+  {
+   "check": "leaves",
+   "match": "p2018:",
+   "why": "Volume II: a title page, printed contents, or other preliminary leaf of the separate volume, left out of the one-volume edition"
+  },
+  {
+   "check": "leaves",
+   "match": "p2019:",
+   "why": "Volume II: a title page, printed contents, or other preliminary leaf of the separate volume, left out of the one-volume edition"
+  },
+  {
+   "check": "leaves",
+   "match": "p3008:",
+   "why": "Volume III: a title page, printed contents, or other preliminary leaf of the separate volume, left out of the one-volume edition"
+  },
+  {
+   "check": "leaves",
+   "match": "p3009:",
+   "why": "Volume III: a title page, printed contents, or other preliminary leaf of the separate volume, left out of the one-volume edition"
+  },
+  {
+   "check": "leaves",
+   "match": "p4012:",
+   "why": "Volume IV: a title page, printed contents, or other preliminary leaf of the separate volume, left out of the one-volume edition"
+  },
+  {
+   "check": "leaves",
+   "match": "p4013:",
+   "why": "Volume IV: a title page, printed contents, or other preliminary leaf of the separate volume, left out of the one-volume edition"
+  },
+  {
+   "check": "leaves",
+   "match": "p5008:",
+   "why": "New Series, Volume I: a title page, printed contents, or other preliminary leaf of the separate volume, left out of the one-volume edition"
+  },
+  {
+   "check": "leaves",
+   "match": "p5009:",
+   "why": "New Series, Volume I: a title page, printed contents, or other preliminary leaf of the separate volume, left out of the one-volume edition"
+  },
+  {
+   "check": "leaves",
+   "match": "p4042:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4043:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4146:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4147:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4148:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4149:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4150:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4159:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4160:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4161:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4189:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4190:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4191:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4192:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4201:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4202:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4214:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4215:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4216:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4251:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4252:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4253:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4276:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4277:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4278:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4279:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4283:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4284:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4285:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4288:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4357:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4441:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4451:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4452:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4453:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4454:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4510:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4511:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4529:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4588:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4589:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4590:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4591:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4592:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4604:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4607:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4608:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4609:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4610:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4647:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4648:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p4692:",
+   "why": "Volume IV: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p5103:",
+   "why": "New Series, Volume I: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p5104:",
+   "why": "New Series, Volume I: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p5106:",
+   "why": "New Series, Volume I: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p5107:",
+   "why": "New Series, Volume I: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p5108:",
+   "why": "New Series, Volume I: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p5109:",
+   "why": "New Series, Volume I: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p5110:",
+   "why": "New Series, Volume I: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p5111:",
+   "why": "New Series, Volume I: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p5112:",
+   "why": "New Series, Volume I: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p5113:",
+   "why": "New Series, Volume I: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p5183:",
+   "why": "New Series, Volume I: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p5184:",
+   "why": "New Series, Volume I: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p5185:",
+   "why": "New Series, Volume I: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p5186:",
+   "why": "New Series, Volume I: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p5187:",
+   "why": "New Series, Volume I: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p5295:",
+   "why": "New Series, Volume I: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p5296:",
+   "why": "New Series, Volume I: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p5297:",
+   "why": "New Series, Volume I: the whole leaf is a passage given once elsewhere in the book (compile.json cuts)"
+  },
+  {
+   "check": "leaves",
+   "match": "p5179:",
+   "why": "New Series, Volume I: printed pp. 166–167 were photographed twice; the second pair of images is left out, as in the separate volume"
+  },
+  {
+   "check": "leaves",
+   "match": "p5180:",
+   "why": "New Series, Volume I: printed pp. 166–167 were photographed twice; the second pair of images is left out, as in the separate volume"
+  },
+  {
+   "check": "source",
+   "match": "no source.json",
+   "why": "A compiled book has no scans of its own: the page images are cached in Drive with each of the separate volumes (their source.json)."
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-30",
+  "pages": 39,
+  "words": 11866,
+  "differences": 19,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "boxiana v1"
+ },
+ "keep_hyphens": [
+  "p1081",
+  "p2405",
+  "p2495",
+  "p2522",
+  "p3629",
+  "p4162",
+  "p4349",
+  "p4565",
+  "p5070",
+  "p5160",
+  "p5217",
+  "p5317",
+  "p5430"
+ ],
+ "toc_entries": [
+  {
+   "at": "p3637",
+   "starts": "Good Conduct",
+   "title": "Good Conduct of the Prize Ring",
+   "editor": false
+  },
+  {
+   "at": "p3642",
+   "starts": "Public Challenges",
+   "title": "Public Challenges and Answers",
+   "editor": false
+  },
+  {
+   "at": "p3645",
+   "starts": "Election of the Fancy",
+   "title": "Election of the Fancy",
+   "editor": false
+  },
+  {
+   "at": "p5654",
+   "starts": "Splendid Service of ",
+   "title": "Splendid Service of Plate, Presented to John Jackson, Esq",
+   "editor": false
+  },
+  {
+   "at": "p5655",
+   "starts": "The Benefit for the ",
+   "title": "The Benefit for the Starving Peasantry of Ireland",
+   "editor": false
+  },
+  {
+   "at": "p5656",
+   "starts": "Illustrations of Rom",
+   "title": "Illustrations of Roman History",
+   "editor": false
+  },
+  {
+   "at": "p5660",
+   "starts": "Sporting a Toe on th",
+   "title": "Sporting a Toe on the Water",
+   "editor": false
+  },
+  {
+   "at": "p5662",
+   "starts": "Sound Bottom; or, Un",
+   "title": "Sound Bottom; or, University Passport",
+   "editor": false
+  },
+  {
+   "at": "p5663",
+   "starts": "The Ring, but No Fig",
+   "title": "The Ring, but No Fighting, yet a Good Day’s Play among the Sheenies, and a Night into the Bargain!",
+   "editor": false
+  },
+  {
+   "at": "p5665",
+   "starts": "The “Nonpareil” and ",
+   "title": "The “Nonpareil” and the Mayor of Canterbury",
+   "editor": false
+  },
+  {
+   "at": "p5667",
+   "starts": "Sketch.—The Pugilist",
+   "title": "Sketch.—The Pugilist",
+   "editor": false
+  },
+  {
+   "at": "p5668",
+   "starts": "Alphabet for the Fan",
+   "title": "Alphabet for the Fancy",
+   "editor": false
+  },
+  {
+   "at": "p5669",
+   "starts": "The Swell’s Apology ",
+   "title": "The Swell’s Apology for Joining the Fancy",
+   "editor": false
+  },
+  {
+   "at": "p5670",
+   "starts": "Milling; a New Song ",
+   "title": "Milling; a New Song to an Old Tune",
+   "editor": false
+  },
+  {
+   "at": "p5671",
+   "starts": "The Mill.",
+   "title": "The Mill",
+   "editor": false
+  },
+  {
+   "at": "p5673",
+   "starts": "Milling Ho!",
+   "title": "Milling Ho!",
+   "editor": false
+  },
+  {
+   "at": "p5674",
+   "starts": "Pugilistic Paradoxes",
+   "title": "Pugilistic Paradoxes",
+   "editor": false
+  },
+  {
+   "at": "p5676",
+   "starts": "The Brave Unfortunat",
+   "title": "The Brave Unfortunate Oliver",
+   "editor": false
+  },
+  {
+   "at": "p5677",
+   "starts": "Caleb Baldwin’s Sent",
+   "title": "Caleb Baldwin’s Sentimental Soliloquy",
+   "editor": false
+  },
+  {
+   "at": "p5677",
+   "starts": "Tom Spring’s Canzone",
+   "title": "Tom Spring’s Canzonet to His Swell Patron",
+   "editor": false
+  },
+  {
+   "at": "p5678",
+   "starts": "Parody on Part of Gr",
+   "title": "Parody on Part of Gray’s “Elegy in a Churchyard:”",
+   "editor": false
+  },
+  {
+   "at": "p5679",
+   "starts": "The Championship: A ",
+   "title": "The Championship: A New Song",
+   "editor": false
+  },
+  {
+   "at": "p5681",
+   "starts": "Capers at Chichester",
+   "title": "Capers at Chichester",
+   "editor": false
+  },
+  {
+   "at": "p5682",
+   "starts": "The Plough and Milli",
+   "title": "The Plough and Milling Heroes",
+   "editor": false
+  },
+  {
+   "at": "p5684",
+   "starts": "The Two Brums.",
+   "title": "The Two Brums",
+   "editor": false
+  },
+  {
+   "at": "p5685",
+   "starts": "The Tears of the Eas",
+   "title": "The Tears of the East, for the Defeat of Josh. Hudson",
+   "editor": false
+  },
+  {
+   "at": "p5686",
+   "starts": "The Laurels of Sprin",
+   "title": "The Laurels of Spring",
+   "editor": false
+  },
+  {
+   "at": "p5687",
+   "starts": "The Battle of Birdha",
+   "title": "The Battle of Birdham Bridge",
+   "editor": false
+  },
+  {
+   "at": "p5689",
+   "starts": "A New Song on Spring",
+   "title": "A New Song on Spring and Langan",
+   "editor": false
+  },
+  {
+   "at": "p5690",
+   "starts": "On the Great Fight b",
+   "title": "On the Great Fight between Cannon and Hudson",
+   "editor": false
+  },
+  {
+   "at": "p5691",
+   "starts": "England’s Champion.",
+   "title": "England’s Champion",
+   "editor": false
+  },
+  {
+   "at": "p5691",
+   "starts": "Pulling and Hauling.",
+   "title": "Pulling and Hauling",
+   "editor": false
+  },
+  {
+   "at": "p5693",
+   "starts": "On the Fight between",
+   "title": "On the Fight between Boscow the Butcher & Paddy M‘Gee",
+   "editor": false
+  },
+  {
+   "at": "p5694",
+   "starts": "On the True Principl",
+   "title": "On the True Principles of Milling",
+   "editor": false
+  }
+ ]
+}

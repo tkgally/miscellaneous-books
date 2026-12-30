@@ -224,3 +224,8 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
   complete but for the pages after the dedication (after p. vi; its index cites pp. vii, x, and xv: how the author fared
   in Chancery). Neither scan has them, so the book is published without them, and says so. A scan or photograph of
   pp. vii–xvi from any other copy would complete it.
+- ***Boxiana* in one volume: what was left out as repeated** (2026-12-30; published, `books/boxiana/log.md`). Vol. IV and the New
+  Series print many of the same fight reports and letters. Each is given once (the fuller version; where alike, Egan's), with a line
+  in brackets in the other place: 55 such places, about 41,000 words. Songs and short pieces are left where they stand. Some of
+  Badcock's short footnotes and remarks go with the reports left out (the separate volume keeps them all). Is that how you want
+  “only one version”? It can be changed in a later version.

@@ -55,19 +55,19 @@ One pull request each, in this order. A session that begins one finishes it or l
 2. `boxiana-egan-4` (New Series I) from both scans. **Done, published 2026-12-29.**
 3. `boxiana-egan-1-revised` from LA84. **Done, published 2026-12-29.**
 4. New versions of `boxiana-egan-1` (notes, label), `-2`, and `-3` (p. 272; errors the comparison finds). **Done, published 2026-12-30** (vol. II has the plate of Power and Lancaster from LA84).
-5. `boxiana`: the single-volume reading edition, compiled from the published page files, not transcribed again. Text of
+5. `boxiana` (**done, published 2026-12-30**): the single-volume reading edition, compiled from the published page files, not transcribed again. Text of
    vol. I: the revised one (Egan’s last). Decisions below.
 6. When a scan of New Series II is found: a book of its own, then a new version of `boxiana` with it.
 
 **The order from 2026-12-30** (Tom: Vol. IV with the next run, and in the combined volume), one session each:
-(a) `boxiana-badcock-4` (**done, published 2026-12-30**); (b) item 4, the new versions (**done 2026-12-30**); (c) item 5, the single volume, now with Vol. IV.
+(a) `boxiana-badcock-4` (**done, published 2026-12-30**); (b) item 4, the new versions (**done 2026-12-30**); (c) item 5, the single volume, now with Vol. IV (**done 2026-12-30**).
 
 ## The single-volume edition: decisions
 
 - “For reading, not scholarship”: one version of anything that has several. An editorial note at the beginning, brief, in
   plain language, saying that Claude wrote it.
-- **Made by `tools/compile_volumes.py wip/boxiana`** from the volumes' own page files (nothing is transcribed again): the spec is
-  `wip/boxiana/compile.json`, the hand-written first pages are in `wip/boxiana/own/`. Run again after any change to a volume, and
+- **Made by `tools/compile_volumes.py books/boxiana`** from the volumes' own page files (nothing is transcribed again): the spec is
+  `books/boxiana/compile.json`, the hand-written first pages are in `books/boxiana/own/`. Run again after any change to a volume, and
   when a missing volume arrives. Tried on 2026-12-29 with the three published volumes: every preflight check of the text passed.
 - **Order and choice:** a part for each volume, in the order of publication: I in the revised text (Egan's last), II, III,
   Badcock's IV (offset 4000), New Series I; New Series II takes its place (offset 6000) when we have it. Left out: the volumes'
@@ -85,7 +85,7 @@ One pull request each, in this order. A session that begins one finishes it or l
     Egan's in the New Series. In the other place stands one line in brackets and italics that says what is left out and leads to it:
     “[<i>The report of this fight is given in the New Series, page <pref to="NS1161">161</pref>.</i>]”. Where the introduction or
     the comments around it differ, they stay in both. Songs, letters and quotations under about 150 words are left alone.
-  - It needs a `cuts` entry in `compile_volumes.py` (with a test): for a part, the leaf and first words where the cut begins, the
+  - Done with the `cuts` entry in `compile_volumes.py` (with a test): for a part, the leaf and first words where the cut begins, the
     leaf and last words where it ends, and the line put in its place; pages emptied by a cut are left out. The volumes' own books are never cut.
   - A subagent (reader model) reads each pair and says which is fuller and where the cut begins and ends; the session looks at the seams.
 - **Page numbers** are the volumes' own with the volume before them (`II.187`; New Series I: `NS1.187`), so that a reference in
