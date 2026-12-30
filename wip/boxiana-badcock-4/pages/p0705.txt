@@ -60,7 +60,7 @@ Sparring there, and yokelism <pref>139</pref>
 
 [[center]] THE END.
 
-# List of Plates.
+## List of Plates.
 
 George Head <i>Frontispiece.</i>
 

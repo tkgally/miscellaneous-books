@@ -1,0 +1,182 @@
+[ FAIL (1)] meta: book.json: required fields present and sane
+            - book.json: summary has 1 words (30–220 expected)
+[ FAIL (1)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+            - p0701: illegible mark 〓: 'Its imbecility and venality exposed, <pref>59</pref>, <pref>61</pref>,'
+[FAIL (26)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - [[cont]] with nothing to continue, treated as a new block: p0161
+            - [[cont]] with nothing to continue, treated as a new block: p0193
+            - [[cont]] not at the top of a page, dropped: p0246
+            - [[cont]] not at the top of a page, dropped: p0254
+            - [[cont]] not at the top of a page, dropped: p0260
+            - [[cont]] with nothing to continue, treated as a new block: p0280
+            - [[cont]] with nothing to continue, treated as a new block: p0300
+            - [[cont]] with nothing to continue, treated as a new block: p0354
+            - [[cont]] with nothing to continue, treated as a new block: p0366
+            - [[cont]] with nothing to continue, treated as a new block: p0369
+            - [[cont]] with nothing to continue, treated as a new block: p0386
+            - [[cont]] with nothing to continue, treated as a new block: p0420
+            - [[cont]] with nothing to continue, treated as a new block: p0426
+            - [[cont]] with nothing to continue, treated as a new block: p0455
+            - [[cont]] with nothing to continue, treated as a new block: p0488
+            - [[cont]] with nothing to continue, treated as a new block: p0512
+            - [[cont]] with nothing to continue, treated as a new block: p0525
+            - [[cont]] with nothing to continue, treated as a new block: p0530
+            - [[cont]] with nothing to continue, treated as a new block: p0547
+            - [[cont]] with nothing to continue, treated as a new block: p0567
+            - [[cont]] with nothing to continue, treated as a new block: p0576
+            - [[cont]] with nothing to continue, treated as a new block: p0616
+            - [[cont]] with nothing to continue, treated as a new block: p0624
+            - [[cont]] with nothing to continue, treated as a new block: p0657
+            - [[cont]] with nothing to continue, treated as a new block: p0676
+            - [[cont]] with nothing to continue, treated as a new block: p0680
+[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+            - pages→JSON text: texts differ from character 378696: …se,Painthismug,andsmuthiseyes.DaCapo.HisbrainascendsonFancy'… / …se,Painthismug,andsmuthiseyes.[[right]]DaCapo.Hisbrainascend…
+[ FAIL (7)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+            - text: …'t his mug, and smut his eyes. [[right]] Da Capo. His brain asc'…
+            - text: …'ug, and smut his eyes. [[right]] Da Capo. His brain ascends on'…
+            - text: …' sconce, close up their eyes. [[right]] Da Capo. But Peter is '…
+            - text: …', close up their eyes. [[right]] Da Capo. But Peter is no chau'…
+            - text: …'f his father, and not to lead <verse> A dull, inglorious life! </v'…
+            - text: …'rse> A dull, inglorious life! </verse> anxiously seeking the path o'…
+            - text: …'78, 399, 402, 432, 445, 450, 4〓7, 538, 541 PUGILISTS, public '…
+[       ok] straight-quotes: no straight ' or " in the text
+[ FAIL (2)] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+            - p0687: space at the start or end of a block: ' Who when distress o’erwhelm’d a sister '
+            - p0687: space at the start or end of a block: ' Who, when a brother yields to heav’n hi'
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[look (11)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0050: …e over thought-|ful, wanting of… (hyphen removed; check)
+            - hyphen join at p0108: …to fun and jol-|lity), and the … (hyphen removed; check)
+            - hyphen join at p0112: …<i>tune</i> in-|tervened, by am… (hyphen removed; check)
+            - hyphen join at p0162: …i> in the post-|chaise, wished … (hyphen removed; check) — the book prints “post-chaise” elsewhere: keep_hyphens?
+            - hyphen join at p0201: …hout disparage-|ment, <i>gamer<… (hyphen removed; check)
+            - hyphen join in a quotation at p0307: …s were the com-|pletest contras… (hyphen removed; check)
+            - hyphen join at p0349: …g <i>diver</i>-|<i>kids</i> and… (hyphen removed; check)
+            - hyphen join at p0431: …<i>acciden</i>-|<i>tally.</i> O… (hyphen removed; check)
+            - hyphen join at p0523: …nd-up</i>—copy-|ing from a more… (hyphen removed; check)
+            - hyphen join at p0565: …t in the Prize-|Ring, and three… (hyphen removed; check) — the book prints “prize-ring” elsewhere: keep_hyphens?
+            - (and 49 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (1)] folios: printed page numbers that break the sequence
+            - p0261: page 236 after page 237 (p0260)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (13)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0084: closing ” with no opening “: 'that to the martial spirit of our people do we owe our natio'
+            - p0097: closing ” with no opening “: 'Upon being declared victor, Neat leaped off the ground for j'
+            - p0108: closing ” with no opening “: 'The chief attraction of the evening next appeared with Parso'
+            - p0116: closing ” with no opening “: 'Salaries amounting to twelve sovereigns a week are said to b'
+            - p0123: closing ” with no opening “: 'The money forfeited was not, however, given up instantly; fo'
+            - p0137: closing ” with no opening “: 'With laudable ambition, Josh aspires to the honour of the Ch'
+            - p0150: closing ” with no opening “: 'Remarks.—This proved an electrifying touch indeed to the bac'
+            - p0158: closing ” with no opening “: 'This battle, on which large sums of money depended, took pla'
+            - p0170: closing ” with no opening “: 'Shortly after, a new west-countryman, who had been sarving t'
+            - p0254: closing ” with no opening “: 'Together, with some other presents (aside), amount not known'
+            - p0482: closing ” with no opening “: 'He was not long left to lament his disappointment, for Belch'
+            - p0497: closing ” with no opening “: 'wind?” said Josh. “Like a horse,” was the reply from Hall “T'
+            - p0503: closing ” with no opening “: 'Twelfth.—Hudson came up determined upon taking it out of the'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[look (20)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0105: verse continued from p0104: stanzas before [9, 9, 2] | here [10] (a stanza ending at the page foot needs no [[cont]])
+            - p0238: verse continued from p0237: stanzas before [8, 4] | here [6, 14] (a stanza ending at the page foot needs no [[cont]])
+            - p0263: verse continued from p0262: stanzas before [6] | here [6, 6, 6] (a stanza ending at the page foot needs no [[cont]])
+            - p0300: verse continued from p0299: stanzas before [] | here [2] (a stanza ending at the page foot needs no [[cont]])
+            - p0433: verse continued from p0432: stanzas before [11, 3] | here [5, 8] (a stanza ending at the page foot needs no [[cont]])
+            - p0434: verse continued from p0433: stanzas before [5, 5, 5] | here [5, 5] (a stanza ending at the page foot needs no [[cont]])
+            - p0466: verse continued from p0465: stanzas before [6] | here [6, 4, 14] (a stanza ending at the page foot needs no [[cont]])
+            - p0467: verse continued from p0466: stanzas before [4, 14, 10] | here [5, 5, 6] (a stanza ending at the page foot needs no [[cont]])
+            - p0468: verse continued from p0467: stanzas before [8, 4] | here [4] (a stanza ending at the page foot needs no [[cont]])
+            - p0585: verse continued from p0584: stanzas before [8] | here [8] (a stanza ending at the page foot needs no [[cont]])
+            - p0683: verse continued from p0682: stanzas before [10] | here [18] (a stanza ending at the page foot needs no [[cont]])
+            - p0684: verse continued from p0683: stanzas before [12] | here [14] (a stanza ending at the page foot needs no [[cont]])
+            - p0685: verse continued from p0684: stanzas before [16] | here [4] (a stanza ending at the page foot needs no [[cont]])
+            - p0686: verse continued from p0685: stanzas before [30] | here [6] (a stanza ending at the page foot needs no [[cont]])
+            - p0687: verse continued from p0686: stanzas before [2] | here [22] (a stanza ending at the page foot needs no [[cont]])
+            - p0688: verse continued from p0687: stanzas before [8, 8, 8] | here [8, 8, 8] (a stanza ending at the page foot needs no [[cont]])
+            - p0689: verse continued from p0688: stanzas before [8, 4] | here [4, 4, 4] (a stanza ending at the page foot needs no [[cont]])
+            - p0690: verse continued from p0689: stanzas before [8, 4] | here [4, 8, 8] (a stanza ending at the page foot needs no [[cont]])
+            - p0691: verse continued from p0690: stanzas before [19] | here [10, 13, 14] (a stanza ending at the page foot needs no [[cont]])
+            - p0692: verse continued from p0691: stanzas before [2] | here [7, 9, 9] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (22)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0063: “alterative” — “alternative” is common (79; a letter dropped or transposed?)
+            - p0110: “biding” — “hiding” is common (71)
+            - p0132: “rooked” — “crooked” is common (49; a letter dropped or transposed?)
+            - p0138: “rater” — “rather” is common (2798; a letter dropped or transposed?)
+            - p0236: “bating” — “beating” is common (160; a letter dropped or transposed?)
+            - p0245: “chise” — “chaise” is common (67; a letter dropped or transposed?)
+            - p0265: “ation” — “nation” is common (1422; a letter dropped or transposed?)
+            - p0279: “fisrt” — “first” is common (8806; a letter dropped or transposed?)
+            - p0298: “tunder” — “thunder” is common (112; a letter dropped or transposed?)
+            - p0363: “scribed” — “ascribed” is common (96; a letter dropped or transposed?)
+            - p0364: “apear” — “appear” is common (1483; a letter dropped or transposed?)
+            - p0365: “apears” — “appears” is common (970; a letter dropped or transposed?)
+            - p0400: “fuil” — “full” is common (2716)
+            - p0400: “dentical” — “identical” is common (62; a letter dropped or transposed?)
+            - p0417: “piked” — “picked” is common (194; a letter dropped or transposed?)
+            - p0442: “faternity” — “fraternity” is common (66; a letter dropped or transposed?)
+            - p0448: “potatos” — “potatoes” is common (42; a letter dropped or transposed?)
+            - p0488: “slighest” — “slightest” is common (245; a letter dropped or transposed?)
+            - p0581: “evidenly” — “evidently” is common (383; a letter dropped or transposed?)
+            - p0586: “caree” — “career” is common (362; a letter dropped or transposed?)
+            - p0621: “eights” — “weights” is common (84; a letter dropped or transposed?)
+            - p0685: “hehind” — “behind” is common (1054)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (9)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0066: “many many” in …eterious admixtures, for many many ; in th…
+            - p0088: “and and” in …young to Yorkshire, ; and and was ; un…
+            - p0116: “the the” in …“Life in London” ; on the the 29th of Ma…
+            - p0152: “the the” in …made great inroads upon the the constituti…
+            - p0543: “of of” in …to retire to the corners of of the Ring; a…
+            - p0571: “in in” in …ird hit at the mark, put in in Reynolds’s…
+            - p0582: “down down” in …ribs and wind, and went down down wofully d…
+            - p0630: “to to” in …om the moment of setting-to to the termina…
+            - p0639: “a a” in …s than “the valuation of a a ; of an ho…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (14)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0095: “backbone” (the book also has it hyphenated, 2×)
+            - p0110: “daylight” (the book also has it hyphenated, 2×)
+            - p0242: “overweighted” (the book also has it hyphenated, 2×)
+            - p0258: “misdoings” (the book also has it hyphenated, 1×)
+            - p0274: “outdone” (the book also has it hyphenated, 1×)
+            - p0299: “preconcert” (the book also has it hyphenated, 1×)
+            - p0302: “aforementioned” (the book also has it hyphenated, 1×)
+            - p0470: “fistycuffs” (the book also has it hyphenated, 5×)
+            - p0528: “yellowman” (the book also has it hyphenated, 5×)
+            - p0584: “headwork” (the book also has it hyphenated, 2×)
+            - p0653: “straightforward” (the book also has it hyphenated, 1×)
+            - p0672: “outfought” (the book also has it hyphenated, 5×)
+            - p0689: “tiptop” (the book also has it hyphenated, 5×)
+            - p0702: “lapstone” (the book also has it hyphenated, 1×)
+[ look (4)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+            - p0102: 'and'
+            - p0334: 'anxiously seeking the path of glory, informs all those heroe'
+            - p0560: 'was as nothing to this day: for example, two tight boys (per'
+            - p0620: 'on market-days, selling the produce of his land. Here was br'
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0356: “collision Our” in …might come in contact or collision Our own may be  ;…
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: boxiana-badcock-4 v1 — 39 to fix, 1 waived; to look at: hyphen-joins 11, folios 1, quote-balance 13, verse-joins 20, rare-forms 22, doubled-words 9, closed-compounds 14, after-block 4, missing-stop 1 — tools@6347a0b2 2026-12-30

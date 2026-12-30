@@ -83,6 +83,196 @@
    "title": "Advertisement"
   },
   {
+   "at": "p0020",
+   "kind": "chapter",
+   "title": "The Art of Training"
+  },
+  {
+   "at": "p0026",
+   "kind": "chapter",
+   "title": "Captain Barclay’s Method of Training the Pedestrian; and, by Natural Inference, the Pugilist Also"
+  },
+  {
+   "at": "p0045",
+   "kind": "chapter",
+   "title": "Practical Advice on Training, with a Particular View to Pugilistic Encounters"
+  },
+  {
+   "at": "p0074",
+   "kind": "chapter",
+   "title": "Bill Neat"
+  },
+  {
+   "at": "p0136",
+   "kind": "chapter",
+   "title": "Josh Hudson"
+  },
+  {
+   "at": "p0176",
+   "kind": "chapter",
+   "title": "Tom Hickman"
+  },
+  {
+   "at": "p0248",
+   "kind": "chapter",
+   "title": "Of Tom Rowe"
+  },
+  {
+   "at": "p0256",
+   "kind": "chapter",
+   "title": "Tom Oliver"
+  },
+  {
+   "at": "p0273",
+   "kind": "chapter",
+   "title": "Bill Abbot"
+  },
+  {
+   "at": "p0294",
+   "kind": "chapter",
+   "title": "Peter Crawley"
+  },
+  {
+   "at": "p0322",
+   "kind": "chapter",
+   "title": "Jack Carter"
+  },
+  {
+   "at": "p0333",
+   "kind": "chapter",
+   "title": "Tom Spring"
+  },
+  {
+   "at": "p0372",
+   "kind": "chapter",
+   "title": "Cy Davis"
+  },
+  {
+   "at": "p0387",
+   "kind": "chapter",
+   "title": "Charley Giblets"
+  },
+  {
+   "at": "p0396",
+   "kind": "chapter",
+   "title": "The Inimitable George Head"
+  },
+  {
+   "at": "p0408",
+   "kind": "chapter",
+   "title": "Jack Randall"
+  },
+  {
+   "at": "p0445",
+   "kind": "chapter",
+   "title": "Jack Martin"
+  },
+  {
+   "at": "p0476",
+   "kind": "chapter",
+   "title": "Jack Cabbage"
+  },
+  {
+   "at": "p0490",
+   "kind": "chapter",
+   "title": "Ned Neale"
+  },
+  {
+   "at": "p0508",
+   "kind": "chapter",
+   "title": "Dick Curtis"
+  },
+  {
+   "at": "p0526",
+   "kind": "chapter",
+   "title": "George Curtis"
+  },
+  {
+   "at": "p0527",
+   "kind": "chapter",
+   "title": "Peter Warren"
+  },
+  {
+   "at": "p0532",
+   "kind": "chapter",
+   "title": "Paddington Jones"
+  },
+  {
+   "at": "p0539",
+   "kind": "chapter",
+   "title": "Tom Shelton"
+  },
+  {
+   "at": "p0549",
+   "kind": "chapter",
+   "title": "Ben Burn"
+  },
+  {
+   "at": "p0552",
+   "kind": "chapter",
+   "title": "Aby Belasco"
+  },
+  {
+   "at": "p0569",
+   "kind": "chapter",
+   "title": "Pat Halton"
+  },
+  {
+   "at": "p0577",
+   "kind": "chapter",
+   "title": "Phil Sampson"
+  },
+  {
+   "at": "p0596",
+   "kind": "chapter",
+   "title": "Jack Cooper"
+  },
+  {
+   "at": "p0617",
+   "kind": "chapter",
+   "title": "Dav Hudson"
+  },
+  {
+   "at": "p0620",
+   "kind": "chapter",
+   "title": "Hudson the Third"
+  },
+  {
+   "at": "p0621",
+   "kind": "chapter",
+   "title": "Issy Belasco"
+  },
+  {
+   "at": "p0625",
+   "kind": "chapter",
+   "title": "Peace Inglis"
+  },
+  {
+   "at": "p0635",
+   "kind": "chapter",
+   "title": "Jem Ward"
+  },
+  {
+   "at": "p0659",
+   "kind": "chapter",
+   "title": "Bill Hall"
+  },
+  {
+   "at": "p0667",
+   "kind": "chapter",
+   "title": "Aleck Reid"
+  },
+  {
+   "at": "p0669",
+   "kind": "chapter",
+   "title": "Dick Defoe"
+  },
+  {
+   "at": "p0672",
+   "kind": "chapter",
+   "title": "Arthur Mathison"
+  },
+  {
    "at": "p0682",
    "kind": "appendix",
    "title": "Appendix"
@@ -91,5 +281,8 @@
    "at": "p0694",
    "kind": "index"
   }
- ]
+ ],
+ "frontispiece": "p0011-1",
+ "omitted_from_reading": "The index and the list of plates are in the JSON only.",
+ "summary": "x"
 }
