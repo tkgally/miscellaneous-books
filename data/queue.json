@@ -886,7 +886,8 @@
    "place": "New York",
    "publisher": "G. P. Putnam & Co.",
    "images": 476,
-   "status": "queued",
+   "status": "in progress",
+   "started": "2026-12-30",
    "checked": "2026-12-17",
    "note": "Library of Congress, 600 ppi. Alternates: landsofsaracenor00tayl (UC 1856), cu31924031496882 (1857). Scan found by a search subagent; scan check not yet done.",
    "priority": "medium"
