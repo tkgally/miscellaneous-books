@@ -1,7 +1,7 @@
 {
  "id": "boxiana-egan-2",
- "version": 1,
- "date": "2026-12-29",
+ "version": 2,
+ "date": "2026-12-30",
  "title": "Boxiana",
  "subtitle": "Or, Sketches of Modern Pugilism, from the Championship of Cribb to the Present Time",
  "short_title": "Boxiana",
@@ -20,7 +20,8 @@
  "series": {
   "id": "boxiana-egan",
   "volume": 2,
-  "volumes": 4
+  "volumes": 6,
+  "label": "Volume II"
  },
  "subjects": [
   "Boxing",
@@ -31,17 +32,35 @@
  "source": {
   "ia_identifier": "boxiana-vol-2-1824",
   "contributor": "National Sporting Library & Museum",
-  "hidden_leaves": []
+  "hidden_leaves": [],
+  "scans": [
+   {
+    "name": "the LA84 Digital Library",
+    "url": "https://digital.la84.org/digital/collection/p17103coll21/id/822"
+   }
+  ],
+  "extra_leaves": {
+   "p0111a": {
+    "what": "the plate of Power and Lancaster, facing printed page 91, from the LA84 scan (the Archive’s copy does not have it)"
+   }
+  }
  },
  "history": [
   {
    "version": 1,
    "date": "2026-12-29",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-30",
+   "note": "Printer’s errors marked, after comparison with another scan; the plate of Power and Lancaster added; the set is now counted as six volumes."
   }
  ],
  "notes_on_text": [
   "Transcribed from the 1824 printing named on the title page. The copy scanned also has an engraved title page dated 1829 and engraved portraits; the pictures are kept.",
+  "This is a reissue. The publishers’ advertisement in Volume IV (1824) says that the parts of the work that had to be reprinted were corrected by the new editor, who had taken over from Egan, and it points to the new edition of Volume II.",
+  "The plate of Power and Lancaster is taken from a scan of a later printing at the LA84 Digital Library (the copy transcribed does not have it); it carries that library’s mark.",
   "The reports of the fights are printed in smaller type than the rest; they are set here as ordinary paragraphs. Quoted letters, advertisements, and extracts are set off as quotations.",
   "The foot of the captions under some plates is cut off in the scan; words supplied or missing there are marked in the JSON.",
   "An owner of this copy wrote notes in some margins; they are not part of the book and are left out."
@@ -434,14 +453,15 @@
  ],
  "audit": {
   "method": "retranscription",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-29",
   "pages": 40,
   "words": 11520,
   "differences": 10,
   "errors": 0,
   "fixed": 0,
-  "seed": "boxiana-egan-2 v1"
+  "seed": "boxiana-egan-2 v1",
+  "note": "text unchanged except listed fixes (version 2)"
  },
  "keep_hyphens": [
   "p0405",

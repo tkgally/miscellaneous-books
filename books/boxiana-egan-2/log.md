@@ -4,7 +4,7 @@ IA: boxiana-vol-2-1824 (National Sporting Library & Museum; 628 images). Scan na
 Request: r004. Volume 2 of 4 (series boxiana-egan). Taken before vol. I, which waits for six missing pages.
 
 ## Status
-Published, version 1 (2026-12-29).
+Published, version 2 (2026-12-30).
 Drive cache: folder 1-rKDa2goqzpi750Lnq9ts_5j075Jhua7, all parts uploaded.
 
 ## Page map
@@ -39,6 +39,11 @@ Small type for the round-by-round reports; much verse; asterisk footnotes; no lo
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-29 | tools@444499a0 | 0 errors in 11,520 words, 40 pages | first publication |
+| 2 | 2026-12-30 | tools@185f42bc | version 1’s check; text unchanged except listed fixes | see below |
+
+## Version 2 (2026-12-30)
+
+23 printer’s errors marked and the correction on p0104 changed (from `boxiana-checks.md`), one more from the rare-word list (p0266); the plate of Power and Lancaster added as leaf p0111a from the LA84 scan (the only LA84 plate that no volume of ours had). Not applied, probable only: p0032 (“that they” left out), p0329 whom, p0573 from, p0180 Ledenhall, p0358 “in”. p0236 keeps `[[supplied f]]`. Rendered look: 12 views (vol. II: 10 and the plate’s page), no problems.
 
 ## Known issues
 - Captions under the plates on leaves 518 and 529 are cut at the foot in the scan.

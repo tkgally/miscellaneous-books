@@ -4,7 +4,7 @@ IA: boxiana-vol-3-1821 (National Sporting Library & Museum; 686 images). Scan na
 Request: r004. Volume 3 of 4 (series boxiana-egan).
 
 ## Status
-Published, version 1 (2026-12-29).
+Published, version 2 (2026-12-30).
 Drive cache: folder 1ZZ8jVhNatwI9_4GXEuWZgWOCzGjyLkk-, all 84 parts uploaded (pages-077.zip is there twice; the
 unrecorded copy 15cE8vBnrJc5cJWyaxT2ldtDVLRlgjkdF was left).
 
@@ -34,6 +34,7 @@ check its words. Handwriting on leaf 222 is not part of the text.
 | Stage | Date | Model (role, backend:model) | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
 | 1 | 2026-12-29 | tools@c17637b6 | 0 errors in 12,901 words, 40 pages | first publication |
+| 2 | 2026-12-30 | tools@185f42bc | version 1’s check; text unchanged except listed fixes | see below |
 | draft | 2026-12-29 | reader claude:claude-opus-5-6 | 673 | 46.53 | none refused |
 | corrections | 2026-12-29 | checker claude:claude-sonnet-5-6 | 673 | 22.22 | |
 | judge | 2026-12-29 | reader | 20 | 0.76 | 22 spots |
@@ -42,6 +43,10 @@ check its words. Handwriting on leaf 222 is not part of the text.
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+
+## Version 2 (2026-12-30)
+
+p. 272 (p0293) read in full from the LA84 scan (“1[[gap]] stone” is 14); five printer’s errors marked (four from the comparison, one from the rare-word list, p0094). LA84’s Cribb frontispiece and Josh Hudson plate are already in vols. I and II, so not added. Left as printed: p0407, p0481, p0064, p0426; the supplied words in three captions stay. Rendered look: 12 views (vol. II: 10 and the plate’s page), no problems.
 
 ## Known issues
 - The engraved vignette title page named in the binder’s directions is not in this copy.

@@ -1,7 +1,7 @@
 {
  "id": "boxiana-egan-1",
- "version": 1,
- "date": "2026-12-29",
+ "version": 2,
+ "date": "2026-12-30",
  "title": "Boxiana",
  "subtitle": "Or, Sketches of Ancient and Modern Pugilism, from the Days of the Renowned Broughton and Slack to the Heroes of the Present Milling Æra",
  "short_title": "Boxiana",
@@ -16,11 +16,12 @@
  "place": "London",
  "publisher": "G. Smeeton",
  "year": 1812,
- "edition_statement": "Volume I, 1812",
+ "edition_statement": "Volume I, the text of 1812",
  "series": {
   "id": "boxiana-egan",
   "volume": 1,
-  "volumes": 4
+  "volumes": 6,
+  "label": "Volume I (1812 text)"
  },
  "subjects": [
   "Boxing",
@@ -58,11 +59,18 @@
    "version": 1,
    "date": "2026-12-29",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-30",
+   "note": "Labeled as the text of 1812, with a note of the revised text; a few printer’s errors marked."
   }
  ],
  "omitted_from_reading": "The engraved title page (its picture is kept) and the index are in the JSON only.",
  "notes_on_text": [
+  "This is the text of 1812. A later text of the same volume, which Egan’s publishers revised to October 1821, is on this site as a separate book, “Volume I (text revised to 1821)”.",
   "Transcribed from a scan of the 1812 printing in which printed pages 230–231, 258–259, and 452–453 are missing. Their text is taken from a Google Books copy of another printing of the volume, whose lines and pages are divided differently; its spelling and punctuation may differ from the 1812 printing there.",
+  "The six pages taken from the other printing were compared with the revised text: they have the same words, except that they misprint the name Bitton once (corrected here); punctuation and capitals were not compared.",
   "The reports of the fights are printed in smaller type than the rest; they are set here as ordinary paragraphs. Quoted letters, advertisements, and rules are set off as quotations.",
   "Some captions under the plates are cut off at the foot in the scan and are incomplete here.",
   "The index corrects a name on page 12 (“Macnamara, read Montgomery”); the correction is applied there."
@@ -474,14 +482,15 @@
  ],
  "audit": {
   "method": "retranscription",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-29",
   "pages": 40,
   "words": 11814,
   "differences": 7,
   "errors": 1,
   "fixed": 1,
-  "seed": "boxiana-egan-1 v1"
+  "seed": "boxiana-egan-1 v1",
+  "note": "text unchanged except listed fixes (version 2)"
  },
  "keep_hyphens": [
   "p0177"

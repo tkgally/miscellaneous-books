@@ -4,7 +4,7 @@ IA: boxiana-vol-1-1812 (National Sporting Library & Museum; 535 images). Scan na
 Request: r004 (the four volumes of Boxiana, at the head of the queue). Volume 1 of 4 (series boxiana-egan).
 
 ## Status
-Published, version 1 (2026-12-29).
+Published, version 2 (2026-12-30).
 Drive cache: folder 1VUKd_ipKeNvHIWw8u3AgT4XXY4R14bQN, complete, with the pages from Tom's PDF.
 **For any later proofreading:** Tom put the PDF of the added pages in that folder as `Missing_Boxiana_1_pages.pdf`
 (Drive file id 1zmZ5tm9EMK8p0pjewKR8heGdFCzWpie3; 14 pages: printed pp. 229–232, 257–261, and 450–454 of the other
@@ -46,6 +46,11 @@ Footnotes (asterisks), verse, italics and small capitals, a two-column index; no
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-29 | tools@71671a05 | 1 error in 11,814 words, 40 pages; fixed | first publication; waiver: leaf p0120, a second shot of p. 98 |
+| 2 | 2026-12-30 | tools@185f42bc | version 1’s check; text unchanged except listed fixes | see below |
+
+## Version 2 (2026-12-30)
+
+Label “Volume I (1812 text)”, six volumes, a note leading to the revised text; six misprints marked (five found by the rare-word list, one in the added pages by comparison with the revised text). The six pages from the other printing have the same words as the revised text but for “Bilton” (printed so; marked); punctuation and capitals were not compared. Rendered look: 12 views (vol. II: 10 and the plate’s page), no problems.
 
 ## Known issues
 - Plate captions cut off at the foot in the scan (leaves 129, 174, 353, 415, 517); the silver cup plate is slightly
