@@ -1,0 +1,11 @@
+judge reader: 11 spots on 10 pages: {'verified': 7, 'draft': 4}; cost $0.40
+p0011 #1 [verified, sure: low] draft 'Feb.y 2, 182〓' | verified 'Feb.y 2. 182〓' | judge reads 'Feb.y 2. 182〓'
+p0087 #1 [draft, sure: medium] draft 'he</i>.......?' | verified 'he</i>......?' | judge reads 'he</i>.......?'
+p0192 #1 [verified, sure: medium] draft ' Oliver now;” but' | verified ' Oliver now;’ but' | judge reads ' Oliver now;’ but'
+p0202 #1 [draft, sure: low] draft 'The courage he' | verified 'The conrage he' | judge reads 'The courage he'
+p0276 #1 [verified, sure: low] draft 'Seventh—Oliver' | verified 'Seventh.—Oliver' | judge reads 'Seventh.—Oliver'
+p0292 #1 [verified, sure: low] draft 'Feb. 2. 1824.' | verified 'Feby. 2. 1824.' | judge reads 'Feby. 2. 1824.'
+p0401 #1 [draft, sure: low] draft '18th of August' | verified '13th of August' | judge reads '18th of August'
+p0675 #1 [draft, sure: low] draft 'that he appeared' | verified 'that be appeared' | judge reads 'that he appeared'
+p0675 #2 [verified, sure: low] draft 'Thirtieth.—In' | verified 'Thirtieth,—In' | judge reads 'Thirtieth,—In'
+p0696 #1 [verified, sure: medium] draft '<sc>Charley</sc>' | verified '<sc>Charlet</sc>' | judge reads '<sc>Charlet</sc>'
