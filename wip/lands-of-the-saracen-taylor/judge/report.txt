@@ -1,6 +1,0 @@
-judge reader: 5 spots on 5 pages: {'verified': 2, 'draft': 3}; cost $0.21
-p0011 #1 [verified, sure: low] draft '& Co 1855</i>' | verified '& Co 1855.</i>' | judge reads '& Co 1855.</i>'
-p0138 #1 [verified, sure: medium] draft 'You bring your' | verified 'Ycu bring your' | judge reads 'Ycu bring your'
-p0151 #1 [draft, sure: medium] draft 'march〓 The' | verified 'march. The' | judge reads "march〓 The (the lower part of the 'h' is broken away and no period is visible, only a wide sentence-space gap where one would have stood)"
-p0309 #1 [draft, sure: medium] draft 'purple of the hills' | verified 'purple ot the hills' | judge reads 'purple of the hills'
-p0434 #1 [draft, sure: low] draft 'Mateo says' | verified 'Matec says' | judge reads 'Mateo says'
