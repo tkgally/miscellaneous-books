@@ -284,5 +284,13 @@
  ],
  "frontispiece": "p0011-1",
  "omitted_from_reading": "The index and the list of plates are in the JSON only.",
- "summary": "x"
+ "summary": "John Badcock, who also wrote as “Jon Bee,” was a London writer on sporting life and slang. After Pierce Egan and the publisher of Boxiana fell out, the publisher had this fourth volume made without Egan; it is signed “The Editor.” Published in 1824, it covers bare-fist prize-fighting from 1821 to 1823. It begins with essays on training, then gives lives of boxers, among them Bill Neat, Josh Hudson, Tom Hickman, Tom Spring, Jack Randall, Jack Martin, and Dick Curtis, with round-by-round reports of fights, songs, and an appendix of verses. The book uses boxing slang throughout and speaks of Black, Irish, and Jewish fighters in the terms of its time.",
+ "notes_on_text": [
+  "Transcribed from Harvard University’s copy of the 1824 printing named on the title page, as scanned for Google Books and held by HathiTrust. Printed pages 229–230, where that copy has a torn corner, are read from the British Library’s copy.",
+  "The title page does not name the author. The attribution to John Badcock follows J. C. Reid, Bucks and Bruisers (1971).",
+  "About a quarter of the volume, chiefly reports of fights, is printed again nearly word for word in the New Series of Boxiana, volume I. It is transcribed here as this volume prints it.",
+  "The British Library’s copy has a further plate, of Ben Burn, which is missing from Harvard’s copy and is too poorly scanned in the other to be used. A portrait of Ben Burn is among the plates of volume II.",
+  "The reports of the fights are printed in smaller type than some of the text; they are set here as ordinary paragraphs. Quoted letters, advertisements, and extracts are set off as quotations.",
+  "One figure in one page number of the index is not printed in either copy; it is marked 〓 in the JSON."
+ ]
 }

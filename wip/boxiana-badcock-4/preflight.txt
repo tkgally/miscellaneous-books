@@ -179,4 +179,4 @@
             - p0356: “collision Our” in …might come in contact or collision Our own may be  ;…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: boxiana-badcock-4 v1 — 39 to fix, 1 waived; to look at: hyphen-joins 11, folios 1, quote-balance 13, verse-joins 20, rare-forms 22, doubled-words 9, closed-compounds 14, after-block 4, missing-stop 1 — tools@6347a0b2 2026-12-30
+preflight FAIL: boxiana-badcock-4 v1 — 39 to fix, 1 waived; to look at: hyphen-joins 11, folios 1, quote-balance 13, verse-joins 20, rare-forms 22, doubled-words 9, closed-compounds 14, after-block 4, missing-stop 1 — tools@dc57c1de 2026-12-30
