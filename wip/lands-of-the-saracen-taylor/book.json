@@ -1,0 +1,22 @@
+{
+ "id": "lands-of-the-saracen-taylor",
+ "version": 1,
+ "date": "2026-12-30",
+ "title": "The Lands of the Saracen",
+ "subtitle": "Or, Pictures of Palestine, Asia Minor, Sicily, and Spain",
+ "short_title": "The Lands of the Saracen",
+ "authors": [
+  {"name": "Bayard Taylor", "sort": "Taylor, Bayard", "born": 1825, "died": 1878}
+ ],
+ "place": "New York",
+ "publisher": "G. P. Putnam & Co.",
+ "year": 1856,
+ "edition_statement": "Printing of 1856 (copyright 1855)",
+ "subjects": ["Travel"],
+ "source": {
+  "ia_identifier": "landsofsaracen00tayl_1",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [0, 9, 10, 176, 177, 477]
+ },
+ "history": [{"version": 1, "date": "2026-12-30", "note": "First publication."}]
+}
