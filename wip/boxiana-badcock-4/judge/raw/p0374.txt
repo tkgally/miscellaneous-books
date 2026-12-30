@@ -1,1 +1,0 @@
-{"n": 1, "is": "B", "print": "<i>Bear Tap, Smithfield, Jan.</i> 26, 1822. <sc>Cyrus Davis.</sc> (both on one line: date at left, name at right)", "sure": "high"}

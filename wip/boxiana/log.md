@@ -7,7 +7,7 @@ Prepared 2026-12-29, Vol. IV added 2026-12-30: `compile.json` (the five volumes 
 and a bare `book.json`. **The last of the *Boxiana* pieces: each before it is a session's work of its own** (one
 pull request each). A session that finds the next of these undone does that instead of this book:
 (i) `boxiana-egan-4` published (done, 2026-12-29); (ii) `boxiana-egan-1-revised` published (done, 2026-12-29); 
-(iii) **`boxiana-badcock-4`, Vol. IV: the next run** (Tom, 2026-12-30; `wip/boxiana-badcock-4/log.md`); (iv) version 2 of `boxiana-egan-1`, `-2` and `-3` together, a
+(iii) `boxiana-badcock-4`, Vol. IV (done, 2026-12-30); (iv) **next:** version 2 of `boxiana-egan-1`, `-2` and `-3` together, a
 batch (the open rows of `notes/errata.md`; `notes/boxiana-checks.md`). Then this book:
 0. The reports that Vol. IV and New Series I both print: `cuts` in `compile_volumes.py`, as `notes/boxiana.md` says.
 1. `python3 tools/compile_volumes.py wip/boxiana`; look at the leaf ranges against the finished volumes' divisions.
