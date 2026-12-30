@@ -1,0 +1,112 @@
+{
+ "p0064": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page 62]]",
+   "replace": "[[page 52]]",
+   "draft": "[[page 62]]",
+   "verified": "[[page 52]]",
+   "context": "[[page 62]] ⏎  ⏎ # Chapter VI. ⏎ [[subtitle]] Journey from Piteå to Haparanda"
+  }
+ ],
+ "p0087": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Finnish, I herewith",
+   "replace": "Finnish, 1 herewith",
+   "draft": "Finnish, I herewith",
+   "verified": "Finnish, 1 herewith",
+   "context": "e will enable him to travel, as well as to give a sample of Finnish, I herewith copy my whole vocabulary: ⏎  ⏎ | one | üx | eight | kahexa | ⏎ | "
+  }
+ ],
+ "p0148": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "and that I shall",
+   "replace": "and that 1 shall",
+   "draft": "and that I shall",
+   "verified": "and that 1 shall",
+   "context": " Lapp, I cannot avoid thanking Heaven that I am not a Lapp, and that I shall never travel again with reindeer. ⏎  ⏎ The aberrations of our d"
+  }
+ ],
+ "p0153": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "announced midday",
+   "replace": "announced mid-day",
+   "draft": "nnounced midday",
+   "verified": "nnounced mid-day",
+   "context": "ver, and the sun, rolling his whole disc above the horizon, announced midday before we reached Kyrkessuando. As we drove up to the littl"
+  }
+ ],
+ "p0171": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>à.</i>",
+   "replace": "<i>å.</i>",
+   "draft": "<i>à.</i>",
+   "verified": "<i>å.</i>",
+   "context": "[[page 169]] ⏎  ⏎ [[cont]]<i>à.</i>” He pointed to a bed in the corner, out of which rose a sic"
+  }
+ ],
+ "p0260": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Its aspect saddened",
+   "replace": "Its aspeet saddened",
+   "draft": "Its aspect saddened",
+   "verified": "Its aspeet saddened",
+   "context": "s barns, out-houses and gardens utterly empty and desolate. Its aspect saddened the whole landscape. ⏎  ⏎ We stopped at the station of Lillehaa"
+  }
+ ],
+ "p0361": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "bound to do so,",
+   "replace": "bound to do so",
+   "draft": "und to do so,",
+   "verified": "und to do so",
+   "context": "e landlord for me, because then I won’t get it. You are not bound to do so, ⏎ "
+  }
+ ],
+ "p0404": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "<i>facsimile</i>",
+   "replace": "<i>fac-simile</i>",
+   "draft": "<i>facsimile</i>",
+   "verified": "<i>fac-simile</i>",
+   "context": "every Norwegian farmer, one sees the constitution, with the <i>facsimile</i> autographs of its signers, framed and conspicuously hung up"
+  }
+ ],
+ "p0445": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>including a comprehensive</sc>",
+   "replace": "INCLUDING A COMPREHENSIVE",
+   "draft": "<sc>including a comprehensive</sc>",
+   "verified": "INCLUDING A COMPREHENSIVE",
+   "context": " Washington. ⏎  ⏎ [[center]] THE FIRST FOUR VOLUMES ⏎  ⏎ [[center]] <sc>including a comprehensive</sc> ⏎  ⏎ [[center]] HISTORY OF THE AMERICAN REVOLUTION, ⏎  ⏎ [[center]]"
+  }
+ ],
+ "p0446": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "printed in Imperial",
+   "replace": "printed In Imperial",
+   "draft": "printed in Imperial",
+   "verified": "printed In Imperial",
+   "context": "ents each. Each volume will consist of 14 Parts, handsomely printed in Imperial 8vo. The whole work will be illustrated by about 80 superio"
+  }
+ ]
+}
