@@ -1,0 +1,340 @@
+{
+ "kind": "book",
+ "book": "northern-travel-taylor",
+ "bookdir": "wip/northern-travel-taylor",
+ "version": 1,
+ "seed": "northern-travel-taylor v1",
+ "readers": [
+  "reader"
+ ],
+ "corpus_words": 124533,
+ "strata": {
+  "book": {
+   "words": 124533,
+   "pages": 437,
+   "sampled": 40
+  }
+ },
+ "pages": [
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0031",
+   "words": 304,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0045",
+   "words": 297,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0046",
+   "words": 292,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0055",
+   "words": 294,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0079",
+   "words": 291,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0080",
+   "words": 297,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0085",
+   "words": 209,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0093",
+   "words": 302,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0120",
+   "words": 301,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0128",
+   "words": 216,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0134",
+   "words": 315,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0140",
+   "words": 288,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0149",
+   "words": 315,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0151",
+   "words": 297,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0164",
+   "words": 305,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0170",
+   "words": 309,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0184",
+   "words": 291,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0185",
+   "words": 327,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0189",
+   "words": 210,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0197",
+   "words": 222,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0211",
+   "words": 302,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0212",
+   "words": 197,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0259",
+   "words": 293,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0266",
+   "words": 310,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0281",
+   "words": 300,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0284",
+   "words": 294,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0317",
+   "words": 284,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0323",
+   "words": 216,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0334",
+   "words": 297,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0366",
+   "words": 296,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0368",
+   "words": 304,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0369",
+   "words": 295,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0370",
+   "words": 294,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0371",
+   "words": 106,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0374",
+   "words": 290,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0375",
+   "words": 305,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0420",
+   "words": 301,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0440",
+   "words": 550,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0442",
+   "words": 656,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "northern-travel-taylor",
+   "leaf": "p0446",
+   "words": 492,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
