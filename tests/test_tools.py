@@ -303,6 +303,29 @@ class CompileVolumes(unittest.TestCase):
         self.assertIn("scan-two/page/n3/", rh.Ctx(book, "web", names).scan_url("p2003"))
 
 
+    def test_a_passage_given_elsewhere_is_cut_from_the_one_book(self):
+        self.write("books/v1/pages/p0003.txt", "[[page 1]]\n\n# First of v1\n\nOurs.[[fnref *]] The report begins[[fnref *]] here\n\n[[fn *]] Kept note.\n\n[[fn *]] Lost note.\n")
+        self.write("books/v1/pages/p0004.txt", "[[page 2]]\n\n[[cont]]and runs\n\n[[image: A ring]]\n\non.\n")
+        self.write("books/v1/pages/p0005.txt", "[[page 3]]\n\n## Its second head\n\n<blockquote>\nThe end of it.\n</blockquote>\n\nOurs again.\n")
+        spec = json.loads(compile_volumes.read(os.path.join(self.out, "compile.json")))
+        spec["parts"][0].update(leaves="p0001-p0005", divisions={"p0001": None, "p0005": None}, cuts=[
+            {"from": ["p0003", "The report begins"], "to": ["p0005", "The end of it."], "line": '[See page <pref to="II2">2</pref>.]'}])
+        v1 = json.loads(compile_volumes.read(os.path.join(self.repo, "books/v1/book.json")))
+        v1["divisions"] = [d for d in v1["divisions"] if d["at"] not in ("p0004", "p0005")]
+        self.write("books/v1/book.json", json.dumps(v1))
+        self.write("wip/all/compile.json", json.dumps(spec))
+        compile_volumes.build(self.out, self.repo)
+        page = lambda n: compile_volumes.read(os.path.join(self.out, "pages", n + ".txt"))
+        self.assertEqual(page("p1003"), '[[page I.1]]\n\n# First of v1\n\nOurs.[[fnref *]]\n\n[See page <pref to="II2">2</pref>.]\n\n[[fn *]] Kept note.\n')
+        self.assertEqual(page("p1004"), "[[page I.2]]\n\n[[image: A ring]]\n")
+        self.assertEqual(page("p1005"), "[[page I.3]]\n\nOurs again.\n")
+        self.assertIn("The report begins", compile_volumes.read(os.path.join(self.repo, "books/v1/pages/p0003.txt")))
+        spec["parts"][0]["cuts"][0]["from"] = ["p0003", "# First"]
+        self.write("wip/all/compile.json", json.dumps(spec))
+        with self.assertRaises(SystemExit):
+            compile_volumes.build(self.out, self.repo)
+
+
 class RepeatedPassages(unittest.TestCase):
     """repeated_passages.py: a report printed in two volumes, with a word changed and over a page (*Boxiana* IV, 2026-12-30)."""
 
