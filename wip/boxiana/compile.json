@@ -45,6 +45,20 @@
    }
   },
   {
+   "book": "boxiana-badcock-4",
+   "offset": 4000,
+   "pages": "IV",
+   "leaves": "p0011-p0693",
+   "drop": [
+    "p0012-p0013"
+   ],
+   "title": "Volume IV",
+   "subtitle": "By John Badcock; first published in 1824",
+   "divisions": {
+    "p0011": null
+   }
+  },
+  {
    "book": "boxiana-egan-4",
    "offset": 5000,
    "pages": "NS1",

@@ -12,16 +12,19 @@ D. Snowdon, *Writing the Prizefight*, gives the same list; both checked against 
 | I | G. Smeeton, title page 1812, finished 1813; reissued by Sherwood from 1818 | Pierce Egan (“One of the Fancy”) | `boxiana-egan-1` (1812 text); `boxiana-egan-1-revised` (text revised to October 1821) |
 | II | Sherwood, 1818 | Egan | `boxiana-egan-2` (1824 reissue) |
 | III | Sherwood, 1821 | Egan | `boxiana-egan-3` |
-| IV | Sherwood, 1824 (part I, 1823) | John Badcock (“Jon Bee”), for the publisher, after the break with Egan | **no scan in hand** |
+| IV | Sherwood, 1824 (part I, 1823) | John Badcock (“Jon Bee”), for the publisher, after the break with Egan | `boxiana-badcock-4` (to be made next; scans in hand since 2026-12-30) |
 | New Series, I | G. Virtue, 1828 (signed “Vol. IV”) | Egan | `boxiana-egan-4` |
 | New Series, II | G. Virtue, 1829 (bound as “vol. V” in sets) | Egan | **no scan in hand** |
 
 - The dispute: in July 1823 the Court of Chancery let Egan go on if his title said “New Series”. Sets “in five volumes” are
   I–III and the New Series, without Badcock’s volume.
 - Reid says that Badcock revised Sherwood’s reissues of I–III from 1824 on, so that Egan’s own text is only in earlier ones.
-  Nothing found online confirms or denies it.
+  Vol. IV itself bears him out for vol. II: its “Advertisement” (pp. vii–viii) says that the change of editor was followed by corrections “by
+  the same hand” in the parts reprinted, “mostly visible in the New Edition, just issued, of Volume the Second”, with full-length
+  portraits in place of busts. That is the 1824 issue we transcribed (`boxiana-egan-2`): say so in its version 2. LA84's vol. II has the
+  busts; whether it is the older text, not a later printing as `boxiana-checks.md` says, is worth a second look then.
 - The volumes overlap in subject: the same fighter is taken up again in later volumes, and Badcock’s IV and the New Series
-  both report fights of 1821–1823.
+  both report fights of 1821–1823, often in the same words (below, the single-volume edition).
 
 ## The scans compared (2026-12-29)
 
@@ -54,7 +57,10 @@ One pull request each, in this order. A session that begins one finishes it or l
 4. New versions of `boxiana-egan-1` (notes, label), `-2`, and `-3` (p. 272; errors the comparison finds).
 5. `boxiana`: the single-volume reading edition, compiled from the published page files, not transcribed again. Text of
    vol. I: the revised one (Egan’s last). Decisions below.
-6. When Tom supplies Badcock’s IV or New Series II: each a book of its own, then a new version of `boxiana` with it.
+6. When a scan of New Series II is found: a book of its own, then a new version of `boxiana` with it.
+
+**The order from 2026-12-30** (Tom: Vol. IV with the next run, and in the combined volume), one session each:
+(a) `boxiana-badcock-4`; (b) item 4, the new versions; (c) item 5, the single volume, now with Vol. IV.
 
 ## The single-volume edition: decisions
 
@@ -63,14 +69,25 @@ One pull request each, in this order. A session that begins one finishes it or l
 - **Made by `tools/compile_volumes.py wip/boxiana`** from the volumes' own page files (nothing is transcribed again): the spec is
   `wip/boxiana/compile.json`, the hand-written first pages are in `wip/boxiana/own/`. Run again after any change to a volume, and
   when a missing volume arrives. Tried on 2026-12-29 with the three published volumes: every preflight check of the text passed.
-- **Order and choice:** a part for each volume, in the order of publication: I in the revised text (Egan's last), II, III, New
-  Series I; Badcock's IV and New Series II take their places (offsets 4000 and 6000) when we have them. Left out: the volumes'
+- **Order and choice:** a part for each volume, in the order of publication: I in the revised text (Egan's last), II, III,
+  Badcock's IV (offset 4000), New Series I; New Series II takes its place (offset 6000) when we have it. Left out: the volumes'
   title pages, printed contents and indexes. Kept: dedications, plates, appendices, songs.
-- **Nothing needs to be cut as a duplicate** beyond the first volume's two texts. All 12-word runs that come twice in the four
-  volumes were listed (2026-12-29; 714,000 words): no essay or fight report is given twice. What comes twice is short and has its
-  place in both: a few songs in the text and again among the “chaunts” (II pp. 88/568, 222/563; III pp. 156/609, 171/606), a letter
-  of Reynolds's in New Series I, a verse quoted in two volumes. A boxer has a chapter in several volumes, but each is a new account,
-  carrying on from the last: all are kept, and the note says so.
+- **Between Egan's own volumes nothing needs to be cut** beyond the first volume's two texts (I revised, II, III, New Series I: 714,000 words
+  compared, 2026-12-29). What comes twice is short and has its place in both: a few songs in the text and again among the
+  “chaunts” (II pp. 88/568, 222/563; III pp. 156/609, 171/606), a letter of Reynolds's in New Series I, a verse quoted in two
+  volumes. A boxer has a chapter in several volumes, but each is a new account, carrying on from the last.
+- **Vol. IV and New Series I do repeat each other** (found 2026-12-30 on HathiTrust's OCR): 69 passages, on about 200 of vol. IV's 673
+  pages, are the same fight reports, letters and songs nearly word for word, inside chapters that are otherwise different. By leaf of vol. IV,
+  the longest: 145–170 (Hudson), 200–218 (Hickman), 250–255, 274–289, 363–386, 416–465 (Randall, Martin), 514–518, 587–611, 644–652. Tom's rule,
+  “only one version of any essay that has multiple versions”, is applied so (assumed; tell him, he may want it otherwise):
+  - `tools/repeated_passages.py boxiana-badcock-4 boxiana-egan-4 boxiana-egan-2 boxiana-egan-3` on the finished texts gives the list.
+  - A whole report (from its heading or first paragraph to its last) is kept once: the fuller version; where they are alike,
+    Egan's in the New Series. In the other place stands one line in brackets and italics that says what is left out and leads to it:
+    “[<i>The report of this fight is given in the New Series, page <pref to="NS1161">161</pref>.</i>]”. Where the introduction or
+    the comments around it differ, they stay in both. Songs, letters and quotations under about 150 words are left alone.
+  - It needs a `cuts` entry in `compile_volumes.py` (with a test): for a part, the leaf and first words where the cut begins, the
+    leaf and last words where it ends, and the line put in its place; pages emptied by a cut are left out. The volumes' own books are never cut.
+  - A subagent (reader model) reads each pair and says which is fuller and where the cut begins and ends; the session looks at the seams.
 - **Page numbers** are the volumes' own with the volume before them (`II.187`; New Series I: `NS1.187`), so that a reference in
   the text leads to the page of its own volume.
 - Pictures at 800 pixels, so that the EPUB stays small.
