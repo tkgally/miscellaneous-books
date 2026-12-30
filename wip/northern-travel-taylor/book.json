@@ -91,10 +91,17 @@
   "Transcribed from a copy of the first edition (G. P. Putnam, New York, 1858).",
   "That copy lacks the portrait frontispiece, the engraved title page, and the leaf of the contents with pages x and xi. The portrait is taken from a copy of the printing of 1883, the picture from the engraved title page from a copy of a later printing, and the two pages of the contents from a copy of a later Putnam printing.",
   "In the temperature table of chapter XVI the footnote to which it belongs has no mark in the text of the print; the note and its table are given at the end of the chapter as printed there.",
-  "A few semicolons and letters that did not print in this copy (pages 62, 203, and 287) are read from a copy of a later printing from the same plates."
+  "A few semicolons and letters that did not print in this copy (pages 34, 62, 203, 243, 287, and 318) are read from a copy of a later printing from the same plates.",
+  "Misprinted forms of proper names are left as printed."
  ],
  "toc": {
   "subtitles": "all"
  },
- "summary": "Bayard Taylor (1825–1878), an American poet, travel writer, and novelist, travelled in the north of Europe in 1856 and 1857. This book follows him in winter from Stockholm up the Gulf of Bothnia to Lapland and Kautokeino in Finnmark, through long nights and great cold, then back to Stockholm, and in summer to Norway, north by steamer to the midnight sun, and through its valleys and past its waterfalls. It describes the Swedes, Norwegians, Lapps, and Finns, and uses the language of its time about them."
+ "summary": "Bayard Taylor (1825–1878), an American poet, travel writer, and novelist, travelled in the north of Europe in 1856 and 1857. This book follows him in winter from Stockholm up the Gulf of Bothnia to Lapland and Kautokeino in Finnmark, through long nights and great cold, then back to Stockholm, and in summer to Norway, north by steamer to the midnight sun, and through its valleys and past its waterfalls. It describes the Swedes, Norwegians, Lapps, and Finns, and uses the language of its time about them.",
+ "keep_hyphens": [
+  "p0348",
+  "p0387",
+  "p0403",
+  "p0422"
+ ]
 }

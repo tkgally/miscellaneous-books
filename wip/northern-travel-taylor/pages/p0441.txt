@@ -1,6 +1,6 @@
 [[page 3]]
 
-# Bayard Taylor’s Travels,
+## Bayard Taylor’s Travels,
 
 [[center]] Complete, in six volumes, 12mo.
 
@@ -8,7 +8,7 @@
 
 [[center]] <i>Or separate, viz:</i>
 
-## Views Afoot;
+### Views Afoot;
 
 [[center]] <sc>or, Europe Seen with Knapsack and Staff.</sc>
 
@@ -18,7 +18,7 @@
 
 “This is a capital book in whichever way it is considered, brimful of instruction. Among the hundred volumes already issued on the subject, Mr. Bayard Taylor’s seems to us altogether the best and liveliest. Not only does he possess an open mind, he has also a discerning eye, and a neat hand at description. There is nothing more graphic in Defoe. It is an excellent and a lively book.”—<i>Athenæum.</i>
 
-## Eldorado;
+### Eldorado;
 
 [[center]] <sc>or, Adventures in California and Mexico.</sc>
 
@@ -28,7 +28,7 @@
 
 “They contain the most authentic, sparkling, and best printed information and adventure yet published.”—<i>Literary World.</i>
 
-## The Lands of the Saracen;
+### The Lands of the Saracen;
 
 [[center]] <sc>or, Pictures of Palestine, Asia Minor, Sicily, and Spain.</sc>
 

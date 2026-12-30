@@ -4,11 +4,11 @@
 
 [[center]] THE ILLUSTRATED EDITION OF
 
-# Irving’s Life of Washington.
+## Irving’s Life of Washington.
 
 G. P. <sc>Putnam</sc> & <sc>Co.</sc> are now publishing a new edition of this great work, in semi-monthly parts, price 25 cents each. Each volume will consist of 14 Parts, handsomely printed in Imperial 8vo. The whole work will be illustrated by about 80 superior Engravings on steel, including Portraits and original Historical Designs, by eminent Artists, with numerous Woodcuts and Maps. Each Part will contain at least 32 pages and one Engraving on Steel: every other part will have two Steel Plates.
 
-## Terms of Publication:
+### Terms of Publication:
 
 1. Each semi-monthly Part, containing as above specified, 25 cents, payable on delivery.
 
@@ -18,7 +18,7 @@ G. P. <sc>Putnam</sc> & <sc>Co.</sc> are now publishing a new edition of this gr
 
 <i>Among the Illustrations already engraved or nearly completed, are the following:</i>—
 
-## Portraits.
+### Portraits.
 
 | <sc>Gen. Schuyler,</sc> | <sc>Gen. La Fayette,</sc> | <sc>George Clinton,</sc> |
 | <sc>Gen. Putnam,</sc> | <sc>Gen. Count Pulaski,</sc> | <sc>Robert Morris,</sc> |
@@ -38,7 +38,7 @@ G. P. <sc>Putnam</sc> & <sc>Co.</sc> are now publishing a new edition of this gr
 | <sc>Washington</sc>, from <i>Houdon’s</i> Bust. | <sc>Miss Phillipse</sc>, from Original Picture. |
 | <sc>Washington</sc> from <i>Houdon’s</i> Statue. | |
 
-## Illustrations on Steel.
+### Illustrations on Steel.
 
 [[center]] <sc>Historical Scenes, chiefly from Original Designs.</sc>
 
