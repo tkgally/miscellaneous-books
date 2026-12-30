@@ -1,0 +1,685 @@
+{
+ "image_max": 800,
+ "parts": [
+  {
+   "book": "boxiana-egan-1-revised",
+   "offset": 1000,
+   "pages": "I",
+   "leaves": "p0001-p0516",
+   "drop": [
+    "p0002-p0007"
+   ],
+   "title": "Volume I",
+   "subtitle": "First published in 1812; the author’s revised text of 1821",
+   "divisions": {
+    "p0001": null
+   }
+  },
+  {
+   "book": "boxiana-egan-2",
+   "offset": 2000,
+   "pages": "II",
+   "leaves": "p0007-p0612",
+   "drop": [
+    "p0008-p0011",
+    "p0016-p0019"
+   ],
+   "title": "Volume II",
+   "subtitle": "First published in 1818",
+   "divisions": {
+    "p0007": null
+   }
+  },
+  {
+   "book": "boxiana-egan-3",
+   "offset": 3000,
+   "pages": "III",
+   "leaves": "p0007-p0663",
+   "drop": [
+    "p0008-p0009"
+   ],
+   "title": "Volume III",
+   "subtitle": "First published in 1821",
+   "divisions": {
+    "p0007": null
+   }
+  },
+  {
+   "book": "boxiana-badcock-4",
+   "offset": 4000,
+   "pages": "IV",
+   "leaves": "p0011-p0693",
+   "drop": [
+    "p0012-p0013"
+   ],
+   "title": "Volume IV",
+   "subtitle": "By John Badcock; first published in 1824",
+   "divisions": {
+    "p0011": null
+   },
+   "cuts": [
+    {
+     "from": [
+      "p0041",
+      "The champion arrived at Ury"
+     ],
+     "to": [
+      "p0044",
+      "fair and open <sc>Boxing</sc>."
+     ],
+     "line": "[<i>The account of Cribb’s training is given in Volume II, page <pref to=\"II426\">426</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0129",
+      "<blockquote>\n\n[[center]] I."
+     ],
+     "to": [
+      "p0129",
+      "<i>To the Editors, &c.</i>\n\n</blockquote>"
+     ],
+     "line": "[<i>The letter of Thomas Bailey, of Bristol, to Tom Belcher, and Belcher’s answer, are given in the New Series, page <pref to=\"NS1275\">275</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0130",
+      "[[center]] III."
+     ],
+     "to": [
+      "p0131",
+      "<i>To Mr. Jackson, Grosvenor-place.</i>\n\n</blockquote>"
+     ],
+     "line": "[<i>Neat’s letter, and the surgeon’s letter that he sent with it, are given in the New Series, page <pref to=\"NS1274\">274</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0140",
+      "<blockquote>\n[[right]] 11, Redcross-street"
+     ],
+     "to": [
+      "p0141",
+      "<i>gent by birth.</i>\n</blockquote>"
+     ],
+     "line": "[<i>Hudson’s letter is given in the New Series, page <pref to=\"NS1407\">407</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0145",
+      "## Another Account:—"
+     ],
+     "to": [
+      "p0151",
+      "i. e. to the winners.”"
+     ],
+     "line": "[<i>Another report of this fight is given in the New Series, page <pref to=\"NS1409\">409</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0152",
+      "<blockquote>"
+     ],
+     "to": [
+      "p0152",
+      "<i>To the Editor, &c.</i>\n\n</blockquote>"
+     ],
+     "line": "[<i>Hudson’s letter is given in the New Series, page <pref to=\"NS1415\">415</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0158",
+      "<i>This battle,</i> on which large"
+     ],
+     "to": [
+      "p0162",
+      "renew the combat on the ground."
+     ],
+     "line": "[<i>The report of this fight is given in the New Series, page <pref to=\"NS1416\">416</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0171",
+      "But the grand feature and attraction"
+     ],
+     "to": [
+      "p0172",
+      "<i>blunt</i>-box under his arm."
+     ],
+     "line": "[<i>The rest of the account of this benefit is given in the New Series, page <pref to=\"NS1422\">422</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0188",
+      "By break of day the road"
+     ],
+     "to": [
+      "p0193",
+      "It was over in 12½ minutes."
+     ],
+     "line": "[<i>The report of this fight is given in the New Series, page <pref to=\"NS133\">33</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0200",
+      "“To sum up the behaviour"
+     ],
+     "to": [
+      "p0203",
+      "can lick me in 20 minutes.”"
+     ],
+     "line": "[<i>These remarks are given in the New Series, page <pref to=\"NS153\">53</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0213",
+      "“<sc>Hickman</sc>, on entering"
+     ],
+     "to": [
+      "p0217",
+      "[<i>To be sure he was.</i>]"
+     ],
+     "line": "[<i>This account of Hickman’s bets, and of what he said to Mr. Gully, is given in the New Series, page <pref to=\"NS175\">75</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0223",
+      "“The principal attraction of the day"
+     ],
+     "to": [
+      "p0224",
+      "were of the first respectability."
+     ],
+     "line": "[<i>This account is given in the New Series, page <pref to=\"NS159\">59</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0230",
+      "<blockquote>"
+     ],
+     "to": [
+      "p0231",
+      "<i>Accidental death.</i>\n</blockquote>"
+     ],
+     "line": "[<i>The report of the inquest is given in the New Series, page <pref to=\"NS163\">63</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0237",
+      "## An Eloge"
+     ],
+     "to": [
+      "p0238",
+      "[[right]] H. P."
+     ],
+     "line": "[<i>A poem by H. P. on the death of Hickman is given in the New Series, page <pref to=\"NS168\">68</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0239",
+      "<blockquote>"
+     ],
+     "to": [
+      "p0239",
+      "</blockquote>"
+     ],
+     "line": "[<i>The bill of the benefit is given in the New Series, page <pref to=\"NS170\">70</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0250",
+      "[[cont]]For, in addition to the calamity"
+     ],
+     "to": [
+      "p0254",
+      "<i>deducting</i> printing expenses.”"
+     ],
+     "line": "[<i>The card of invitation to Mrs. Rowe’s benefit, on the 10th of March, 1823, is given in the New Series, page <pref to=\"NS183\">83</pref>, and the account of the benefit on page <pref to=\"NS185\">85</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0254",
+      "<blockquote>"
+     ],
+     "to": [
+      "p0255",
+      "<i>Aldersgate-street, March</i> 15, 1823.\n</blockquote>"
+     ],
+     "line": "[<i>Mrs. Rowe’s letter of thanks is given in the New Series, page <pref to=\"NS190\">90</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0262",
+      "[[center]] THE BRAVE UNFORTUNATE OLIVER."
+     ],
+     "to": [
+      "p0263",
+      "[[right]] E. B."
+     ],
+     "line": "[<i>The poem, “The Brave Unfortunate Oliver,” is given in the New Series, page <pref to=\"NS1645\">645</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0275",
+      "First round.—By most of"
+     ],
+     "to": [
+      "p0280",
+      "53 minutes and 38 seconds."
+     ],
+     "line": "[<i>The rounds of this fight are given in the New Series, page <pref to=\"NS1150\">150</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0282",
+      "Although the previous betting"
+     ],
+     "to": [
+      "p0286",
+      "<i>mill</i> lasted 47 minutes."
+     ],
+     "line": "[<i>The report of the fight between Abbot and Sampson is given in the New Series, page <pref to=\"NS1157\">157</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0287",
+      "The battle had scarcely been over"
+     ],
+     "to": [
+      "p0289",
+      "fire-sides in Hampton.”"
+     ],
+     "line": "[<i>The account of the company in the storm is given in the New Series, page <pref to=\"NS1162\">162</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0338",
+      "It was an “opening dinner,” or commemoration"
+     ],
+     "to": [
+      "p0339",
+      "and <i>Winter</i> in the same person."
+     ],
+     "line": "[<i>The account of this dinner is given in the New Series, page <pref to=\"NS1240\">240</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0342",
+      "<sc>Sir</sc>,—In consequence of a paragraph"
+     ],
+     "to": [
+      "p0343",
+      "T. (<sc>Winter</sc>) <sc>Spring</sc>."
+     ],
+     "line": "[<i>This letter is given in the New Series, page <pref to=\"NS1249\">249</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0356",
+      "He says, the amateurs, generally, pronounced"
+     ],
+     "to": [
+      "p0358",
+      "of his right hand having received an injury."
+     ],
+     "line": "[<i>These remarks are given in the New Series, page <pref to=\"NS1265\">265</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0360",
+      "It was said by <i>Belcher,</i> that a lady"
+     ],
+     "to": [
+      "p0360",
+      "promised her that he would not fight any more."
+     ],
+     "line": "[<i>The account of the lady’s visit to Neat is given in the New Series, page <pref to=\"NS1272\">272</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0374",
+      "<blockquote>\n[[center]] <i>To the Editor of the Weekly Dispatch.</i>"
+     ],
+     "to": [
+      "p0374",
+      "[[right]] <sc>Cyrus Davis.</sc>\n</blockquote>"
+     ],
+     "line": "[<i>This letter is given in the New Series, page <pref to=\"NS1165\">165</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0378",
+      "The sets-to nearly were all <i>mills;</i>"
+     ],
+     "to": [
+      "p0379",
+      "well pleased with their evening’s entertainment."
+     ],
+     "line": "[<i>The account of the sparring is given in the New Series, page <pref to=\"NS1166\">166</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0427",
+      "<sc>Sir,</sc>—You will probably recognise"
+     ],
+     "to": [
+      "p0428",
+      "<i>To the Editor, &c. &c.</i>"
+     ],
+     "line": "[<i>This letter is given in the New Series, page <pref to=\"NS1107\">107</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0428",
+      "<sc>Sir</sc>,—In consequence of repeated attacks"
+     ],
+     "to": [
+      "p0429",
+      "[[right]] <sc>John Randall.</sc>"
+     ],
+     "line": "[<i>This letter is given in the New Series, page <pref to=\"NS1110\">110</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0429",
+      "<sc>Sir</sc>,—My reply to your correspondent"
+     ],
+     "to": [
+      "p0430",
+      "will long be found to keep it going."
+     ],
+     "line": "[<i>This letter also is given in the New Series, page <pref to=\"NS1110\">110</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0431",
+      "<sc>The Nonpareil.</sc>—Early in February, 1820,"
+     ],
+     "to": [
+      "p0432",
+      "according to custom, retired victorious."
+     ],
+     "line": "[<i>The account of Randall’s appearance at Bow-street, on a charge of assault, is given in the New Series, page <pref to=\"NS1113\">113</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0437",
+      "<blockquote>\n<sc>Sir</sc>,—On my return from Brighton"
+     ],
+     "to": [
+      "p0437",
+      "<i>To the Editor, &c.</i>\n</blockquote>"
+     ],
+     "line": "[<i>This letter is given in the New Series, page <pref to=\"NS1117\">117</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0438",
+      "<blockquote>\n\n[[right]] Bond-street, August 27, 1822."
+     ],
+     "to": [
+      "p0438",
+      "[[right]] <sc>John Martin</sc>.\n\n</blockquote>"
+     ],
+     "line": "[<i>The articles of this match are given in the New Series, page <pref to=\"NS1117\">117</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0440",
+      "The <i>Nonpareil</i>, accompanied by <i>Josh Hudson</i>,"
+     ],
+     "to": [
+      "p0442",
+      "places of <i>roost</i> in perfect safety."
+     ],
+     "line": "[<i>The account of this turn-up is given in the New Series, page <pref to=\"NS1120\">120</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0450",
+      "<i>Turner</i> appeared first on the ground"
+     ],
+     "to": [
+      "p0455",
+      "“no one dares to make it.”"
+     ],
+     "line": "[<i>The report of this fight is given in the New Series, page <pref to=\"NS1125\">125</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0462",
+      "<sc>Sir</sc>,—At the particular request"
+     ],
+     "to": [
+      "p0463",
+      "[[right]] <sc>John Martin</sc>."
+     ],
+     "line": "[<i>This letter is given in the New Series, page <pref to=\"NS1106\">106</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0463",
+      "<sc>Sir</sc>,—In consequence of Randall’s acceptance"
+     ],
+     "to": [
+      "p0464",
+      "only hole that Randall can creep out of."
+     ],
+     "line": "[<i>This letter is given in the New Series, page <pref to=\"NS1108\">108</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0481",
+      "Many amateurs had scarcely given orders,"
+     ],
+     "to": [
+      "p0482",
+      "“I mean nothing else but fighting.”"
+     ],
+     "line": "[<i>The account of the forfeit, and of Cabbage’s disappointment, is given in the New Series, page <pref to=\"NS1213\">213</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0509",
+      "The amateurs were not so numerous"
+     ],
+     "to": [
+      "p0512",
+      "<sc>Curtis</sc> with any degree of certainty."
+     ],
+     "line": "[<i>The report of this fight is given in the New Series, page <pref to=\"NS1132\">132</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0515",
+      "First round.—The Gipsy stripped well"
+     ],
+     "to": [
+      "p0516",
+      "exclaiming, “Success to Epsom races!”"
+     ],
+     "line": "[<i>The rounds of this fight are given in the New Series, page <pref to=\"NS1136\">136</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0528",
+      "First round.—Dick, after a little dodging"
+     ],
+     "to": [
+      "p0530",
+      "according as it suited their betting."
+     ],
+     "line": "[<i>The rounds of this fight are given in the New Series, page <pref to=\"NS1143\">143</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0553",
+      "<sc>Sir</sc>,—Had <i>Sampson</i> challenged me"
+     ],
+     "to": [
+      "p0554",
+      "<i>January</i> 17<i>th</i>, 1823."
+     ],
+     "line": "[<i>This letter is given in the New Series, page <pref to=\"NS1230\">230</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0587",
+      "<sc>Sampson</sc> arrived on the ground"
+     ],
+     "to": [
+      "p0593",
+      "their liberality to a brave fallen man."
+     ],
+     "line": "[<i>The report of this fight is given in the New Series, page <pref to=\"NS1231\">231</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0603",
+      "<i>Scroggins</i> was seconded by <i>Harmer</i>"
+     ],
+     "to": [
+      "p0605",
+      "It occupied twenty-five minutes."
+     ],
+     "line": "[<i>The report of this fight is given in the New Series, page <pref to=\"NS1209\">209</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0606",
+      "First round.—After sparring a few seconds"
+     ],
+     "to": [
+      "p0611",
+      "touching <i>the Spanish</i>, as he expected."
+     ],
+     "line": "[<i>The rounds of this fight are given in the New Series, page <pref to=\"NS1216\">216</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0637",
+      "First round.—Acton acted on the defensive"
+     ],
+     "to": [
+      "p0638",
+      "Time, fourteen minutes and half."
+     ],
+     "line": "[<i>The rounds of this fight are given in the New Series, page <pref to=\"NS1517\">517</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0645",
+      "This was a prime battle, as <sc>Ward</sc>"
+     ],
+     "to": [
+      "p0645",
+      "honourable conduct towards the Amateurs.”"
+     ],
+     "line": "[<i>The account of this fight is given in the New Series, page <pref to=\"NS1536\">536</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0646",
+      "In the fight our <i>hero</i> was opposed"
+     ],
+     "to": [
+      "p0649",
+      "It occupied fifteen minutes."
+     ],
+     "line": "[<i>The report of this fight is given in the New Series, page <pref to=\"NS1539\">539</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0691",
+      "<verse>\nR<sc>un</sc>, dandies, run,"
+     ],
+     "to": [
+      "p0692",
+      "<i>of divinity.</i>\nRun, dandies, &c. &c.\n</verse>"
+     ],
+     "line": "[<i>This song is given in the New Series, page <pref to=\"NS1639\">639</pref>.</i>]"
+    }
+   ]
+  },
+  {
+   "book": "boxiana-egan-4",
+   "offset": 5000,
+   "pages": "NS1",
+   "leaves": "p0007-p0695",
+   "drop": [
+    "p0008-p0009"
+   ],
+   "title": "New Series, Volume I",
+   "subtitle": "First published in 1828",
+   "divisions": {
+    "p0007": null
+   },
+   "cuts": [
+    {
+     "from": [
+      "p0048",
+      "<sc>Royal Tennis-Court.</sc>"
+     ],
+     "to": [
+      "p0049",
+      "numerous attendance on that day.”"
+     ],
+     "line": "[<i>The account of Hickman’s benefit at the Royal Tennis Court is given in Volume IV, page <pref to=\"IV175\">175</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0102",
+      "In consequence of <sc>Randall</sc> having announced"
+     ],
+     "to": [
+      "p0104",
+      "pronounced to be in excellent <i>condition.</i>"
+     ],
+     "line": "[<i>These remarks are given in Volume IV, page <pref to=\"IV430\">430</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0105",
+      "Tuesday morning, September 16, 1821,"
+     ],
+     "to": [
+      "p0114",
+      "[[right]] I am, dear Sir, &c."
+     ],
+     "line": "[<i>The report of this fight, and a letter with another account of it, are given in Volume IV, page <pref to=\"IV389\">389</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0177",
+      "<blockquote>\nDear Sir,—I am induced once more"
+     ],
+     "to": [
+      "p0177",
+      "<i>Cat Tap, Newgate-market.</i>\n</blockquote>"
+     ],
+     "line": "[<i>A second letter of Davis’s, on the challenges of Turner and Cooper, is given in Volume IV, page <pref to=\"IV348\">348</pref>, in a note.</i>]"
+    },
+    {
+     "from": [
+      "p0182",
+      "On the above match being made"
+     ],
+     "to": [
+      "p0188",
+      "huzzaed for joy, and left the ring."
+     ],
+     "line": "[<i>The report of this fight is given in Volume IV, page <pref to=\"IV353\">353</pref>.</i>]"
+    },
+    {
+     "from": [
+      "p0294",
+      "[[center]] <i>To Mr. Spring, Town-Hall-Tavern,"
+     ],
+     "to": [
+      "p0298",
+      "[[right]] T. <sc>Winter</sc> (<sc>Spring.</sc>)"
+     ],
+     "line": "[<i>These letters are given in Volume IV, page <pref to=\"IV338\">338</pref>.</i>]"
+    }
+   ]
+  }
+ ]
+}

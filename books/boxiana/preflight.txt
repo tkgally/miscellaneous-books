@@ -1,0 +1,190 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[look (14)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p1051: … violent intri-|mescence soon o… (hyphen removed; check)
+            - hyphen join at p1208: …f nearly 50 mi-|[[corr nntes|nu… (hyphen removed; check)
+            - hyphen join at p1455: …e <i>Sweat</i>-|<i>man,</i> who… (hyphen removed; check)
+            - hyphen join at p2078: …d a severe dim-|ness in one of … (hyphen removed; check)
+            - hyphen join at p2196: …y Harmer hoist-|ing up the hand… (hyphen removed; check)
+            - hyphen join at p2563: …he <i>Chro</i>-|<i>nologist</i>… (hyphen removed; check)
+            - hyphen join at p3218: …iamonds</i> em-|bellishing thes… (hyphen removed; check)
+            - hyphen join at p3412: …his period, im-|placable enemie… (hyphen removed; check)
+            - hyphen join at p4050: …e over thought-|ful, wanting of… (hyphen removed; check)
+            - hyphen join at p4108: …to fun and jol-|lity), and the … (hyphen removed; check)
+            - hyphen join at p5268: …eviously to en-|gaging; and bel… (hyphen removed; check)
+            - hyphen join at p5345: … limb was ampu-|tated; but it w… (hyphen removed; check)
+            - hyphen join in a quotation at p5417: …I should be un-|deserving of th… (hyphen removed; check)
+            - (and 290 joins giving a word the book prints whole elsewhere: not listed)
+[ look (1)] joins: page joins: missing [[cont]]
+            - p1053: no [[cont]] but the page before ends …'the following specimens:—' and this one starts 'at'
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (16)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p1508: closing ” with no opening “: 'avoid a cross as you would a pestilence! Keep from boasting,'
+            - p2113: closing ” with no opening “: 'He suffered much from these irregularities and flush living.'
+            - p3076: closing ” with no opening “: 'To be had at T. BELCHER’s, the Castle Tavern, Holborn; H. HA'
+            - p3078: closing ” with no opening “: 'Hear it, ye trumps!—the Daffy Club caught this daring spirit'
+            - p4084: closing ” with no opening “: 'that to the martial spirit of our people do we owe our natio'
+            - p4097: closing ” with no opening “: 'Upon being declared victor, Neat leaped off the ground for j'
+            - p4108: closing ” with no opening “: 'The chief attraction of the evening next appeared with Parso'
+            - p4116: closing ” with no opening “: 'Salaries amounting to twelve sovereigns a week are said to b'
+            - p4123: closing ” with no opening “: 'The money forfeited was not, however, given up instantly; fo'
+            - p4137: closing ” with no opening “: 'With laudable ambition, Josh aspires to the honour of the Ch'
+            - p4482: closing ” with no opening “: 'He was not long left to lament his disappointment, for Belch'
+            - p4503: closing ” with no opening “: 'Twelfth.—Hudson came up determined upon taking it out of the'
+            - p5097: closing ” with no opening “: 'Gentlemen,—That you all love a petticoat, such a numerous re'
+            - p5447: closing ” with no opening “: 'Ward was in tip-top condition: in fact, he could not have be'
+            - p5461: closing ” with no opening “: 'By forty of his most particular Friends, as a small testimon'
+            - p5572: closing ” with no opening “: 'At Tattersall’s, on the day before the fight, the subject wa'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p3591: opening in full capitals ('BILL GIBBONS still fills the situation o'); most chapters open in small capitals
+[look (57)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p1309: verse continued from p1308: stanzas before [10] | here [7] (a stanza ending at the page foot needs no [[cont]])
+            - p2247: verse continued from p2246: stanzas before [4] | here [3] (a stanza ending at the page foot needs no [[cont]])
+            - p2364: verse continued from p2363: stanzas before [8] | here [4] (a stanza ending at the page foot needs no [[cont]])
+            - p2459: verse continued from p2458: stanzas before [4] | here [4] (a stanza ending at the page foot needs no [[cont]])
+            - p2612: verse continued from p2611: stanzas before [8, 7, 2] | here [7, 8, 8] (a stanza ending at the page foot needs no [[cont]])
+            - p3043: verse continued from p3042: stanzas before [4] | here [12] (a stanza ending at the page foot needs no [[cont]])
+            - p3051: verse continued from p3050: stanzas before [6] | here [24] (a stanza ending at the page foot needs no [[cont]])
+            - p3065: verse continued from p3064: stanzas before [24] | here [16] (a stanza ending at the page foot needs no [[cont]])
+            - p3076: verse continued from p3075: stanzas before [10] | here [28] (a stanza ending at the page foot needs no [[cont]])
+            - p3128: verse continued from p3127: stanzas before [7, 8, 2] | here [7, 19] (a stanza ending at the page foot needs no [[cont]])
+            - p3133: verse continued from p3132: stanzas before [3] | here [5] (a stanza ending at the page foot needs no [[cont]])
+            - p3134: verse continued from p3133: stanzas before [3] | here [5] (a stanza ending at the page foot needs no [[cont]])
+            - p3135: verse continued from p3134: stanzas before [9, 4] | here [4, 9] (a stanza ending at the page foot needs no [[cont]])
+            - p3136: verse continued from p3135: stanzas before [2] | here [10] (a stanza ending at the page foot needs no [[cont]])
+            - p3178: verse continued from p3177: stanzas before [8] | here [5] (a stanza ending at the page foot needs no [[cont]])
+            - p3225: verse continued from p3224: stanzas before [8] | here [6] (a stanza ending at the page foot needs no [[cont]])
+            - p3652: verse continued from p3651: stanzas before [10, 4] | here [5, 9, 9] (a stanza ending at the page foot needs no [[cont]])
+            - p4105: verse continued from p4104: stanzas before [9, 9, 2] | here [10] (a stanza ending at the page foot needs no [[cont]])
+            - p4433: verse continued from p4432: stanzas before [11, 3] | here [5, 8] (a stanza ending at the page foot needs no [[cont]])
+            - p4466: verse continued from p4465: stanzas before [6] | here [6, 4, 14] (a stanza ending at the page foot needs no [[cont]])
+            - p4467: verse continued from p4466: stanzas before [4, 14, 10] | here [5, 5, 6] (a stanza ending at the page foot needs no [[cont]])
+            - p4468: verse continued from p4467: stanzas before [8, 4] | here [4] (a stanza ending at the page foot needs no [[cont]])
+            - p4683: verse continued from p4682: stanzas before [10] | here [18] (a stanza ending at the page foot needs no [[cont]])
+            - p4684: verse continued from p4683: stanzas before [12] | here [14] (a stanza ending at the page foot needs no [[cont]])
+            - p4685: verse continued from p4684: stanzas before [16] | here [4] (a stanza ending at the page foot needs no [[cont]])
+            - p4686: verse continued from p4685: stanzas before [30] | here [6] (a stanza ending at the page foot needs no [[cont]])
+            - p4687: verse continued from p4686: stanzas before [2] | here [22] (a stanza ending at the page foot needs no [[cont]])
+            - p4690: verse continued from p4689: stanzas before [8, 4] | here [4, 8, 8] (a stanza ending at the page foot needs no [[cont]])
+            - p4691: verse continued from p4690: stanzas before [19] | here [10, 13, 14] (a stanza ending at the page foot needs no [[cont]])
+            - p5028: verse continued from p5027: stanzas before [12, 11] | here [31, 2] (a stanza ending at the page foot needs no [[cont]])
+            - p5065: verse continued from p5064: stanzas before [4] | here [6] (a stanza ending at the page foot needs no [[cont]])
+            - p5076: verse continued from p5075: stanzas before [5] | here [28] (a stanza ending at the page foot needs no [[cont]])
+            - p5121: verse continued from p5120: stanzas before [8, 8] | here [8] (a stanza ending at the page foot needs no [[cont]])
+            - p5122: verse continued from p5121: stanzas before [2] | here [6, 8, 8] (a stanza ending at the page foot needs no [[cont]])
+            - p5140: verse continued from p5139: stanzas before [8, 6] | here [2, 8, 8] (a stanza ending at the page foot needs no [[cont]])
+            - p5258: verse continued from p5257: stanzas before [3] | here [3, 6] (a stanza ending at the page foot needs no [[cont]])
+            - p5424: verse continued from p5423: stanzas before [] | here [4] (a stanza ending at the page foot needs no [[cont]])
+            - p5464: verse continued from p5463: stanzas before [4, 5] | here [5, 5, 5] (a stanza ending at the page foot needs no [[cont]])
+            - p5671: verse continued from p5670: stanzas before [9, 9, 9] | here [9] (a stanza ending at the page foot needs no [[cont]])
+            - p5672: verse continued from p5671: stanzas before [32] | here [36, 12] (a stanza ending at the page foot needs no [[cont]])
+            … 17 more (-v)
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (14)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0002, p1008, p1009, p1010, p1011, p1012…); à (p1187, p3052, p3286, p3379, p5012, p5200…); â (p5301)
+            - acme: acme (p1044, p1409); acmé (p1164)
+            - ceremonie: ceremonie (p2141, p3038, p3040, p3106, p3216, p3220…); cérémonie (p1055, p1255, p1336, p1402, p1457, p1475…)
+            - debut: debut (p1410, p2033, p2117, p2131, p4387, p5096…); debút (p1491); debût (p2139, p2163, p2238, p2294, p2331, p2379…); débût (p3494)
+            - eclat: eclat (p3095); eclât (p3530, p5615); éclat (p2583, p4317)
+            - expose: expose (p1305, p2041, p2047, p3349, p4524, p5211…); exposé (p2077)
+            - gout: gout (p3043, p3045, p3599, p3641, p4038, p4493…); goût (p3095, p3465, p5664)
+            - grace: grace (p1086, p1162, p1165, p1225, p1226, p1322…); grâce (p2307, p3436)
+            - ideal: ideal (p3390, p4193, p4294, p4320, p4669); idéal (p3235)
+            - nonpareil: nonpareil (p2289, p2305, p2308, p2311, p2312, p2313…); nonpàreil (p3225)
+            - penchant: penchant (p1464, p2113, p2118, p2247, p2534, p3280…); penchánt (p5372)
+            - persona: persona (p2297, p4143); personâ (p3087, p3581)
+            - propria: propria (p2297); propriâ (p3087, p3581, p4143)
+            - protege: protegé (p5023, p5488); protégé (p1499, p2361, p3425, p3484)
+[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p1365: “th” in …eath the su  opponent.
+
+ th.—In both these rounds th…
+[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p3221: “bumble” — “humble” is common (386)
+            - p4400: “fuil” — “full” is common (3038)
+            - p5389: “tits” — “fits” is common (69)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: … 1812. Pierce Egan (1772–1849), a journalist who wrote on sport and town life, wrote all…
+            - book.json notes_on_text: …, or song nearly word for word, it is given once and a line in brackets a…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (6)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p1336: “many many” in …red that he retained for many many years the…
+            - p3228: “to to” in …was on ; for the set-to to commence; a…
+            - p3258: “in in” in …st, yet nevertheless ran in in good style,…
+            - p4066: “many many” in …eterious admixtures, for many many ; in th…
+            - p4630: “to to” in …om the moment of setting-to to the termina…
+            - p5414: “Cæsar Cæsar” in …; you have rendered unto Cæsar Cæsar’s goods.…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (68)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p1012: “playthings” (the book also has it hyphenated, 1×)
+            - p1013: “overawed” (the book also has it hyphenated, 2×)
+            - p1034: “chapfallen” (the book also has it hyphenated, 3×)
+            - p1036: “heyday” (the book also has it hyphenated, 1×)
+            - p1472: “hammerman” (the book also has it hyphenated, 3×)
+            - p1511: “blackstrap” (the book also has it hyphenated, 1×)
+            - p2117: “workshop” (the book also has it hyphenated, 1×)
+            - p2133: “outfought” (the book also has it hyphenated, 14×)
+            - p2157: “godlike” (the book also has it hyphenated, 3×)
+            - p2186: “horsewhips” (the book also has it hyphenated, 1×)
+            - p2354: “innkeeper” (the book also has it hyphenated, 2×)
+            - p2379: “coalheaver” (the book also has it hyphenated, 8×)
+            - p2419: “godlike” (the book also has it hyphenated, 3×)
+            - p3235: “beggaring” (the book also has it hyphenated, 1×)
+            - p3241: “overawed” (the book also has it hyphenated, 2×)
+            - p3269: “daylight” (the book also has it hyphenated, 8×)
+            - p3271: “nondescripts” (the book also has it hyphenated, 1×)
+            - p3285: “daylight” (the book also has it hyphenated, 8×)
+            - p3342: “daylight” (the book also has it hyphenated, 8×)
+            - p3373: “coalies” (the book also has it hyphenated, 1×)
+            - p3430: “bellyfull” (the book also has it hyphenated, 7×)
+            - p3440: “yellowman” (the book also has it hyphenated, 11×)
+            - p3461: “masterpiece” (the book also has it hyphenated, 2×)
+            - p3494: “tattoo” (the book also has it hyphenated, 5×)
+            - p3527: “playhouse” (the book also has it hyphenated, 1×)
+            - p3531: “postchaise” (the book also has it hyphenated, 11×)
+            - p3587: “handywork” (the book also has it hyphenated, 16×)
+            - p3590: “hailstones” (the book also has it hyphenated, 6×)
+            - p3593: “broadsword” (the book also has it hyphenated, 1×)
+            - p3593: “coalheaver” (the book also has it hyphenated, 8×)
+            - p3611: “postchaise” (the book also has it hyphenated, 11×)
+            - p4056: “tattoo” (the book also has it hyphenated, 5×)
+            - p4206: “eyelids” (the book also has it hyphenated, 3×)
+            - p4242: “overweighted” (the book also has it hyphenated, 4×)
+            - p4258: “misdoings” (the book also has it hyphenated, 1×)
+            - p4299: “preconcert” (the book also has it hyphenated, 1×)
+            - p4302: “aforementioned” (the book also has it hyphenated, 1×)
+            - p4366: “handbill” (the book also has it hyphenated, 4×)
+            - p4422: “tenfold” (the book also has it hyphenated, 1×)
+            - p4438: “fourscore” (the book also has it hyphenated, 1×)
+            … 28 more (-v)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: boxiana v1 — 0 to fix, 94 waived; to look at: hyphen-joins 14, joins 1, quote-balance 16, openings 1, verse-joins 57, accents 14, misprints 1, rare-forms 3, serial-commas 2, doubled-words 6, closed-compounds 68 — tools@dec8ba29 2026-12-30
