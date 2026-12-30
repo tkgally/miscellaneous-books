@@ -1,0 +1,312 @@
+{
+ "id": "boxiana-badcock-4",
+ "version": 1,
+ "date": "2026-12-30",
+ "title": "Boxiana",
+ "subtitle": "Or, Sketches of Modern Pugilism, Containing All the Transactions of Note, Connected with the Prize Ring, during the Years 1821, 1822, 1823",
+ "short_title": "Boxiana",
+ "authors": [
+  {
+   "name": "John Badcock",
+   "sort": "Badcock, John"
+  }
+ ],
+ "place": "London",
+ "publisher": "Sherwood, Jones, and Co.",
+ "year": 1824,
+ "edition_statement": "Volume IV, 1824",
+ "series": {
+  "id": "boxiana-egan",
+  "volume": 4,
+  "volumes": 6,
+  "label": "Volume IV"
+ },
+ "subjects": [
+  "Boxing",
+  "Sports",
+  "Biography"
+ ],
+ "source": {
+  "contributor": "Harvard University",
+  "hidden_leaves": [],
+  "scans": [
+   {
+    "name": "HathiTrust",
+    "url": "https://hdl.handle.net/2027/hvd.hwsqbh"
+   },
+   {
+    "name": "Google Books",
+    "url": "https://books.google.com/books?id=I7b00b3SQLQC",
+    "label": "printed pages 229–230"
+   }
+  ],
+  "extra_leaves": {
+   "p0252": {
+    "what": "printed page 229, from the British Library’s copy (Google Books)"
+   },
+   "p0253": {
+    "what": "printed page 230, from the British Library’s copy (Google Books)"
+   }
+  }
+ },
+ "keep_hyphens": [
+  "p0162",
+  "p0349",
+  "p0565"
+ ],
+ "waivers": [
+  {
+   "check": "meta",
+   "match": "source.ia_identifier missing",
+   "why": "The scan of this book is at HathiTrust, not at the Internet Archive; the address is in source.scans."
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-30",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "front"
+  },
+  {
+   "at": "p0012",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0014",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0018",
+   "kind": "preface",
+   "title": "Advertisement"
+  },
+  {
+   "at": "p0020",
+   "kind": "chapter",
+   "title": "The Art of Training"
+  },
+  {
+   "at": "p0026",
+   "kind": "chapter",
+   "title": "Captain Barclay’s Method of Training the Pedestrian; and, by Natural Inference, the Pugilist Also"
+  },
+  {
+   "at": "p0045",
+   "kind": "chapter",
+   "title": "Practical Advice on Training, with a Particular View to Pugilistic Encounters"
+  },
+  {
+   "at": "p0074",
+   "kind": "chapter",
+   "title": "Bill Neat"
+  },
+  {
+   "at": "p0136",
+   "kind": "chapter",
+   "title": "Josh Hudson"
+  },
+  {
+   "at": "p0176",
+   "kind": "chapter",
+   "title": "Tom Hickman"
+  },
+  {
+   "at": "p0248",
+   "kind": "chapter",
+   "title": "Of Tom Rowe"
+  },
+  {
+   "at": "p0256",
+   "kind": "chapter",
+   "title": "Tom Oliver"
+  },
+  {
+   "at": "p0273",
+   "kind": "chapter",
+   "title": "Bill Abbot"
+  },
+  {
+   "at": "p0294",
+   "kind": "chapter",
+   "title": "Peter Crawley"
+  },
+  {
+   "at": "p0322",
+   "kind": "chapter",
+   "title": "Jack Carter"
+  },
+  {
+   "at": "p0333",
+   "kind": "chapter",
+   "title": "Tom Spring"
+  },
+  {
+   "at": "p0372",
+   "kind": "chapter",
+   "title": "Cy Davis"
+  },
+  {
+   "at": "p0387",
+   "kind": "chapter",
+   "title": "Charley Giblets"
+  },
+  {
+   "at": "p0396",
+   "kind": "chapter",
+   "title": "The Inimitable George Head"
+  },
+  {
+   "at": "p0408",
+   "kind": "chapter",
+   "title": "Jack Randall"
+  },
+  {
+   "at": "p0445",
+   "kind": "chapter",
+   "title": "Jack Martin"
+  },
+  {
+   "at": "p0476",
+   "kind": "chapter",
+   "title": "Jack Cabbage"
+  },
+  {
+   "at": "p0490",
+   "kind": "chapter",
+   "title": "Ned Neale"
+  },
+  {
+   "at": "p0508",
+   "kind": "chapter",
+   "title": "Dick Curtis"
+  },
+  {
+   "at": "p0526",
+   "kind": "chapter",
+   "title": "George Curtis"
+  },
+  {
+   "at": "p0527",
+   "kind": "chapter",
+   "title": "Peter Warren"
+  },
+  {
+   "at": "p0532",
+   "kind": "chapter",
+   "title": "Paddington Jones"
+  },
+  {
+   "at": "p0539",
+   "kind": "chapter",
+   "title": "Tom Shelton"
+  },
+  {
+   "at": "p0549",
+   "kind": "chapter",
+   "title": "Ben Burn"
+  },
+  {
+   "at": "p0552",
+   "kind": "chapter",
+   "title": "Aby Belasco"
+  },
+  {
+   "at": "p0569",
+   "kind": "chapter",
+   "title": "Pat Halton"
+  },
+  {
+   "at": "p0577",
+   "kind": "chapter",
+   "title": "Phil Sampson"
+  },
+  {
+   "at": "p0596",
+   "kind": "chapter",
+   "title": "Jack Cooper"
+  },
+  {
+   "at": "p0617",
+   "kind": "chapter",
+   "title": "Dav Hudson"
+  },
+  {
+   "at": "p0620",
+   "kind": "chapter",
+   "title": "Hudson the Third"
+  },
+  {
+   "at": "p0621",
+   "kind": "chapter",
+   "title": "Issy Belasco"
+  },
+  {
+   "at": "p0625",
+   "kind": "chapter",
+   "title": "Peace Inglis"
+  },
+  {
+   "at": "p0635",
+   "kind": "chapter",
+   "title": "Jem Ward"
+  },
+  {
+   "at": "p0659",
+   "kind": "chapter",
+   "title": "Bill Hall"
+  },
+  {
+   "at": "p0667",
+   "kind": "chapter",
+   "title": "Aleck Reid"
+  },
+  {
+   "at": "p0669",
+   "kind": "chapter",
+   "title": "Dick Defoe"
+  },
+  {
+   "at": "p0672",
+   "kind": "chapter",
+   "title": "Arthur Mathison"
+  },
+  {
+   "at": "p0682",
+   "kind": "appendix",
+   "title": "Appendix"
+  },
+  {
+   "at": "p0694",
+   "kind": "index"
+  }
+ ],
+ "frontispiece": "p0011-1",
+ "omitted_from_reading": "The index and the list of plates are in the JSON only.",
+ "summary": "John Badcock, who also wrote as “Jon Bee,” was a London writer on sporting life and slang. After Pierce Egan and the publisher of Boxiana fell out, the publisher had this fourth volume made without Egan; it is signed “The Editor.” Published in 1824, it covers bare-fist prize-fighting from 1821 to 1823. It begins with essays on training, then gives lives of boxers, among them Bill Neat, Josh Hudson, Tom Hickman, Tom Spring, Jack Randall, Jack Martin, and Dick Curtis, with round-by-round reports of fights, songs, and an appendix of verses. The book uses boxing slang throughout and speaks of Black, Irish, and Jewish fighters in the terms of its time.",
+ "notes_on_text": [
+  "Transcribed from Harvard University’s copy of the 1824 printing named on the title page, as scanned for Google Books and held by HathiTrust. Printed pages 229–230, where that copy has a torn corner, are read from the British Library’s copy.",
+  "The title page does not name the author. The attribution to John Badcock follows J. C. Reid, Bucks and Bruisers (1971).",
+  "About a quarter of the volume, chiefly reports of fights, is printed again nearly word for word in the New Series of Boxiana, volume I. It is transcribed here as this volume prints it.",
+  "The British Library’s copy has a further plate, of Ben Burn, which is missing from Harvard’s copy and is too poorly scanned in the other to be used. A portrait of Ben Burn is among the plates of volume II.",
+  "The reports of the fights are printed in smaller type than some of the text; they are set here as ordinary paragraphs. Quoted letters, advertisements, and extracts are set off as quotations.",
+  "One figure of one page number in the index did not print in either copy and is left as a gap."
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-30",
+  "pages": 40,
+  "words": 11992,
+  "differences": 11,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "boxiana-badcock-4 v1"
+ }
+}

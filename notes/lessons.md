@@ -89,6 +89,8 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
   show which were set.
 - The queue's scan can be found short only at the scan check, and the next one too: *Eldorado* took three (a torn leaf;
   “Missing Page” placeholders in a Cornell copy). Look in the OCR text for “Missing Page” before fetching a whole copy.
+- A pure black-and-white scan (*Boxiana* IV): the drafts read it well (no page refused, 0 errors in the check), but the judge took a broken
+  “3” for an “8”. Settle doubtful figures and letters on a grey rendering of the page. Page images cached as 4-level PNG take a quarter of the space.
 
 ## Trigger: plates (tipped-in leaves) and a frontispiece
 - A title page that says “With a Map”: look for it at the scan check; where the scan has none, another copy’s `scandata.xml` shows which leaf is its `Foldout` (*A Journey to Central Africa*, 2026-12-29: taken from the 1859 printing). With `frontispiece`, list two pictures in the reverse of the order wanted.

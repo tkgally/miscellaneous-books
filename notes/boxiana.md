@@ -12,7 +12,7 @@ D. Snowdon, *Writing the Prizefight*, gives the same list; both checked against 
 | I | G. Smeeton, title page 1812, finished 1813; reissued by Sherwood from 1818 | Pierce Egan (“One of the Fancy”) | `boxiana-egan-1` (1812 text); `boxiana-egan-1-revised` (text revised to October 1821) |
 | II | Sherwood, 1818 | Egan | `boxiana-egan-2` (1824 reissue) |
 | III | Sherwood, 1821 | Egan | `boxiana-egan-3` |
-| IV | Sherwood, 1824 (part I, 1823) | John Badcock (“Jon Bee”), for the publisher, after the break with Egan | `boxiana-badcock-4` (to be made next; scans in hand since 2026-12-30) |
+| IV | Sherwood, 1824 (part I, 1823) | John Badcock (“Jon Bee”), for the publisher, after the break with Egan | `boxiana-badcock-4` |
 | New Series, I | G. Virtue, 1828 (signed “Vol. IV”) | Egan | `boxiana-egan-4` |
 | New Series, II | G. Virtue, 1829 (bound as “vol. V” in sets) | Egan | **no scan in hand** |
 
@@ -60,7 +60,7 @@ One pull request each, in this order. A session that begins one finishes it or l
 6. When a scan of New Series II is found: a book of its own, then a new version of `boxiana` with it.
 
 **The order from 2026-12-30** (Tom: Vol. IV with the next run, and in the combined volume), one session each:
-(a) `boxiana-badcock-4`; (b) item 4, the new versions; (c) item 5, the single volume, now with Vol. IV.
+(a) `boxiana-badcock-4` (**done, published 2026-12-30**); (b) item 4, the new versions; (c) item 5, the single volume, now with Vol. IV.
 
 ## The single-volume edition: decisions
 
