@@ -22,7 +22,7 @@ D. Snowdon, *Writing the Prizefight*, gives the same list; both checked against 
   Vol. IV itself bears him out for vol. II: its “Advertisement” (pp. vii–viii) says that the change of editor was followed by corrections “by
   the same hand” in the parts reprinted, “mostly visible in the New Edition, just issued, of Volume the Second”, with full-length
   portraits in place of busts. That is the 1824 issue we transcribed (`boxiana-egan-2`): say so in its version 2. LA84's vol. II has the
-  busts; whether it is the older text, not a later printing as `boxiana-checks.md` says, is worth a second look then.
+  busts; whether it is the older text, not a later printing as the comparison of 2026-12-29 took it to be, is worth a second look if a session has cause to.
 - The volumes overlap in subject: the same fighter is taken up again in later volumes, and Badcock’s IV and the New Series
   both report fights of 1821–1823, often in the same words (below, the single-volume edition).
 
@@ -54,13 +54,13 @@ One pull request each, in this order. A session that begins one finishes it or l
 1. Tools: scans kept outside the Archive (`source.scans`), labels for volumes (`series.label`).
 2. `boxiana-egan-4` (New Series I) from both scans. **Done, published 2026-12-29.**
 3. `boxiana-egan-1-revised` from LA84. **Done, published 2026-12-29.**
-4. New versions of `boxiana-egan-1` (notes, label), `-2`, and `-3` (p. 272; errors the comparison finds).
+4. New versions of `boxiana-egan-1` (notes, label), `-2`, and `-3` (p. 272; errors the comparison finds). **Done, published 2026-12-30** (vol. II has the plate of Power and Lancaster from LA84).
 5. `boxiana`: the single-volume reading edition, compiled from the published page files, not transcribed again. Text of
    vol. I: the revised one (Egan’s last). Decisions below.
 6. When a scan of New Series II is found: a book of its own, then a new version of `boxiana` with it.
 
 **The order from 2026-12-30** (Tom: Vol. IV with the next run, and in the combined volume), one session each:
-(a) `boxiana-badcock-4` (**done, published 2026-12-30**); (b) item 4, the new versions; (c) item 5, the single volume, now with Vol. IV.
+(a) `boxiana-badcock-4` (**done, published 2026-12-30**); (b) item 4, the new versions (**done 2026-12-30**); (c) item 5, the single volume, now with Vol. IV.
 
 ## The single-volume edition: decisions
 

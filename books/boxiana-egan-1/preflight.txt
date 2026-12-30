@@ -40,11 +40,8 @@
             - barouche: barouche (p0212, p0215, p0454); barouché (p0202)
             - debut: debut (p0500); debût (p0421)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (4)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0058: “contused” — “confused” is common (109)
-            - p0330: “panted” — “painted” is common (415; a letter dropped or transposed?)
-            - p0394: “baste” — “haste” is common (369)
-            - p0450: “lunged” — “plunged” is common (73; a letter dropped or transposed?)
+[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0394: “baste” — “haste” is common (392)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …k uses boxing slang throughout, and speaks of Black and Jewish fighters in t…
@@ -74,4 +71,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: boxiana-egan-1 v1 — 0 to fix, 1 waived; to look at: hyphen-joins 5, joins 1, verse-joins 2, accents 2, rare-forms 4, serial-commas 2, doubled-words 1, closed-compounds 12 — tools@26ef0682 2026-12-29
+preflight PASS: boxiana-egan-1 v2 — 0 to fix, 1 waived; to look at: hyphen-joins 5, joins 1, verse-joins 2, accents 2, rare-forms 1, serial-commas 2, doubled-words 1, closed-compounds 12 — tools@185f42bc 2026-12-30

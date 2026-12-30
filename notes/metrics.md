@@ -79,6 +79,9 @@ One row per published version (`workflow.md` §8), newest first. Columns:
 | Essays of Sir William Temple (Red Letter Library, 1910) v1 | 2026-12-28 | 334 (333 of the scan and 1 from a 1908 edition) | reader claude:claude-opus-5-6 draft (8 workers) → checker claude:claude-sonnet-5-6 corrections → reader judge; spot-read by a subagent on Opus, contents entries by a subagent on Sonnet; rendered look by the session | 3 | 3 / 0 / 0 | 0 | 37.22 (draft 22.15, corrections 10.93, judge 0.08, check 4.07) | 0 | PASS | 0 / 40 / 10,669 | |
 | history-of-the-mongols-howorth-1 v3 | 2026-12-29 | — | one audit error applied by the session; no model calls | — | — | — | 0 | — | PASS, 0 waived | earlier record copied (text unchanged except the listed fix) | |
 | ti-ping-tien-kwoh-lindley-1 v2 | 2026-12-29 | — | one audit error applied by the session; no model calls | — | — | — | 0 | — | PASS, 1 waived | earlier record copied (text unchanged except the listed fix) | |
+| Boxiana vol. I (1812 text) v2 | 2026-12-30 | unchanged | listed fixes, no model calls on the text (LA84 comparison; rare-word list read by an Opus subagent) | 0 | – | 0 | 0 | 0 | PASS, 1 waived | v1’s record, text unchanged except listed fixes | |
+| Boxiana vol. II v2 | 2026-12-30 | unchanged | listed fixes, no model calls on the text (LA84 comparison; rare-word list read by an Opus subagent) | 0 | – | 0 | 0 | 0 | PASS, 0 waived | v1’s record, text unchanged except listed fixes | |
+| Boxiana vol. III v2 | 2026-12-30 | unchanged | listed fixes, no model calls on the text (LA84 comparison; rare-word list read by an Opus subagent) | 0 | – | 0 | 0 | 0 | PASS, 0 waived | v1’s record, text unchanged except listed fixes | |
 
 ## Calibrations
 
