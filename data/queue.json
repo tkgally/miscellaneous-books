@@ -905,7 +905,8 @@
    "place": "New York",
    "publisher": "G. P. Putnam",
    "images": 454,
-   "status": "queued",
+   "status": "in progress",
+   "started": "2026-12-30",
    "checked": "2026-12-17",
    "note": "IA dates it 1851; the title page reads 1858 (copyright 1857): the first edition. Alternates: northerntravelsu00tayl (BPL 1859; its metadata says pp. 424–429 are skipped), northerntravels00tayluoft (1869). Scan found by a search subagent; scan check not yet done.",
    "priority": "medium"
