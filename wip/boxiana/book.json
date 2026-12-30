@@ -1,7 +1,7 @@
 {
  "id": "boxiana",
  "version": 1,
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "title": "Boxiana",
  "subtitle": "The Volumes in One",
  "short_title": "Boxiana",
@@ -31,12 +31,46 @@
   "Sports",
   "Biography"
  ],
- "source": {},
- "omitted_from_reading": "",
+ "source": {
+  "contributor": "National Sporting Library & Museum; LA84 Foundation; Harvard University",
+  "scans": [
+   {
+    "name": "the LA84 Digital Library",
+    "url": "https://digital.la84.org/digital/collection/p17103coll21/id/289",
+    "label": "Volume I"
+   },
+   {
+    "name": "the LA84 Digital Library",
+    "url": "https://digital.la84.org/digital/collection/p17103coll21/id/822",
+    "label": "a plate and readings in Volume II"
+   },
+   {
+    "name": "the LA84 Digital Library",
+    "url": "https://digital.la84.org/digital/collection/p17103coll21/id/1435",
+    "label": "readings on page 272 of Volume III"
+   },
+   {
+    "name": "the LA84 Digital Library",
+    "url": "https://digital.la84.org/digital/collection/p17103coll21/id/2023",
+    "label": "New Series, pages 9–622"
+   },
+   {
+    "name": "HathiTrust",
+    "url": "https://hdl.handle.net/2027/hvd.hwsqbh",
+    "label": "Volume IV"
+   },
+   {
+    "name": "Google Books",
+    "url": "https://books.google.com/books?id=I7b00b3SQLQC",
+    "label": "Volume IV, pages 229–230"
+   }
+  ]
+ },
+ "omitted_from_reading": "The title pages, printed tables of contents, and indexes of the separate volumes are left out.",
  "history": [
   {
    "version": 1,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "note": "First publication."
   }
  ],
@@ -50,6 +84,21 @@
    "at": "p0002",
    "kind": "preface",
    "title": "Editorial Note"
+  }
+ ],
+ "edition_statement": "The volumes of 1812 (as revised to 1821), 1818, 1821, 1824, and the New Series of 1828, in one volume",
+ "summary": "Boxiana is a history of bare-fist prize-fighting in England, published in London a volume at a time from 1812. Pierce Egan (1772–1849), a journalist who wrote on sport and town life, wrote all of it but the fourth volume, which John Badcock wrote for the publisher after the two had fallen out. This edition puts five of the six volumes into one, from the early champions, Figg, Broughton, and Slack, to the fighters of the 1820s, with round-by-round reports, letters, challenges, and songs. Fight reports that two volumes print nearly word for word are given once. The second volume of Egan’s New Series is not included. The book uses boxing slang throughout and speaks of Black, Irish, and Jewish fighters in the terms of its time.",
+ "notes_on_text": [
+  "This edition was compiled for reading from the separate volumes published on this site; the Editorial Note says what was chosen. Each separate volume has its own notes on the copy it was transcribed from.",
+  "Where Volume IV and the New Series print the same report, letter, or song nearly word for word, it is given once and a line in brackets and italics stands in the other place. The separate volumes keep both.",
+  "The first volume is given in the text as revised to October 1821, not the text of 1812.",
+  "The reports of the fights are printed in smaller type than some of the text; they are set here as ordinary paragraphs. Quoted letters, advertisements, and extracts are set off as quotations."
+ ],
+ "waivers": [
+  {
+   "check": "meta",
+   "match": "source.ia_identifier missing",
+   "why": "The book is compiled from several volumes, some scanned outside the Internet Archive; the addresses are in source.scans and source.items."
   }
  ]
 }
