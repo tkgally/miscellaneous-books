@@ -92,4 +92,4 @@ TIME: discussion as to what is <i>time</i> <pref>130</pref>
 
 Its inroads upon a boxer noted <pref>129</pref>
 
-TIME-KEEPER diregarded three times <pref>427</pref>
+TIME-KEEPER [[corr diregarded|disregarded]] three times <pref>427</pref>

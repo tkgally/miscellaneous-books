@@ -16,7 +16,7 @@ Is matched with Phil. Sampson, and beats him <pref>259</pref>
 
 Challenges and benefit <pref>266</pref>
 
-Battle with Jem Ward, who makes a X <pref>268</pref>
+Battle with Jem Ward, who makes a × <pref>268</pref>
 
 ACTON, <sc>Dick</sc>, his battle with Peter Crawley <pref>293</pref>
 

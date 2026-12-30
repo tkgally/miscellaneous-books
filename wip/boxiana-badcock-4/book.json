@@ -49,6 +49,11 @@
    }
   }
  },
+ "keep_hyphens": [
+  "p0162",
+  "p0349",
+  "p0565"
+ ],
  "waivers": [
   {
    "check": "meta",
@@ -291,6 +296,6 @@
   "About a quarter of the volume, chiefly reports of fights, is printed again nearly word for word in the New Series of Boxiana, volume I. It is transcribed here as this volume prints it.",
   "The British Library’s copy has a further plate, of Ben Burn, which is missing from Harvard’s copy and is too poorly scanned in the other to be used. A portrait of Ben Burn is among the plates of volume II.",
   "The reports of the fights are printed in smaller type than some of the text; they are set here as ordinary paragraphs. Quoted letters, advertisements, and extracts are set off as quotations.",
-  "One figure in one page number of the index is not printed in either copy; it is marked 〓 in the JSON."
+  "One figure of one page number in the index did not print in either copy and is left as a gap."
  ]
 }
