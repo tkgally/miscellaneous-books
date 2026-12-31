@@ -943,11 +943,13 @@
    "place": "New York",
    "publisher": "G. P. Putnam",
    "images": 528,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-31",
    "checked": "2026-12-17",
    "note": "First series, 1860 printing (copyright 1859). Alternates: cu31924031296340 (1864, Cornell). Not athomeabroadsket1859tayl, which is an 1889 Household edition. Scan found by a search subagent; scan check not yet done.",
-   "priority": "medium"
+   "priority": "medium",
+   "version": 1,
+   "published": "2027-01-01"
   },
   {
    "order": 51,
