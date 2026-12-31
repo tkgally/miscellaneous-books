@@ -104,6 +104,9 @@ no measure at all, checkpoint after every stage and close after stage (b) of a l
   `gh api repos/tkgally/miscellaneous-books/commits/<sha>/check-runs --jq '.check_runs[]|[.name,.status,.conclusion]|@tsv'`).
   If the job fails, fix the cause on the branch; do not merge round it. After the merge, check the deploy
   (“Build and deploy the site”) if the site changed.
+- **After the last merge, do not push the session branch again** unless it has new commits for another pull request
+  (Tom, 2026-12-31). GitHub deletes the branch at each merge, and a later push re-creates it and leaves it stranded.
+  The merge of `origin/main` in `notes/workflow.md` §8 step 5 stays in the container.
 - **After the published book**: all of `notes/workflow.md` §8, which ends with the merge, the live page and the
   context measure (§3); then close.
 - **A pull request that will not merge** (another session changed the same files): merge `origin/main` into the
