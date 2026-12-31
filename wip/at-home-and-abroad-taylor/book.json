@@ -1,0 +1,74 @@
+{
+ "id": "at-home-and-abroad-taylor",
+ "version": 1,
+ "date": "2027-01-01",
+ "title": "At Home and Abroad",
+ "subtitle": "A Sketch-Book of Life, Scenery, and Men",
+ "short_title": "At Home and Abroad",
+ "authors": [
+  {
+   "name": "Bayard Taylor",
+   "sort": "Taylor, Bayard",
+   "born": 1825,
+   "died": 1878
+  }
+ ],
+ "place": "New York",
+ "publisher": "G. P. Putnam",
+ "year": 1860,
+ "edition_statement": "First series, printing of 1860 (copyright 1859)",
+ "subjects": [
+  "Travel",
+  "Essays"
+ ],
+ "summary": "Bayard Taylor (1825–1878), an American poet, travel writer, and novelist, collected in this volume of 1859 shorter pieces that had no place in his longer travel books. Its 40 chapters include early journeys and his life as a young writer in London; walks in England, Germany, and Austria; Smyrna and the Greek islands; experiences that he calls supernatural; the Mammoth Cave and the Great Lakes; a voyage to Newfoundland with the party that tried to lay a telegraph cable; life in Germany, with visits to German authors and to Alexander von Humboldt; English celebrities; and thoughts on the landscapes of the world.",
+ "source": {
+  "ia_identifier": "athomeabroad0000baya",
+  "contributor": "Internet Archive",
+  "hidden_leaves": [
+   0,
+   527
+  ]
+ },
+ "omitted_from_reading": "The printed contents and the publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-01",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents",
+   "title": "Contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0515",
+   "kind": "advertisements",
+   "title": "Advertisements"
+  }
+ ],
+ "frontispiece": [
+  "p0007-1",
+  "p0006-1"
+ ],
+ "toc": {
+  "subtitles": "all"
+ }
+}
