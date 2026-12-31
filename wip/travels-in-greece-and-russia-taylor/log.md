@@ -4,9 +4,8 @@ IA: travelsingreecer00tayluoft (Robarts, University of Toronto; 458 images; 400 
 Request: r002. Edition: G. P. Putnam, New York, 1859.
 
 ## Status
-Stage reached: scan checked, Drive cache done, engravings and cover cropped, draft running (reader, leaves 11, 13–446).
-Next step: normalize draft; `ocr_model.py --model checker --prompt prompts/verify.md --corrections` (workflow §3).
-Add pages/p0008.txt (frontispiece) when pages/ is made.
+Stage reached: page files made; structure and metadata in book.json; check sample read (check/); spot-read by a subagent
+under way (edits pages/). Next step: compare, decide, confirm the check (workflow §7), preflight, rendered look, publish.
 Drive cache: folder 1ZllYwwhdwqIMOc8aB1kBmYIofOfxaJ5g, 37 parts, all uploaded.
 
 ## Page map
