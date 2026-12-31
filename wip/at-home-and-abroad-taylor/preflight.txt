@@ -1,0 +1,119 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[ FAIL (1)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - note reference '*' (occurrence 3) has no note in division d045 (p0515…)
+[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+            - pages→JSON text: insert ….,foldedandcollated,[]→[*]…
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[look (15)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0030: …nd <i>chin</i>-|<i>capin</i> (a… (hyphen removed; check)
+            - hyphen join at p0111: …ld</i> or Bohe-|mian Forest, ro… (hyphen removed; check)
+            - hyphen join at p0130: …hos and Siphan-|tos were alread… (hyphen removed; check)
+            - hyphen join at p0157: …as but one bed-|room—a large lo… (hyphen removed; check) — the book prints “bed-room” elsewhere: keep_hyphens?
+            - hyphen join at p0169: … of a mountain-|pass, he has ha… (hyphen removed; check) — the book hyphenates other “mountain-” words: keep_hyphens?
+            - hyphen join at p0250: …or rather road-|stead, cautious… (hyphen removed; check)
+            - hyphen join at p0298: …nd a dried cod-|fish to our sle… (hyphen removed; check) — the book prints “cod-fish” elsewhere: keep_hyphens?
+            - hyphen join at p0397: … a week in cat-|nip and wormwoo… (hyphen removed; check)
+            - hyphen join at p0402: … life ever fer-|mented within i… (hyphen removed; check)
+            - hyphen join at p0431: …nder of Sitten-|wald, thus pain… (hyphen removed; check)
+            - hyphen join at p0449: …he scarlet ash-|berries still g… (hyphen removed; check)
+            - hyphen join at p0473: …r marked domes-|ticity, and the… (hyphen removed; check)
+            - hyphen join at p0482: …d security pre-|vailing under a… (hyphen removed; check)
+            - hyphen join at p0496: … in superb opu-|lence, and squa… (hyphen removed; check)
+            - (and 32 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (1)] folios: printed page numbers that break the sequence
+            - p0516: page 2 after page 500 (p0514)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[ look (4)] contents: entries of the printed contents with no matching heading
+            - p0013: 'The Mammoth Cave—Part I., 180'
+            - p0013: 'The Mammoth Cave—Part II., 190'
+            - p0013: 'The Mammoth Cave—Part III., 204'
+            - p0015: 'AT HOME AND ABROAD.'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[ look (1)] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+            - p0007: after the caption: '[[center]] NEW YORK: G. P. PUTNAM.'
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (2)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0060: opening in plain type (no small or full capitals) ('As far as the novelty of the thing is co'); most chapters open in small capitals
+            - p0388: opening in plain type (no small or full capitals) ('No part of Germany is so rich, either in'); most chapters open in small capitals
+[ look (3)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0411: verse continued from p0410: stanzas before [4] | here [4, 4, 4] (a stanza ending at the page foot needs no [[cont]])
+            - p0435: verse continued from p0434: stanzas before [10, 10, 6] | here [4, 10] (a stanza ending at the page foot needs no [[cont]])
+            - p0470: verse continued from p0469: stanzas before [4, 4, 4] | here [4] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (11)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0006, p0009, p0011, p0013, p0014, p0015…); à (p0456, p0470)
+            - bale: bale (p0396); bâle (p0329)
+            - cafe: cafè (p0493, p0494); café (p0118, p0125, p0358)
+            - caleche: calèche (p0435); calêche (p0390)
+            - depot: depot (p0474); dépôt (p0192)
+            - durer: durer (p0094, p0096, p0098); dürer (p0099, p0100, p0101)
+            - etes: etes (p0044); êtes (p0456)
+            - inclosed: inclosed (p0197, p0259, p0274, p0277, p0284, p0289…); inclosèd (p0077)
+            - naive: naive (p0118); naïve (p0320)
+            - ruckert: ruckert (p0448); rückert (p0352, p0353, p0354)
+            - thuringian: thuringian (p0142); thüringian (p0013, p0014, p0142, p0143, p0144, p0150…)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (13)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0022: “anwer” — “answer” is common (2119; a letter dropped or transposed?)
+            - p0024: “keepin” — “keeping” is common (498; a letter dropped or transposed?)
+            - p0025: “tellin” — “telling” is common (308; a letter dropped or transposed?)
+            - p0099: “minsters” — “ministers” is common (500; a letter dropped or transposed?)
+            - p0172: “occurence” — “occurrence” is common (127; a letter dropped or transposed?)
+            - p0198: “conch” — “couch” is common (65)
+            - p0244: “thinkin” — “thinking” is common (464; a letter dropped or transposed?)
+            - p0244: “tought” — “fought” is common (2182)
+            - p0290: “sittin” — “sitting” is common (542; a letter dropped or transposed?)
+            - p0401: “architectual” — “architectural” is common (49; a letter dropped or transposed?)
+            - p0430: “oxing” — “boxing” is common (637; a letter dropped or transposed?)
+            - p0432: “inrceased” — “increased” is common (770; a letter dropped or transposed?)
+            - p0440: “carcer” — “career” is common (417)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (1)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …legraph cable; life in Germany, with visits to German authors and to Alexander von Hum…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (17)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0016: “northwest” (the book also has it hyphenated, 4×)
+            - p0041: “bedroom” (the book also has it hyphenated, 2×)
+            - p0107: “footpath” (the book also has it hyphenated, 2×)
+            - p0134: “northeast” (the book also has it hyphenated, 4×)
+            - p0137: “courtyards” (the book also has it hyphenated, 1×)
+            - p0180: “beefsteak” (the book also has it hyphenated, 1×)
+            - p0251: “farmhouses” (the book also has it hyphenated, 4×)
+            - p0256: “landlocked” (the book also has it hyphenated, 1×)
+            - p0259: “southwestern” (the book also has it hyphenated, 2×)
+            - p0272: “sunburned” (the book also has it hyphenated, 1×)
+            - p0277: “lookout” (the book also has it hyphenated, 3×)
+            - p0279: “footpath” (the book also has it hyphenated, 2×)
+            - p0307: “fireplace” (the book also has it hyphenated, 2×)
+            - p0313: “fireplace” (the book also has it hyphenated, 2×)
+            - p0372: “reappeared” (the book also has it hyphenated, 1×)
+            - p0391: “courtyard” (the book also has it hyphenated, 4×)
+            - p0435: “hayloft” (the book also has it hyphenated, 1×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: at-home-and-abroad-taylor v1 — 3 to fix, 0 waived; to look at: hyphen-joins 15, folios 1, contents 4, caption-tail 1, openings 2, verse-joins 3, accents 11, rare-forms 13, serial-commas 1, closed-compounds 17 — tools@ef0e3b94 2026-12-31

@@ -32,6 +32,11 @@
  },
  "omitted_from_reading": "The printed contents and the publisher’s advertisements are in the JSON only.",
  "notes_on_text": [],
+ "keep_hyphens": [
+  "p0157",
+  "p0169",
+  "p0449"
+ ],
  "history": [
   {
    "version": 1,
@@ -57,6 +62,46 @@
   {
    "at": "p0015",
    "kind": "chapter"
+  },
+  {
+   "at": "p0194",
+   "kind": "chapter",
+   "toc_title": "XVI. The Mammoth Cave—Part I"
+  },
+  {
+   "at": "p0204",
+   "kind": "chapter",
+   "toc_title": "XVII. The Mammoth Cave—Part II"
+  },
+  {
+   "at": "p0218",
+   "kind": "chapter",
+   "toc_title": "XVIII. The Mammoth Cave—Part III"
+  },
+  {
+   "at": "p0252",
+   "kind": "chapter",
+   "toc_title": "XX. A Telegraphic Trip to Newfoundland—Part I"
+  },
+  {
+   "at": "p0266",
+   "kind": "chapter",
+   "toc_title": "XXI. A Telegraphic Trip to Newfoundland—Part II"
+  },
+  {
+   "at": "p0278",
+   "kind": "chapter",
+   "toc_title": "XXII. A Telegraphic Trip to Newfoundland—Part III"
+  },
+  {
+   "at": "p0294",
+   "kind": "chapter",
+   "toc_title": "XXIII. A Telegraphic Trip to Newfoundland—Part IV"
+  },
+  {
+   "at": "p0306",
+   "kind": "chapter",
+   "toc_title": "XXIV. A Telegraphic Trip to Newfoundland—Part V"
   },
   {
    "at": "p0515",

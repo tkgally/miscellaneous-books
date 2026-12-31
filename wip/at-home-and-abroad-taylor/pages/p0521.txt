@@ -1,6 +1,6 @@
 [[page ?]]
 
-# Washington Illustrations,
+## Washington Illustrations,
 
 [[center]] Prints in Octavo, 15 cts. Proofs on India paper, 4to, 50 cts. Proofs in Passe-Partout frames, each, $1 50.
 
@@ -70,7 +70,7 @@ MUNROE, JAMES,
 
 PAULDING, JOHN,
 
-PHILLIPSE. MISS,
+PHILLIPSE, MISS,
 
 PUTNAM, ISRAEL,
 
@@ -80,13 +80,13 @@ SCHUYLER, GEN.,
 
 STARK, GEN.,
 
-ST. CLAIR, GEN,
+ST. CLAIR, [[corr GEN,|GEN.,]]
 
 STEUBEN, BARON,
 
 SULLIVAN, GEN.,
 
-SUMPTER, GEN..
+SUMPTER, [[corr GEN..|GEN.,]]
 
 STERLING, LORD,
 
@@ -108,7 +108,7 @@ WASHINGTON, <sc>By Stuart</sc>,
 
 WASHINGTON MONUMENT, <sc>By H. K. Brown</sc>,
 
-WASHINGTON MONUNENT, <sc>By Crawford</sc>,
+WASHINGTON [[corr MONUNENT|MONUMENT]], <sc>By Crawford</sc>,
 
 WASHINGTON BUST, <sc>By Houdon</sc>,
 
@@ -132,7 +132,7 @@ SITE OF WASHINGTON’S BIRTHPLACE,
 
 MOUNT VERNON, Rear View,
 
-““Front View, (Vignette),
+“ “ Front View, (Vignette),
 
 BRADDOCK’S BATTLE FIELD,
 
@@ -188,7 +188,7 @@ BATTLE OF PRINCETON—<sc>Trumbull</sc>.
 
 SCENE IN FARM HOUSE—<sc>McNevin</sc>.
 
-SURRENDERR OF BURGOYNE—<sc>Trumbull</sc>.
+[[corr SURRENDERR|SURRENDER]] OF BURGOYNE—<sc>Trumbull</sc>.
 
 BATTLE OF GERMANTOWN—<sc>Schuesselle</sc>.
 

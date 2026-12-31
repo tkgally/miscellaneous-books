@@ -4,8 +4,8 @@
 
 [[subtitle]] A Telegraphic Trip to Newfoundland.
 
-[[center]] [AUGUST, 1855.]
+[[center]] [August, 1855.]
 
-## I.—Halifax and Port-aux-Basques.
+[[subtitle]] I.—Halifax and Port-aux-Basques.
 
 T<sc>he</sc> steamer James Adger, chartered by the New York and Newfoundland Telegraph Company for the purpose of laying the submarine cable across the Gulf of St. Lawrence, left New York on the 7th of August. In addition to Peter Cooper, Cyrus W. Field, and Professor Morse—the managers of the enterprise—and their families, a large number of invited guests, several of whom were ladies, accompanied the expedition. A summer voyage to regions then so little known presented strong attractions, and the trip was commenced under the most cheerful and agreeable auspices. The line of telegraph from New York to St. Johns, which was then nearly completed, with the exception of the submarine portion, was the precursor of the Transatlantic Cable, and the prospect of finally carrying
