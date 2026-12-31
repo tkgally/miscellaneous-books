@@ -1,4 +1,0 @@
-{"cost": 0.0763826, "completion_tokens": 570, "turns": 4, "seconds": 5.9, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "at-home-and-abroad-taylor p0107"}
-{"cost": 0.0772072, "completion_tokens": 610, "turns": 4, "seconds": 6.3, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "at-home-and-abroad-taylor p0279"}
-{"cost": 0.0724742, "completion_tokens": 422, "turns": 4, "seconds": 4.8, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "at-home-and-abroad-taylor p0472"}
-{"cost": 0.077412, "completion_tokens": 531, "turns": 4, "seconds": 5.6, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "at-home-and-abroad-taylor p0521"}

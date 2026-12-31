@@ -1,4 +1,0 @@
-{"find": "PHILLIPSE, MISS,", "replace": "PHILLIPSE. MISS,"}
-{"find": "ST. CLAIR, GEN.,", "replace": "ST. CLAIR, GEN,"}
-{"find": "SUMPTER, GEN.,", "replace": "SUMPTER, GEN.."}
-{"find": "““Front View", "replace": "“ “ Front View"}

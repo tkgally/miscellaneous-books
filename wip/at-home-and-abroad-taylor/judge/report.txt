@@ -1,6 +1,0 @@
-judge reader: 8 spots on 6 pages: {'verified': 8}; cost $0.24
-p0065 #1 [verified, sure: medium] draft '[<sc>september</sc>, 1851.]' | verified '[SEPTEMBER, 1851.]' | judge reads '[SEPTEMBER, 1851.]'
-p0116 #1 [verified, sure: medium] draft '1851 <sc>and</sc> 1857.' | verified '1851 AND 1857.' | judge reads '1851 AND 1857.'
-p0521 #1 [verified, sure: medium] draft 'PHILLIPSE, MISS,' | verified 'PHILLIPSE. MISS,' | judge reads 'PHILLIPSE. MISS,'
-p0521 #2 [verified, sure: medium] draft '. CLAIR, GEN.,' | verified '. CLAIR, GEN,' | judge reads '. CLAIR, GEN,'
-p0521 #3 [verified, sure: medium] draft 'UMPTER, GEN.,' | verified 'UMPTER, GEN..' | judge reads 'UMPTER, GEN..'

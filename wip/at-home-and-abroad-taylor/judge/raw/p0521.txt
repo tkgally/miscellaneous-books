@@ -1,3 +1,0 @@
-{"n": 1, "is": "A", "print": "PHILLIPSE. MISS,", "sure": "medium"}
-{"n": 2, "is": "B", "print": ". CLAIR, GEN,", "sure": "medium"}
-{"n": 3, "is": "A", "print": "UMPTER, GEN..", "sure": "medium"}

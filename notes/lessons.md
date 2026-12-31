@@ -40,6 +40,7 @@ otherwise one or two lines under the right trigger; when a section passes ~12 it
 - Start the model runs first and do page-map work while they run — but only after the scan check has come back (a missing or damaged page found after the draft wastes it).
 - Screenshots are for layout only; preflight and the audit are for the text.
 - A split division whose `#` heading is followed by a line before the first entry's block (a centred note under a part title): put the first `toc_entries` entry at that line, or the division's first page is its heading alone (*From Saranac to the Marquesas*, Part II, 2026-11-30: caught by the rendered look).
+- A second line of a chapter’s heading (“Part I.—…”) that the drafts type as `##` does not reach the contents, so chapters look alike there: make it a second `[[subtitle]]` and give the divisions a `toc_title` (*At Home and Abroad*, 2027-01-01).
 - Read the generated contents as a reader would before publishing: the first three books went out with
   chapter entries unlike one another (long summaries dropped) and a 90-page diary as one entry; Tom asked for
   contents decided book by book (`workflow.md` stage 4 "Contents") [2026-11-19].
