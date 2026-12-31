@@ -57,7 +57,8 @@ One pull request each, in this order. A session that begins one finishes it or l
 4. New versions of `boxiana-egan-1` (notes, label), `-2`, and `-3` (p. 272; errors the comparison finds). **Done, published 2026-12-30** (vol. II has the plate of Power and Lancaster from LA84).
 5. `boxiana` (**done, published 2026-12-30**): the single-volume reading edition, compiled from the published page files, not transcribed again. Text of
    vol. I: the revised one (Egan’s last). Decisions below.
-6. When a scan of New Series II is found: a book of its own, then a new version of `boxiana` with it.
+6. When a scan of New Series II is found: a book of its own, then a new version of `boxiana` with it. (2026-12-31: Tom has
+   asked Yale’s Beinecke Library for scans of it and of the missing preliminaries of New Series I; `preferences.md`.)
 
 **The order from 2026-12-30** (Tom: Vol. IV with the next run, and in the combined volume), one session each:
 (a) `boxiana-badcock-4` (**done, published 2026-12-30**); (b) item 4, the new versions (**done 2026-12-30**); (c) item 5, the single volume, now with Vol. IV (**done 2026-12-30**).
@@ -79,7 +80,8 @@ One pull request each, in this order. A session that begins one finishes it or l
 - **Vol. IV and New Series I do repeat each other** (found 2026-12-30 on HathiTrust's OCR): 69 passages, on about 200 of vol. IV's 673
   pages, are the same fight reports, letters and songs nearly word for word, inside chapters that are otherwise different. By leaf of vol. IV,
   the longest: 145–170 (Hudson), 200–218 (Hickman), 250–255, 274–289, 363–386, 416–465 (Randall, Martin), 514–518, 587–611, 644–652. Tom's rule,
-  “only one version of any essay that has multiple versions”, is applied so (assumed; tell him, he may want it otherwise):
+  “only one version of any essay that has multiple versions”, is applied so (**approved by Tom, 2026-12-31**, also for New
+  Series II when it comes):
   - `tools/repeated_passages.py boxiana-badcock-4 boxiana-egan-4 boxiana-egan-2 boxiana-egan-3` on the finished texts gives the list.
   - A whole report (from its heading or first paragraph to its last) is kept once: the fuller version; where they are alike,
     Egan's in the New Series. In the other place stands one line in brackets and italics that says what is left out and leads to it:

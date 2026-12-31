@@ -215,19 +215,27 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
   Google file. All set out in `wip/boxiana-badcock-4/log.md`, which the next run follows. The combined volume had not been made yet: it will be made
   with Vol. IV in it (`boxiana.md`, Plan).
 
+## 2026-12-31 (answers on *Boxiana*)
+
+- **The missing volume and pages: a scan request is with Yale** (Tom, 2026-12-31, with the correspondence): “I have
+  contacted the Yale library about the possibility of having them scan the missing book and pages; the email
+  correspondence so far is attached. Please note the status of this issue.” Status on that day: sent to the Beinecke
+  Library on 2026-12-30, asking for all of New Series vol. II (1829) and the pages of vol. I after p. vi (probably pp.
+  vii–xvi) from one of its two copies (NLn33 823ea; 1994 336), and about charges and the wait. Only an automatic reply so
+  far: the library is closed for the winter recess through January 4; it says such queries are generally answered
+  within two weeks. **Nothing to do until Tom sends the scans or a reply; do not ask him again.** When scans come:
+  `boxiana.md`, Plan item 6, and a new version of `boxiana-egan-4` for the pages of vol. I.
+- **The repeated passages in the one-volume edition** (same message): “your handling of the repeated passages in the
+  one-volume edition was good and can apply in the future if we get that missing volume.”
+
 ## Questions for Tom
 
-- ***Boxiana*, the one volume still missing: New Series, vol. II (1829), by Egan** (2026-12-29; `boxiana.md`). No free scan
+- *(Waiting for Yale: see 2026-12-31 above; nothing to ask.)* ***Boxiana*, the one volume still missing: New Series, vol. II (1829), by Egan** (2026-12-29; `boxiana.md`). No free scan
   found. **Neither HathiTrust set of 1829 has it** (2026-12-30): https://catalog.hathitrust.org/Record/100221319 (Sherwood, Ohio State)
   lists only volumes 1 and 2, the ordinary I and II (its vol. 2 has the chapters of our II on the same pages), and Tom looked at
   https://catalog.hathitrust.org/Record/009723605 (Virtue): “No volume 5”. The one lead left is a paper reprint of the 1829 edition
   (Elibron Classics, 814 pages). The one-volume edition goes ahead without it. (Vol. IV came on 2026-12-30: above.)
-- ***New Series of Boxiana*, vol. I (your volume 4): the preliminaries** (2026-12-29): with the LA84 scan the volume is
+- *(Waiting for Yale: see 2026-12-31 above; nothing to ask.)* ***New Series of Boxiana*, vol. I (your volume 4): the preliminaries** (2026-12-29): with the LA84 scan the volume is
   complete but for the pages after the dedication (after p. vi; its index cites pp. vii, x, and xv: how the author fared
   in Chancery). Neither scan has them, so the book is published without them, and says so. A scan or photograph of
   pp. vii–xvi from any other copy would complete it.
-- ***Boxiana* in one volume: what was left out as repeated** (2026-12-30; published, `books/boxiana/log.md`). Vol. IV and the New
-  Series print many of the same fight reports and letters. Each is given once (the fuller version; where alike, Egan's), with a line
-  in brackets in the other place: 55 such places, about 41,000 words. Songs and short pieces are left where they stand. Some of
-  Badcock's short footnotes and remarks go with the reports left out (the separate volume keeps them all). Is that how you want
-  “only one version”? It can be changed in a later version.
