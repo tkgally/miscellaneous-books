@@ -1,0 +1,362 @@
+[
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0011",
+  "words": 162,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0014",
+  "words": 101,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0043",
+  "words": 272,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0083",
+  "words": 300,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0098",
+  "words": 277,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0107",
+  "words": 296,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.997
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0132",
+  "words": 315,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0134",
+  "words": 299,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0141",
+  "words": 177,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0158",
+  "words": 308,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0160",
+  "words": 296,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0202",
+  "words": 277,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0211",
+  "words": 302,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0230",
+  "words": 286,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0232",
+  "words": 295,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0254",
+  "words": 293,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0257",
+  "words": 310,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0262",
+  "words": 290,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0266",
+  "words": 158,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0279",
+  "words": 306,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.997
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0293",
+  "words": 172,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0331",
+  "words": 227,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0353",
+  "words": 279,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0378",
+  "words": 302,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0382",
+  "words": 296,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0403",
+  "words": 306,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0408",
+  "words": 277,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0413",
+  "words": 146,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0433",
+  "words": 288,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0437",
+  "words": 242,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0451",
+  "words": 278,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0465",
+  "words": 273,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0472",
+  "words": 147,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.991
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0473",
+  "words": 282,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0477",
+  "words": 222,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0483",
+  "words": 163,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0488",
+  "words": 275,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0489",
+  "words": 317,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0519",
+  "words": 191,
+  "stratum": "book",
+  "similarity": {
+   "reader": 1.0
+  }
+ },
+ {
+  "book": "at-home-and-abroad-taylor",
+  "leaf": "p0521",
+  "words": 344,
+  "stratum": "book",
+  "similarity": {
+   "reader": 0.998
+  }
+ }
+]

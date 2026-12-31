@@ -31,7 +31,11 @@
   ]
  },
  "omitted_from_reading": "The printed contents and the publisher’s advertisements are in the JSON only.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "Transcribed from a copy of the printing of 1860 (G. P. Putnam, New York; copyright 1859).",
+  "The accents and the spelling of names are left as printed, though they are not always alike (for example Thüringian and Thuringian, Nuremberg and Nuremburg).",
+  "The contents follow the printed contents, with the part numbers of the chapters on the Mammoth Cave and on Newfoundland."
+ ],
  "keep_hyphens": [
   "p0157",
   "p0169",
@@ -115,5 +119,16 @@
  ],
  "toc": {
   "subtitles": "all"
+ },
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2027-01-01",
+  "pages": 40,
+  "words": 10347,
+  "differences": 5,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "at-home-and-abroad-taylor v1"
  }
 }

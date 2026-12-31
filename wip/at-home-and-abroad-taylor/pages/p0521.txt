@@ -70,7 +70,7 @@ MUNROE, JAMES,
 
 PAULDING, JOHN,
 
-PHILLIPSE, MISS,
+[[corr PHILLIPSE.|PHILLIPSE,]] MISS,
 
 PUTNAM, ISRAEL,
 
@@ -102,7 +102,7 @@ WASHINGTON, <sc>By Pine</sc>,
 
 WASHINGT’N, <sc>By Wertmuller</sc>,
 
-WASHINGTON, <sc>By R. Peale</sc>,
+WASHINGTON, <sc>By [[corr R|R.]] Peale</sc>,
 
 WASHINGTON, <sc>By Stuart</sc>,
 
@@ -132,7 +132,7 @@ SITE OF WASHINGTON’S BIRTHPLACE,
 
 MOUNT VERNON, Rear View,
 
-“ “ Front View, (Vignette),
+““Front View, (Vignette),
 
 BRADDOCK’S BATTLE FIELD,
 
