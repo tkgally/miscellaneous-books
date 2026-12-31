@@ -53,6 +53,7 @@
                                         starts with `starts`; "editor": false for a title taken from the printed contents that is also printed as a heading in the text (the page shows no title of its own then: a title printed only in the contents keeps the default)
  "frontispiece": "p0010-1",               image moved from the front matter (before the title page) to the title page,
                                         after the text of its first leaf (or to the first reading division after it); a list when there are several
+                                        (several on the title page come out last-listed first: list them in reverse)
  "stream_kind": "appendix",            the kind of the first division made from `[[stream]]` lines (page-markup.md)
  "editor_images": [{"file": "editor-p0019", "leaf": "p0019", "alt": "…", "caption": "…"}],
                                         pictures of the editor's, not the book's (a page shown as printed, with the border
