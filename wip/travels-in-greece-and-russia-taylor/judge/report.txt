@@ -1,0 +1,4 @@
+judge reader: 3 spots on 3 pages: {'draft': 1, 'verified': 2}; cost $0.12
+p0015 #1 [draft, sure: high] draft 'T<sc>he</sc> reader' | verified 'THE reader' | judge reads 'T<sc>he</sc> reader'
+p0106 #1 [verified, sure: medium] draft 'he spectacle, which' | verified 'he spectacle; which' | judge reads 'he spectacle; which'
+p0217 #1 [verified, sure: medium] draft 'he buildings being' | verified 'he buildings’ being' | judge reads 'he buildings’ being'
