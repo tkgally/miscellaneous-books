@@ -924,7 +924,8 @@
    "place": "New York",
    "publisher": "G. P. Putnam",
    "images": 458,
-   "status": "queued",
+   "status": "in progress",
+   "started": "2026-12-31",
    "checked": "2026-12-17",
    "note": "Toronto. Alternate: travelsgreecerussia00taylrich. Scan found by a search subagent; scan check not yet done.",
    "priority": "medium"
