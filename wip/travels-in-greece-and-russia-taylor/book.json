@@ -1,0 +1,44 @@
+{
+ "id": "travels-in-greece-and-russia-taylor",
+ "version": 1,
+ "date": "2026-12-31",
+ "title": "Travels in Greece and Russia",
+ "subtitle": "With an Excursion to Crete",
+ "short_title": "Greece and Russia",
+ "authors": [
+  {
+   "name": "Bayard Taylor",
+   "sort": "Taylor, Bayard",
+   "born": 1825,
+   "died": 1878
+  }
+ ],
+ "place": "New York",
+ "publisher": "G. P. Putnam",
+ "year": 1859,
+ "edition_statement": "First edition (copyright 1859)",
+ "subjects": [
+  "Travel"
+ ],
+ "source": {
+  "ia_identifier": "travelsingreecer00tayluoft",
+  "contributor": "Robarts – University of Toronto",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   455,
+   456,
+   457,
+   458,
+   459
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-31",
+   "note": "First publication."
+  }
+ ]
+}
