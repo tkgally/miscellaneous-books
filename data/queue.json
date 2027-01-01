@@ -981,11 +981,13 @@
    "place": "New York",
    "publisher": "G. P. Putnam and Son",
    "images": 210,
-   "status": "in progress",
+   "status": "published",
    "started": "2027-01-02",
    "checked": "2026-12-17",
    "note": "Library of Congress, 650 ppi. Alternate: coloradosummertr00taylrich (UC). Scan found by a search subagent; scan check not yet done.",
-   "priority": "medium"
+   "priority": "medium",
+   "version": 1,
+   "published": "2027-01-02"
   },
   {
    "order": 53,

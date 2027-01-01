@@ -1,0 +1,47 @@
+[[page ?]]
+
+# Contents.
+
+I. <sc>A Glimpse of Kansas</sc> <pref>1</pref>
+
+II. <sc>On the Frontier</sc> <pref>8</pref>
+
+III. <sc>Up the Smoky Hill Fork</sc> <pref>16</pref>
+
+IV. <sc>Crossing the Plains</sc> <pref>26</pref>
+
+V. <sc>The Rocky Mountains and Denver</sc> <pref>34</pref>
+
+VI. <sc>Farming in Colorado</sc> <pref>41</pref>
+
+VII. <sc>Entering the Rocky Mountains</sc> <pref>49</pref>
+
+VIII. <sc>Central City and Black Hawk</sc> <pref>55</pref>
+
+IX. <sc>Mining and Mining Processes</sc> <pref>61</pref>
+
+X. <sc>To Idaho and Empire</sc> <pref>70</pref>
+
+XI. <sc>Crossing the Berthoud Pass</sc> <pref>78</pref>
+
+XII. <sc>Adventures in the Middle Park</sc> <pref>88</pref>
+
+XIII. <sc>The Ute Pass, Middle Park</sc> <pref>97</pref>
+
+XIV. <sc>Final Adventures in the Middle Park</sc> <pref>108</pref>
+
+XV. <sc>Two Rocky Mountain Passes</sc> <pref>116</pref>
+
+XVI. <sc>The Arkansas Valley and the Twin Lakes</sc> <pref>126</pref>
+
+XVII. <sc>In the South Park</sc> <pref>135</pref>
+
+XVIII. <sc>The Return to Denver</sc> <pref>144</pref>
+
+XIX. <sc>A Trip to Boulder Valley</sc> <pref>153</pref>
+
+XX. <sc>Colorado as a Summer Resort</sc> <pref>161</pref>
+
+XXI. <sc>Homeward, along the Platte</sc> <pref>168</pref>
+
+XXII. <sc>Glimpses of Nebraska</sc> <pref>178</pref>

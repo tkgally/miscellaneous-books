@@ -1,1 +1,0 @@
-{"n": 1, "is": "B", "print": "terrific mid-⏎day heats (hyphen falls at the line end, so the scan does not show whether it is a hard hyphen)", "sure": "low"}

@@ -1,7 +1,0 @@
-judge reader: 6 spots on 4 pages: {'draft': 6}; cost $0.16
-p0012 #1 [draft, sure: medium] draft '<sc>riverside, cambridge:</sc>' | verified 'RIVERSIDE, CAMBRIDGE:' | judge reads '<sc>riverside, cambridge:</sc>'
-p0012 #2 [draft, sure: medium] draft '<sc>stereotyped and printed by</sc>' | verified 'STEREOTYPED AND PRINTED BY' | judge reads '<sc>stereotyped and printed by</sc>'
-p0012 #3 [draft, sure: medium] draft '<sc>h. o. houghton and company.</sc>' | verified 'H. O. HOUGHTON AND COMPANY.' | judge reads '<sc>h. o. houghton and company.</sc>'
-p0027 #1 [draft, sure: medium] draft '<i>ænothera</i>' | verified '<i>œnothera</i>' | judge reads '<i>ænothera</i>'
-p0176 #1 [draft, sure: low] draft 'terrific midday heats' | verified 'terrific mid-day heats' | judge reads 'terrific mid-⏎day heats (hyphen falls at the line end, so the scan does not show whether it is a hard hyphen)'
-p0187 #1 [draft, sure: low] draft 'more than ten miles' | verified 'more thaa ten miles' | judge reads 'more than ten miles'
