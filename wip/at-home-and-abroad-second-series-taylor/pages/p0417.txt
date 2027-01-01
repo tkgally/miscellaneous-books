@@ -7,7 +7,7 @@ In 1844, when I became ambitious to make myself known as an author, and publishe
 “Whenever I meet with any new evidence of the genius of my countrymen, it renders me superlatively happy for that day, and, fortunately, these days of happiness are becoming more and more numerous. So, in reading your book, I rejoiced that there was
 
 <verse>
-One poet more, America, for thee!’
+[[corr One|‘One]] poet more, America, for thee!’
 </verse>
 
 “When you again visit Philadelphia, I shall be very glad to see you at the Markoe House (my present residence), and to show you an admirable portrait of Franklin, copied from the last and best likeness of the statesman, the patriot, the philosopher, and the printer: the man who has always seemed to me as the most American of Americans—or rather, who was completely what an American <i>ought</i> to be.”
