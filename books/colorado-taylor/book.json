@@ -1,0 +1,74 @@
+{
+ "id": "colorado-taylor",
+ "version": 1,
+ "date": "2027-01-02",
+ "title": "Colorado: A Summer Trip",
+ "short_title": "Colorado: A Summer Trip",
+ "authors": [
+  {
+   "name": "Bayard Taylor",
+   "sort": "Taylor, Bayard",
+   "born": 1825,
+   "died": 1878
+  }
+ ],
+ "place": "New York",
+ "publisher": "G. P. Putnam and Son",
+ "year": 1867,
+ "edition_statement": "First edition",
+ "subjects": [
+  "Travel"
+ ],
+ "summary": "Bayard Taylor (1825–1878), an American poet, travel writer, and novelist, traveled to Colorado Territory in the summer of 1866. This book, published in 1867, reprints the letters that he wrote on the way for the New York Tribune. They describe the journey across Kansas to Denver; farming, mining towns, and ore processing; crossings of the Rocky Mountains by way of Berthoud Pass and other passes; Middle Park, South Park, the upper Arkansas Valley, and Boulder Valley; and the return along the Platte River through Nebraska. One letter considers Colorado as a summer resort.",
+ "source": {
+  "ia_identifier": "coloradosummert00tayl",
+  "contributor": "Library of Congress",
+  "hidden_leaves": [
+   0,
+   209
+  ]
+ },
+ "omitted_from_reading": "The printed contents is in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from a copy of the first edition (G. P. Putnam and Son, New York, 1867) at the Library of Congress.",
+  "The chapters, which are the letters, follow the printed contents."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-02",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface",
+   "title": "Prefatory Note"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents",
+   "title": "Contents"
+  }
+ ],
+ "keep_hyphens": [
+  "p0080"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2027-01-01",
+  "pages": 61,
+  "words": 19434,
+  "differences": 27,
+  "errors": 24,
+  "fixed": 24,
+  "seed": "colorado-taylor v1; colorado-taylor v1 more"
+ }
+}
