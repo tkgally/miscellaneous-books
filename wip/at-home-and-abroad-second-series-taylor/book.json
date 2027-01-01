@@ -1,0 +1,43 @@
+{
+ "id": "at-home-and-abroad-second-series-taylor",
+ "version": 1,
+ "date": "2027-01-01",
+ "title": "At Home and Abroad: Second Series",
+ "subtitle": "A Sketch-Book of Life, Scenery and Men",
+ "short_title": "At Home and Abroad: Second Series",
+ "authors": [
+  {
+   "name": "Bayard Taylor",
+   "sort": "Taylor, Bayard",
+   "born": 1825,
+   "died": 1878
+  }
+ ],
+ "place": "New York",
+ "publisher": "G. P. Putnam",
+ "year": 1862,
+ "edition_statement": "Second series, first printing of 1862",
+ "subjects": [
+  "Travel",
+  "Essays"
+ ],
+ "summary": "",
+ "source": {
+  "ia_identifier": "athomeabroadsket01tayl",
+  "contributor": "Library of Congress",
+  "hidden_leaves": [
+   0,
+   529
+  ]
+ },
+ "omitted_from_reading": "",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-01",
+   "note": "First publication."
+  }
+ ],
+ "divisions": []
+}
