@@ -962,7 +962,8 @@
    "place": "New York",
    "publisher": "G. P. Putnam",
    "images": 530,
-   "status": "queued",
+   "status": "in progress",
+   "started": "2027-01-01",
    "checked": "2026-12-17",
    "note": "Library of Congress. Alternates: athomeabroadsket00tayliala (UC), cu31924031215035 (Cornell). Scan found by a search subagent; scan check not yet done.",
    "priority": "medium"
