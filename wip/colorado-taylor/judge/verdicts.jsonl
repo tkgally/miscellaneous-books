@@ -1,0 +1,6 @@
+{"page": "p0012", "n": 1, "who": "draft", "draft": "<sc>riverside, cambridge:</sc>", "verified": "RIVERSIDE, CAMBRIDGE:", "judge": {"n": 1, "is": "B", "print": "<sc>riverside, cambridge:</sc>", "sure": "medium"}}
+{"page": "p0012", "n": 2, "who": "draft", "draft": "<sc>stereotyped and printed by</sc>", "verified": "STEREOTYPED AND PRINTED BY", "judge": {"n": 2, "is": "B", "print": "<sc>stereotyped and printed by</sc>", "sure": "medium"}}
+{"page": "p0012", "n": 3, "who": "draft", "draft": "<sc>h. o. houghton and company.</sc>", "verified": "H. O. HOUGHTON AND COMPANY.", "judge": {"n": 3, "is": "A", "print": "<sc>h. o. houghton and company.</sc>", "sure": "medium"}}
+{"page": "p0027", "n": 1, "who": "draft", "draft": "<i>ænothera</i>", "verified": "<i>œnothera</i>", "judge": {"n": 1, "is": "B", "print": "<i>ænothera</i>", "sure": "medium"}}
+{"page": "p0176", "n": 1, "who": "draft", "draft": "terrific midday heats", "verified": "terrific mid-day heats", "judge": {"n": 1, "is": "B", "print": "terrific mid-⏎day heats (hyphen falls at the line end, so the scan does not show whether it is a hard hyphen)", "sure": "low"}}
+{"page": "p0187", "n": 1, "who": "draft", "draft": "more than ten miles", "verified": "more thaa ten miles", "judge": {"n": 1, "is": "A", "print": "more than ten miles", "sure": "low"}}
