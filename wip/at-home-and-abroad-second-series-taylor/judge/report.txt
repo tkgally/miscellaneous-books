@@ -1,3 +1,0 @@
-judge reader: 2 spots on 2 pages: {'verified': 1, 'draft': 1}; cost $0.09
-p0007 #1 [verified, sure: low] draft 'E AND ABROAD.' | verified 'E AND ABROAD,' | judge reads 'E AND ABROAD,'
-p0018 #1 [draft, sure: low] draft '[[page 6]]' | verified '[[page 8]]' | judge reads '[[page 6]]'
