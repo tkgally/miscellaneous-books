@@ -1,0 +1,115 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[look (12)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0013: …asonable recom-|mendation. The … (hyphen removed; check)
+            - hyphen join at p0022: …, and congrega-|tions of storks… (hyphen removed; check)
+            - hyphen join at p0064: …o be an equato-|rial table-land… (hyphen removed; check)
+            - hyphen join at p0080: …le, so the Her-|acleopolitans b… (hyphen removed; check)
+            - hyphen join at p0094: …t our view, em-|bracing nearly … (hyphen removed; check)
+            - hyphen join at p0194: … join them. En-|couraged by Cap… (hyphen removed; check)
+            - hyphen join at p0201: …tle canal, con-|necting the har… (hyphen removed; check)
+            - hyphen join at p0248: …to the consist-|ency of gravel,… (hyphen removed; check)
+            - hyphen join at p0257: …ackness, bleak-|ness, and the c… (hyphen removed; check)
+            - hyphen join at p0271: …r the surround-|ing of a house … (hyphen removed; check)
+            - hyphen join at p0273: …t at this memo-|rable anniversa… (hyphen removed; check)
+            - (and 24 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[look (27)] contents: entries of the printed contents with no matching heading
+            - p0007: 'I. Alexandria After Twenty-two Years 9'
+            - p0007: 'II. From Alexandria to Cairo by Rail 18'
+            - p0007: 'III. A New Picture of Cairo 28'
+            - p0007: 'IV. Sights In and Around Cairo 37'
+            - p0007: 'V. A Trip to the Pyramids 44'
+            - p0007: 'VI. Interview with the Khedive 53'
+            - p0007: 'VII. Railways in Egypt 63'
+            - p0007: 'VIII. A Trip to the Fyoom 69'
+            - p0007: 'IX. The Egyptian Antiquities at Boolak 104'
+            - p0007: 'X. Fragments of Early Egyptian Literature 120'
+            - p0007: 'XI. Egypt Under the Khedive’s Rule 133'
+            - p0007: 'XII. Final Notes from Egypt 143'
+            - p0008: 'I. On the Way to Iceland 153'
+            - p0008: 'II. A Sketch of Iceland’s History 160'
+            - p0008: 'III. A Day at the Orkneys 170'
+            - p0008: 'IV. The Shetland Islands 177'
+            - p0008: 'V. Holiday at the Faroe Islands 182'
+            - p0008: 'VI. On the Northern Ocean 189'
+            - p0008: 'VII. Rejkiavik and the King’s Arrival 197'
+            - p0008: 'VIII. Further Impressions of Iceland 206'
+            - p0008: 'IX. The Millennial Celebration at Rejkiavik 213'
+            - p0008: 'X. The Ride to Thingvalla 225'
+            - p0008: 'XI. From Thingvalla to the Geysers 233'
+            - p0008: 'XII. Waiting for the Great Geyser to Spout 242'
+            - p0008: 'XIII. The National Festival at Thingvalla 254'
+            - p0008: 'XIV. A New Political Era for Iceland 266'
+            - p0008: 'XV. The Return to Rejkiavik and Voyage to Scotland 274'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (2)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0224: verse continued from p0223: stanzas before [2] | here [2, 4, 4] (a stanza ending at the page foot needs no [[cont]])
+            - p0266: verse continued from p0265: stanzas before [4] | here [3] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (10)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0007, p0008, p0011, p0012, p0013, p0014…); á (p0225)
+            - born: born (p0048, p0084, p0168, p0170, p0186, p0282); börn (p0225)
+            - cafes: cafès (p0052); cafés (p0030)
+            - her: her (p0013, p0017, p0044, p0079, p0088, p0094…); hér (p0225)
+            - jon: jòn (p0201); jón (p0230, p0232, p0239, p0272, p0273, p0276…); jön (p0243)
+            - kedab: kedàb (p0075); kedáb (p0116)
+            - magnusson: magnùsson (p0199, p0200, p0206, p0260, p0263, p0267); magnússon (p0224, p0225, p0234, p0237)
+            - said: said (p0025, p0028, p0034, p0039, p0050, p0058…); saïd (p0098)
+            - songs: songs (p0123, p0215, p0223, p0239, p0258, p0260…); söngs (p0225)
+            - thebaid: thebaid (p0133, p0165); thebaïd (p0149)
+[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0225: “th” in …language. The italicized th is soft, as in then:
+
+
+H…
+[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0107: “contemp” — “contempt” is common (498; a letter dropped or transposed?)
+            - p0225: “grund” — “ground” is common (3151; a letter dropped or transposed?)
+            - p0225: “signa” — “signal” is common (350; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (4)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …t, travel writer, and novelist, made two journeys in 1874 and described them in th…
+            - book.json summary: …he King of Denmark was present, and rode to Thingvalla and the geysers.…
+            - book.json notes_on_text: …Printer’s errors, among them doubled words and misspellings, are co…
+            - book.json notes_on_text: …doubled words and misspellings, are corrected and listed below. The pa…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (5)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0055: “southwestern” (the book also has it hyphenated, 3×)
+            - p0090: “southeastern” (the book also has it hyphenated, 1×)
+            - p0106: “sunburnt” (the book also has it hyphenated, 1×)
+            - p0107: “viceregal” (the book also has it hyphenated, 1×)
+            - p0263: “waterproof” (the book also has it hyphenated, 1×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: egypt-and-iceland-taylor v1 — 0 to fix, 0 waived; to look at: hyphen-joins 12, contents 27, verse-joins 2, accents 10, misprints 1, rare-forms 3, serial-commas 4, closed-compounds 5 — tools@92963511 2027-01-02
