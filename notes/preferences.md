@@ -238,6 +238,9 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
 
 ## Questions for Tom
 
+- **2027-01-02, later volumes (r006): one not found.** *Early Western Travels* vol. XXV, the atlas of plates to Maximilian
+  (vols XXII–XXIV), issued separately in a large format: no scan at IA. The other 31 volumes of the set are queued or done.
+
 - *(Waiting for Yale: see 2026-12-31 above; nothing to ask.)* ***Boxiana*, the one volume still missing: New Series, vol. II (1829), by Egan** (2026-12-29; `boxiana.md`). No free scan
   found. **Neither HathiTrust set of 1829 has it** (2026-12-30): https://catalog.hathitrust.org/Record/100221319 (Sherwood, Ohio State)
   lists only volumes 1 and 2, the ordinary I and II (its vol. 2 has the chapters of our II on the same pages), and Tom looked at
