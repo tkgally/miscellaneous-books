@@ -1,4 +1,0 @@
-judge reader: 3 spots on 3 pages: {'draft': 2, 'verified': 1}; cost $0.12
-p0186 #1 [draft, sure: low] draft 'was the headquarters of' | verified 'was the head-quarters of' | judge reads 'was the head-⏎quarters of (hyphen falls at the line end, so the scan alone cannot settle headquarters vs. head-quarters)'
-p0356 #1 [draft, sure: medium] draft 'Tiberian marble' | verified 'Tiberiau marble' | judge reads 'Tiberian marble'
-p0438 #1 [verified, sure: medium] draft 'necessaries of life' | verified 'necessaries ef life' | judge reads 'necessaries ef life'

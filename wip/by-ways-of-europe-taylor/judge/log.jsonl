@@ -1,3 +1,0 @@
-{"cost": 0.0415408, "completion_tokens": 351, "turns": 2, "seconds": 4.6, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0186"}
-{"cost": 0.0388998, "completion_tokens": 221, "turns": 2, "seconds": 3.5, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0356"}
-{"cost": 0.0375978, "completion_tokens": 160, "turns": 2, "seconds": 2.8, "model": "reader", "effort": "medium", "served": "claude:claude-opus-5-6", "attempts": 1, "page": "p0438"}

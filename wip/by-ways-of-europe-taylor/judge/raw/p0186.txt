@@ -1,1 +1,0 @@
-{"n": 1, "is": "A", "print": "was the head-⏎quarters of (hyphen falls at the line end, so the scan alone cannot settle headquarters vs. head-quarters)", "sure": "low"}
