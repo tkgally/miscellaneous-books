@@ -228,6 +228,14 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
 - **The repeated passages in the one-volume edition** (same message): “your handling of the repeated passages in the
   one-volume edition was good and can apply in the future if we get that missing volume.”
 
+## 2027-01-02 (two removals; later volumes)
+
+- “Remove the following books from the queue for this project: One of the two instances of Picturesque Europe, Bayard Taylor
+  (1875); Miscegenation […] (1864). For books for which only Volume 1 is listed, add any later volumes that you can find at
+  the Internet Archive.” (r006.) This replaces “volume 1 only” of r003, including “for the time being” for Macaulay and
+  Brougham. Miscegenation: its row is `rejected`. Picturesque Europe: told that the two rows are Vol. I and Vol. II, Tom answered: “Since those are two different
+  volumes of Picturesque Europe, keep them both; indicate the volume number in the queue list.”
+
 ## Questions for Tom
 
 - *(Waiting for Yale: see 2026-12-31 above; nothing to ask.)* ***Boxiana*, the one volume still missing: New Series, vol. II (1829), by Egan** (2026-12-29; `boxiana.md`). No free scan
