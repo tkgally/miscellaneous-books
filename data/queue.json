@@ -1025,10 +1025,11 @@
    "place": "New York",
    "publisher": "G. P. Putnam's Sons",
    "images": 294,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-17",
    "note": "Library of Congress, 600 ppi. Scan found by a search subagent; scan check not yet done.",
-   "priority": "medium"
+   "priority": "medium",
+   "started": "2027-01-03"
   },
   {
    "order": 55,
