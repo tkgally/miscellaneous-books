@@ -19,7 +19,7 @@ import argparse, collections, html, json, math, os, re, shutil, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
-import compile_book, inline, releases, render_html as rh, render_epub, render_odt  # noqa: E402
+import compile_book, inline, ledger, releases, render_html as rh, render_epub, render_odt  # noqa: E402
 
 SITE = "Miscellaneous Books"
 REPO_URL = "https://github.com/tkgally/miscellaneous-books"
@@ -149,7 +149,8 @@ def books_ul(bs):
 
 
 def queue_line(x):
-    vol = f' (Volume {x["volume"]})' if x.get("volume") else ""
+    n = ledger.volume_of(x)
+    vol = f' (Volume {n})' if n else ""
     return (f'<li><cite>{esc(inline.smart_quotes(x["title"]))}</cite>{vol}, {esc(inline.smart_quotes(x.get("author", "")))} ({x.get("year", "")})'
             + (' <span class="meta">— in progress</span>' if x["status"] == "in progress" else "")
             + (f' <span class="meta"><a href="{attr(x.get("scan") or "https://archive.org/details/" + x["ia"])}">scan</a></span>' if x.get("scan") or x.get("ia") else "")

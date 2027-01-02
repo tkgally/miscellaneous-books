@@ -74,6 +74,12 @@ def check(q, repo=REPO):
     return out
 
 
+def volume_of(row):
+    """The volume number of a queue row, or None: `series.volume` (or `volume`, in a row that has no series object)."""
+    s = row.get("series")
+    return row.get("volume") or (s.get("volume") if isinstance(s, dict) else None)
+
+
 def report(q, repo=REPO):
     rows = q["books"]
     by = {s: [r for r in rows if r.get("status") == s] for s in STATUSES}
@@ -90,7 +96,8 @@ def report(q, repo=REPO):
     def show(title, rs, extra=lambda r: ""):
         lines.append(f"{title} ({len(rs)})")
         for r in rs:
-            lines.append(f"  {r.get('slug')} — {r.get('author')} ({r.get('year')}){extra(r)}")
+            vol = f", vol. {volume_of(r)}" if volume_of(r) else ""
+            lines.append(f"  {r.get('slug')} — {r.get('author')} ({r.get('year')}){vol}{extra(r)}")
     show("Published", by["published"], lambda r: f"  v{r.get('version', '?')} {r.get('published', '')}")
     show("In progress", by["in progress"])
     show("Waiting", by["waiting"], lambda r: f"  — {r.get('waiting_for', '')}"[:140])

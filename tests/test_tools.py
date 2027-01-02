@@ -1401,6 +1401,12 @@ class Ledger(unittest.TestCase):
         self.assertEqual(ledger.check(self.q(row), tmp), [])
         self.assertIn('href="https://digital.example.org/1"', build_site.queue_line(dict(self.q(row)["books"][0], volume=1)))
 
+    def test_queue_lists_show_the_volume_of_a_series_row(self):
+        """Tom, 2027-01-02: two volumes looked like one book listed twice; the number was in `series`, which was not read."""
+        row = dict(self.q({"status": "queued"})["books"][0], series={"id": "w", "volume": 2, "volumes": 3})
+        self.assertIn("(Volume 2)", build_site.queue_line(row))
+        self.assertIn("(1900), vol. 2", ledger.report(self.q(row)))
+
     def test_waiting_book_may_keep_its_wip_folder(self):
         """A book set to `waiting` mid-way keeps wip/<slug>/ and its log."""
         tmp = tempfile.mkdtemp()

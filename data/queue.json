@@ -32,6 +32,12 @@
    "words": "“I want you to double check, complete, and recompile the volumes of Boxiana on this site based on the scans at the LA84 Digital Library site” (https://digital.la84.org/digital/collection/p17103coll21/id/289 (vol. 1), /id/822 (vol. 2), /id/1435 (vol. 3), /id/2023 (vol. 4); PDFs in the Drive subfolder “boxiana-la84-scans”). “(1) Look at these four new PDFs and assess how their content compares with the scans for Boxiana taken from the Internet Archive (and the pages of the Google Books PDF of Volume 1 that I uploaded separately). If these LA84 contain any material not in the IA versions, digitize those sections as normal and add them to the Boxiana digital books in this project (creating new versions of those books). If there are significant differences between editions, prepare two separate versions of each volume for our site, one for each edition. (If the differences are only in front matter, back matter, and minor errors, just correct the current edition on our site.) (2) Assess to what extent the LA84 and IA scans … represent the entirety of the Boxiana series as written by Pierce Egan and/or others. Refer to the bibliography from the book ‘Bucks and Bruisers’ … as well as to any bibliographic information you can find about Boxiana online. (3) Create a single-volume digital edition of the entirety of Boxiana, by any authors, using the best scans/versions you have access to. This single-volume edition is for reading, not scholarship, so give only one version of any essay that has multiple versions. Describe the editorial and compilation process briefly and in plain language in an editorial note at the beginning of the book (noting that it was written by Claude). If this entire process needs to be done in multiple sessions, plan those sessions so that they are carried out when the regular routine fires.”",
    "status": "done",
    "done": "2026-12-30"
+  },
+  {
+   "id": "r006",
+   "date": "2027-01-02",
+   "words": "Remove the following books from the queue for this project: One of the two instances of Picturesque Europe, Bayard Taylor (1875); Miscegenation: the theory of the blending of the races, applied to the American white man and negro, David Goodman Croly and George Wakeman (1864). For books for which only Volume 1 is listed, add any later volumes that you can find at the Internet Archive.",
+   "status": "open"
   }
  ],
  "books": [
@@ -1770,9 +1776,9 @@
    "place": "New York",
    "publisher": "H. Dexter, Hamilton & Co., general agents for the publishers",
    "images": 82,
-   "status": "queued",
+   "status": "rejected",
    "checked": "2026-12-18",
-   "note": "Scan: Lincoln Financial Foundation Collection. Alternatives: miscegenationthe00crol (Johns Hopkins, 500 ppi, 90 img, second copy); bib_fict_499287 (Johns Hopkins, 360 ppi). A bookseller's catalogue clipping is pasted before the title page (front matter to skip). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
+   "note": "Removed from the queue at Tom's word (2027-01-02, r006). Scan: Lincoln Financial Foundation Collection. Alternatives: miscegenationthe00crol (Johns Hopkins, 500 ppi, 90 img, second copy); bib_fict_499287 (Johns Hopkins, 360 ppi). A bookseller's catalogue clipping is pasted before the title page (front matter to skip). Scan chosen by a search subagent (2026-12-18); scan check not yet done."
   },
   {
    "order": 100,
