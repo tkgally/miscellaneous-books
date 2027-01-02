@@ -1,0 +1,81 @@
+{
+ "id": "by-ways-of-europe-taylor",
+ "version": 1,
+ "date": "2027-01-02",
+ "title": "By-Ways of Europe",
+ "short_title": "By-Ways of Europe",
+ "authors": [
+  {
+   "name": "Bayard Taylor",
+   "sort": "Taylor, Bayard",
+   "born": 1825,
+   "died": 1878
+  }
+ ],
+ "place": "New York",
+ "publisher": "G. P. Putnam and Son",
+ "year": 1869,
+ "edition_statement": "First edition",
+ "subjects": [
+  "Travel"
+ ],
+ "summary": "Bayard Taylor (1825–1878), an American poet, travel writer, and novelist, collected in this book, published in 1869, sketches and accounts of short journeys that had mostly appeared in periodicals over the previous eight years. They describe a cruise on Lake Ladoga, a journey to Kazan, winter in St. Petersburg, the Swiss canton of Appenzell, Catalonia, the Balearic Islands, Andorra, the Grande Chartreuse, the Kyffhäuser and its legends, Capri, Ischia, Corsica, the island of Maddalena, and the Teutoburger Forest. An opening letter to the reader explains the author’s view of travel.",
+ "source": {
+  "ia_identifier": "bywaysofeurope00tayl",
+  "contributor": "Library of Congress",
+  "hidden_leaves": [
+   0,
+   487
+  ]
+ },
+ "omitted_from_reading": "The printed contents is in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from a copy of the first edition (G. P. Putnam and Son, New York, 1869) at the Library of Congress."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-02",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents",
+   "title": "Contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "preface",
+   "title": "A Familiar Letter to the Reader"
+  },
+  {
+   "at": "p0181",
+   "kind": "chapter",
+   "title": "Balearic Days, I"
+  },
+  {
+   "at": "p0207",
+   "kind": "chapter",
+   "title": "Balearic Days, II"
+  }
+ ],
+ "frontispiece": [
+  "p0008-1",
+  "p0009-1"
+ ],
+ "toc": {
+  "subtitles": "all"
+ }
+}

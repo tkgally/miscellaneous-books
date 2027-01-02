@@ -6,8 +6,9 @@ Request: r002 (other books by Bayard Taylor).
 Edition: New York, G. P. Putnam and Son, 1869 (the queue's Library of Congress scan).
 
 ## Status
-Stage reached: scan checked, cached, draft started. Next step: `ocr_model.py --model reader` into `draft/`
-(`--pages 8-480`, resumable), then workflow §2–3. Half-finished: draft run.
+Stage reached: draft, corrections, judge, page files, structure (book.json), pictures. Running: spot-read
+(subagent) and re-transcription check `read` into `check/`. Next step: finish the spot-read fixes, then
+quality_audit.py compare / decide / todo on `check/` (workflow §7), preflight, rendered look, publish.
 Drive cache: folder 1owcnI_wj7A9tfiAV4X9PnZrW6WfGSzpk, all 45 parts uploaded.
 
 ## Page map
@@ -20,6 +21,11 @@ Transcribed: 8–480. No appendix, index, or advertisements. Scan check (subagen
 complete, no damaged leaf.
 
 ## Decisions
+- Cover picture: the title page (the cover has no readable lettering).
+- Both engravings (the Andorra frontispiece and the engraved title’s “The Kyffhäuser”) follow the title page; the
+  lettering of the engraved title itself stands before the title page and is left out of the reading editions.
+- Contents: the printed chapters; the two parts of “Balearic Days” are titled “Balearic Days, I” and “II”.
+- p0356 “Tiberiau” (turned n) marked as a printer’s error. p0438 “of”: the o is blurred and looks like an e (assumed).
 
 ## Runs
 | Stage | Date | Model (role, backend:model) | Pages | Cost $ | Notes |

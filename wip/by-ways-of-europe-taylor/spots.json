@@ -1,0 +1,35 @@
+{
+ "p0186": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "was the headquarters of",
+   "replace": "was the head-quarters of",
+   "draft": "was the headquarters of",
+   "verified": "was the head-quarters of",
+   "context": "and gloom of the city. ⏎  ⏎ The monastery of San Domingo, which was the headquarters of the Inquisition, was spared by the progressive government o"
+  }
+ ],
+ "p0356": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Tiberian marble",
+   "replace": "Tiberiau marble",
+   "draft": "Tiberian marble",
+   "verified": "Tiberiau marble",
+   "context": "d-natured friar, who brings you a chair, offers you bits of Tiberian marble, and expects a modest alms. Here I found the wild Englishma"
+  }
+ ],
+ "p0438": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "necessaries of life",
+   "replace": "necessaries ef life",
+   "draft": "necessaries of life",
+   "verified": "necessaries ef life",
+   "context": "lace supplies nothing except the article of fish; all other necessaries of life must be brought from Sardinia. The men are principally pens"
+  }
+ ]
+}
