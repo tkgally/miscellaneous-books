@@ -236,6 +236,9 @@ tools and `notes/style.md` enforce most of them. Tom may change any of them.
   Brougham. Miscegenation: its row is `rejected`. Picturesque Europe: told that the two rows are Vol. I and Vol. II, Tom answered: “Since those are two different
   volumes of Picturesque Europe, keep them both; indicate the volume number in the queue list.”
 
+- **Order of the later volumes** (2027-01-02), asked whether they stay at the end of the queue or move up after each
+  Volume 1: “Keep them at the end”.
+
 ## Questions for Tom
 
 - **2027-01-02, later volumes (r006): one not found.** *Early Western Travels* vol. XXV, the atlas of plates to Maximilian
