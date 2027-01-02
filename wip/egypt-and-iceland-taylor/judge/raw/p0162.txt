@@ -1,1 +1,0 @@
-{"n": 1, "is": "B", "print": "[[page ?]] (no page number is printed; the small \"6\" centred at the foot appears to be a printer's signature mark, not a folio)", "sure": "medium"}

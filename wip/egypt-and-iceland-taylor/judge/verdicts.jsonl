@@ -1,3 +1,0 @@
-{"page": "p0023", "n": 1, "who": "verified", "draft": "otton, beans, wheat", "verified": "otton, beans. wheat", "judge": {"n": 1, "is": "B", "print": "otton, beans. wheat", "sure": "medium"}}
-{"page": "p0113", "n": 1, "who": "verified", "draft": "ir pedestals, seem", "verified": "ir pedestals. seem", "judge": {"n": 1, "is": "A", "print": "ir pedestals. seem", "sure": "medium"}}
-{"page": "p0162", "n": 1, "who": "draft", "draft": "[[page ?]]", "verified": "[[page 6]]", "judge": {"n": 1, "is": "B", "print": "[[page ?]] (no page number is printed; the small \"6\" centred at the foot appears to be a printer's signature mark, not a folio)", "sure": "medium"}}
