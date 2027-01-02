@@ -1,5 +1,4 @@
-[ FAIL (1)] meta: book.json: required fields present and sane
-            - book.json: missing 'summary'
+[       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
 [       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
@@ -15,13 +14,12 @@
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
 [ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
             - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[look (13)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[look (12)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0013: …asonable recom-|mendation. The … (hyphen removed; check)
             - hyphen join at p0022: …, and congrega-|tions of storks… (hyphen removed; check)
             - hyphen join at p0064: …o be an equato-|rial table-land… (hyphen removed; check)
             - hyphen join at p0080: …le, so the Her-|acleopolitans b… (hyphen removed; check)
             - hyphen join at p0094: …t our view, em-|bracing nearly … (hyphen removed; check)
-            - hyphen join at p0121: …s of the Græco-|Roman life of t… (hyphen removed; check)
             - hyphen join at p0194: … join them. En-|couraged by Cap… (hyphen removed; check)
             - hyphen join at p0201: …tle canal, con-|necting the har… (hyphen removed; check)
             - hyphen join at p0248: …to the consist-|ency of gravel,… (hyphen removed; check)
@@ -88,26 +86,18 @@
 
 
 H…
-[ look (8)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0079: “betwen” — “between” is common (7001; a letter dropped or transposed?)
-            - p0094: “masory” — “masonry” is common (99; a letter dropped or transposed?)
+[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0107: “contemp” — “contempt” is common (498; a letter dropped or transposed?)
-            - p0168: “ceutury” — “century” is common (975)
-            - p0187: “aranged” — “arranged” is common (267; a letter dropped or transposed?)
             - p0225: “grund” — “ground” is common (3151; a letter dropped or transposed?)
             - p0225: “signa” — “signal” is common (350; a letter dropped or transposed?)
-            - p0263: “fowarded” — “forwarded” is common (78; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …t, travel writer, and novelist, made two journeys in 1874 and described them in th…
+            - book.json summary: …he King of Denmark was present, and rode to Thingvalla and the geysers.…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
-[ look (5)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
-            - p0099: “and by | and by” across the page join: a catchword typed at the foot of the page before?
-            - p0103: “taking taking” in …ere was no necessity for taking taking such pa…
-            - p0136: “Is is” in …to be the Spring month. Is is difficult t…
-            - p0271: “the the” in …who visit it now. During the the tenth, ele…
-            - p0280: “of of” in …the worse in the habits of of the Iceland…
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
 [ look (5)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
@@ -121,4 +111,4 @@ H…
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: egypt-and-iceland-taylor v1 — 2 to fix, 0 waived; to look at: hyphen-joins 13, contents 27, verse-joins 2, accents 10, misprints 1, rare-forms 8, doubled-words 5, closed-compounds 5 — tools@83751ab5 2027-01-02
+preflight FAIL: egypt-and-iceland-taylor v1 — 1 to fix, 0 waived; to look at: hyphen-joins 12, contents 27, verse-joins 2, accents 10, misprints 1, rare-forms 3, serial-commas 2, closed-compounds 5 — tools@786da7cc 2027-01-02

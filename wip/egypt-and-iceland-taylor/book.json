@@ -77,5 +77,8 @@
  },
  "ornaments": [
   "p0250-1"
+ ],
+ "keep_hyphens": [
+  "p0121"
  ]
 }
