@@ -1,0 +1,68 @@
+{
+ "id": "egypt-and-iceland-taylor",
+ "version": 1,
+ "date": "2027-01-03",
+ "title": "Egypt and Iceland in the Year 1874",
+ "short_title": "Egypt and Iceland",
+ "authors": [
+  {
+   "name": "Bayard Taylor",
+   "sort": "Taylor, Bayard",
+   "born": 1825,
+   "died": 1878
+  }
+ ],
+ "place": "New York",
+ "publisher": "G. P. Putnam's Sons",
+ "year": 1874,
+ "edition_statement": "First edition",
+ "subjects": [
+  "Travel"
+ ],
+ "summary": "",
+ "source": {
+  "ia_identifier": "egypticelandinye00tayl",
+  "contributor": "Library of Congress",
+  "hidden_leaves": [
+   0,
+   226,
+   227,
+   295
+  ]
+ },
+ "omitted_from_reading": "The printed contents and the publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from a copy of the 1874 edition (G. P. Putnam’s Sons, New York) at the Library of Congress."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-03",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0003",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0005",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0007",
+   "kind": "contents",
+   "title": "Contents"
+  },
+  {
+   "at": "p0287",
+   "kind": "advertisements"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ }
+}
