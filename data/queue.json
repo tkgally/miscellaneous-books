@@ -1000,7 +1000,8 @@
    "place": "New York",
    "publisher": "G. P. Putnam and Son",
    "images": 488,
-   "status": "queued",
+   "status": "in progress",
+   "started": "2027-01-02",
    "checked": "2026-12-17",
    "note": "Library of Congress. Alternate: bywaysofeurope00taylrich (UC). Scan found by a search subagent; scan check not yet done.",
    "priority": "medium"
