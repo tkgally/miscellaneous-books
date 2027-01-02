@@ -1,0 +1,4 @@
+judge reader: 3 spots on 3 pages: {'verified': 2, 'draft': 1}; cost $0.13
+p0023 #1 [verified, sure: medium] draft 'otton, beans, wheat' | verified 'otton, beans. wheat' | judge reads 'otton, beans. wheat'
+p0113 #1 [verified, sure: medium] draft 'ir pedestals, seem' | verified 'ir pedestals. seem' | judge reads 'ir pedestals. seem'
+p0162 #1 [draft, sure: medium] draft '[[page ?]]' | verified '[[page 6]]' | judge reads '[[page ?]] (no page number is printed; the small "6" centred at the foot appears to be a printer\'s signature mark, not a folio)'

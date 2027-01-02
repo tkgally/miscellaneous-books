@@ -58,11 +58,24 @@
    "title": "Contents"
   },
   {
+   "at": "p0009",
+   "kind": "part",
+   "title": "Part I. Egypt"
+  },
+  {
+   "at": "p0153",
+   "kind": "part",
+   "title": "Part II. Iceland"
+  },
+  {
    "at": "p0287",
    "kind": "advertisements"
   }
  ],
  "toc": {
   "subtitles": "all"
- }
+ },
+ "ornaments": [
+  "p0250-1"
+ ]
 }
